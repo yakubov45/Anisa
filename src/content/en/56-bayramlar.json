@@ -1,0 +1,90 @@
+{
+  "id": "bayramlar",
+  "level": "A2",
+  "order": 19.11,
+  "title": "Bayramlar",
+  "pic": "🎉",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Qaysi bayram?",
+      "words": [
+        {"w": "Navruz", "ipa": "nævˈruːz", "pos": "n", "uz": "Navro‘z", "ex": "We cook sumalak on *Navruz*.", "exUz": "Navro‘zda sumalak pishiramiz.", "pic": "🌱"},
+        {"w": "New Year", "ipa": "ˌnjuː ˈjɪə", "pos": "n", "uz": "Yangi yil", "ex": "Happy *New Year*, my friends!", "exUz": "Yangi yil muborak, do‘stlarim!", "pic": "🎄"},
+        {"w": "Eid", "ipa": "iːd", "pos": "n", "uz": "Hayit", "ex": "We visit our grandparents on *Eid*.", "exUz": "Hayitda bobo-buvimizni ko‘rgani boramiz.", "pic": "🌙"},
+        {"w": "Independence Day", "ipa": "ˌɪndɪˈpendəns deɪ", "pos": "n", "uz": "Mustaqillik kuni", "ex": "*Independence Day* is in September.", "exUz": "Mustaqillik kuni sentabrda.", "pic": "🎆"},
+        {"w": "wedding", "ipa": "ˈwedɪŋ", "pos": "n", "uz": "to‘y", "ex": "My cousin’s *wedding* is on Friday.", "exUz": "Amakivachchamning to‘yi juma kuni.", "pic": "💒"},
+        {"w": "anniversary", "ipa": "ˌænɪˈvɜːsəri", "pos": "n", "uz": "yillik (yubiley)", "near": ["birthday"], "ex": "It is their tenth *anniversary*.", "exUz": "Bugun to‘ylariga o‘n yil bo‘ldi.", "scene": "Ota-onam o‘n yil oldin shu kuni to‘y qilishgan. Bugun nima?"}
+      ],
+      "story": [
+        ["Momiq has a calendar. He loves holidays!", "Momiqda kalendar bor. U bayramlarni yaxshi ko‘radi!"],
+        ["“I want a holiday every day,” he says.", "“Har kuni bayram bo‘lsin!” — deydi u."],
+        ["A small star falls into his tea. “OK!” it says.", "Choyiga kichkina yulduz tushadi. “Bo‘pti!” — deydi u."]
+      ]
+    },
+    {
+      "title": "Bezaymiz",
+      "words": [
+        {"w": "fireworks", "ipa": "ˈfaɪəwɜːks", "pos": "n", "uz": "mushak", "ex": "The *fireworks* are red and gold.", "exUz": "Mushaklar qizil va oltin rangda.", "pic": "🎆"},
+        {"w": "candle", "ipa": "ˈkændl", "pos": "n", "uz": "sham", "ex": "There is one *candle* on the cake.", "exUz": "Tortda bitta sham bor.", "pic": "🕯️"},
+        {"w": "decoration", "ipa": "ˌdekəˈreɪʃn", "pos": "n", "uz": "bezak", "ex": "This *decoration* is for the door.", "exUz": "Bu bezak eshik uchun.", "pic": "🎊"},
+        {"w": "parade", "ipa": "pəˈreɪd", "pos": "n", "uz": "parad", "ex": "The *parade* goes along our street.", "exUz": "Parad ko‘chamizdan o‘tadi.", "pic": "🎺"},
+        {"w": "carnival", "ipa": "ˈkɑːnɪvl", "pos": "n", "uz": "karnaval", "ex": "Everyone wears a mask at the *carnival*.", "exUz": "Karnavalda hamma niqob kiyadi.", "pic": "🎭"},
+        {"w": "lantern", "ipa": "ˈlæntən", "pos": "n", "uz": "fonus", "ex": "A red *lantern* is in the garden.", "exUz": "Bog‘da qizil fonus bor.", "pic": "🏮"}
+      ],
+      "story": [
+        ["On Monday there is a parade in Momiq’s kitchen.", "Dushanba kuni Momiqning oshxonasida parad."],
+        ["On Tuesday there are fireworks in his bathroom!", "Seshanba kuni hammomida mushaklar!"],
+        ["On Wednesday Momiq is tired. “Stop, little star!”", "Chorshanba kuni Momiq charchadi. “To‘xta, yulduzcha!”"]
+      ]
+    },
+    {
+      "title": "Tabriklaymiz",
+      "words": [
+        {"w": "congratulations", "ipa": "kənˌɡrætʃuˈleɪʃnz", "pos": "int", "uz": "tabriklayman", "ex": "*Congratulations*, you are the champion now!", "exUz": "Tabriklayman, endi sen chempionsan!", "pic": "👏"},
+        {"w": "greeting card", "ipa": "ˈɡriːtɪŋ kɑːd", "pos": "n", "uz": "tabrik xati, otkritka", "near": ["invitation"], "ex": "I make a *greeting card* for Mum.", "exUz": "Oyimga otkritka yasayman.", "pic": "💌"},
+        {"w": "wrap", "ipa": "ræp", "pos": "v", "uz": "o‘ramoq", "ex": "I *wrap* the present in blue paper.", "exUz": "Sovg‘ani ko‘k qog‘ozga o‘rayman.", "pic": "🎁", "hook": "“Rap”: w harfi qog‘oz ichida qolgan.", "act": "Sovg‘ani o‘ragandek qil"},
+        {"w": "unwrap", "ipa": "ʌnˈræp", "pos": "v", "uz": "o‘ramini ochmoq", "near": ["wrap"], "ex": "Can I *unwrap* it now?", "exUz": "Hozir ochsam maylimi?", "scene": "Sovg‘aning qog‘ozini yirtib, ichiga qarayapsan!", "act": "Sovg‘aning qog‘ozini och"},
+        {"w": "host", "ipa": "həʊst", "pos": "n", "uz": "mezbon", "near": ["guest"], "ex": "The *host* opens the door and smiles.", "exUz": "Mezbon eshikni ochib, jilmayadi.", "pic": "🙋‍♂️"},
+        {"w": "decorate", "ipa": "ˈdekəreɪt", "pos": "v", "uz": "bezatmoq", "ex": "We *decorate* the tree together.", "exUz": "Archani birga bezatamiz.", "pic": "🎄", "act": "Archaga o‘yinchoq osgandek qil"}
+      ],
+      "story": [
+        ["The star is sad. “You don’t like my presents?”", "Yulduz xafa. “Sovg‘alarim yoqmadimi?”"],
+        ["It goes into a box, wraps itself and cries.", "U qutiga kirib, o‘zini o‘rab oladi va yig‘laydi."],
+        ["Momiq unwraps the box very gently.", "Momiq qutini juda ehtiyot bilan ochadi."]
+      ]
+    },
+    {
+      "title": "Bayram dasturxoni",
+      "words": [
+        {"w": "sumalak", "ipa": "ˈsuːməlæk", "pos": "n", "uz": "sumalak", "ex": "*Sumalak* is sweet and brown.", "exUz": "Sumalak shirin va jigarrang.", "pic": "🥣", "hook": "Tun bo‘yi kavlanadigan bahor taomi. Inglizchasi ham sumalak!"},
+        {"w": "feast", "ipa": "fiːst", "pos": "n", "uz": "ziyofat, bazm", "near": ["party"], "ex": "Grandmother makes a big *feast*.", "exUz": "Buvim katta ziyofat tayyorlaydi.", "pic": "🍽️"},
+        {"w": "sweets", "ipa": "swiːts", "pos": "n", "uz": "shirinliklar, konfetlar", "ex": "The children get *sweets* from everyone.", "exUz": "Bolalarga hamma shirinlik beradi.", "pic": "🍬"},
+        {"w": "recipe", "ipa": "ˈresəpi", "pos": "n", "uz": "retsept", "ex": "This is my mother’s *recipe*.", "exUz": "Bu onamning retsepti.", "pic": "📖", "hook": "“Resəpi”: oxiridagi e ham o‘qiladi."},
+        {"w": "ingredient", "ipa": "ɪnˈɡriːdiənt", "pos": "n", "uz": "masalliq", "ex": "Love is the best *ingredient*.", "exUz": "Mehr — eng yaxshi masalliq.", "scene": "Un, tuxum, shakar, sut: tortning har bir qismi nima?"},
+        {"w": "national", "ipa": "ˈnæʃnəl", "pos": "adj", "uz": "milliy", "ex": "Our *national* food is delicious.", "exUz": "Milliy taomimiz juda mazali.", "pic": "🍛"}
+      ],
+      "story": [
+        ["“One holiday in a month is better,” says Momiq.", "“Oyda bitta bayram bo‘lgani yaxshi”, — deydi Momiq."],
+        ["“We wait, we cook, we call our friends.”", "“Kutamiz, pishiramiz, do‘stlarni chaqiramiz.”"],
+        ["The star looks at the sumalak. “What is this?”", "Yulduz sumalakka qaraydi. “Bu nima?”"]
+      ]
+    },
+    {
+      "title": "Bayram kechasi",
+      "words": [
+        {"w": "public holiday", "ipa": "ˌpʌblɪk ˈhɒlədeɪ", "pos": "n", "uz": "dam olish kuni (bayram)", "near": ["holiday"], "ex": "Schools are closed on a *public holiday*.", "exUz": "Bayram kuni maktablar yopiq.", "pic": "📅"},
+        {"w": "eve", "ipa": "iːv", "pos": "n", "uz": "arafa", "ex": "We are happy on New Year’s *Eve*.", "exUz": "Yangi yil arafasida xursandmiz.", "scene": "Ertaga bayram. Bugun-chi, bugun qaysi kun?"},
+        {"w": "traditional", "ipa": "trəˈdɪʃənl", "pos": "adj", "uz": "an’anaviy", "near": ["national"], "ex": "She wears a *traditional* dress.", "exUz": "U an’anaviy ko‘ylak kiygan.", "pic": "🪭"},
+        {"w": "ribbon", "ipa": "ˈrɪbən", "pos": "n", "uz": "lenta", "ex": "The box has a red *ribbon*.", "exUz": "Qutining qizil lentasi bor.", "pic": "🎀"},
+        {"w": "bouquet", "ipa": "buˈkeɪ", "pos": "n", "uz": "guldasta", "ex": "He gives his mother a *bouquet*.", "exUz": "U onasiga guldasta beradi.", "pic": "💐", "hook": "“Bukey”: t harfi gullar orasida yashirin."},
+        {"w": "confetti", "ipa": "kənˈfeti", "pos": "n", "uz": "konfetti (rangli qog‘ozchalar)", "ex": "There is *confetti* in my hair!", "exUz": "Sochimda konfetti bor!", "pic": "🎊"}
+      ],
+      "story": [
+        ["They stir the sumalak all night and sing.", "Ular tun bo‘yi sumalak kavlab, qo‘shiq aytishadi."],
+        ["“This is the best holiday,” whispers the star.", "“Bu eng yaxshi bayram”, — deb shivirlaydi yulduz."],
+        ["In the morning it is in the sky again. Look, it winks!", "Ertalab u yana osmonda. Qara, ko‘z qisyapti!"]
+      ]
+    }
+  ]
+}

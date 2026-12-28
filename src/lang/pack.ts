@@ -76,3 +76,60 @@ export function clash(a: Entry, b: Entry, code: string): boolean {
   const syn = (x: Entry, y: Entry) => (x.syn ?? []).some((s) => n(s) === n(y.w));
   return syn(a, b) || syn(b, a);
 }
+
+/* ---------- Narsalar, sanoq va qolip gaplar ---------- */
+
+const VOWEL_START = /^(?!uni|use|eu|one)[aeiou]|^hour|^honest/i;
+/** Ko‘plik: avval so‘zning o‘zidagi pl, keyin istisnolar, keyin inglizcha umumiy qoida */
+export function plural(lang: Lang, e: Entry): string {
+  const own = e.pl ?? lang.info.plurals?.[e.w];
+  if (own) return own;
+  if (/(s|x|z|ch|sh)$/.test(e.w)) return `${e.w}es`;
+  if (/[^aeiou]y$/.test(e.w)) return `${e.w.slice(0, -1)}ies`;
+  return `${e.w}s`;
+}
+/** Sanalmaydigan yoki doim ko‘plikdagi so‘z: "milk", "jeans" */
+export const isMass = (lang: Lang, e: Entry) => !!lang.info.things?.mass?.includes(e.id);
+/** Savatga solish yoki qo‘lda ushlab turish mumkin bo‘lgan, bitta rasmi bor narsa */
+export function isThing(lang: Lang, e: Entry, pets = false): boolean {
+  const t = lang.info.things;
+  if (!t || e.pos !== "n" || !e.pic || t.not?.includes(e.id)) return false;
+  return t.topics.includes(e.topicId) || (pets && !!t.pets?.includes(e.topicId));
+}
+
+/** Qolipni to‘ldiradi: "{n} {ws}, please!" -> "Two apples, please!" */
+export function phrase(lang: Lang, tpl: string, e: Entry, n = 1): string {
+  const a = isMass(lang, e) ? "" : VOWEL_START.test(e.w) ? "an" : "a";
+  const text = tpl.replaceAll("{ws}", plural(lang, e)).replaceAll("{w}", e.w).replaceAll("{n}", lang.info.numbers[n - 1] ?? String(n)).replaceAll("{a} ", a && `${a} `);
+  return text[0].toUpperCase() + text.slice(1);
+}
+
+/** So‘zga mos buyruq: "Jump!" yoki "Touch your nose!". Mos bo‘lmasa, null */
+export function command(lang: Lang, e: Entry): string | null {
+  const c = lang.info.command;
+  if (!c || !e.pic || c.not?.includes(e.id)) return null;
+  if (e.pos === "v" && e.act) return e.cmd ?? (c.verb ? phrase(lang, c.verb, e) : null);
+  return c.noun && c.nouns?.includes(e.id) ? phrase(lang, c.noun, e) : null;
+}
+
+/**
+ * Qahramonning xato gapi: fe’l o‘zbekchadagidek oxiriga tushadi ("I pizza love.") yoki
+ * ot aniqlovchisidan oldinga o‘tadi ("This is mother my."). Aniq xato chiqmasa, null.
+ */
+export function wrongOrder(lang: Lang, e: Entry): string | null {
+  const o = lang.info.order;
+  if (!o || !e.ex || e.w.includes(" ")) return null;
+  const { tokens, target } = sentence(e.ex);
+  const low = tokens.map((t) => normalize(t, lang.code));
+  const at = low.indexOf(normalize(target, lang.code));
+  const end = /[.!?]+$/.exec(tokens.at(-1)!)?.[0] ?? "";
+  if (end.includes("?") || tokens.slice(0, -1).some((t) => /[,.!?;:]$/.test(t))) return null;
+  const bare = tokens.map((t, i) => (i === tokens.length - 1 ? t.slice(0, t.length - end.length) : t));
+  if (e.pos === "v" && at === 1 && o.subjects.includes(low[0]) && at < tokens.length - 1) return [...bare.filter((_, i) => i !== at), bare[at]].join(" ") + end;
+  if (e.pos === "n" && at > 1 && o.determiners.includes(low[at - 1])) {
+    const out = [...bare];
+    [out[at - 1], out[at]] = [out[at], out[at - 1]];
+    return out.join(" ") + end;
+  }
+  return null;
+}

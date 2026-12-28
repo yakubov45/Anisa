@@ -1,0 +1,74 @@
+{
+  "id": "fan-ixtiro",
+  "level": "B1",
+  "order": 27.03,
+  "title": "Fan va ixtirolar",
+  "pic": "🔬",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Ixtirochilar",
+      "words": [
+        {"w": "inventor", "ipa": "ɪnˈventə", "pos": "n", "uz": "ixtirochi", "ex": "The *inventor* of the lamp was famous.", "exUz": "Lampa ixtirochisi mashhur bo‘lgan.", "pic": "💡"},
+        {"w": "invention", "ipa": "ɪnˈvenʃn", "pos": "n", "uz": "ixtiro", "near": ["discovery"], "ex": "The wheel is an old *invention*.", "exUz": "G‘ildirak — qadimgi ixtiro.", "pic": "🛞"},
+        {"w": "discovery", "ipa": "dɪˈskʌvəri", "pos": "n", "uz": "kashfiyot", "near": ["invention"], "ex": "It was an important *discovery*.", "exUz": "Bu muhim kashfiyot edi.", "pic": "🗝️"},
+        {"w": "laboratory", "ipa": "ləˈbɒrətri", "pos": "n", "uz": "laboratoriya", "ex": "Wear a white coat in the *laboratory*.", "exUz": "Laboratoriyada oq xalat kiy.", "pic": "🥼"},
+        {"w": "theory", "ipa": "ˈθɪəri", "pos": "n", "uz": "nazariya", "ex": "Her *theory* was right.", "exUz": "Uning nazariyasi to‘g‘ri chiqdi.", "pic": "📚"},
+        {"w": "method", "ipa": "ˈmeθəd", "pos": "n", "uz": "usul", "near": ["technology"], "ex": "This *method* is quick and simple.", "exUz": "Bu usul tez va oddiy."}
+      ],
+      "story": [
+        ["Anna’s grandmother was an inventor.", "Annaning buvisi ixtirochi bo‘lgan."],
+        ["In her old laboratory there is a machine under a cloth.", "Uning eski laboratoriyasida mato ostida mashina turibdi."],
+        ["On it there is a paper: “Do not push the blue button.”", "Ustida qog‘oz bor: “Ko‘k tugmani bosma”."]
+      ]
+    },
+    {
+      "title": "Asboblar va hodisalar",
+      "words": [
+        {"w": "telescope", "ipa": "ˈtelɪskəʊp", "pos": "n", "uz": "teleskop", "ex": "I see the moon through a *telescope*.", "exUz": "Teleskopda oyni ko‘ryapman.", "pic": "🔭"},
+        {"w": "magnet", "ipa": "ˈmæɡnət", "pos": "n", "uz": "magnit", "ex": "The *magnet* pulls the key.", "exUz": "Magnit kalitni tortadi.", "pic": "🧲"},
+        {"w": "gravity", "ipa": "ˈɡrævəti", "pos": "n", "uz": "tortishish kuchi", "ex": "*Gravity* pulls the apple down.", "exUz": "Tortishish kuchi olmani pastga tortadi.", "pic": "🍎"},
+        {"w": "atom", "ipa": "ˈætəm", "pos": "n", "uz": "atom", "ex": "An *atom* is very, very small.", "exUz": "Atom juda-juda kichkina.", "pic": "⚛️"},
+        {"w": "liquid", "ipa": "ˈlɪkwɪd", "pos": "n", "uz": "suyuqlik", "ex": "Water is a *liquid*, ice is not.", "exUz": "Suv — suyuqlik, muz esa yo‘q.", "pic": "💧"},
+        {"w": "cell", "ipa": "sel", "pos": "n", "uz": "hujayra", "ex": "Every *cell* in your body works.", "exUz": "Tanangdagi har bir hujayra ishlaydi.", "pic": "🦠"}
+      ],
+      "story": [
+        ["Of course Anna pushes the blue button. Click!", "Anna, albatta, ko‘k tugmani bosadi. Chiq!"],
+        ["Her pen goes up. Her shoes go up. Anna goes up!", "Ruchkasi ko‘tariladi. Tuflisi ko‘tariladi. Anna ham!"],
+        ["There is no gravity in the room!", "Xonada tortishish kuchi yo‘q!"]
+      ]
+    },
+    {
+      "title": "Tadqiqot qilamiz",
+      "words": [
+        {"w": "observe", "ipa": "əbˈzɜːv", "pos": "v", "uz": "kuzatmoq", "near": ["watch", "examine"], "ex": "We *observe* the stars at night.", "exUz": "Kechasi yulduzlarni kuzatamiz.", "pic": "👀"},
+        {"w": "examine", "ipa": "ɪɡˈzæmɪn", "pos": "v", "uz": "tekshirib ko‘rmoq", "near": ["check", "observe"], "ex": "Doctors *examine* patients carefully.", "exUz": "Shifokorlar bemorlarni diqqat bilan ko‘radi.", "pic": "🩺"},
+        {"w": "explore", "ipa": "ɪkˈsplɔː", "pos": "v", "uz": "o‘rganib chiqmoq, kezmoq", "near": ["discover"], "ex": "They *explore* the deep ocean.", "exUz": "Ular okean tubini o‘rganishadi.", "pic": "🤿"},
+        {"w": "dissolve", "ipa": "dɪˈzɒlv", "pos": "v", "uz": "erimoq (suvda)", "near": ["melt"], "ex": "Sugar and salt *dissolve* in water.", "exUz": "Shakar va tuz suvda eriydi.", "pic": "🧂"},
+        {"w": "explode", "ipa": "ɪkˈspləʊd", "pos": "v", "uz": "portlamoq", "ex": "Don’t mix them, they can *explode*!", "exUz": "Aralashtirma, portlashi mumkin!", "pic": "💥"},
+        {"w": "operate", "ipa": "ˈɒpəreɪt", "pos": "v", "uz": "boshqarmoq (mashinani)", "near": ["control", "manage"], "ex": "I can *operate* this machine.", "exUz": "Bu mashinani boshqara olaman.", "pic": "🕹️"}
+      ],
+      "story": [
+        ["She swims in the air and examines the machine.", "U havoda suzib, mashinani tekshiradi."],
+        ["There is a second button, a red one. Will it explode?", "Ikkinchi, qizil tugma ham bor. Portlamaydimi?"],
+        ["On the back she finds one word: “Think!”", "Orqasida bitta so‘z bor: “O‘yla!”"]
+      ]
+    },
+    {
+      "title": "Ilm so‘zlari",
+      "words": [
+        {"w": "scientific", "ipa": "ˌsaɪənˈtɪfɪk", "pos": "adj", "uz": "ilmiy", "ex": "It is a *scientific* fact, not a story.", "exUz": "Bu ertak emas, ilmiy dalil.", "pic": "🧪"},
+        {"w": "technical", "ipa": "ˈteknɪkl", "pos": "adj", "uz": "texnik", "ex": "We have a *technical* problem.", "exUz": "Bizda texnik muammo bor.", "pic": "⚙️"},
+        {"w": "chemical", "ipa": "ˈkemɪkl", "pos": "adj", "uz": "kimyoviy", "ex": "Wash your hands: it is *chemical* powder.", "exUz": "Qo‘lingni yuv: bu kimyoviy kukun.", "pic": "⚗️"},
+        {"w": "artificial", "ipa": "ˌɑːtɪˈfɪʃl", "pos": "adj", "uz": "sun’iy", "ex": "These flowers are *artificial*.", "exUz": "Bu gullar sun’iy.", "pic": "🤖"},
+        {"w": "brilliant", "ipa": "ˈbrɪliənt", "pos": "adj", "uz": "ajoyib, juda aqlli", "near": ["clever", "wonderful", "amazing"], "ex": "What a *brilliant* idea!", "exUz": "Qanday ajoyib fikr!", "pic": "💎"},
+        {"w": "useless", "ipa": "ˈjuːsləs", "pos": "adj", "uz": "foydasiz", "near": ["useful"], "ex": "An umbrella without a top is *useless*.", "exUz": "Teshik soyabon foydasiz.", "pic": "☂️"}
+      ],
+      "story": [
+        ["Anna thinks. Grandmother always hid things in books.", "Anna o‘ylaydi. Buvisi narsalarni doim kitobga yashirardi."],
+        ["In the science book she reads: “Clap twice.” Clap, clap!", "Fizika kitobida: “Ikki marta qarsak chal”. Qars, qars!"],
+        ["She falls on the sofa. “Brilliant, grandma!”", "U divanga tushadi. “Zo‘r-ku, buvi!”"]
+      ]
+    }
+  ]
+}

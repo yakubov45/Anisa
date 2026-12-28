@@ -157,3 +157,9 @@ export function exampleSession(lang: Lang, word: Entry, rng: Rng, extra: string[
   if (extra.length && p.interact?.t === "train") p.interact.wagons = shuffle(rng, [...p.interact.wagons, ...extra]);
   return oneItem(p);
 }
+
+/** "Qahramon adashdi": qahramon xato gapiradi, bola shu gapni to‘g‘ri yig‘adi. Bola ham adashsa, odatdagi xato tartibi ishlaydi. */
+export function mistakenSession(lang: Lang, rule: Rule, item: RuleItem, said: string, rng: Rng): Session {
+  const p = sentenceProblem(lang, `adashdi|${item.t}`, rule, item, rng);
+  return oneItem({ ...p, prompt: `Men “${said}” dedim. Xatomni topib, to‘g‘ri gapni yig‘: “${item.uz}”` });
+}

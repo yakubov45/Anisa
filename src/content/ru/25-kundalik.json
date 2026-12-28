@@ -1,0 +1,59 @@
+{
+  "id": "kundalik",
+  "level": "A2",
+  "order": 25,
+  "title": "Kundalik va uy ishlari",
+  "pic": "🧹",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "просыпа́ться", "ipa": "prəsɨˈpatsːə", "pos": "v", "uz": "uyg‘onmoq", "ex": "Я люблю́ *просыпа́ться* ра́но.", "exUz": "Men erta uyg‘onishni yaxshi ko‘raman.", "pic": "⏰", "pair": "просну́ться", "act": "Kerishib uyg‘on", "cmd": "Просни́сь!"},
+        {"w": "встава́ть", "ipa": "fstɐˈvatʲ", "pos": "v", "uz": "turmoq (o‘rindan)", "ex": "Пора́ *встава́ть*, уже́ у́тро!", "exUz": "Turish vaqti bo‘ldi, tong otdi!", "pic": "🌅", "pair": "встать", "near": ["стоя́ть"], "act": "O‘rningdan tur", "cmd": "Встань!"},
+        {"w": "умыва́ться", "ipa": "ʊmɨˈvatsːə", "pos": "v", "uz": "yuz yuvmoq", "ex": "У́тром на́до *умыва́ться* холо́дной водо́й.", "exUz": "Ertalab sovuq suvda yuz yuvish kerak.", "pic": "🚰", "pair": "умы́ться", "act": "Yuz yuvayotgandek qil", "cmd": "Умо́йся!"},
+        {"w": "чи́стить", "ipa": "ˈtɕistʲɪtʲ", "pos": "v", "uz": "tozalamoq (tish, idish)", "ex": "Не забу́дь *чи́стить* зу́бы!", "exUz": "Tish yuvishni unutma!", "pic": "🪥", "pair": "почи́стить", "near": ["убира́ть"], "act": "Tish yuvayotgandek qil", "cmd": "Почи́сть!"},
+        {"w": "причёсываться", "ipa": "prʲɪˈtɕɵsɨvətsːə", "pos": "v", "uz": "soch taramoq", "ex": "Сестра́ лю́бит *причёсываться* у зе́ркала.", "exUz": "Opam ko‘zgu oldida soch tarashni yaxshi ko‘radi.", "pair": "причеса́ться", "act": "Sochingni tara"}
+      ],
+      "story": [["Ра́дио не говори́т. Мо́мик просыпа́ется оди́н.", "Radio jim. Momiq yolg‘iz uyg‘ondi."], ["На зе́ркале слова́: «До́брое у́тро! Мы у тебя́ до́ма».", "Ko‘zguda yozuv bor: “Xayrli tong! Biz sening uyingdamiz”."], ["Кто э́то «мы»?", "“Biz” kim o‘zi?"]] },
+    { "words": [
+        {"w": "за́втракать", "ipa": "ˈzaftrəkətʲ", "pos": "v", "uz": "nonushta qilmoq", "ex": "Мы лю́бим *за́втракать* вме́сте.", "exUz": "Biz birga nonushta qilishni yaxshi ko‘ramiz.", "pic": "🥣", "pair": "поза́втракать"},
+        {"w": "обе́дать", "ipa": "ɐˈbʲedətʲ", "pos": "v", "uz": "tushlik qilmoq", "ex": "Когда́ мы бу́дем *обе́дать*?", "exUz": "Qachon tushlik qilamiz?", "pic": "🍲", "pair": "пообе́дать"},
+        {"w": "у́жинать", "ipa": "ˈuʐɨnətʲ", "pos": "v", "uz": "kechki ovqat yemoq", "ex": "Па́па хо́чет *у́жинать* до́ма.", "exUz": "Dadam uyda kechki ovqat yemoqchi.", "pic": "🍽️", "pair": "поу́жинать"},
+        {"w": "возвраща́ться", "ipa": "vəzvrɐˈɕːatsːə", "pos": "v", "uz": "qaytib kelmoq", "ex": "Пора́ *возвраща́ться* домо́й.", "exUz": "Uyga qaytish vaqti bo‘ldi.", "pic": "🔙", "pair": "верну́ться"},
+        {"w": "ложи́ться", "ipa": "ɫɐˈʐɨtsːə", "pos": "v", "uz": "yotmoq", "ex": "Малышу́ пора́ *ложи́ться* спать.", "exUz": "Kichkintoyning yotar vaqti bo‘ldi.", "pic": "🛏️", "pair": "лечь", "act": "Boshingni qo‘lingga qo‘yib yot", "cmd": "Ложи́сь!"}
+      ],
+      "story": [["На ку́хне кто́-то за́втракает.", "Oshxonada kimdir nonushta qilyapti."], ["Ло́жка есть, ка́ша есть, а челове́ка нет!", "Qoshiq bor, bo‘tqa bor, odam esa yo‘q!"], ["Ка́ша говори́т: «О́чень вку́сно!»", "Bo‘tqa: “Juda mazali!” deydi."]] },
+    { "words": [
+        {"w": "убо́рка", "ipa": "ʊˈborkə", "pos": "n", "uz": "uy yig‘ishtirish", "ex": "В суббо́ту у нас *убо́рка*.", "exUz": "Shanba kuni uy yig‘ishtiramiz.", "pic": "🧹", "g": "f"},
+        {"w": "поря́док", "ipa": "pɐˈrʲadək", "pos": "n", "uz": "tartib", "ex": "У меня́ в ко́мнате *поря́док*.", "exUz": "Xonamda hammasi tartibli.", "pic": "✅", "g": "m"},
+        {"w": "му́сор", "ipa": "ˈmusər", "pos": "n", "uz": "axlat", "ex": "Не броса́й *му́сор* на у́лице!", "exUz": "Ko‘chaga axlat tashlama!", "pic": "🗑️", "g": "m"},
+        {"w": "пыль", "ipa": "pɨlʲ", "pos": "n", "uz": "chang", "ex": "Под крова́тью больша́я *пыль*.", "exUz": "Karavot tagida chang ko‘p.", "g": "f"},
+        {"w": "сти́рка", "ipa": "ˈstʲirkə", "pos": "n", "uz": "kir yuvish", "ex": "Сего́дня у ма́мы *сти́рка*.", "exUz": "Oyim bugun kir yuvyapti.", "pic": "🧺", "g": "f"}
+      ],
+      "story": [["«Мы — пыль!» — слы́шит Мо́мик.", "“Biz — changmiz!” — deb eshitdi Momiq."], ["Ма́ленькая пыль из ко́смоса ест ка́шу!", "Koinotdan kelgan mitti chang bo‘tqa yeyapti!"], ["«Мы лю́бим поря́док. Где у тебя́ убо́рка?»", "“Biz tartibni yaxshi ko‘ramiz. Uyingni qachon yig‘ishtirasan?”"]] },
+    { "words": [
+        {"w": "подмета́ть", "ipa": "pədmʲɪˈtatʲ", "pos": "v", "uz": "supurmoq", "ex": "Я помога́ю па́пе *подмета́ть* двор.", "exUz": "Dadamga hovli supurishga yordam beraman.", "pic": "🧹", "pair": "подмести́", "act": "Pol supurayotgandek qil", "cmd": "Подмети́!"},
+        {"w": "вытира́ть", "ipa": "vɨtʲɪˈratʲ", "pos": "v", "uz": "artmoq", "ex": "На́до *вытира́ть* стол по́сле обе́да.", "exUz": "Tushlikdan keyin stolni artish kerak.", "pair": "вы́тереть", "act": "Stol artayotgandek qil"},
+        {"w": "выноси́ть", "ipa": "vɨnɐˈsʲitʲ", "pos": "v", "uz": "olib chiqmoq", "ex": "Брат не лю́бит *выноси́ть* му́сор.", "exUz": "Ukam axlat olib chiqishni yoqtirmaydi.", "pic": "🚮", "pair": "вы́нести"},
+        {"w": "полива́ть", "ipa": "pəlʲɪˈvatʲ", "pos": "v", "uz": "sug‘ormoq, suv quymoq", "ex": "Ба́бушка лю́бит *полива́ть* цветы́.", "exUz": "Buvim gullarga suv quyishni yaxshi ko‘radi.", "pic": "🪴", "pair": "поли́ть", "act": "Gulga suv quyayotgandek qil", "cmd": "Поле́й!"},
+        {"w": "помо́щник", "ipa": "pɐˈmoʂnʲɪk", "pos": "n", "uz": "yordamchi", "ex": "Ты мой лу́чший *помо́щник*!", "exUz": "Sen mening eng yaxshi yordamchimsan!", "pic": "🦸", "g": "m", "pl": "помо́щники"}
+      ],
+      "story": [["Мо́мик подмета́ет, а пыль поёт.", "Momiq supuryapti, chang esa kuylayapti."], ["Она́ вытира́ет о́кна́ и полива́ет цветы́.", "U derazalarni artyapti, gullarga suv quyyapti."], ["Како́й хоро́ший помо́щник! Но цвето́к стал си́ним...", "Qanday yaxshi yordamchi! Lekin gul ko‘karib ketdi..."]] },
+    { "words": [
+        {"w": "утю́г", "ipa": "ʊˈtʲʉk", "pos": "n", "uz": "dazmol", "ex": "Осторо́жно, *утю́г* горя́чий!", "exUz": "Ehtiyot bo‘l, dazmol issiq!", "g": "m", "pl": "утюги́"},
+        {"w": "пылесо́с", "ipa": "pɨlʲɪˈsos", "pos": "n", "uz": "changyutgich", "ex": "Кот бои́тся, когда́ рабо́тает *пылесо́с*.", "exUz": "Changyutgich ishlasa, mushuk qo‘rqadi.", "g": "m", "pl": "пылесо́сы"},
+        {"w": "ведро́", "ipa": "vʲɪˈdro", "pos": "n", "uz": "chelak", "ex": "В ведре́ вода́. Чьё э́то *ведро́*?", "exUz": "Chelakda suv bor. Bu kimning chelagi?", "pic": "🪣", "g": "n", "pl": "вёдра"},
+        {"w": "щётка", "ipa": "ˈɕːɵtkə", "pos": "n", "uz": "cho‘tka", "ex": "Где моя́ зубна́я *щётка*?", "exUz": "Tish cho‘tkam qani?", "pic": "🪥", "g": "f", "pl": "щётки"},
+        {"w": "посу́да", "ipa": "pɐˈsudə", "pos": "n", "uz": "idish-tovoq", "ex": "На ку́хне гря́зная *посу́да*.", "exUz": "Oshxonada kir idish-tovoq bor.", "pic": "🍽️", "g": "f"}
+      ],
+      "story": [["«То́лько не пылесо́с!» — кричи́т пыль.", "“Faqat changyutgich emas!” — deb baqirdi chang."], ["Пылесо́с уже́ рабо́тает. Он ест всё!", "Changyutgich esa ishlab turibdi. U hammasini yeyapti!"], ["Мо́мик бежи́т к нему́...", "Momiq uning oldiga yugurdi..."]] },
+    { "words": [
+        {"w": "обы́чно", "ipa": "ɐˈbɨtɕnə", "pos": "adv", "uz": "odatda", "ex": "*Обы́чно* я встаю́ в семь.", "exUz": "Odatda soat yettida turaman."},
+        {"w": "сра́зу", "ipa": "ˈsrazʊ", "pos": "adv", "uz": "darrov, birdaniga", "ex": "По́сле шко́лы я *сра́зу* иду́ домо́й.", "exUz": "Maktabdan keyin darrov uyga boraman."},
+        {"w": "во́время", "ipa": "ˈvovrʲɪmʲə", "pos": "adv", "uz": "o‘z vaqtida", "ex": "На́до приходи́ть в шко́лу *во́время*.", "exUz": "Maktabga o‘z vaqtida kelish kerak."},
+        {"w": "наконе́ц", "ipa": "nəkɐˈnʲets", "pos": "adv", "uz": "nihoyat", "ex": "*Наконе́ц* мы до́ма!", "exUz": "Nihoyat uydamiz!"},
+        {"w": "де́ло", "ipa": "ˈdʲeɫə", "pos": "n", "uz": "ish, yumush", "ex": "У меня́ сего́дня одно́ ва́жное *де́ло*.", "exUz": "Bugun bitta muhim ishim bor.", "pic": "📌", "g": "n", "pl": "дела́"},
+        {"w": "привы́чка", "ipa": "prʲɪˈvɨtɕkə", "pos": "n", "uz": "odat", "ex": "Чита́ть ве́чером — хоро́шая *привы́чка*.", "exUz": "Kechqurun kitob o‘qish — yaxshi odat.", "pic": "🔁", "g": "f", "pl": "привы́чки"}
+      ],
+      "story": [["Стоп! Мо́мик успе́л во́время.", "To‘xta! Momiq vaqtida ulgurdi."], ["«Спаси́бо! За э́то мы ска́жем тебе́ секре́т».", "“Rahmat! Buning uchun senga sir aytamiz”."], ["«На ста́нции нет све́та. Ну́жен ты!»", "“Stansiyada chiroq o‘chib qoldi. Sen keraksan!”"]] }
+  ]
+}

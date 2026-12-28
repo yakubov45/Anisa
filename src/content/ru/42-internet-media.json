@@ -1,0 +1,87 @@
+{
+  "id": "internet-media",
+  "level": "B1",
+  "order": 42,
+  "title": "Internet va media",
+  "pic": "🌐",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "интерне́т", "ipa": "ɪntʲɪrˈnʲet", "pos": "n", "uz": "internet", "ex": "В дере́вне уже́ есть бы́стрый *интерне́т*.", "exUz": "Qishloqda ham tez internet bor.", "pic": "🌐", "g": "m"},
+        {"w": "сайт", "ipa": "sajt", "pos": "n", "uz": "sayt", "ex": "Э́то поле́зный *сайт* для шко́льников.", "exUz": "Bu o‘quvchilar uchun foydali sayt.", "pic": "💻", "g": "m", "pl": "са́йты"},
+        {"w": "ссы́лка", "ipa": "ˈsːɨɫkə", "pos": "n", "uz": "havola", "ex": "Не открыва́й, е́сли *ссы́лка* стра́нная.", "exUz": "Havola g‘alati bo‘lsa, ochma.", "pic": "🔗", "g": "f", "pl": "ссы́лки"},
+        {"w": "блог", "ipa": "bɫok", "pos": "n", "uz": "blog", "ex": "Моя́ сестра́ ведёт *блог* о ко́шках.", "exUz": "Opam mushuklar haqida blog yuritadi.", "g": "m", "pl": "бло́ги"},
+        {"w": "кана́л", "ipa": "kɐˈnaɫ", "pos": "n", "uz": "kanal", "ex": "Мы смо́трим но́вый *кана́л* о нау́ке.", "exUz": "Biz fan haqidagi yangi kanalni ko‘ryapmiz.", "pic": "📺", "g": "m", "pl": "кана́лы"},
+        {"w": "по́иск", "ipa": "ˈpoɪsk", "pos": "n", "uz": "qidiruv", "ex": "В интерне́те есть удо́бный *по́иск*.", "exUz": "Internetda qulay qidiruv bor.", "pic": "🔎", "g": "m"}
+      ],
+      "story": [["Мо́мик со́здал блог о ста́нции.", "Momiq stansiya haqida blog ochdi."], ["Но́чью у него́ бы́ло ноль чита́телей.", "Tunda uning o‘quvchisi yo‘q edi."], ["У́тром — миллио́н! Кто все э́ти лю́ди?", "Ertalab — million! Bu odamlar kim?"]] },
+    { "words": [
+        {"w": "но́вость", "ipa": "ˈnovəstʲ", "pos": "n", "uz": "yangilik, xabar", "ex": "Кака́я хоро́шая *но́вость*!", "exUz": "Qanday yaxshi yangilik!", "pic": "📰", "g": "f", "pl": "но́вости"},
+        {"w": "газе́та", "ipa": "ɡɐˈzʲetə", "pos": "n", "uz": "gazeta", "ex": "На столе́ лежи́т све́жая *газе́та*.", "exUz": "Stolda yangi gazeta yotibdi.", "pic": "🗞️", "g": "f", "pl": "газе́ты"},
+        {"w": "журна́л", "ipa": "ʐʊrˈnaɫ", "pos": "n", "uz": "jurnal", "ex": "В шко́ле есть *журна́л* для дете́й.", "exUz": "Maktabda bolalar jurnali bor.", "pic": "📔", "g": "m", "pl": "журна́лы"},
+        {"w": "статья́", "ipa": "stɐˈtʲja", "pos": "n", "uz": "maqola", "ex": "В журна́ле интере́сная *статья́* о ко́смосе.", "exUz": "Jurnalda koinot haqida qiziqarli maqola bor.", "pic": "📄", "g": "f", "pl": "статьи́"},
+        {"w": "заголо́вок", "ipa": "zəɡɐˈɫovək", "pos": "n", "uz": "sarlavha", "ex": "У э́той статьи́ смешно́й *заголо́вок*.", "exUz": "Bu maqolaning sarlavhasi kulgili.", "g": "m", "pl": "заголо́вки"},
+        {"w": "веду́щий", "ipa": "vʲɪˈduɕːɪj", "pos": "n", "uz": "boshlovchi", "ex": "*Веду́щий* расска́зывает но́вости.", "exUz": "Boshlovchi yangiliklarni aytyapti.", "pic": "🎙️", "g": "m", "pl": "веду́щие"}
+      ],
+      "story": [["«Но́вость дня! Кот управля́ет кораблём!»", "“Kun yangiligi! Kemani mushuk boshqaryapti!”"], ["Заголо́вок смешно́й, но статья́ не о Мо́мике.", "Sarlavha kulgili, lekin maqola Momiq haqida emas."], ["Кто́-то укра́л его́ блог.", "Kimdir uning blogini o‘g‘irlabdi."]] },
+    { "words": [
+        {"w": "подпи́счик", "ipa": "pɐtˈpʲiɕːɪk", "pos": "n", "uz": "obunachi", "ex": "У бло́га но́вый *подпи́счик*.", "exUz": "Blogda yangi obunachi bor.", "pic": "👤", "g": "m", "pl": "подпи́счики"},
+        {"w": "коммента́рий", "ipa": "kəmʲːɪnˈtarʲɪj", "pos": "n", "uz": "izoh, fikr", "ex": "Напиши́ до́брый *коммента́рий*.", "exUz": "Yaxshi izoh yoz.", "pic": "💬", "g": "m", "pl": "коммента́рии"},
+        {"w": "лайк", "ipa": "ɫajk", "pos": "n", "uz": "layk", "ex": "Спаси́бо за *лайк*!", "exUz": "Layk uchun rahmat!", "pic": "👍", "g": "m", "pl": "ла́йки", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "про́филь", "ipa": "ˈprofʲɪlʲ", "pos": "n", "uz": "profil", "ex": "В интерне́те у него́ закры́тый *про́филь*.", "exUz": "Internetda uning profili yopiq.", "pic": "🪪", "g": "m", "pl": "про́фили"},
+        {"w": "аккау́нт", "ipa": "ɐkːɐˈunt", "pos": "n", "uz": "akkaunt", "ex": "Па́па помо́г мне созда́ть *аккау́нт*.", "exUz": "Dadam akkaunt ochishga yordam berdi.", "g": "m", "pl": "аккау́нты", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "чат", "ipa": "tɕat", "pos": "n", "uz": "chat", "ex": "У на́шего кла́сса есть *чат*.", "exUz": "Sinfimizning chati bor.", "pic": "💬", "g": "m", "pl": "ча́ты"}
+      ],
+      "story": [["Мо́мик чита́ет коммента́рии: «Кто ты?»", "Momiq izohlarni o‘qiyapti: “Sen kimsan?”"], ["Он пи́шет: «Я настоя́щий Мо́мик!»", "U: “Men haqiqiy Momiqman!” deb yozdi."], ["В ча́те прихо́дит отве́т: «Докажи́!»", "Chatda javob keldi: “Isbotla!”"]] },
+    { "words": [
+        {"w": "ска́чивать", "ipa": "ˈskatɕɪvətʲ", "pos": "v", "uz": "yuklab olmoq", "ex": "Нельзя́ *ска́чивать* чужи́е и́гры без роди́телей.", "exUz": "Begona o‘yinlarni ota-onasiz yuklab olish mumkin emas.", "pic": "⬇️", "pair": "скача́ть"},
+        {"w": "загружа́ть", "ipa": "zəɡrʊˈʐatʲ", "pos": "v", "uz": "yuklamoq (internetga)", "ex": "Я хочу́ *загружа́ть* ви́део на сайт.", "exUz": "Saytga video yuklamoqchiman.", "pic": "⬆️", "pair": "загрузи́ть"},
+        {"w": "отправля́ть", "ipa": "ɐtprɐvˈlʲatʲ", "pos": "v", "uz": "jo‘natmoq", "ex": "Не на́до *отправля́ть* фо́то незнако́мым лю́дям.", "exUz": "Notanish odamlarga surat jo‘natma.", "pic": "📤", "pair": "отпра́вить", "near": ["посыла́ть"]},
+        {"w": "удаля́ть", "ipa": "ʊdɐˈlʲatʲ", "pos": "v", "uz": "o‘chirib tashlamoq", "ex": "Мо́жно *удаля́ть* э́тот файл?", "exUz": "Bu faylni o‘chirsam bo‘ladimi?", "pic": "🗑️", "pair": "удали́ть"},
+        {"w": "сохраня́ть", "ipa": "səxrɐˈnʲatʲ", "pos": "v", "uz": "saqlamoq", "ex": "Не забу́дь *сохраня́ть* свою́ рабо́ту.", "exUz": "Ishingni saqlashni unutma.", "pic": "💾", "pair": "сохрани́ть"}
+      ],
+      "story": [["Мо́мик загружа́ет фо́то со ста́нции.", "Momiq stansiyadagi suratlarni yuklayapti."], ["Но кто́-то сра́зу удаля́ет их!", "Lekin kimdir ularni darrov o‘chiryapti!"], ["На экра́не появи́лся зелёный глаз...", "Ekranda yashil ko‘z paydo bo‘ldi..."]] },
+    { "words": [
+        {"w": "ви́рус", "ipa": "ˈvʲirʊs", "pos": "n", "uz": "virus", "ex": "В компью́тере опа́сный *ви́рус*.", "exUz": "Kompyuterda xavfli virus bor.", "pic": "🦠", "g": "m", "pl": "ви́русы"},
+        {"w": "ха́кер", "ipa": "ˈxakʲɪr", "pos": "n", "uz": "xaker", "ex": "*Ха́кер* откры́л чужо́й аккау́нт.", "exUz": "Xaker birovning akkauntini ochdi.", "pic": "👨‍💻", "g": "m", "pl": "ха́керы"},
+        {"w": "защи́та", "ipa": "zɐˈɕːitə", "pos": "n", "uz": "himoya", "ex": "Си́льный паро́ль — хоро́шая *защи́та*.", "exUz": "Kuchli parol — yaxshi himoya.", "pic": "🛡️", "g": "f"},
+        {"w": "настро́йка", "ipa": "nɐsˈtrojkə", "pos": "n", "uz": "sozlama", "ex": "Э́та *настро́йка* меня́ет цвет экра́на.", "exUz": "Bu sozlama ekran rangini o‘zgartiradi.", "pic": "⚙️", "g": "f", "pl": "настро́йки"},
+        {"w": "обновле́ние", "ipa": "ɐbnɐvˈlʲenʲɪje", "pos": "n", "uz": "yangilanish", "ex": "Телефо́н про́сит но́вое *обновле́ние*.", "exUz": "Telefon yangi versiyani so‘rayapti.", "pic": "🔄", "g": "n", "pl": "обновле́ния"}
+      ],
+      "story": [["Э́то ви́рус! Ма́ленький, зелёный и весёлый.", "Bu virus! Kichkina, yashil va quvnoq."], ["«Я не злой, мне про́сто ску́чно».", "“Men yomon emasman, shunchaki zerikdim”."], ["«Тогда́ игра́й со мной, а не с фа́йлами».", "“Unda fayllar bilan emas, men bilan o‘yna”."]] },
+    { "words": [
+        {"w": "переда́ча", "ipa": "pʲɪrʲɪˈdatɕə", "pos": "n", "uz": "ko‘rsatuv", "ex": "Ве́чером идёт *переда́ча* о живо́тных.", "exUz": "Kechqurun hayvonlar haqida ko‘rsatuv bo‘ladi.", "pic": "📺", "g": "f", "pl": "переда́чи"},
+        {"w": "эфи́р", "ipa": "ɪˈfʲir", "pos": "n", "uz": "efir", "ex": "Сего́дня у нас прямо́й *эфи́р*!", "exUz": "Bugun bizda jonli efir!", "pic": "🔴", "g": "m"},
+        {"w": "репорта́ж", "ipa": "rʲɪpɐrˈtaʂ", "pos": "n", "uz": "reportaj", "ex": "Журнали́ст де́лает *репорта́ж* с Луны́.", "exUz": "Jurnalist Oydan reportaj qilyapti.", "pic": "🎥", "g": "m", "pl": "репорта́жи"},
+        {"w": "интервью́", "ipa": "ɪntʲɪrˈvʲju", "pos": "n", "uz": "intervyu", "ex": "Космона́вт даёт *интервью́*.", "exUz": "Kosmonavt intervyu beryapti.", "pic": "🎤", "g": "n"},
+        {"w": "исто́чник", "ipa": "ɪsˈtotɕnʲɪk", "pos": "n", "uz": "manba", "ex": "У но́вости до́лжен быть надёжный *исто́чник*.", "exUz": "Yangilikning ishonchli manbasi bo‘lishi kerak.", "pic": "📌", "g": "m", "pl": "исто́чники"},
+        {"w": "подка́ст", "ipa": "pɐtˈkast", "pos": "n", "uz": "podkast", "ex": "По доро́ге я слу́шаю *подка́ст*.", "exUz": "Yo‘lda podkast tinglayman.", "pic": "🎧", "g": "m", "pl": "подка́сты", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["Прямо́й эфи́р со ста́нции! Три, два, оди́н...", "Stansiyadan jonli efir! Uch, ikki, bir..."], ["Ви́рус де́ржит ка́меру, Мо́мик даёт интервью́.", "Virus kamerani ushlab turibdi, Momiq intervyu beryapti."], ["Но зри́тели ви́дят то́лько потоло́к!", "Lekin tomoshabinlar faqat shiftni ko‘ryapti!"]] },
+    { "words": [
+        {"w": "цифрово́й", "ipa": "tsɨfrɐˈvoj", "pos": "adj", "uz": "raqamli", "ex": "У меня́ *цифрово́й* дневни́к.", "exUz": "Mening kundaligim raqamli.", "pic": "🔢"},
+        {"w": "виртуа́льный", "ipa": "vʲɪrtʊˈalʲnɨj", "pos": "adj", "uz": "virtual", "ex": "Э́то *виртуа́льный* музе́й, он в компью́тере.", "exUz": "Bu virtual muzey, u kompyuterda.", "pic": "🥽"},
+        {"w": "беспла́тный", "ipa": "bʲɪsˈpɫatnɨj", "pos": "adj", "uz": "tekin", "ex": "В кафе́ *беспла́тный* интерне́т.", "exUz": "Kafeda internet tekin.", "pic": "🆓"},
+        {"w": "онла́йн", "ipa": "ɐnˈɫajn", "pos": "adv", "uz": "onlayn", "ex": "Сего́дня уро́к идёт *онла́йн*.", "exUz": "Bugun dars onlayn bo‘lyapti.", "pic": "🟢"},
+        {"w": "досту́пный", "ipa": "dɐsˈtupnɨj", "pos": "adj", "uz": "qulay, hamma foydalana oladigan", "ex": "Э́то *досту́пный* сайт для всех.", "exUz": "Bu hamma foydalana oladigan sayt."}
+      ],
+      "story": [["«Ка́мера вверх нога́ми!» — кричи́т кот.", "“Kamera teskari turibdi!” — deb baqirdi mushuk."], ["Все смею́тся, ла́йков уже́ ты́сяча.", "Hamma kulyapti, layklar mingtaga yetdi."], ["Вдруг эфи́р останови́лся. Экра́н чёрный.", "Birdan efir to‘xtadi. Ekran qop-qora."]] },
+    { "words": [
+        {"w": "публикова́ть", "ipa": "pʊblʲɪkɐˈvatʲ", "pos": "v", "uz": "e’lon qilmoq, nashr etmoq", "ex": "Мо́жно *публикова́ть* то́лько пра́вду.", "exUz": "Faqat haqiqatni e’lon qilish mumkin.", "pic": "📰", "pair": "опубликова́ть"},
+        {"w": "подпи́сываться", "ipa": "pɐtˈpʲisɨvətsːə", "pos": "v", "uz": "obuna bo‘lmoq, imzo qo‘ymoq", "ex": "Не на́до *подпи́сываться* на все кана́лы.", "exUz": "Hamma kanalga obuna bo‘lish shart emas.", "pic": "🔔", "pair": "подписа́ться"},
+        {"w": "блоки́ровать", "ipa": "bɫɐˈkʲirəvətʲ", "pos": "v", "uz": "bloklamoq", "ex": "Гру́бых люде́й мо́жно *блоки́ровать*.", "exUz": "Qo‘pol odamlarni bloklasa bo‘ladi.", "pic": "🚫", "pair": "заблоки́ровать"},
+        {"w": "обща́ться", "ipa": "ɐpˈɕːatsːə", "pos": "v", "uz": "muloqot qilmoq, gaplashmoq", "ex": "Мне нра́вится *обща́ться* с друзья́ми.", "exUz": "Do‘stlarim bilan gaplashish menga yoqadi.", "pic": "🗨️", "pair": "пообща́ться"},
+        {"w": "сообща́ть", "ipa": "sɐɐpˈɕːatʲ", "pos": "v", "uz": "xabar bermoq", "ex": "На́до *сообща́ть* роди́телям, где ты.", "exUz": "Qayerdaligingni ota-onangga aytish kerak.", "pic": "📢", "pair": "сообщи́ть"},
+        {"w": "монти́ровать", "ipa": "mɐnˈtʲirəvətʲ", "pos": "v", "uz": "montaj qilmoq", "ex": "Брат уме́ет *монти́ровать* ви́део.", "exUz": "Akam videoni montaj qila oladi.", "pic": "🎞️", "pair": "смонти́ровать"}
+      ],
+      "story": [["Прихо́дит сообще́ние без и́мени.", "Ismsiz xabar keldi."], ["«Не на́до публикова́ть! Нас и́щут!»", "“E’lon qilishni bas qiling! Bizni qidirishyapti!”"], ["Кто и́щет ста́нцию? И заче́м?", "Stansiyani kim qidiryapti? Nima uchun?"]] },
+    { "words": [
+        {"w": "информа́ция", "ipa": "ɪnfɐrˈmatsɨjə", "pos": "n", "uz": "axborot, ma’lumot", "ex": "Э́то ва́жная *информа́ция*, запиши́.", "exUz": "Bu muhim ma’lumot, yozib ol.", "pic": "ℹ️", "g": "f"},
+        {"w": "да́нные", "ipa": "ˈdanːɨje", "pos": "n", "uz": "ma’lumotlar", "ex": "Ли́чные *да́нные* нельзя́ нико́му дава́ть.", "exUz": "Shaxsiy ma’lumotlarni hech kimga berish mumkin emas.", "pic": "🗄️", "g": "pl", "near": ["информа́ция"]},
+        {"w": "па́мять", "ipa": "ˈpamʲɪtʲ", "pos": "n", "uz": "xotira", "ex": "У компью́тера больша́я *па́мять*.", "exUz": "Kompyuterning xotirasi katta.", "pic": "🧠", "g": "f"},
+        {"w": "ли́чный", "ipa": "ˈlʲitɕnɨj", "pos": "adj", "uz": "shaxsiy", "ex": "Э́то мой *ли́чный* дневни́к.", "exUz": "Bu mening shaxsiy kundaligim.", "pic": "🔐"},
+        {"w": "надёжный", "ipa": "nɐˈdʲɵʐnɨj", "pos": "adj", "uz": "ishonchli", "ex": "Мне ну́жен *надёжный* паро́ль.", "exUz": "Menga ishonchli parol kerak.", "pic": "🛡️"}
+      ],
+      "story": [["Мо́мик проверя́ет да́нные сообще́ния.", "Momiq xabar ma’lumotlarini tekshirdi."], ["Его́ отпра́вили... с са́мой ста́нции!", "Uni... stansiyaning o‘zidan jo‘natishgan!"], ["Зна́чит, на ста́нции есть кто́-то ещё.", "Demak, stansiyada yana kimdir bor."]] }
+  ]
+}

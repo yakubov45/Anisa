@@ -14,7 +14,11 @@
         {"w": "hope", "ipa": "həʊp", "pos": "v", "uz": "umid qilmoq", "ex": "I *hope* you are well.", "exUz": "Yaxshimisan, deb umid qilaman.", "pic": "🤞"},
         {"w": "believe", "ipa": "bɪˈliːv", "pos": "v", "uz": "ishonmoq", "ex": "I *believe* you, my friend.", "exUz": "Senga ishonaman, do‘stim."}
       ],
-      "story": [] },
+      "story": [
+        ["A little snail decides to win a race.", "Kichkina shilliqqurt poygada yutishga qaror qiladi."],
+        ["“I hope you have a plan,” says the rabbit.", "“Rejang bor deb umid qilaman”, — deydi quyon."],
+        ["“I do. I start today. The race is in May.”", "“Bor. Men bugun boshlayman. Poyga esa mayda.”"]
+      ] },
     { "words": [
         {"w": "feel", "ipa": "fiːl", "pos": "v", "uz": "his qilmoq", "ex": "I *feel* very happy today.", "exUz": "Bugun o‘zimni juda baxtli his qilyapman."},
         {"w": "seem", "ipa": "siːm", "pos": "v", "uz": "tuyulmoq", "ex": "You *seem* very tired.", "exUz": "Juda charchaganga o‘xshaysan."},
@@ -23,7 +27,11 @@
         {"w": "move", "ipa": "muːv", "pos": "v", "uz": "harakatlanmoq, ko‘chmoq", "ex": "Do not *move*, please!", "exUz": "Qimirlama, iltimos!", "pic": "📦🚚", "act": "Qo‘l-oyog‘ingni qimirlat"},
         {"w": "promise", "ipa": "ˈprɒmɪs", "pos": "v", "uz": "va’da bermoq", "ex": "I *promise* to help you.", "exUz": "Senga yordam berishga va’da beraman.", "pic": "🤙"}
       ],
-      "story": [] },
+      "story": [
+        ["The snail moves every day. It feels tired.", "Shilliqqurt har kuni yuradi. U charchaydi."],
+        ["The weather changes, but the snail does not stop.", "Ob-havo o‘zgaradi, shilliqqurt esa to‘xtamaydi."],
+        ["“I promised,” it says.", "“Va’da berganman”, — deydi u."]
+      ] },
     { "words": [
         {"w": "agree", "ipa": "əˈɡriː", "pos": "v", "uz": "rozi bo‘lmoq", "ex": "I *agree* with you.", "exUz": "Men senga qo‘shilaman (roziman).", "pic": "🤝"},
         {"w": "bring", "ipa": "brɪŋ", "pos": "v", "uz": "olib kelmoq", "ex": "*Bring* me some water, please.", "exUz": "Menga biroz suv olib kel.", "act": "Biror narsani olib kel"},
@@ -32,7 +40,11 @@
         {"w": "put", "ipa": "pʊt", "pos": "v", "uz": "qo‘ymoq", "ex": "*Put* the cup on the table.", "exUz": "Piyolani stolga qo‘y.", "act": "Biror narsani stolga qo‘y"},
         {"w": "keep", "ipa": "kiːp", "pos": "v", "uz": "saqlamoq", "ex": "*Keep* this key for me.", "exUz": "Bu kalitni men uchun saqlab tur.", "near": ["maintain", "preserve", "protect", "retain", "save", "sustain"]}
       ],
-      "story": [] },
+      "story": [
+        ["A bird wants to help. “I can carry you!”", "Qush yordam bermoqchi. “Seni ko‘tarib olib boraman!”"],
+        ["The snail does not agree. “Thank you, but no.”", "Shilliqqurt rozi bo‘lmaydi. “Rahmat, lekin yo‘q.”"],
+        ["“Hold this flag for me at the end.”", "“Oxirida bu bayroqni men uchun ushlab tur.”"]
+      ] },
     { "words": [
         {"w": "lose", "ipa": "luːz", "pos": "v", "uz": "yo‘qotmoq, yutqazmoq", "ex": "Do not *lose* your ticket.", "exUz": "Chiptangni yo‘qotma."},
         {"w": "win", "ipa": "wɪn", "pos": "v", "uz": "g‘alaba qozonmoq", "ex": "We can *win* this game!", "exUz": "Biz bu o‘yinda yuta olamiz!", "pic": "🏆", "act": "Qo‘llaringni g‘olibdek ko‘tar"},
@@ -41,7 +53,11 @@
         {"w": "fix", "ipa": "fɪks", "pos": "v", "uz": "tuzatmoq", "ex": "My father can *fix* the car.", "exUz": "Otam mashinani tuzata oladi.", "pic": "🔧", "near": ["repair", "restore"]},
         {"w": "cut", "ipa": "kʌt", "pos": "v", "uz": "kesmoq", "ex": "*Cut* the paper here.", "exUz": "Qog‘ozni shu yerdan kes.", "pic": "✂️", "act": "Barmoqlaringni qaychi qil"}
       ],
-      "story": [] },
+      "story": [
+        ["In May the rabbit can’t find his shoes!", "Mayda quyon poyabzalini topa olmaydi!"],
+        ["He cleans the house, but they are lost.", "Uyni yig‘ishtiradi, lekin ular yo‘q."],
+        ["The snail is already near the end.", "Shilliqqurt esa allaqachon marraga yaqin."]
+      ] },
     { "words": [
         {"w": "prepare", "ipa": "prɪˈpeə", "pos": "v", "uz": "tayyorlamoq", "ex": "We *prepare* dinner together.", "exUz": "Kechki ovqatni birga tayyorlaymiz.", "near": ["cook"]},
         {"w": "smile", "ipa": "smaɪl", "pos": "v", "uz": "jilmaymoq", "ex": "*Smile*, please, it is a photo!", "exUz": "Jilmay, iltimos, surat bo‘lyapti!", "pic": "😊", "act": "Jilmay"},
@@ -50,7 +66,11 @@
         {"w": "worry", "ipa": "ˈwʌri", "pos": "v", "uz": "xavotirlanmoq", "ex": "Do not *worry*, I am here.", "exUz": "Xavotirlanma, men shu yerdaman.", "pic": "😟"},
         {"w": "enjoy", "ipa": "ɪnˈdʒɔɪ", "pos": "v", "uz": "rohatlanmoq", "ex": "*Enjoy* your holiday!", "exUz": "Ta’tildan rohatlan!"}
       ],
-      "story": [] },
+      "story": [
+        ["The rabbit laughs and runs without shoes.", "Quyon kuladi va yalangoyoq yuguradi."],
+        ["He is very fast. The animals shout!", "U juda tez. Hayvonlar baqiradi!"],
+        ["Don’t worry, little snail. Smile!", "Xavotir olma, kichkina shilliqqurt. Jilmay!"]
+      ] },
     { "words": [
         {"w": "prefer", "ipa": "prɪˈfɜː", "pos": "v", "uz": "afzal ko‘rmoq", "ex": "I *prefer* tea to coffee.", "exUz": "Choyni qahvadan afzal ko‘raman."},
         {"w": "should", "ipa": "ʃʊd", "pos": "v", "uz": "kerak (maslahat)", "ex": "You *should* sleep more.", "exUz": "Ko‘proq uxlashing kerak."},
@@ -58,7 +78,11 @@
         {"w": "hide", "ipa": "haɪd", "pos": "v", "uz": "yashirinmoq, yashirmoq", "ex": "The children *hide* under the bed.", "exUz": "Bolalar karavot ostiga yashirinadi.", "pic": "🙈", "act": "Kaftlaring bilan yuzingni yop"},
         {"w": "knock", "ipa": "nɒk", "pos": "v", "uz": "taqillatmoq", "ex": "*Knock* on the door first.", "exUz": "Avval eshikni taqillat.", "pic": "✊🚪", "act": "Stolni taqillat"}
       ],
-      "story": [] },
+      "story": [
+        ["The rabbit sees the snail and stops.", "Quyon shilliqqurtni ko‘rib to‘xtaydi."],
+        ["“You must be the winner,” he says.", "“G‘olib sen bo‘lishing kerak”, — deydi u."],
+        ["“No. We should finish together,” says the snail.", "“Yo‘q. Birga tugatishimiz kerak”, — deydi shilliqqurt."]
+      ] },
     { "words": [
         {"w": "shout", "ipa": "ʃaʊt", "pos": "v", "uz": "baqirmoq", "ex": "Do not *shout* in the library.", "exUz": "Kutubxonada baqirma.", "pic": "📢", "near": ["cry"]},
         {"w": "whisper", "ipa": "ˈwɪspə", "pos": "v", "uz": "pichirlamoq", "ex": "*Whisper* the secret to me.", "exUz": "Sirni menga pichirlab ayt.", "pic": "🤫", "act": "Ismingni pichirla"},
@@ -66,7 +90,11 @@
         {"w": "get up", "ipa": "ɡet ʌp", "pos": "v", "uz": "o‘rnidan turmoq", "ex": "I *get up* at seven.", "exUz": "Men yettida o‘rnimdan turaman.", "pic": "🛏️⬆️", "act": "O‘rningdan tur", "near": ["stand", "wake up"]},
         {"w": "sit down", "ipa": "sɪt daʊn", "pos": "v", "uz": "o‘tirib olmoq", "ex": "*Sit down*, please, children.", "exUz": "O‘tiringlar, iltimos, bolalar.", "act": "O‘tir"}
       ],
-      "story": [] },
+      "story": [
+        ["“Wait for me!” shouts a very old turtle.", "“Meni kutinglar!” — deb baqiradi juda qari toshbaqa."],
+        ["They sit down and wait for her.", "Ular o‘tirib, uni kutishadi."],
+        ["Three winners! It is the best race of the year.", "Uchta g‘olib! Bu yilning eng zo‘r poygasi."]
+      ] },
     { "words": [
         {"w": "turn on", "ipa": "tɜːn ɒn", "pos": "v", "uz": "yoqmoq (chiroq)", "ex": "*Turn on* the light, please.", "exUz": "Chiroqni yoq, iltimos.", "pic": "💡", "act": "Chiroqni yoqqandek qil"},
         {"w": "turn off", "ipa": "tɜːn ɒf", "pos": "v", "uz": "o‘chirmoq (chiroq)", "ex": "*Turn off* the TV, please.", "exUz": "Televizorni o‘chir, iltimos.", "pic": "📴", "act": "Chiroqni o‘chirgandek qil"},

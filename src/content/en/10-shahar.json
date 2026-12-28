@@ -14,7 +14,11 @@
         {"w": "world", "ipa": "wɜːld", "pos": "n", "uz": "dunyo", "ex": "The *world* is very big.", "exUz": "Dunyo juda katta.", "pic": "🌍"},
         {"w": "school", "ipa": "skuːl", "pos": "n", "uz": "maktab", "ex": "My *school* is near the park.", "exUz": "Maktabim park yaqinida.", "pic": "🏫"}
       ],
-      "story": [] },
+      "story": [
+        ["Pip is a small bird from the country.", "Pip — qishloqlik kichkina qush."],
+        ["Today he flies to the big city.", "Bugun u katta shaharga uchib boradi."],
+        ["“The world is very big!” he says.", "“Dunyo juda katta ekan!” — deydi u."]
+      ] },
     { "words": [
         {"w": "university", "ipa": "ˌjuːnɪˈvɜːsəti", "pos": "n", "uz": "universitet", "ex": "My sister is at *university*.", "exUz": "Opam universitetda.", "pic": "🎓"},
         {"w": "work", "ipa": "wɜːk", "pos": "n", "uz": "ish", "ex": "My father is at *work*.", "exUz": "Otam ishda.", "pic": "🧑‍💻", "near": ["job"]},
@@ -23,7 +27,11 @@
         {"w": "hospital", "ipa": "ˈhɒspɪtl", "pos": "n", "uz": "kasalxona", "ex": "The doctor is at the *hospital*.", "exUz": "Shifokor kasalxonada.", "pic": "🏥"},
         {"w": "bank", "ipa": "bæŋk", "pos": "n", "uz": "bank", "ex": "The *bank* is near the station.", "exUz": "Bank bekat yaqinida.", "pic": "🏦"}
       ],
-      "story": [] },
+      "story": [
+        ["He sits on a bank. Then on a hospital.", "U bankka qo‘nadi. Keyin shifoxonaga."],
+        ["“Where can I sleep?” asks Pip.", "“Qayerda uxlasam bo‘ladi?” — so‘raydi Pip."],
+        ["“Not on my office!” says a man.", "“Mening idoram ustida emas!” — deydi bir odam."]
+      ] },
     { "words": [
         {"w": "restaurant", "ipa": "ˈrestrɒnt", "pos": "n", "uz": "restoran", "ex": "We eat in a *restaurant*.", "exUz": "Biz restoranda ovqatlanamiz.", "pic": "🍽️"},
         {"w": "cafe", "ipa": "ˈkæfeɪ", "pos": "n", "uz": "kafe", "ex": "The *cafe* has good cakes.", "exUz": "Kafeda yaxshi tortlar bor.", "pic": "☕🍰"},
@@ -32,7 +40,11 @@
         {"w": "car", "ipa": "kɑː", "pos": "n", "uz": "mashina", "ex": "My father has a red *car*.", "exUz": "Otamning qizil mashinasi bor.", "pic": "🚗"},
         {"w": "train", "ipa": "treɪn", "pos": "n", "uz": "poyezd", "ex": "The *train* is very fast.", "exUz": "Poyezd juda tez.", "pic": "🚆"}
       ],
-      "story": [] },
+      "story": [
+        ["Pip goes to the train station.", "Pip poyezd bekatiga boradi."],
+        ["A train says “Choo-choo!” Pip says “Choo!” too.", "Poyezd “Chu-chu!” deydi. Pip ham “Chu!” deydi."],
+        ["All the people laugh and give him bread.", "Hamma kulib, unga non beradi."]
+      ] },
     { "words": [
         {"w": "plane", "ipa": "pleɪn", "pos": "n", "uz": "samolyot", "ex": "The *plane* is in the sky.", "exUz": "Samolyot osmonda.", "pic": "✈️"},
         {"w": "bike", "ipa": "baɪk", "pos": "n", "uz": "velosiped", "ex": "I ride my *bike* to school.", "exUz": "Maktabga velosipedda boraman.", "pic": "🚲"},
@@ -41,7 +53,11 @@
         {"w": "shoe", "ipa": "ʃuː", "pos": "n", "uz": "poyabzal", "ex": "Where is my other *shoe*?", "exUz": "Boshqa poyabzalim qani?", "pic": "👞"},
         {"w": "teacher", "ipa": "ˈtiːtʃə", "pos": "n", "uz": "o‘qituvchi", "ex": "Our *teacher* is very kind.", "exUz": "O‘qituvchimiz juda mehribon.", "pic": "👩‍🏫"}
       ],
-      "story": [] },
+      "story": [
+        ["A teacher sees a plane and a bird in a shoe.", "O‘qituvchi samolyotni va poyabzaldagi qushni ko‘radi."],
+        ["“Is this shoe your house?” she asks.", "“Bu poyabzal sening uyingmi?” — so‘raydi u."],
+        ["“Yes! It is warm,” says Pip.", "“Ha! Bu yer iliq”, — deydi Pip."]
+      ] },
     { "words": [
         {"w": "student", "ipa": "ˈstjuːdnt", "pos": "n", "uz": "talaba, o‘quvchi", "ex": "He is a good *student*.", "exUz": "U yaxshi o‘quvchi.", "pic": "🧑‍🎓"},
         {"w": "farmer", "ipa": "ˈfɑːmə", "pos": "n", "uz": "fermer, dehqon", "ex": "The *farmer* has ten cows.", "exUz": "Fermerning o‘nta sigiri bor.", "pic": "👨‍🌾"},
@@ -50,7 +66,11 @@
         {"w": "firefighter", "ipa": "ˈfaɪəfaɪtə", "pos": "n", "uz": "o‘t o‘chiruvchi", "ex": "The *firefighter* is very strong.", "exUz": "O‘t o‘chiruvchi juda kuchli.", "pic": "👨‍🚒"},
         {"w": "cook", "ipa": "kʊk", "pos": "n", "uz": "oshpaz, pishirmoq", "ex": "My uncle is a good *cook*.", "exUz": "Amakim yaxshi oshpaz.", "pic": "👨‍🍳", "near": ["prepare"]}
       ],
-      "story": [] },
+      "story": [
+        ["It is the shoe of a big firefighter!", "Bu baland bo‘yli o‘t o‘chiruvchining poyabzali ekan!"],
+        ["“I need it for work,” he says.", "“U menga ishga kerak”, — deydi u."],
+        ["He gives Pip his hat. Now Pip is a firefighter too!", "U Pipga shlyapasini beradi. Endi Pip ham o‘t o‘chiruvchi!"]
+      ] },
     { "words": [
         {"w": "ship", "ipa": "ʃɪp", "pos": "n", "uz": "kema", "ex": "The *ship* is on the sea.", "exUz": "Kema dengizda.", "pic": "🚢", "near": ["boat"]},
         {"w": "boat", "ipa": "bəʊt", "pos": "n", "uz": "qayiq", "ex": "We are in a small *boat*.", "exUz": "Biz kichkina qayiqdamiz.", "pic": "⛵", "near": ["ship"]},

@@ -1,0 +1,87 @@
+{
+  "id": "kitob-hikoya",
+  "level": "B1",
+  "order": 48,
+  "title": "Kitob va hikoya",
+  "pic": "📖",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "рома́н", "ipa": "rɐˈman", "pos": "n", "uz": "roman", "ex": "Ма́ма чита́ет дли́нный *рома́н*.", "exUz": "Oyim uzun roman o‘qiyapti.", "pic": "📕", "g": "m", "pl": "рома́ны"},
+        {"w": "расска́з", "ipa": "rɐsˈkas", "pos": "n", "uz": "hikoya", "ex": "Э́то коро́ткий *расска́з* о соба́ке.", "exUz": "Bu it haqidagi qisqa hikoya.", "pic": "📄", "g": "m", "pl": "расска́зы"},
+        {"w": "стихотворе́ние", "ipa": "stʲɪxətvɐˈrʲenʲɪje", "pos": "n", "uz": "she’r", "ex": "Я вы́учил но́вое *стихотворе́ние*.", "exUz": "Yangi she’r yod oldim.", "pic": "📜", "g": "n", "pl": "стихотворе́ния"},
+        {"w": "поэ́т", "ipa": "pɐˈɛt", "pos": "n", "uz": "shoir", "ex": "*Поэ́т* пи́шет стихи́ о любви́.", "exUz": "Shoir sevgi haqida she’r yozadi.", "pic": "🪶", "g": "m", "pl": "поэ́ты"},
+        {"w": "а́втор", "ipa": "ˈaftər", "pos": "n", "uz": "muallif", "ex": "Кто *а́втор* э́той кни́ги?", "exUz": "Bu kitobning muallifi kim?", "pic": "✍️", "g": "m", "pl": "а́вторы"},
+        {"w": "чита́тель", "ipa": "tɕɪˈtatʲɪlʲ", "pos": "n", "uz": "kitobxon, o‘quvchi", "ex": "*Чита́тель* ждёт но́вую кни́гу.", "exUz": "Kitobxon yangi kitobni kutyapti.", "pic": "🤓", "g": "m", "pl": "чита́тели"}
+      ],
+      "story": [["«Чита́й!» — про́сит пуста́я кни́га.", "“O‘qi!” — deb so‘rayapti bo‘sh kitob."], ["Мо́мик чита́ет гро́мко: «Одна́жды...»", "Momiq baland ovozda o‘qidi: “Bir kuni...”"], ["И на страни́це появля́ются слова́!", "Shunda sahifada so‘zlar paydo bo‘ldi!"]] },
+    { "words": [
+        {"w": "сюже́т", "ipa": "sʲʊˈʐɛt", "pos": "n", "uz": "syujet, voqealar", "ex": "У фи́льма интере́сный *сюже́т*.", "exUz": "Filmning syujeti qiziqarli.", "pic": "🎬", "g": "m", "pl": "сюже́ты"},
+        {"w": "глава́", "ipa": "ɡɫɐˈva", "pos": "n", "uz": "bob", "ex": "Оста́лась после́дняя *глава́* кни́ги.", "exUz": "Kitobning oxirgi bobi qoldi.", "pic": "🔖", "g": "f", "pl": "гла́вы"},
+        {"w": "персона́ж", "ipa": "pʲɪrsɐˈnaʂ", "pos": "n", "uz": "personaj, qahramon", "ex": "Мой люби́мый *персона́ж* — сме́лая мы́шка.", "exUz": "Sevimli qahramonim — jasur sichqoncha.", "pic": "🐭", "g": "m", "pl": "персона́жи", "near": ["геро́й"]},
+        {"w": "обло́жка", "ipa": "ɐˈbɫoʂkə", "pos": "n", "uz": "muqova", "ex": "У кни́ги кра́сная *обло́жка*.", "exUz": "Kitobning muqovasi qizil.", "pic": "📕", "g": "f", "pl": "обло́жки"},
+        {"w": "карти́нка", "ipa": "kɐrˈtʲinkə", "pos": "n", "uz": "rasmcha", "ex": "В кни́ге смешна́я *карти́нка*.", "exUz": "Kitobda kulgili rasm bor.", "pic": "🖼️", "g": "f", "pl": "карти́нки"},
+        {"w": "изда́тельство", "ipa": "ɪzˈdatʲɪlʲstvə", "pos": "n", "uz": "nashriyot", "ex": "*Изда́тельство* печа́тает де́тские кни́ги.", "exUz": "Nashriyot bolalar kitoblarini chop etadi.", "pic": "🖨️", "g": "n", "pl": "изда́тельства"}
+      ],
+      "story": [["Геро́й кни́ги — ма́льчик Мо́мик.", "Kitob qahramoni — Momiq degan bola."], ["«Он чита́ет кни́гу», — пи́шет кни́га.", "“U kitob o‘qiyapti”, — deb yozyapti kitob."], ["Кто а́втор? На обло́жке нет и́мени.", "Muallif kim? Muqovada ism yo‘q."]] },
+    { "words": [
+        {"w": "волше́бник", "ipa": "vɐɫˈʂɛbnʲɪk", "pos": "n", "uz": "sehrgar", "ex": "*Волше́бник* живёт в высо́кой ба́шне.", "exUz": "Sehrgar baland minorada yashaydi.", "pic": "🧙", "g": "m", "pl": "волше́бники"},
+        {"w": "принце́сса", "ipa": "prʲɪnˈtsɛsːə", "pos": "n", "uz": "malika", "ex": "*Принце́сса* сама́ спасла́ драко́на.", "exUz": "Malika ajdarni o‘zi qutqardi.", "pic": "👸", "g": "f", "pl": "принце́ссы"},
+        {"w": "ры́царь", "ipa": "ˈrɨtsərʲ", "pos": "n", "uz": "ritsar", "ex": "*Ры́царь* надева́ет тяжёлый шлем.", "exUz": "Ritsar og‘ir dubulg‘a kiyyapti.", "pic": "🛡️", "g": "m", "pl": "ры́цари"},
+        {"w": "драко́н", "ipa": "drɐˈkon", "pos": "n", "uz": "ajdar", "ex": "*Драко́н* защища́ет ста́рую кни́гу.", "exUz": "Ajdar eski kitobni qo‘riqlayapti.", "pic": "🐉", "g": "m", "pl": "драко́ны"},
+        {"w": "ве́дьма", "ipa": "ˈvʲedʲmə", "pos": "n", "uz": "jodugar kampir", "ex": "*Ве́дьма* ва́рит зелёный суп.", "exUz": "Jodugar yashil sho‘rva pishiryapti.", "pic": "🧹", "g": "f", "pl": "ве́дьмы"},
+        {"w": "коро́ль", "ipa": "kɐˈrolʲ", "pos": "n", "uz": "qirol", "ex": "*Коро́ль* потеря́л свою́ коро́ну.", "exUz": "Qirol tojini yo‘qotib qo‘ydi.", "pic": "🤴", "g": "m", "pl": "короли́"}
+      ],
+      "story": [["Кни́га рису́ет дверь. За ней — за́мок.", "Kitob eshik chizdi. Ortida — qasr."], ["Драко́н там ва́рит ко́фе, а ры́царь спит.", "U yerda ajdar qahva qaynatyapti, ritsar uxlayapti."], ["«Где принце́сса?» — «Ушла́ писа́ть кни́гу!»", "“Malika qani?” — “Kitob yozgani ketdi!”"]] },
+    { "words": [
+        {"w": "волше́бный", "ipa": "vɐɫˈʂɛbnɨj", "pos": "adj", "uz": "sehrli", "ex": "У него́ *волше́бный* каранда́ш.", "exUz": "Uning sehrli qalami bor.", "pic": "🪄"},
+        {"w": "ска́зочный", "ipa": "ˈskazətɕnɨj", "pos": "adj", "uz": "ertaklardagidek", "ex": "Зимо́й наш лес *ска́зочный*.", "exUz": "Qishda o‘rmonimiz ertaklardagidek.", "pic": "❄️"},
+        {"w": "за́мок", "ipa": "ˈzamək", "pos": "n", "uz": "qasr", "ex": "На горе́ стои́т бе́лый *за́мок*.", "exUz": "Tog‘da oq qasr turibdi.", "pic": "🏰", "g": "m", "pl": "за́мки"},
+        {"w": "коро́на", "ipa": "kɐˈronə", "pos": "n", "uz": "toj", "ex": "У короля́ золота́я *коро́на*.", "exUz": "Qirolning toji oltin.", "pic": "👑", "g": "f", "pl": "коро́ны"},
+        {"w": "меч", "ipa": "mʲetɕ", "pos": "n", "uz": "qilich", "ex": "У ры́царя дли́нный *меч*.", "exUz": "Ritsarning qilichi uzun.", "pic": "🗡️", "g": "m", "pl": "мечи́"}
+      ],
+      "story": [["Принце́сса сиди́т в ба́шне и пи́шет.", "Malika minorada yozib o‘tiribdi."], ["Так вот кто а́втор э́той кни́ги!", "Kitobning muallifi mana kim ekan!"], ["«Наконе́ц! Мне ну́жен коне́ц исто́рии».", "“Nihoyat! Menga hikoyaning oxiri kerak”."]] },
+    { "words": [
+        {"w": "сочине́ние", "ipa": "sətɕɪˈnʲenʲɪje", "pos": "n", "uz": "insho", "ex": "За́втра на́до сдать *сочине́ние*.", "exUz": "Ertaga insho topshirish kerak.", "pic": "📝", "g": "n", "pl": "сочине́ния"},
+        {"w": "текст", "ipa": "tʲekst", "pos": "n", "uz": "matn", "ex": "Прочита́й *текст* ещё раз.", "exUz": "Matnni yana bir marta o‘qi.", "pic": "📃", "g": "m", "pl": "те́ксты"},
+        {"w": "строка́", "ipa": "strɐˈka", "pos": "n", "uz": "qator, satr", "ex": "Пе́рвая *строка́* са́мая тру́дная.", "exUz": "Birinchi qator eng qiyini.", "pic": "➖", "g": "f", "pl": "стро́ки"},
+        {"w": "ри́фма", "ipa": "ˈrʲifmə", "pos": "n", "uz": "qofiya", "ex": "«Кот» и «рот» — э́то *ри́фма*.", "exUz": "“Kot” va “rot” — bu qofiya.", "pic": "🎵", "g": "f", "pl": "ри́фмы"},
+        {"w": "описа́ние", "ipa": "ɐpʲɪˈsanʲɪje", "pos": "n", "uz": "tasvir, tavsif", "ex": "В те́ксте есть *описа́ние* мо́ря.", "exUz": "Matnda dengiz tasviri bor.", "pic": "🌊", "g": "n", "pl": "описа́ния"},
+        {"w": "цита́та", "ipa": "tsɨˈtatə", "pos": "n", "uz": "iqtibos", "ex": "Э́то *цита́та* из мое́й люби́мой кни́ги.", "exUz": "Bu sevimli kitobimdan iqtibos.", "pic": "💬", "g": "f", "pl": "цита́ты"}
+      ],
+      "story": [["«Како́й коне́ц тебе́ ну́жен?»", "“Senga qanday oxir kerak?”"], ["«Не гру́стный. Но и не ску́чный».", "“G‘amgin bo‘lmasin. Zerikarli ham bo‘lmasin”."], ["Они́ пи́шут стро́ку за строко́й.", "Ular satrma-satr yozishyapti."]] },
+    { "words": [
+        {"w": "приключе́ние", "ipa": "prʲɪklʲʊˈtɕenʲɪje", "pos": "n", "uz": "sarguzasht", "ex": "Ка́ждый день — но́вое *приключе́ние*!", "exUz": "Har kun — yangi sarguzasht!", "pic": "🧭", "g": "n", "pl": "приключе́ния"},
+        {"w": "нача́ло", "ipa": "nɐˈtɕaɫə", "pos": "n", "uz": "boshlanish", "ex": "*Нача́ло* ска́зки бы́ло стра́шное.", "exUz": "Ertakning boshi qo‘rqinchli edi.", "pic": "▶️", "g": "n"},
+        {"w": "коне́ц", "ipa": "kɐˈnʲets", "pos": "n", "uz": "oxiri, tugashi", "ex": "У фи́льма счастли́вый *коне́ц*.", "exUz": "Filmning oxiri baxtli.", "pic": "🔚", "g": "m", "pl": "концы́"},
+        {"w": "чу́до", "ipa": "ˈtɕudə", "pos": "n", "uz": "mo‘jiza", "ex": "Снег в апре́ле — э́то *чу́до*!", "exUz": "Aprelda qor — bu mo‘jiza!", "pic": "✨", "g": "n", "pl": "чудеса́"},
+        {"w": "судьба́", "ipa": "sʊdʲˈba", "pos": "n", "uz": "taqdir", "ex": "Мо́мик зна́ет: э́то *судьба́*.", "exUz": "Momiq biladi: bu taqdir.", "pic": "🎲", "g": "f", "pl": "су́дьбы"}
+      ],
+      "story": [["Коне́ц гото́в, но драко́н не согла́сен.", "Oxiri tayyor, lekin ajdar rozi emas."], ["«Почему́ я всегда́ злой?» — спра́шивает он.", "“Nega men doim yomonman?” — deb so‘radi u."], ["Все ду́мают. И пра́вда, почему́?", "Hamma o‘ylab qoldi. Rostdan ham, nega?"]] },
+    { "words": [
+        {"w": "издава́ть", "ipa": "ɪzdɐˈvatʲ", "pos": "v", "uz": "nashr etmoq", "ex": "Они́ хотя́т *издава́ть* сбо́рник ска́зок.", "exUz": "Ular ertaklar to‘plamini nashr etmoqchi.", "pic": "📚", "pair": "изда́ть"},
+        {"w": "опи́сывать", "ipa": "ɐˈpʲisɨvətʲ", "pos": "v", "uz": "tasvirlamoq", "ex": "Тру́дно *опи́сывать* э́тот вкус.", "exUz": "Bu ta’mni tasvirlash qiyin.", "pic": "🖋️", "pair": "описа́ть"},
+        {"w": "приду́мывать", "ipa": "prʲɪˈdumɨvətʲ", "pos": "v", "uz": "o‘ylab topmoq", "ex": "Я люблю́ *приду́мывать* исто́рии.", "exUz": "Men hikoya o‘ylab topishni yaxshi ko‘raman.", "pic": "💭", "pair": "приду́мать", "near": ["сочиня́ть"]},
+        {"w": "листа́ть", "ipa": "lʲɪsˈtatʲ", "pos": "v", "uz": "varaqlamoq", "ex": "Прия́тно *листа́ть* ста́рый журна́л.", "exUz": "Eski jurnalni varaqlash yoqimli.", "pic": "📖", "pair": "полиста́ть", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "изобража́ть", "ipa": "ɪzəbrɐˈʐatʲ", "pos": "v", "uz": "tasvirlamoq, ko‘rsatmoq", "ex": "Мы бу́дем *изобража́ть* звере́й.", "exUz": "Biz hayvonlarni ko‘rsatib beramiz.", "pic": "🎭", "pair": "изобрази́ть"}
+      ],
+      "story": [["Мо́мик приду́мывает: драко́н ста́нет по́варом!", "Momiq o‘ylab topdi: ajdar oshpaz bo‘ladi!"], ["Драко́н ра́дуется и гото́вит пиро́г.", "Ajdar xursand bo‘lib pirog pishiryapti."], ["Весь за́мок па́хнет я́годами.", "Butun qasrdan mevalar hidi keladi."]] },
+    { "words": [
+        {"w": "де́тский", "ipa": "ˈdʲetskʲɪj", "pos": "adj", "uz": "bolalarcha, bolalar uchun", "ex": "Э́то *де́тский* журна́л с карти́нками.", "exUz": "Bu rasmli bolalar jurnali.", "pic": "🧸"},
+        {"w": "фантасти́ческий", "ipa": "fəntɐsˈtʲitɕɪskʲɪj", "pos": "adj", "uz": "fantastik", "ex": "Мне нра́вится *фантасти́ческий* фильм про ро́ботов.", "exUz": "Robotlar haqidagi fantastik film menga yoqadi.", "pic": "🛸"},
+        {"w": "реа́льный", "ipa": "rʲɪˈalʲnɨj", "pos": "adj", "uz": "haqiqiy, real", "ex": "Э́то *реа́льный* слу́чай из жи́зни.", "exUz": "Bu hayotda bo‘lgan haqiqiy voqea.", "pic": "📷"},
+        {"w": "увлека́тельный", "ipa": "ʊvlʲɪˈkatʲɪlʲnɨj", "pos": "adj", "uz": "maroqli", "ex": "Како́й *увлека́тельный* расска́з!", "exUz": "Qanday maroqli hikoya!", "pic": "🎢"},
+        {"w": "зага́дочный", "ipa": "zɐˈɡadətɕnɨj", "pos": "adj", "uz": "sirli", "ex": "Но́чью за́мок *зага́дочный*.", "exUz": "Tunda qasr sirli.", "pic": "🌙"},
+        {"w": "знамени́тый", "ipa": "znəmʲɪˈnʲitɨj", "pos": "adj", "uz": "mashhur", "ex": "Э́то *знамени́тый* ру́сский поэ́т.", "exUz": "Bu mashhur rus shoiri.", "pic": "⭐", "near": ["изве́стный", "популя́рный"]}
+      ],
+      "story": [["Кни́га гото́ва! Она́ све́тится и поёт.", "Kitob tayyor! U nur sochib kuylayapti."], ["Но одна́ страни́ца пропа́ла.", "Lekin bitta sahifa yo‘qolibdi."], ["Са́мая ва́жная: там и́мя зага́дочного го́стя.", "Eng muhimi: unda sirli mehmonning ismi bor."]] },
+    { "words": [
+        {"w": "библиоте́карь", "ipa": "bʲɪblʲɪɐˈtʲekərʲ", "pos": "n", "uz": "kutubxonachi", "ex": "*Библиоте́карь* помога́ет найти́ кни́гу.", "exUz": "Kutubxonachi kitob topishga yordam beryapti.", "pic": "👩‍🏫", "g": "m", "pl": "библиоте́кари"},
+        {"w": "сбо́рник", "ipa": "ˈzbornʲɪk", "pos": "n", "uz": "to‘plam", "ex": "Э́то *сбо́рник* стихо́в для дете́й.", "exUz": "Bu bolalar uchun she’rlar to‘plami.", "pic": "📚", "g": "m", "pl": "сбо́рники"},
+        {"w": "перево́д", "ipa": "pʲɪrʲɪˈvot", "pos": "n", "uz": "tarjima", "ex": "Э́то хоро́ший *перево́д* с ру́сского.", "exUz": "Bu ruschadan qilingan yaxshi tarjima.", "pic": "🔤", "g": "m", "pl": "перево́ды"},
+        {"w": "по́лка", "ipa": "ˈpoɫkə", "pos": "n", "uz": "tokcha", "ex": "Но́вая *по́лка* уже́ по́лная.", "exUz": "Yangi tokcha allaqachon to‘lgan.", "pic": "🗄️", "g": "f", "pl": "по́лки"},
+        {"w": "изда́ние", "ipa": "ɪzˈdanʲɪje", "pos": "n", "uz": "nashr", "ex": "Э́то пе́рвое *изда́ние* рома́на.", "exUz": "Bu romanning birinchi nashri.", "pic": "🥇", "g": "n", "pl": "изда́ния"}
+      ],
+      "story": [["Принце́сса да́рит Мо́мику чёрную шля́пу.", "Malika Momiqqa qora shlyapa sovg‘a qildi."], ["«Тебе́ пора́ стать детекти́вом!»", "“Sen detektiv bo‘lishing kerak!”"], ["В шля́пе лежи́т запи́ска: «Ищи́ следы́».", "Shlyapada xat bor: “Izlarni qidir”."]] }
+  ]
+}

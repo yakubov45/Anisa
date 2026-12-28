@@ -14,7 +14,11 @@
         {"w": "afford", "ipa": "əˈfɔːd", "pos": "v", "uz": "qurbi yetmoq (moliyaviy)", "ex": "We can not *afford* this car.", "exUz": "Bu mashinaga qurbimiz yetmaydi."},
         {"w": "allow", "ipa": "əˈlaʊ", "pos": "v", "uz": "ruxsat bermoq", "ex": "My parents *allow* me to play here.", "exUz": "Ota-onam bu yerda o‘ynashimga ruxsat beradi.", "near": ["enable"]}
       ],
-      "story": [] },
+      "story": [
+        ["The dragon admits it: he is afraid of birthdays.", "Ajdaho tan oladi: u tug‘ilgan kundan qo‘rqadi."],
+        ["“I refuse to have a party,” he says.", "“Bazm qilishdan bosh tortaman”, — deydi u."],
+        ["His friends don’t accept this.", "Do‘stlari bunga ko‘nishmaydi."]
+      ] },
     { "words": [
         {"w": "announce", "ipa": "əˈnaʊns", "pos": "v", "uz": "e’lon qilmoq", "ex": "They *announce* the winner today.", "exUz": "Bugun g‘olibni e’lon qilishadi.", "pic": "📣"},
         {"w": "apologize", "ipa": "əˈpɒlədʒaɪz", "pos": "v", "uz": "uzr so‘ramoq", "ex": "I *apologize* for my mistake.", "exUz": "Xatom uchun uzr so‘rayman.", "pic": "🙇"},
@@ -23,7 +27,11 @@
         {"w": "attend", "ipa": "əˈtend", "pos": "v", "uz": "qatnashmoq", "ex": "We *attend* the same school.", "exUz": "Biz bitta maktabga qatnaymiz.", "near": ["join", "participate"]},
         {"w": "attract", "ipa": "əˈtrækt", "pos": "v", "uz": "jalb qilmoq", "ex": "Flowers *attract* bees.", "exUz": "Gullar asalarilarni jalb qiladi.", "pic": "🧲"}
       ],
-      "story": [] },
+      "story": [
+        ["They arrange a secret party in the forest.", "Ular o‘rmonda yashirin bazm uyushtirishadi."],
+        ["The owl and the fox argue about the music.", "Boyo‘g‘li bilan tulki musiqa haqida bahslashadi."],
+        ["“We must not attract his attention!” says the bear.", "“Uning e’tiborini tortmaylik!” — deydi ayiq."]
+      ] },
     { "words": [
         {"w": "belong", "ipa": "bɪˈlɒŋ", "pos": "v", "uz": "tegishli bo‘lmoq", "ex": "These books *belong* to me.", "exUz": "Bu kitoblar menga tegishli."},
         {"w": "blame", "ipa": "bleɪm", "pos": "v", "uz": "ayblamoq", "ex": "Do not *blame* your sister.", "exUz": "Singlingni ayblama.", "pic": "👉😠"},
@@ -32,7 +40,11 @@
         {"w": "compete", "ipa": "kəmˈpiːt", "pos": "v", "uz": "raqobatlashmoq", "ex": "Ten teams *compete* for the prize.", "exUz": "Sovrin uchun o‘nta jamoa raqobatlashadi.", "pic": "🏃‍♂️🏃‍♀️"},
         {"w": "complain", "ipa": "kəmˈpleɪn", "pos": "v", "uz": "shikoyat qilmoq", "ex": "They *complain* about the food.", "exUz": "Ular ovqatdan shikoyat qilishadi."}
       ],
-      "story": [] },
+      "story": [
+        ["The dragon hears everything. He complains to the moon.", "Ajdaho hammasini eshitadi. Oyga shikoyat qiladi."],
+        ["“They want to celebrate my birthday!”", "“Ular tug‘ilgan kunimni nishonlamoqchi!”"],
+        ["“And who do you blame for good friends?” asks the moon.", "“Yaxshi do‘stlar uchun kimni ayblaysan?” — so‘raydi oy."]
+      ] },
     { "words": [
         {"w": "convince", "ipa": "kənˈvɪns", "pos": "v", "uz": "ishontirmoq", "ex": "I can *convince* my father.", "exUz": "Men otamni ishontira olaman.", "near": ["assure", "persuade"]},
         {"w": "deliver", "ipa": "dɪˈlɪvə", "pos": "v", "uz": "yetkazib bermoq", "ex": "They *deliver* pizza in ten minutes.", "exUz": "Ular pitsani o‘n daqiqada yetkazib beradi.", "pic": "🛵"},
@@ -41,7 +53,11 @@
         {"w": "express", "ipa": "ɪkˈspres", "pos": "v", "uz": "ifodalamoq", "ex": "Songs *express* our emotions.", "exUz": "Qo‘shiqlar hissiyotimizni ifodalaydi."},
         {"w": "forgive", "ipa": "fəˈɡɪv", "pos": "v", "uz": "kechirmoq", "ex": "Please *forgive* me, my friend.", "exUz": "Kechir meni, do‘stim."}
       ],
-      "story": [] },
+      "story": [
+        ["The moon convinces him to go.", "Oy uni borishga ko‘ndiradi."],
+        ["“Discuss your fear with them,” it says.", "“Qo‘rquvingni ular bilan muhokama qil”, — deydi u."],
+        ["The dragon walks slowly to the forest.", "Ajdaho sekin o‘rmonga yuradi."]
+      ] },
     { "words": [
         {"w": "influence", "ipa": "ˈɪnfluəns", "pos": "v", "uz": "ta’sir qilmoq", "ex": "Friends *influence* our habits.", "exUz": "Do‘stlar odatlarimizga ta’sir qiladi."},
         {"w": "inform", "ipa": "ɪnˈfɔːm", "pos": "v", "uz": "xabardor qilmoq", "ex": "Please *inform* your parents.", "exUz": "Iltimos, ota-onangni xabardor qil."},
@@ -50,7 +66,11 @@
         {"w": "involve", "ipa": "ɪnˈvɒlv", "pos": "v", "uz": "jalb qilmoq, o‘z ichiga olmoq", "ex": "We *involve* all the children.", "exUz": "Biz hamma bolani jalb qilamiz.", "near": ["contain", "include", "incorporate", "integrate"]},
         {"w": "join", "ipa": "dʒɔɪn", "pos": "v", "uz": "qo‘shilmoq", "ex": "Come and *join* our game!", "exUz": "Kel, o‘yinimizga qo‘shil!", "near": ["attend", "participate"]}
       ],
-      "story": [] },
+      "story": [
+        ["“Join us!” everyone shouts.", "“Bizga qo‘shil!” — deb baqiradi hamma."],
+        ["“I must inform you,” says the dragon quietly.", "“Sizlarga bir gapni aytishim kerak”, — deydi ajdaho sekin."],
+        ["“Every year I burn my own cake!”", "“Har yili o‘z tortimni kuydirib qo‘yaman!”"]
+      ] },
     { "words": [
         {"w": "mention", "ipa": "ˈmenʃn", "pos": "v", "uz": "eslatib o‘tmoq", "ex": "Do not *mention* the party to her.", "exUz": "Unga ziyofatni eslatib qo‘yma."},
         {"w": "offer", "ipa": "ˈɒfə", "pos": "v", "uz": "taklif qilmoq", "ex": "They *offer* us free tea.", "exUz": "Ular bizga bepul choy taklif qilishadi.", "near": ["propose", "suggest"]},
@@ -58,7 +78,11 @@
         {"w": "organize", "ipa": "ˈɔːɡənaɪz", "pos": "v", "uz": "tashkil qilmoq", "ex": "We *organize* a party for Tom.", "exUz": "Biz Tom uchun ziyofat tashkil qilamiz.", "near": ["arrange", "establish"]},
         {"w": "participate", "ipa": "pɑːˈtɪsɪpeɪt", "pos": "v", "uz": "ishtirok etmoq", "ex": "All students can *participate*.", "exUz": "Hamma o‘quvchi ishtirok etishi mumkin.", "near": ["attend", "join"]}
       ],
-      "story": [] },
+      "story": [
+        ["Nobody laughs. Then the penguin offers help.", "Hech kim kulmaydi. Keyin pingvin yordam taklif qiladi."],
+        ["“You didn’t mention it before!” he says.", "“Buni oldin aytmagan ekansan-da!” — deydi u."],
+        ["“Let’s order an ice cream cake!”", "“Keling, muzqaymoqli tort buyurtma qilamiz!”"]
+      ] },
     { "words": [
         {"w": "persuade", "ipa": "pəˈsweɪd", "pos": "v", "uz": "ko‘ndirmoq", "ex": "*Persuade* him to stay with us.", "exUz": "Uni biz bilan qolishga ko‘ndir.", "near": ["assure", "convince"]},
         {"w": "recommend", "ipa": "ˌrekəˈmend", "pos": "v", "uz": "tavsiya qilmoq", "ex": "I *recommend* this book to you.", "exUz": "Senga bu kitobni tavsiya qilaman.", "pic": "👍📖"},
@@ -66,7 +90,11 @@
         {"w": "reply", "ipa": "rɪˈplaɪ", "pos": "v", "uz": "javob qaytarmoq", "ex": "I *reply* to every message.", "exUz": "Men har bir xabarga javob qaytaraman.", "pic": "↩️", "near": ["answer", "react", "respond"]},
         {"w": "report", "ipa": "rɪˈpɔːt", "pos": "v", "uz": "xabar bermoq, hisobot bermoq", "ex": "You must *report* the problem.", "exUz": "Muammo haqida xabar berishing shart.", "pic": "📋"}
       ],
-      "story": [] },
+      "story": [
+        ["“I recommend chocolate,” says the bear.", "“Shokoladlisini tavsiya qilaman”, — deydi ayiq."],
+        ["The dragon blows softly. The cake does not burn!", "Ajdaho sekin puflaydi. Tort kuymaydi!"],
+        ["“Remind me next year,” he smiles.", "“Kelasi yili eslatinglar”, — deb jilmayadi u."]
+      ] },
     { "words": [
         {"w": "respond", "ipa": "rɪˈspɒnd", "pos": "v", "uz": "munosabat bildirmoq, javob bermoq", "ex": "They *respond* very quickly.", "exUz": "Ular juda tez javob berishadi.", "near": ["answer", "react", "reply"]},
         {"w": "serve", "ipa": "sɜːv", "pos": "v", "uz": "xizmat ko‘rsatmoq", "ex": "They *serve* breakfast at eight.", "exUz": "Nonushtani soat sakkizda berishadi (xizmat ko‘rsatishadi).", "pic": "🤵"},

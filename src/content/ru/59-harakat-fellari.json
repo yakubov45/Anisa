@@ -1,0 +1,87 @@
+{
+  "id": "harakat-fellari",
+  "level": "B1",
+  "order": 59,
+  "title": "Harakat fe’llari",
+  "pic": "🧭",
+  "kind": "words",
+  "lessons": [
+    { "rule": "piyoda", "words": [
+        {"w": "е́здить", "ipa": "ˈjezdʲɪtʲ", "pos": "v", "uz": "borib turmoq (transportda)", "ex": "Ле́том мы лю́бим *е́здить* на мо́ре.", "exUz": "Yozda dengizga borishni yaxshi ko‘ramiz.", "pic": "🚗", "pair": "съе́здить", "near": ["е́хать"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "бежа́ть", "ipa": "bʲɪˈʐatʲ", "pos": "v", "uz": "yugurib ketmoq", "ex": "Нам на́до *бежа́ть*, дождь!", "exUz": "Yugurishimiz kerak, yomg‘ir!", "pic": "🏃", "pair": "побежа́ть", "near": ["бе́гать"]},
+        {"w": "лете́ть", "ipa": "lʲɪˈtʲetʲ", "pos": "v", "uz": "uchib bormoq", "ex": "Прия́тно *лете́ть* над облака́ми.", "exUz": "Bulutlar ustida uchish yoqimli.", "pic": "✈️", "pair": "полете́ть", "near": ["лета́ть"]},
+        {"w": "плыть", "ipa": "pɫɨtʲ", "pos": "v", "uz": "suzib bormoq", "ex": "Нам до́лго *плыть* до о́строва.", "exUz": "Orolgacha uzoq suzamiz.", "pic": "⛵", "pair": "поплы́ть", "near": ["пла́вать"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "ползти́", "ipa": "pɐɫsˈtʲi", "pos": "v", "uz": "o‘rmalab bormoq", "ex": "Черепа́ха уме́ет то́лько *ползти́*.", "exUz": "Toshbaqa faqat o‘rmalay oladi.", "pic": "🐢", "pair": "поползти́"},
+        {"w": "лезть", "ipa": "lʲestʲ", "pos": "v", "uz": "tirmashib chiqmoq", "ex": "Коту́ нра́вится *лезть* на де́рево.", "exUz": "Mushukka daraxtga chiqish yoqadi.", "pic": "🌳", "pair": "зале́зть"}
+      ],
+      "story": [["На́до бежа́ть на кора́бль!", "Kemaga yugurish kerak!"], ["Мы́шка е́дет на ёжике, кот лети́т на ша́ре.", "Sichqoncha tipratikanni minib olgan, mushuk sharda uchyapti."], ["Все спеша́т, но ста́нция далеко́.", "Hamma harakatda, lekin stansiya uzoq."]] },
+    { "words": [
+        {"w": "нести́", "ipa": "nʲɪsˈtʲi", "pos": "v", "uz": "ko‘tarib bormoq", "ex": "Мне тру́дно *нести́* э́тот чемода́н.", "exUz": "Bu chamadonni ko‘tarish menga qiyin.", "pic": "🧳", "pair": "отнести́", "near": ["носи́ть"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "везти́", "ipa": "vʲɪsˈtʲi", "pos": "v", "uz": "olib bormoq (transportda)", "ex": "Авто́бус бу́дет *везти́* нас в музе́й.", "exUz": "Avtobus bizni muzeyga olib boradi.", "pic": "🚌", "pair": "повезти́"},
+        {"w": "вози́ть", "ipa": "vɐˈzʲitʲ", "pos": "v", "uz": "tashib yurmoq (transportda)", "ex": "Дя́дя лю́бит *вози́ть* нас на рыба́лку.", "exUz": "Amakim bizni baliq oviga olib borishni yaxshi ko‘radi.", "pic": "🚙", "pair": "свози́ть", "near": ["везти́"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "вести́", "ipa": "vʲɪsˈtʲi", "pos": "v", "uz": "yetaklab bormoq", "ex": "Ма́ма должна́ *вести́* малыша́ в сад.", "exUz": "Oyim kichkintoyni bog‘chaga olib borishi kerak.", "pic": "👩‍👦", "pair": "повести́"},
+        {"w": "води́ть", "ipa": "vɐˈdʲitʲ", "pos": "v", "uz": "yetaklab yurmoq; haydamoq", "ex": "Па́па уме́ет *води́ть* маши́ну.", "exUz": "Dadam mashina haydashni biladi.", "pic": "🚘", "pair": "своди́ть", "near": ["вести́"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"}
+      ],
+      "story": [["Мо́мик несёт трубу́, Ви́нтик везёт чай.", "Momiq trubani, Vintcha choyni olib ketyapti."], ["Лис ведёт всех са́мой коро́ткой доро́гой.", "Tulki hammani eng qisqa yo‘ldan boshlab boryapti."], ["Почему́ впереди́ стои́т стена́?", "Nega oldinda devor turibdi?"]] },
+    { "words": [
+        {"w": "приезжа́ть", "ipa": "prʲɪjɪzˈʐatʲ", "pos": "v", "uz": "kelmoq (transportda)", "ex": "Дя́дя обеща́л *приезжа́ть* ле́том.", "exUz": "Amakim yozda kelishga va’da berdi.", "pic": "🚗", "pair": "прие́хать", "near": ["приходи́ть"]},
+        {"w": "уезжа́ть", "ipa": "ʊjɪzˈʐatʲ", "pos": "v", "uz": "ketmoq (transportda)", "ex": "Мне гру́стно *уезжа́ть* из дере́вни.", "exUz": "Qishloqdan ketish menga qayg‘uli.", "pic": "🚕", "pair": "уе́хать", "near": ["уходи́ть"]},
+        {"w": "заезжа́ть", "ipa": "zɐjɪzˈʐatʲ", "pos": "v", "uz": "kirib o‘tmoq (transportda)", "ex": "На́до *заезжа́ть* за ба́бушкой.", "exUz": "Buvimni olib ketgani kirishimiz kerak.", "pic": "🏡", "pair": "зае́хать"},
+        {"w": "проезжа́ть", "ipa": "prɐjɪzˈʐatʲ", "pos": "v", "uz": "o‘tib ketmoq (transportda)", "ex": "Нельзя́ *проезжа́ть* на кра́сный свет.", "exUz": "Qizil chiroqda o‘tish mumkin emas.", "pic": "🚦", "pair": "прое́хать"},
+        {"w": "подъезжа́ть", "ipa": "pədjɪzˈʐatʲ", "pos": "v", "uz": "yaqinlashib kelmoq (transportda)", "ex": "Такси́ начина́ет *подъезжа́ть* к до́му.", "exUz": "Taksi uyga yaqinlashyapti.", "pic": "🚖", "pair": "подъе́хать"},
+        {"w": "выезжа́ть", "ipa": "vɨjɪzˈʐatʲ", "pos": "v", "uz": "yo‘lga chiqmoq (transportda)", "ex": "Лу́чше *выезжа́ть* ра́но у́тром.", "exUz": "Ertalab erta yo‘lga chiqqan yaxshi.", "pic": "🌄", "pair": "вы́ехать"}
+      ],
+      "story": [["В стене́ живёт ста́рый лифт.", "Devor ichida keksa lift yashaydi."], ["«Я приезжа́ю то́лько к тем, кто поёт».", "“Men faqat kuylaganlarga kelaman”."], ["Все пою́т. Дверь откры́лась!", "Hamma kuyladi. Eshik ochildi!"]] },
+    { "words": [
+        {"w": "доезжа́ть", "ipa": "dɐjɪzˈʐatʲ", "pos": "v", "uz": "yetib bormoq (transportda)", "ex": "Мы хоти́м *доезжа́ть* до мо́ря сего́дня.", "exUz": "Biz bugun dengizgacha yetib bormoqchimiz.", "pic": "🏖️", "pair": "дое́хать"},
+        {"w": "доходи́ть", "ipa": "dəxɐˈdʲitʲ", "pos": "v", "uz": "yetib bormoq (piyoda)", "ex": "Тру́дно *доходи́ть* до кры́ши.", "exUz": "Tomgacha yetib borish qiyin.", "pic": "⛰️", "pair": "дойти́"},
+        {"w": "заходи́ть", "ipa": "zəxɐˈdʲitʲ", "pos": "v", "uz": "kirib o‘tmoq (piyoda)", "ex": "Мо́жно *заходи́ть* к вам в го́сти?", "exUz": "Mehmonga kirsam bo‘ladimi?", "pic": "🚪", "pair": "зайти́", "near": ["входи́ть"]},
+        {"w": "проходи́ть", "ipa": "prəxɐˈdʲitʲ", "pos": "v", "uz": "o‘tmoq", "ex": "Да́йте *проходи́ть*, пожа́луйста!", "exUz": "O‘tib olay, iltimos!", "pic": "🚶", "pair": "пройти́"},
+        {"w": "обходи́ть", "ipa": "ɐpxɐˈdʲitʲ", "pos": "v", "uz": "aylanib o‘tmoq", "ex": "Лу́жу лу́чше *обходи́ть*.", "exUz": "Ko‘lmakni aylanib o‘tgan yaxshi.", "pic": "💦", "pair": "обойти́"}
+      ],
+      "story": [["Лифт е́дет вверх, пото́м вниз, пото́м вчера́.", "Lift tepaga, keyin pastga, keyin kechaga yurdi."], ["Они́ прохо́дят ми́мо свои́х же следо́в.", "Ular o‘zlarining izlari yonidan o‘tishyapti."], ["«Мы здесь уже́ бы́ли!» — кричи́т мы́шка.", "“Bu yerda bo‘lgan edik-ku!” — deb qichqirdi sichqoncha."]] },
+    { "words": [
+        {"w": "прилета́ть", "ipa": "prʲɪlʲɪˈtatʲ", "pos": "v", "uz": "uchib kelmoq", "ex": "Весно́й начина́ют *прилета́ть* пти́цы.", "exUz": "Bahorda qushlar uchib kela boshlaydi.", "pic": "🐦", "pair": "прилете́ть"},
+        {"w": "улета́ть", "ipa": "ʊlʲɪˈtatʲ", "pos": "v", "uz": "uchib ketmoq", "ex": "О́сенью пти́цам пора́ *улета́ть*.", "exUz": "Kuzda qushlarning uchib ketish vaqti keladi.", "pic": "🍂", "pair": "улете́ть"},
+        {"w": "вылета́ть", "ipa": "vɨlʲɪˈtatʲ", "pos": "v", "uz": "uchib chiqmoq", "ex": "Самолёт бу́дет *вылета́ть* в пять.", "exUz": "Samolyot beshda uchadi.", "pic": "🛫", "pair": "вы́лететь"},
+        {"w": "прибега́ть", "ipa": "prʲɪbʲɪˈɡatʲ", "pos": "v", "uz": "yugurib kelmoq", "ex": "Мой пёс лю́бит *прибега́ть* ко мне.", "exUz": "Itim oldimga yugurib kelishni yaxshi ko‘radi.", "pic": "🐶", "pair": "прибежа́ть"},
+        {"w": "приводи́ть", "ipa": "prʲɪvɐˈdʲitʲ", "pos": "v", "uz": "yetaklab kelmoq", "ex": "Мо́жно *приводи́ть* дру́га на пра́здник?", "exUz": "Bayramga do‘stimni olib kelsam bo‘ladimi?", "pic": "👫", "pair": "привести́"},
+        {"w": "привози́ть", "ipa": "prʲɪvɐˈzʲitʲ", "pos": "v", "uz": "olib kelmoq (transportda)", "ex": "Де́душка лю́бит *привози́ть* нам арбу́зы.", "exUz": "Bobom bizga tarvuz olib kelishni yaxshi ko‘radi.", "pic": "🍉", "pair": "привезти́", "near": ["приноси́ть"]}
+      ],
+      "story": [["Прилета́ет сова́: «Быстре́е! На ста́нции гость!»", "Boyqush uchib keldi: “Tezroq! Stansiyada mehmon bor!”"], ["«Он привёз большу́ю кра́сную кно́пку».", "“U katta qizil tugma olib kelibdi”."], ["Нет! То́лько не кра́сную!", "Yo‘q! Faqat qizili bo‘lmasin!"]] },
+    { "words": [
+        {"w": "увози́ть", "ipa": "ʊvɐˈzʲitʲ", "pos": "v", "uz": "olib ketmoq (transportda)", "ex": "Ма́стер хо́чет *увози́ть* холоди́льник.", "exUz": "Usta muzlatkichni olib ketmoqchi.", "pic": "🚚", "pair": "увезти́"},
+        {"w": "уноси́ть", "ipa": "ʊnɐˈsʲitʲ", "pos": "v", "uz": "ko‘tarib ketmoq", "ex": "Ве́тер мо́жет *уноси́ть* шля́пу.", "exUz": "Shamol shlyapani uchirib ketishi mumkin.", "pic": "💨", "pair": "унести́"},
+        {"w": "отплыва́ть", "ipa": "ɐtpɫɨˈvatʲ", "pos": "v", "uz": "suzib jo‘namoq", "ex": "Кора́бль начина́ет *отплыва́ть* от бе́рега.", "exUz": "Kema qirg‘oqdan uzoqlasha boshladi.", "pic": "🚢", "pair": "отплы́ть"},
+        {"w": "переезжа́ть", "ipa": "pʲɪrʲɪjɪzˈʐatʲ", "pos": "v", "uz": "ko‘chib o‘tmoq", "ex": "Мы бу́дем *переезжа́ть* в но́вый дом.", "exUz": "Biz yangi uyga ko‘chamiz.", "pic": "🏠", "pair": "перее́хать"},
+        {"w": "перепры́гивать", "ipa": "pʲɪrʲɪˈprɨɡʲɪvətʲ", "pos": "v", "uz": "sakrab o‘tmoq", "ex": "Кро́лик уме́ет *перепры́гивать* лу́жу.", "exUz": "Quyon ko‘lmakdan sakrab o‘ta oladi.", "pic": "🐇", "pair": "перепры́гнуть"}
+      ],
+      "story": [["Лифт отка́зывается е́хать: он уста́л.", "Lift nariga yurmay qo‘ydi: charchabdi."], ["«Поспи́», — говори́т кот. Он э́то понима́ет.", "“Uxlab ol”, — deydi mushuk. U buni tushunadi."], ["А тепе́рь — пешко́м, по ле́стнице из звёзд.", "Endi piyoda, yulduzlar zinasidan."]] },
+    { "words": [
+        {"w": "поднима́ться", "ipa": "pədnʲɪˈmatsːə", "pos": "v", "uz": "ko‘tarilmoq", "ex": "Тру́дно *поднима́ться* на пя́тый эта́ж.", "exUz": "Beshinchi qavatga chiqish qiyin.", "pic": "🪜", "pair": "подня́ться"},
+        {"w": "спуска́ться", "ipa": "spʊsˈkatsːə", "pos": "v", "uz": "pastga tushmoq", "ex": "Ле́гче *спуска́ться*, чем поднима́ться.", "exUz": "Tushish chiqishdan osonroq.", "pic": "⤵️", "pair": "спусти́ться"},
+        {"w": "дви́гаться", "ipa": "ˈdvʲiɡətsːə", "pos": "v", "uz": "qimirlamoq, harakatlanmoq", "ex": "Поле́зно мно́го *дви́гаться*.", "exUz": "Ko‘p harakat qilish foydali.", "pic": "🕺", "pair": "дви́нуться"},
+        {"w": "спеши́ть", "ipa": "spʲɪˈʂɨtʲ", "pos": "v", "uz": "shoshilmoq", "ex": "Не на́до *спеши́ть*, вре́мя есть.", "exUz": "Shoshilish shart emas, vaqt bor.", "pic": "⏰", "pair": "поспеши́ть", "near": ["торопи́ться"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "шага́ть", "ipa": "ʂɐˈɡatʲ", "pos": "v", "uz": "qadam tashlamoq", "ex": "Ве́село *шага́ть* под му́зыку!", "exUz": "Musiqa ostida qadam tashlash maroqli!", "pic": "👣", "pair": "шагну́ть", "act": "Joyingda uch qadam tashla", "cmd": "Шага́й!"},
+        {"w": "мча́ться", "ipa": "ˈmtɕatsːə", "pos": "v", "uz": "yeldek uchmoq", "ex": "Ло́шадь лю́бит *мча́ться* по по́лю.", "exUz": "Ot dalada yeldek yugurishni yaxshi ko‘radi.", "pic": "🐎", "pair": "помча́ться"}
+      ],
+      "story": [["Они́ поднима́ются всё вы́ше и вы́ше.", "Ular tobora balandga ko‘tarilyapti."], ["Вся ле́стница кача́ется. Осторо́жно!", "Butun zina qimirlayapti. Ehtiyot bo‘ling!"], ["Ви́нтик шагну́л и... полете́л вниз!", "Vintcha qadam tashladi va... pastga uchdi!"]] },
+    { "words": [
+        {"w": "свора́чивать", "ipa": "svɐˈratɕɪvətʲ", "pos": "v", "uz": "burilmoq", "ex": "По́сле моста́ на́до *свора́чивать* нале́во.", "exUz": "Ko‘prikdan keyin chapga burilish kerak.", "pic": "↩️", "pair": "сверну́ть", "near": ["повора́чивать"]},
+        {"w": "пересека́ть", "ipa": "pʲɪrʲɪsʲɪˈkatʲ", "pos": "v", "uz": "kesib o‘tmoq", "ex": "Карава́н бу́дет *пересека́ть* пусты́ню.", "exUz": "Karvon cho‘lni kesib o‘tadi.", "pic": "🏜️", "pair": "пересе́чь"},
+        {"w": "броди́ть", "ipa": "brɐˈdʲitʲ", "pos": "v", "uz": "kezib yurmoq", "ex": "Прия́тно *броди́ть* по осе́ннему лесу́.", "exUz": "Kuzgi o‘rmonda kezib yurish yoqimli.", "pic": "🍁", "pair": "поброди́ть", "near": ["гуля́ть"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "кача́ться", "ipa": "kɐˈtɕatsːə", "pos": "v", "uz": "tebranmoq, arg‘imchoq uchmoq", "ex": "Де́ти лю́бят *кача́ться* на каче́лях.", "exUz": "Bolalar arg‘imchoq uchishni yaxshi ko‘radi.", "pic": "🎠", "pair": "покача́ться", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "покида́ть", "ipa": "pəkʲɪˈdatʲ", "pos": "v", "uz": "tark etmoq", "ex": "Жаль *покида́ть* э́тот го́род.", "exUz": "Bu shaharni tark etish achinarli.", "pic": "👋", "pair": "поки́нуть"}
+      ],
+      "story": [["Хвосто́м его́ пойма́л кот. Геро́й!", "Mushuk uni dumi bilan tutib qoldi. Qahramon!"], ["Вот и двери́ ста́нции. Они́ закры́ты.", "Mana stansiya eshiklari. Ular yopiq."], ["А внутри́ кто́-то ти́хо спеши́т к ним...", "Ichkaridan kimdir ular tomon sekin shoshilib kelyapti..."]] },
+    { "words": [
+        {"w": "пешко́м", "ipa": "pʲɪʂˈkom", "pos": "adv", "uz": "piyoda", "ex": "Я хожу́ в шко́лу *пешко́м*.", "exUz": "Maktabga piyoda boraman.", "pic": "🚶"},
+        {"w": "вперёд", "ipa": "fpʲɪˈrʲɵt", "pos": "adv", "uz": "oldinga", "ex": "Идём то́лько *вперёд*!", "exUz": "Faqat oldinga yuramiz!", "pic": "⏩"},
+        {"w": "наза́д", "ipa": "nɐˈzat", "pos": "adv", "uz": "orqaga; ilgari", "ex": "Не смотри́ *наза́д*, беги́!", "exUz": "Orqaga qarama, yugur!", "pic": "⏪"},
+        {"w": "туда́", "ipa": "tʊˈda", "pos": "adv", "uz": "u yoqqa", "ex": "Нам *туда́* и́ли сюда́?", "exUz": "U yoqqami yoki bu yoqqami?", "pic": "👉"},
+        {"w": "сюда́", "ipa": "sʲʊˈda", "pos": "adv", "uz": "bu yoqqa", "ex": "Иди́ *сюда́*, я тут!", "exUz": "Bu yoqqa kel, shu yerdaman!", "pic": "👇"},
+        {"w": "навстре́чу", "ipa": "nɐfsˈtrʲetɕʊ", "pos": "adv", "uz": "peshvoz, qarshisiga", "ex": "Пёс бежи́т *навстре́чу* хозя́ину.", "exUz": "It egasining istiqboliga yuguryapti.", "pic": "🐕"}
+      ],
+      "story": [["Дверь откры́лась. Навстре́чу идёт Мо́мик!", "Eshik ochildi. Qarshisidan Momiq kelyapti!"], ["Ста́рый? Ло́жный? Нет, совсе́м ма́ленький!", "Keksasimi? Soxtasimi? Yo‘q, juda kichkinasi!"], ["«Мне пять лет. Где моя́ ба́бушка?»", "“Men besh yoshdaman. Buvim qani?”"]] }
+  ]
+}

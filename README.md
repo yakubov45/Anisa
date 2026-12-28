@@ -30,7 +30,8 @@ npm run build && npm start   # tayyor sayt
 - `ex` ichida so‘zning o‘zi *yulduzcha* orasida turadi va o‘zgarmagan shaklda bo‘ladi.
 - Ixtiyoriy: `syn` (yozganda ham qabul qilinadigan sinonim), `near` (bir savolda birga chiqmaydigan yaqin so‘zlar), `act` (fe’l uchun harakat), `hook` (kulgili bog‘lanish), `check` (tarjima shubhali bo‘lsa, sababi).
 - Ruschada urg‘u belgisi (`молоко́`), otda `g` (`m`, `f`, `n`, `pl`), fe’lda `pair` shart.
-- Yangi mavzu: shu papkaga `37-nomi.json` kabi navbatdagi raqamli fayl qo‘ying, `order` ga ham shu raqamni yozing.
+- Yangi mavzu: shu papkaga navbatdagi bo‘sh ikki xonali raqam bilan fayl qo‘ying (masalan, `79-nomi.json`; raqam takrorlanmasin). `order` ga mavzu turishi kerak bo‘lgan joyni yozing, ikki mavzu orasiga kasr son ham bo‘ladi (`19.01`).
+- Eski mavzu, dars va so‘zlarning nomi va tartibini o‘zgartirmang, `src/lang/eski.ts` ga tegmang: bolalarning yutug‘i shularga bog‘langan.
 
 `pic` ga oddiy emoji yozasiz, 3D rasmini `npm run gen` (dev va build oldidan o‘zi ishlaydi) `public/rasm/belgi` ga qo‘yadi.
 
@@ -54,7 +55,7 @@ Keyin `npm run sozlar` ni ishga tushiring: takror, bo‘sh maydon, urg‘u va lo
 
 ## Dizayn
 
-Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga xarita (bosh sahifa), orol (darslar yo‘li), mini-dars va mashq ekranlari o‘tgan, qolganlari navbat bilan o‘tadi.
+Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga xarita (bosh sahifa), orol (darslar yo‘li), mini-dars, mashq va til o‘yinlari ekranlari o‘tgan, qolganlari navbat bilan o‘tadi.
 
 - Rang, burchak va vaqtlar faqat `dizayn/tokens.css` da o‘zgaradi, sayt uni to‘g‘ridan-to‘g‘ri o‘qiydi.
 - Umumiy qismlar (tugma, munchoqlar, ikki uy, javob katagi, varaq): `src/components/qismlar.tsx`, ko‘rinishi `src/app/qismlar.css`.
@@ -76,6 +77,7 @@ Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga x
 - `src/components/Xarita.tsx` – bosh sahifa: matematika, ingliz va rus tili orollari
 - `src/components/Orol.tsx` – darslar yo‘li, uchala fan uchun bitta qolip (tillarniki `lang/LangPages.tsx` da)
 - `src/components/Mashq.tsx` – mashq ekrani
+- `src/components/lang/Oyin.tsx` – til o‘yinlarining umumiy qolipi, o‘yinlar shu papkada; `e2e/oyinlar.spec.ts` har birini kichik telefonda tekshiradi
 - `src/components/LessonPlayer.tsx` – mini-dars ekrani
 - `src/lib/reyting*.ts`, `src/app/api/reyting` – reyting
 - `public/rasm` – tayyor 3D rasmlar, Momiq va fonlar (manbasi `MANBA.md` da)

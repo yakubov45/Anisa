@@ -1,0 +1,87 @@
+{
+  "id": "muammo-yechim",
+  "level": "B1",
+  "order": 61,
+  "title": "Muammo va yechim",
+  "pic": "🧩",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "пробле́ма", "ipa": "prɐˈblʲemə", "pos": "n", "uz": "muammo", "ex": "У нас ма́ленькая *пробле́ма*.", "exUz": "Bizda kichkina muammo bor.", "pic": "🧩", "g": "f", "pl": "пробле́мы"},
+        {"w": "реше́ние", "ipa": "rʲɪˈʂɛnʲɪje", "pos": "n", "uz": "yechim, qaror", "ex": "Мы нашли́ просто́е *реше́ние*.", "exUz": "Oddiy yechim topdik.", "pic": "💡", "g": "n", "pl": "реше́ния"},
+        {"w": "ситуа́ция", "ipa": "sʲɪtʊˈatsɨjə", "pos": "n", "uz": "vaziyat", "ex": "Э́то стра́нная *ситуа́ция*.", "exUz": "Bu g‘alati vaziyat.", "pic": "🤷", "g": "f", "pl": "ситуа́ции"},
+        {"w": "спо́соб", "ipa": "ˈsposəp", "pos": "n", "uz": "usul", "ex": "Есть друго́й *спо́соб* откры́ть ба́нку.", "exUz": "Bankani ochishning boshqa usuli bor.", "pic": "🔧", "g": "m", "pl": "спо́собы"},
+        {"w": "препя́тствие", "ipa": "prʲɪˈpʲatstvʲɪje", "pos": "n", "uz": "to‘siq", "ex": "Ло́шадь пры́гает че́рез *препя́тствие*.", "exUz": "Ot to‘siqdan sakrab o‘tyapti.", "pic": "🐎", "g": "n", "pl": "препя́тствия"},
+        {"w": "вы́ход", "ipa": "ˈvɨxət", "pos": "n", "uz": "chiqish yo‘li", "ex": "Всегда́ есть *вы́ход*.", "exUz": "Doim chiqish yo‘li bor.", "pic": "🚪", "g": "m", "pl": "вы́ходы"}
+      ],
+      "story": [["В письме́ одна́ строка́: «Ста́нция па́дает».", "Xatda bitta qator bor: “Stansiya qulayapti”."], ["Э́то больша́я пробле́ма. Но ба́бушка споко́йна.", "Bu katta muammo. Lekin buvi xotirjam."], ["«Ка́ждый из вас уже́ зна́ет реше́ние».", "“Yechimni har biringiz allaqachon bilasiz”."]] },
+    { "words": [
+        {"w": "справля́ться", "ipa": "sprɐvˈlʲatsːə", "pos": "v", "uz": "uddalamoq", "ex": "Я учу́сь *справля́ться* сам.", "exUz": "O‘zim uddalashni o‘rganyapman.", "pic": "💪", "pair": "спра́виться"},
+        {"w": "пыта́ться", "ipa": "pɨˈtatsːə", "pos": "v", "uz": "urinib ko‘rmoq", "ex": "На́до *пыта́ться* ещё раз.", "exUz": "Yana bir bor urinib ko‘rish kerak.", "pic": "🔁", "pair": "попыта́ться", "near": ["стара́ться"]},
+        {"w": "преодолева́ть", "ipa": "prʲɪɐdəlʲɪˈvatʲ", "pos": "v", "uz": "yengib o‘tmoq", "ex": "Вме́сте ле́гче *преодолева́ть* тру́дности.", "exUz": "Qiyinchilikni birga yengish oson.", "pic": "🧗", "pair": "преодоле́ть"},
+        {"w": "предотвраща́ть", "ipa": "prʲɪdətvrɐˈɕːatʲ", "pos": "v", "uz": "oldini olmoq", "ex": "Ва́жно *предотвраща́ть* пожа́р.", "exUz": "Yong‘inning oldini olish muhim.", "pic": "🧯", "pair": "предотврати́ть"},
+        {"w": "устраня́ть", "ipa": "ʊstrɐˈnʲatʲ", "pos": "v", "uz": "bartaraf qilmoq", "ex": "Ма́стер пришёл *устраня́ть* поло́мку.", "exUz": "Usta buzilgan joyni bartaraf qilgani keldi.", "pic": "🛠️", "pair": "устрани́ть"}
+      ],
+      "story": [["Кот до́лжен... спать! На кно́пке.", "Mushuk... uxlashi kerak! Tugma ustida."], ["Он са́мый тяжёлый и не проснётся.", "U eng og‘iri va uyg‘onmaydi."], ["Ста́нция па́дает ме́дленнее!", "Stansiya sekinroq qulayapti!"]] },
+    { "words": [
+        {"w": "тру́дность", "ipa": "ˈtrudnəstʲ", "pos": "n", "uz": "qiyinchilik", "ex": "Э́то вре́менная *тру́дность*.", "exUz": "Bu vaqtinchalik qiyinchilik.", "pic": "⛰️", "g": "f", "pl": "тру́дности"},
+        {"w": "после́дствие", "ipa": "pɐsˈlʲetstvʲɪje", "pos": "n", "uz": "oqibat", "ex": "У лжи всегда́ есть *после́дствие*.", "exUz": "Yolg‘onning doim oqibati bor.", "pic": "🌊", "g": "n", "pl": "после́дствия"},
+        {"w": "риск", "ipa": "rʲisk", "pos": "n", "uz": "xavf, tavakkal", "ex": "В э́том де́ле есть *риск*.", "exUz": "Bu ishda xavf bor.", "pic": "🎲", "g": "m", "pl": "ри́ски"},
+        {"w": "попы́тка", "ipa": "pɐˈpɨtkə", "pos": "n", "uz": "urinish", "ex": "Пе́рвая *попы́тка* была́ смешна́я.", "exUz": "Birinchi urinish kulgili chiqdi.", "pic": "🎯", "g": "f", "pl": "попы́тки"},
+        {"w": "уси́лие", "ipa": "ʊˈsʲilʲɪje", "pos": "n", "uz": "kuch-g‘ayrat, zo‘r berish", "ex": "Ещё одно́ *уси́лие*, и гото́во!", "exUz": "Yana bir zo‘r bersak, tayyor!", "pic": "🏋️", "g": "n", "pl": "уси́лия"},
+        {"w": "вариа́нт", "ipa": "vərʲɪˈant", "pos": "n", "uz": "variant, yo‘l", "ex": "Э́то хоро́ший *вариа́нт* для нас.", "exUz": "Bu biz uchun yaxshi variant.", "pic": "🔀", "g": "m", "pl": "вариа́нты"}
+      ],
+      "story": [["Ёжики де́ржат дверь: ве́тер не прохо́дит.", "Tipratikanlar eshikni ushlab turibdi: shamol o‘tmayapti."], ["Мы́шка проверя́ет провода́: оди́н ли́шний.", "Sichqoncha simlarni tekshiryapti: bittasi ortiqcha."], ["«Кра́сный и́ли си́ний?» Вот э́то риск!", "“Qizilimi yoki ko‘kmi?” Mana buni tavakkal desa bo‘ladi!"]] },
+    { "words": [
+        {"w": "возмо́жный", "ipa": "vɐzˈmoʐnɨj", "pos": "adj", "uz": "mumkin bo‘lgan", "ex": "Э́то еди́нственный *возмо́жный* отве́т.", "exUz": "Bu mumkin bo‘lgan yagona javob.", "pic": "☑️"},
+        {"w": "невозмо́жный", "ipa": "nʲɪvɐzˈmoʐnɨj", "pos": "adj", "uz": "imkonsiz", "ex": "Э́то *невозмо́жный* отве́т!", "exUz": "Bunday javob bo‘lishi mumkin emas!", "pic": "🤯"},
+        {"w": "эффе́кт", "ipa": "ɪfˈfʲekt", "pos": "n", "uz": "ta’sir, natija", "ex": "Лека́рство дало́ хоро́ший *эффе́кт*.", "exUz": "Dori yaxshi ta’sir qildi.", "pic": "✨", "g": "m", "pl": "эффе́кты"},
+        {"w": "логи́ческий", "ipa": "ɫɐˈɡʲitɕɪskʲɪj", "pos": "adj", "uz": "mantiqiy", "ex": "Э́то *логи́ческий* вопро́с.", "exUz": "Bu mantiqiy savol.", "pic": "🧩"},
+        {"w": "поме́ха", "ipa": "pɐˈmʲexə", "pos": "n", "uz": "xalaqit, to‘siq", "ex": "Шум — э́то *поме́ха* для сна.", "exUz": "Shovqin uyquga xalaqit beradi.", "pic": "📻", "g": "f", "pl": "поме́хи"},
+        {"w": "еди́нственный", "ipa": "jɪˈdʲinstvʲɪnːɨj", "pos": "adj", "uz": "yagona", "ex": "Э́то мой *еди́нственный* ключ.", "exUz": "Bu mening yagona kalitim.", "pic": "🗝️"}
+      ],
+      "story": [["Ви́нтик вспомина́ет: «Ба́бушка лю́бит си́ний!»", "Vintchaning esiga tushdi: “Buvi ko‘kni yaxshi ko‘radi!”"], ["Си́ний про́вод тепе́рь соединён. Свет!", "Ko‘k sim ulandi. Chiroq yondi!"], ["Оста́лось одно́ препя́тствие: Земля́ бли́зко.", "Bitta to‘siq qoldi: Yer yaqin."]] },
+    { "words": [
+        {"w": "де́йствие", "ipa": "ˈdʲejstvʲɪje", "pos": "n", "uz": "harakat, amal", "ex": "До́брое *де́йствие* лу́чше краси́вых слов.", "exUz": "Yaxshi amal chiroyli so‘zdan afzal.", "pic": "🤲", "g": "n", "pl": "де́йствия"},
+        {"w": "шанс", "ipa": "ʂans", "pos": "n", "uz": "imkon, shans", "ex": "Дай мне ещё оди́н *шанс*!", "exUz": "Menga yana bitta imkon ber!", "pic": "🍀", "g": "m", "pl": "ша́нсы"},
+        {"w": "усло́вие", "ipa": "ʊsˈɫovʲɪje", "pos": "n", "uz": "shart", "ex": "У меня́ одно́ *усло́вие*: игра́ем че́стно.", "exUz": "Bitta shartim bor: halol o‘ynaymiz.", "pic": "📜", "g": "n", "pl": "усло́вия"},
+        {"w": "обстоя́тельство", "ipa": "ɐpstɐˈjatʲɪlʲstvə", "pos": "n", "uz": "sharoit, holat", "ex": "Ва́жное *обстоя́тельство*: за́втра выходно́й.", "exUz": "Muhim holat: ertaga dam olish kuni.", "pic": "📌", "g": "n", "pl": "обстоя́тельства"},
+        {"w": "необходи́мость", "ipa": "nʲɪɐpxɐˈdʲiməstʲ", "pos": "n", "uz": "zarurat", "ex": "Чи́стая вода́ — э́то *необходи́мость*.", "exUz": "Toza suv — zarurat.", "pic": "❗", "g": "f"},
+        {"w": "после́довательность", "ipa": "pɐsˈlʲedəvətʲɪlʲnəstʲ", "pos": "n", "uz": "ketma-ketlik", "ex": "Важна́ *после́довательность* шаго́в.", "exUz": "Qadamlarning ketma-ketligi muhim.", "pic": "🔢", "g": "f"}
+      ],
+      "story": [["Ну́жно то́пливо, а его́ нет.", "Yoqilg‘i kerak, u esa yo‘q."], ["«Чай!» — кричи́т стару́шка. — «Сто ча́шек!»", "“Choy!” — deb qichqirdi kampir. — “Yuzta piyola!”"], ["Дви́гатель пьёт и поёт. Но э́того ма́ло.", "Dvigatel ichib, kuylayapti. Lekin bu kam."]] },
+    { "words": [
+        {"w": "анализи́ровать", "ipa": "ɐnəlʲɪˈzʲirəvətʲ", "pos": "v", "uz": "tahlil qilmoq", "ex": "Поле́зно *анализи́ровать* свои́ оши́бки.", "exUz": "O‘z xatolaringni tahlil qilish foydali.", "pic": "🔬", "pair": "проанализи́ровать"},
+        {"w": "де́йствовать", "ipa": "ˈdʲejstvəvətʲ", "pos": "v", "uz": "harakat qilmoq, ta’sir etmoq", "ex": "На́до *де́йствовать* бы́стро и споко́йно.", "exUz": "Tez va xotirjam harakat qilish kerak.", "pic": "⚡", "pair": "поде́йствовать"},
+        {"w": "рискова́ть", "ipa": "rʲɪskɐˈvatʲ", "pos": "v", "uz": "tavakkal qilmoq", "ex": "Не на́до *рискова́ть* без причи́ны.", "exUz": "Sababsiz tavakkal qilish kerak emas.", "pic": "🎲", "pair": "рискну́ть"},
+        {"w": "разбира́ться", "ipa": "rəzbʲɪˈratsːə", "pos": "v", "uz": "tushunib yetmoq, aniqlamoq", "ex": "Я люблю́ *разбира́ться* в маши́нах.", "exUz": "Mashinalarga tushunishni yaxshi ko‘raman.", "pic": "🚗", "pair": "разобра́ться"},
+        {"w": "избавля́ться", "ipa": "ɪzbɐvˈlʲatsːə", "pos": "v", "uz": "qutulmoq", "ex": "Пора́ *избавля́ться* от ста́рых веще́й.", "exUz": "Eski narsalardan qutulish vaqti keldi.", "pic": "📦", "pair": "изба́виться"}
+      ],
+      "story": [["«Нужны́ пе́сни», — говори́т ба́бушка.", "“Qo‘shiqlar kerak”, — deydi buvi."], ["Ма́ленький и большо́й Мо́мик пою́т вме́сте.", "Kichkina va katta Momiq birga kuylashyapti."], ["Их слы́шат сто плане́т. И отвеча́ют!", "Ularni yuzta sayyora eshitdi. Va javob berdi!"]] },
+    { "words": [
+        {"w": "сло́жность", "ipa": "ˈsɫoʐnəstʲ", "pos": "n", "uz": "murakkablik", "ex": "В э́той игре́ больша́я *сло́жность*.", "exUz": "Bu o‘yinning murakkabligi katta.", "pic": "🧠", "g": "f", "pl": "сло́жности"},
+        {"w": "неуда́ча", "ipa": "nʲɪʊˈdatɕə", "pos": "n", "uz": "omadsizlik", "ex": "*Неуда́ча* — э́то то́же уро́к.", "exUz": "Omadsizlik ham saboq.", "pic": "🌱", "g": "f", "pl": "неуда́чи"},
+        {"w": "уда́ча", "ipa": "ʊˈdatɕə", "pos": "n", "uz": "omad", "ex": "С на́ми сего́дня *уда́ча*!", "exUz": "Bugun omad biz bilan!", "pic": "🍀", "g": "f"},
+        {"w": "кри́зис", "ipa": "ˈkrʲizʲɪs", "pos": "n", "uz": "inqiroz", "ex": "В стране́ зако́нчился *кри́зис*.", "exUz": "Mamlakatda inqiroz tugadi.", "pic": "📉", "g": "m", "pl": "кри́зисы"},
+        {"w": "улучша́ть", "ipa": "ʊɫʊtɕˈʂatʲ", "pos": "v", "uz": "yaxshilamoq", "ex": "Я хочу́ *улучша́ть* свой ру́сский.", "exUz": "Rus tilimni yaxshilamoqchiman.", "pic": "📈", "pair": "улу́чшить"},
+        {"w": "усложня́ть", "ipa": "ʊsɫɐʐˈnʲatʲ", "pos": "v", "uz": "murakkablashtirmoq", "ex": "Не на́до *усложня́ть* просто́е.", "exUz": "Oddiy narsani murakkablashtirma.", "pic": "🌀", "pair": "усложни́ть"}
+      ],
+      "story": [["Инопланетя́не, велика́н, коро́ль — все тя́нут свет.", "O‘zga sayyoraliklar, dev, qirol — hamma nurni tortyapti."], ["Ста́нция остана́вливается пря́мо над облака́ми!", "Stansiya bulutlar ustida to‘xtadi!"], ["Уда́ча? Нет, э́то дру́жба.", "Omadmi? Yo‘q, bu do‘stlik."]] },
+    { "words": [
+        {"w": "заменя́ть", "ipa": "zəmʲɪˈnʲatʲ", "pos": "v", "uz": "almashtirmoq", "ex": "Пора́ *заменя́ть* ста́рую батаре́йку.", "exUz": "Eski batareykani almashtirish vaqti keldi.", "pic": "🔋", "pair": "замени́ть", "near": ["меня́ть"]},
+        {"w": "восстана́вливать", "ipa": "vəsːtɐˈnavlʲɪvətʲ", "pos": "v", "uz": "tiklamoq", "ex": "Мы бу́дем *восстана́вливать* ста́рый мост.", "exUz": "Biz eski ko‘prikni tiklaymiz.", "pic": "🌉", "pair": "восстанови́ть"},
+        {"w": "ула́живать", "ipa": "ʊˈɫaʐɨvətʲ", "pos": "v", "uz": "bartaraf etmoq, kelishtirmoq", "ex": "Ба́бушка уме́ет *ула́живать* спо́ры.", "exUz": "Buvim janjalni bartaraf eta oladi.", "pic": "🕊️", "pair": "ула́дить", "near": ["реша́ть"]},
+        {"w": "запасно́й", "ipa": "zəpɐsˈnoj", "pos": "adj", "uz": "zaxira", "ex": "У меня́ есть *запасно́й* ключ.", "exUz": "Menda zaxira kalit bor.", "pic": "🔑"},
+        {"w": "гото́вность", "ipa": "ɡɐˈtovnəstʲ", "pos": "n", "uz": "tayyorlik", "ex": "Проверя́ем *гото́вность* к полёту!", "exUz": "Parvozga tayyorlikni tekshiramiz!", "pic": "🚀", "g": "f"}
+      ],
+      "story": [["Ма́ленький Мо́мик све́тится: ему́ пора́.", "Kichkina Momiq nur sochyapti: ketish vaqti keldi."], ["«Я запо́мню вас?» — «Ты нас ещё встре́тишь!»", "“Sizlarni eslab qolamanmi?” — “Bizni hali uchratasan!”"], ["Кно́пка исче́зла. Навсегда́.", "Tugma yo‘qoldi. Butunlay."]] },
+    { "words": [
+        {"w": "ито́г", "ipa": "ɪˈtok", "pos": "n", "uz": "yakun", "ex": "*Ито́г* дня: три пятёрки!", "exUz": "Kun yakuni: uchta besh!", "pic": "📊", "g": "m", "pl": "ито́ги"},
+        {"w": "о́бщими си́лами", "ipa": "ˈopɕːɪmʲɪ ˈsʲiɫəmʲɪ", "pos": "phr", "uz": "birgalashib", "ex": "*О́бщими си́лами* мы убра́ли двор.", "exUz": "Birgalashib hovlini tozaladik.", "pic": "🧹"},
+        {"w": "шаг за ша́гом", "ipa": "ʂak za ˈʂaɡəm", "pos": "phr", "uz": "qadam-baqadam", "ex": "Учи́ язы́к *шаг за ша́гом*.", "exUz": "Tilni qadam-baqadam o‘rgan.", "pic": "👣"},
+        {"w": "наконе́ц-то", "ipa": "nəkɐˈnʲets-to", "pos": "adv", "uz": "nihoyat, axiyri", "ex": "*Наконе́ц-то* начали́сь кани́кулы!", "exUz": "Nihoyat ta’til boshlandi!", "pic": "🎉", "near": ["наконе́ц"]},
+        {"w": "победи́тель", "ipa": "pəbʲɪˈdʲitʲɪlʲ", "pos": "n", "uz": "g‘olib", "ex": "*Победи́тель* получа́ет золото́й ку́бок.", "exUz": "G‘olib oltin kubok oladi.", "pic": "🏆", "g": "m", "pl": "победи́тели"}
+      ],
+      "story": [["Ба́бушка налива́ет чай. Все до́ма.", "Buvi choy quyyapti. Hamma uyda."], ["«Зна́ешь, ско́лько слов ты вы́учил?»", "“Qancha so‘z o‘rganganingni bilasanmi?”"], ["Бо́льше, чем две ты́сячи! Мо́мик горди́тся тобо́й.", "Ikki mingdan ko‘p! Momiq sen bilan faxrlanadi."]] }
+  ]
+}

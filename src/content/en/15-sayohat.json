@@ -15,7 +15,11 @@
         {"w": "ticket", "ipa": "ˈtɪkɪt", "pos": "n", "uz": "chipta", "ex": "I have a *ticket* for the train.", "exUz": "Menda poyezd chiptasi bor.", "pic": "🎫"},
         {"w": "passport", "ipa": "ˈpɑːspɔːt", "pos": "n", "uz": "pasport", "ex": "Show me your *passport*, please.", "exUz": "Pasportingizni ko‘rsating, iltimos.", "pic": "🛂"}
       ],
-      "story": [] },
+      "story": [
+        ["Grandfather has two tickets for a trip.", "Bobomda sayohatga ikkita chipta bor."],
+        ["“Where are we going?” asks Laylo.", "“Qayerga boramiz?” — so‘raydi Laylo."],
+        ["“It is a secret. Take your passport!”", "“Bu sir. Pasportingni ol!”"]
+      ] },
     { "words": [
         {"w": "luggage", "ipa": "ˈlʌɡɪdʒ", "pos": "n", "uz": "yuk (bagaj)", "ex": "Our *luggage* is very heavy.", "exUz": "Yukimiz juda og‘ir."},
         {"w": "suitcase", "ipa": "ˈsuːtkeɪs", "pos": "n", "uz": "chamadon", "ex": "My *suitcase* is black.", "exUz": "Chamadonim qora.", "pic": "🧳"},
@@ -25,7 +29,11 @@
         {"w": "road", "ipa": "rəʊd", "pos": "n", "uz": "yo‘l", "ex": "This *road* is very long.", "exUz": "Bu yo‘l juda uzun.", "pic": "🛣️"},
         {"w": "bridge", "ipa": "brɪdʒ", "pos": "n", "uz": "ko‘prik", "ex": "The *bridge* is over the river.", "exUz": "Ko‘prik daryo ustida.", "pic": "🌉"}
       ],
-      "story": [] },
+      "story": [
+        ["Their suitcase is very heavy.", "Chamadoni juda og‘ir."],
+        ["The driver looks inside. There are only books!", "Haydovchi ichiga qaraydi. Faqat kitoblar!"],
+        ["“We need them on the way,” says grandfather.", "“Ular yo‘lda kerak bo‘ladi”, — deydi bobo."]
+      ] },
     { "words": [
         {"w": "corner", "ipa": "ˈkɔːnə", "pos": "n", "uz": "burchak, muyulish", "ex": "The shop is on the *corner*.", "exUz": "Do‘kon muyulishda."},
         {"w": "map", "ipa": "mæp", "pos": "n", "uz": "xarita", "ex": "Look at the *map*, please.", "exUz": "Xaritaga qara, iltimos.", "pic": "🗺️"},
@@ -35,7 +43,11 @@
         {"w": "library", "ipa": "ˈlaɪbrəri", "pos": "n", "uz": "kutubxona", "ex": "The *library* has many books.", "exUz": "Kutubxonada ko‘p kitob bor.", "pic": "📚"},
         {"w": "cinema", "ipa": "ˈsɪnəmə", "pos": "n", "uz": "kinoteatr", "ex": "We watch a film at the *cinema*.", "exUz": "Kinoteatrda film ko‘ramiz.", "pic": "🍿"}
       ],
-      "story": [] },
+      "story": [
+        ["At the first corner he opens a book about a museum.", "Birinchi burchakda u muzey haqidagi kitobni ochadi."],
+        ["Whoosh! They are in the museum!", "Vush! Ular muzeyda!"],
+        ["“This is a magic library,” he whispers.", "“Bu — sehrli kutubxona”, — deb shivirlaydi u."]
+      ] },
     { "words": [
         {"w": "theater", "ipa": "ˈθɪətə", "pos": "n", "uz": "teatr", "ex": "The *theater* is very old.", "exUz": "Teatr juda eski.", "pic": "🎭"},
         {"w": "stadium", "ipa": "ˈsteɪdiəm", "pos": "n", "uz": "stadion", "ex": "The *stadium* is full today.", "exUz": "Bugun stadion to‘la.", "pic": "🏟️"},
@@ -44,7 +56,11 @@
         {"w": "capital", "ipa": "ˈkæpɪtl", "pos": "n", "uz": "poytaxt", "ex": "Tashkent is the *capital*.", "exUz": "Toshkent — poytaxt."},
         {"w": "border", "ipa": "ˈbɔːdə", "pos": "n", "uz": "chegara", "ex": "The river is the *border*.", "exUz": "Daryo — chegara."}
       ],
-      "story": [] },
+      "story": [
+        ["They open more books: a village, a castle, a stadium.", "Ular yana kitob ochishadi: qishloq, qal’a, stadion."],
+        ["“How do we get home?” asks Laylo.", "“Uyga qanday qaytamiz?” — so‘raydi Laylo."],
+        ["Grandfather is not smiling now.", "Bobo endi jilmaymayapti."]
+      ] },
     { "words": [
         {"w": "garden", "ipa": "ˈɡɑːdn", "pos": "n", "uz": "bog‘, hovli", "ex": "There are flowers in the *garden*.", "exUz": "Bog‘da gullar bor.", "pic": "🌷🏡"},
         {"w": "arrive", "ipa": "əˈraɪv", "pos": "v", "uz": "yetib kelmoq", "ex": "We *arrive* at nine.", "exUz": "Biz to‘qqizda yetib kelamiz.", "pic": "🛬"},
@@ -53,7 +69,11 @@
         {"w": "stay", "ipa": "steɪ", "pos": "v", "uz": "qolmoq, tunamoq", "ex": "We *stay* in a small hotel.", "exUz": "Biz kichik mehmonxonada qolamiz."},
         {"w": "visit", "ipa": "ˈvɪzɪt", "pos": "v", "uz": "tashrif buyurmoq", "ex": "We *visit* our grandmother every week.", "exUz": "Har hafta buvimizni ko‘rgani boramiz."}
       ],
-      "story": [] },
+      "story": [
+        ["Laylo takes out her own notebook.", "Laylo o‘z daftarini chiqaradi."],
+        ["She writes: “We arrive in our garden.”", "U yozadi: “Biz bog‘imizga yetib kelamiz.”"],
+        ["And they are home! The best story is their own.", "Va ular uyda! Eng zo‘r hikoya — o‘zlariniki."]
+      ] },
     { "words": [
         {"w": "turn", "ipa": "tɜːn", "pos": "v", "uz": "burilmoq, aylantirmoq", "ex": "*Turn* left at the corner.", "exUz": "Muyulishda chapga buril.", "pic": "↪️", "act": "Joyingda bir marta aylan"},
         {"w": "follow", "ipa": "ˈfɒləʊ", "pos": "v", "uz": "ergashmoq", "ex": "*Follow* me, please!", "exUz": "Orqamdan yur, iltimos!", "pic": "👣"},

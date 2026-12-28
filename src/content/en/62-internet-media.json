@@ -1,0 +1,90 @@
+{
+  "id": "internet-media",
+  "level": "B1",
+  "order": 27.01,
+  "title": "Internet va media",
+  "pic": "🌐",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Kim nima yozadi?",
+      "words": [
+        {"w": "blog", "ipa": "blɒɡ", "pos": "n", "uz": "blog", "ex": "She writes a *blog* about animals.", "exUz": "U hayvonlar haqida blog yuritadi.", "pic": "📝"},
+        {"w": "vlogger", "ipa": "ˈvlɒɡə", "pos": "n", "uz": "video-bloger", "ex": "The *vlogger* films his trip.", "exUz": "Video-bloger sayohatini suratga olyapti.", "pic": "🤳"},
+        {"w": "subscribe", "ipa": "səbˈskraɪb", "pos": "v", "uz": "obuna bo‘lmoq", "ex": "I *subscribe* to a science channel.", "exUz": "Men ilmiy kanalga obunaman.", "pic": "🔔"},
+        {"w": "follower", "ipa": "ˈfɒləʊə", "pos": "n", "uz": "obunachi", "ex": "He has only one *follower*: his mum.", "exUz": "Uning bitta obunachisi bor: oyisi.", "pic": "👤"},
+        {"w": "comment", "ipa": "ˈkɒment", "pos": "n", "uz": "izoh, fikr", "ex": "Thank you for your kind *comment*.", "exUz": "Yaxshi izohing uchun rahmat.", "pic": "💬"},
+        {"w": "post", "ipa": "pəʊst", "pos": "n", "uz": "post, e’lon", "ex": "Her *post* about the storm is popular.", "exUz": "Uning bo‘ron haqidagi posti mashhur.", "pic": "📌"}
+      ],
+      "story": [
+        ["Ali starts a blog about his cat. It has one follower.", "Ali mushugi haqida blog ochadi. Bitta obunachisi bor."],
+        ["One morning he sees a strange comment.", "Bir kuni ertalab g‘alati izohni ko‘radi."],
+        ["“Your cat knows my secret. Delete the video!”", "“Mushuging sirimni biladi. Videoni o‘chir!”"]
+      ]
+    },
+    {
+      "title": "Qidiramiz",
+      "words": [
+        {"w": "search engine", "ipa": "ˈsɜːtʃ endʒɪn", "pos": "n", "uz": "qidiruv tizimi", "ex": "Type your question into the *search engine*.", "exUz": "Savolingni qidiruv tizimiga yoz.", "pic": "🔍"},
+        {"w": "link", "ipa": "lɪŋk", "pos": "n", "uz": "havola", "ex": "Don’t click on a strange *link*.", "exUz": "Notanish havolani bosma.", "pic": "🔗"},
+        {"w": "browser", "ipa": "ˈbraʊzə", "pos": "n", "uz": "brauzer", "ex": "Open the *browser* and find the website.", "exUz": "Brauzerni ochib, saytni top.", "pic": "🌐"},
+        {"w": "attachment", "ipa": "əˈtætʃmənt", "pos": "n", "uz": "ilova qilingan fayl", "ex": "The photo is in the *attachment*.", "exUz": "Rasm ilova qilingan faylda.", "pic": "📎"},
+        {"w": "username", "ipa": "ˈjuːzəneɪm", "pos": "n", "uz": "foydalanuvchi nomi", "near": ["nickname"], "ex": "Never use your full name as a *username*.", "exUz": "Foydalanuvchi nomiga ism-familiyangni yozma.", "pic": "👤"},
+        {"w": "log in", "ipa": "ˌlɒɡ ˈɪn", "pos": "v", "uz": "tizimga kirmoq", "ex": "I can’t *log in* without my password.", "exUz": "Parolsiz tizimga kira olmayman.", "pic": "🔑"}
+      ],
+      "story": [
+        ["Who wrote it? The username is “Mister Fish”.", "Buni kim yozdi? Foydalanuvchi nomi — “Mister Baliq”."],
+        ["Ali watches his video again, very slowly.", "Ali videosini yana, juda sekin ko‘radi."],
+        ["Behind the cat there is a man with a big bag!", "Mushuk orqasida katta sumkali odam turibdi!"]
+      ]
+    },
+    {
+      "title": "Yangiliklar",
+      "words": [
+        {"w": "headline", "ipa": "ˈhedlaɪn", "pos": "n", "uz": "sarlavha (gazetada)", "near": ["title"], "ex": "The *headline* is short and loud.", "exUz": "Sarlavha qisqa va jarangdor.", "pic": "🗞️"},
+        {"w": "newspaper", "ipa": "ˈnjuːzpeɪpə", "pos": "n", "uz": "gazeta", "ex": "My grandfather reads a *newspaper* every morning.", "exUz": "Bobom har kuni ertalab gazeta o‘qiydi.", "pic": "📰"},
+        {"w": "magazine", "ipa": "ˌmæɡəˈziːn", "pos": "n", "uz": "jurnal", "near": ["newspaper"], "ex": "This *magazine* is about cars.", "exUz": "Bu jurnal mashinalar haqida.", "pic": "📖", "hook": "Magazine — do‘kon emas, jurnal!"},
+        {"w": "podcast", "ipa": "ˈpɒdkɑːst", "pos": "n", "uz": "podkast", "ex": "I listen to a *podcast* on the bus.", "exUz": "Avtobusda podkast tinglayman.", "pic": "🎧"},
+        {"w": "broadcast", "ipa": "ˈbrɔːdkɑːst", "pos": "v", "uz": "efirga uzatmoq", "ex": "They *broadcast* the match on TV.", "exUz": "O‘yinni televizorda efirga uzatishadi.", "pic": "📡"},
+        {"w": "breaking news", "ipa": "ˌbreɪkɪŋ ˈnjuːz", "pos": "n", "uz": "tezkor xabar", "ex": "*Breaking news*: a lion is in the city!", "exUz": "Tezkor xabar: shaharda sher yuribdi!", "pic": "🚨"}
+      ],
+      "story": [
+        ["“Breaking news!” says the TV. “A gold fish is missing!”", "“Tezkor xabar! — deydi televizor. — Oltin baliq yo‘qoldi!”"],
+        ["It was in the city museum. Now there is only water.", "U shahar muzeyida edi. Endi faqat suv qolibdi."],
+        ["Ali looks at the newspaper. He knows that bag!", "Ali gazetaga qaraydi. U bu sumkani taniydi!"]
+      ]
+    },
+    {
+      "title": "Ehtiyot bo‘l",
+      "words": [
+        {"w": "fake news", "ipa": "ˌfeɪk ˈnjuːz", "pos": "n", "uz": "soxta xabar", "ex": "Check it first: it can be *fake news*.", "exUz": "Avval tekshir: soxta xabar bo‘lishi mumkin.", "pic": "🤥"},
+        {"w": "source", "ipa": "sɔːs", "pos": "n", "uz": "manba", "near": ["resource"], "ex": "What is the *source* of this story?", "exUz": "Bu xabarning manbasi nima?"},
+        {"w": "privacy", "ipa": "ˈprɪvəsi", "pos": "n", "uz": "shaxsiy daxlsizlik", "ex": "Good apps protect your *privacy*.", "exUz": "Yaxshi ilovalar shaxsiy ma’lumotingni himoya qiladi.", "pic": "🔐", "check": "“Shaxsiy daxlsizlik” bolaga tushunarlimi"},
+        {"w": "cyberbullying", "ipa": "ˈsaɪbəbʊliɪŋ", "pos": "n", "uz": "internetda xafa qilish", "ex": "Tell an adult about *cyberbullying*.", "exUz": "Internetda xafa qilishsa, kattalarga ayt.", "check": "Qisqa o‘zbekcha atama bormi"},
+        {"w": "block", "ipa": "blɒk", "pos": "v", "uz": "bloklamoq", "ex": "You can *block* rude people.", "exUz": "Qo‘pol odamlarni bloklasang bo‘ladi.", "pic": "🚫"},
+        {"w": "hacker", "ipa": "ˈhækə", "pos": "n", "uz": "xaker", "ex": "The *hacker* wants your password.", "exUz": "Xaker parolingni bilmoqchi.", "pic": "👨‍💻"}
+      ],
+      "story": [
+        ["“Is it fake news?” asks his sister. “Check the source.”", "“Bu soxta xabar emasmi? — so‘raydi opasi. — Manbasini tekshir”."],
+        ["They compare the video with the museum photo.", "Ular videoni muzey rasmi bilan solishtirishadi."],
+        ["The bag moves... Something is swimming inside!", "Sumka qimirlayapti... Ichida bir narsa suzyapti!"]
+      ]
+    },
+    {
+      "title": "Internet hayoti",
+      "words": [
+        {"w": "go viral", "ipa": "ˌɡəʊ ˈvaɪrəl", "pos": "v", "uz": "tarqalib ketmoq", "ex": "Funny videos *go viral* in one day.", "exUz": "Kulgili videolar bir kunda tarqalib ketadi.", "pic": "🚀"},
+        {"w": "update", "ipa": "ˈʌpdeɪt", "pos": "n", "uz": "yangilanish", "ex": "The app needs an *update*.", "exUz": "Ilovani yangilash kerak.", "pic": "🔄"},
+        {"w": "stream", "ipa": "striːm", "pos": "v", "uz": "jonli efir qilmoq", "near": ["broadcast"], "ex": "We *stream* our concert online.", "exUz": "Konsertimizni internetda jonli ko‘rsatamiz.", "pic": "🎥"},
+        {"w": "wireless", "ipa": "ˈwaɪələs", "pos": "adj", "uz": "simsiz", "ex": "These headphones are *wireless*.", "exUz": "Bu quloqchin simsiz.", "pic": "📶", "hook": "Wire — sim, less — -siz: simsiz!"},
+        {"w": "offline", "ipa": "ˌɒfˈlaɪn", "pos": "adj", "uz": "oflayn, internetsiz", "ex": "This game works *offline* too.", "exUz": "Bu o‘yin internetsiz ham ishlaydi.", "pic": "📴"},
+        {"w": "spam", "ipa": "spæm", "pos": "n", "uz": "spam, keraksiz xabar", "ex": "My email is full of *spam*.", "exUz": "Pochtam keraksiz xabarlarga to‘la.", "pic": "🗑️"}
+      ],
+      "story": [
+        ["Ali sends the link to the police. It is not spam!", "Ali havolani militsiyaga yuboradi. Bu spam emas!"],
+        ["The gold fish comes home. Ali’s video goes viral.", "Oltin baliq uyiga qaytadi. Alining videosi tarqalib ketadi."],
+        ["Now his cat has a million followers. It wants more fish.", "Endi mushugining million obunachisi bor. U yana baliq so‘rayapti."]
+      ]
+    }
+  ]
+}

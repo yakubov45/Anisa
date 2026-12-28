@@ -1,0 +1,90 @@
+{
+  "id": "muammo-yechim",
+  "level": "B1",
+  "order": 27.17,
+  "title": "Muammo va yechim",
+  "pic": "🛠️",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Muammo bor",
+      "words": [
+        {"w": "issue", "ipa": "ˈɪʃuː", "pos": "n", "uz": "masala, muammo", "near": ["problem", "trouble", "difficulty"], "ex": "Water is a serious *issue* here.", "exUz": "Bu yerda suv — jiddiy masala."},
+        {"w": "challenge", "ipa": "ˈtʃælɪndʒ", "pos": "n", "uz": "qiyin vazifa, sinov", "near": ["problem", "difficulty", "trouble"], "ex": "Learning a language is a nice *challenge*.", "exUz": "Til o‘rganish — yoqimli sinov.", "pic": "🧗"},
+        {"w": "difficulty", "ipa": "ˈdɪfɪkəlti", "pos": "n", "uz": "qiyinchilik", "near": ["problem", "trouble", "challenge"], "ex": "He walks with *difficulty*.", "exUz": "U qiyinchilik bilan yuradi."},
+        {"w": "conflict", "ipa": "ˈkɒnflɪkt", "pos": "n", "uz": "nizo, ziddiyat", "near": ["argument", "war"], "ex": "They have a *conflict* about the garden.", "exUz": "Ular bog‘ yuzasidan nizolashib qolgan."},
+        {"w": "crisis", "ipa": "ˈkraɪsɪs", "pos": "n", "uz": "inqiroz", "near": ["problem", "trouble"], "ex": "The company is in a *crisis*.", "exUz": "Kompaniya inqirozda.", "pic": "📉"},
+        {"w": "trouble", "ipa": "ˈtrʌbl", "pos": "n", "uz": "tashvish, dardisar", "near": ["problem", "issue", "difficulty", "crisis"], "ex": "I am in *trouble* at school.", "exUz": "Maktabda boshim tashvishda."}
+      ],
+      "story": [
+        ["Only one bridge goes to Tom’s village. Tonight it fell.", "Tomning qishlog‘iga bitta ko‘prik olib boradi. Bugun u quladi."],
+        ["It is a big issue: the doctor can’t come.", "Bu katta muammo: shifokor kela olmaydi."],
+        ["And old Karim is very sick...", "Qari Karim esa qattiq kasal..."]
+      ]
+    },
+    {
+      "title": "Harakat qilamiz",
+      "words": [
+        {"w": "sort out", "ipa": "ˌsɔːt ˈaʊt", "pos": "v", "uz": "tartibga keltirmoq, hal qilmoq", "near": ["solve", "settle", "handle"], "ex": "We can *sort out* the problem together.", "exUz": "Muammoni birga hal qilamiz.", "pic": "🧹"},
+        {"w": "handle", "ipa": "ˈhændl", "pos": "v", "uz": "uddalamoq", "near": ["manage", "sort out", "deal with"], "ex": "I can *handle* it alone.", "exUz": "Buni yolg‘iz o‘zim uddalayman.", "pic": "💪"},
+        {"w": "figure out", "ipa": "ˌfɪɡər ˈaʊt", "pos": "v", "uz": "tushunib yetmoq, topmoq", "near": ["understand", "work out", "find out"], "ex": "I can’t *figure out* how it works.", "exUz": "Bu qanday ishlashini tushunolmayapman.", "pic": "🧠"},
+        {"w": "settle", "ipa": "ˈsetl", "pos": "v", "uz": "kelishib hal qilmoq", "near": ["solve", "sort out"], "ex": "Let us *settle* it without shouting.", "exUz": "Kel, buni baqirmasdan hal qilaylik.", "pic": "🤝"},
+        {"w": "simplify", "ipa": "ˈsɪmplɪfaɪ", "pos": "v", "uz": "soddalashtirmoq", "near": ["explain"], "ex": "*Simplify* the text for small children.", "exUz": "Matnni kichkintoylar uchun soddalashtir."},
+        {"w": "ask for help", "ipa": "ˌɑːsk fə ˈhelp", "pos": "v", "uz": "yordam so‘ramoq", "ex": "It is brave to *ask for help*.", "exUz": "Yordam so‘rash — jasorat.", "pic": "🙋"}
+      ],
+      "story": [
+        ["“Let us ask for help,” says Laylo. But the phones do not work.", "“Yordam so‘raylik”, — deydi Laylo. Lekin telefonlar ishlamayapti."],
+        ["“Then we must figure it out alone,” says Tom.", "“Unda o‘zimiz yo‘lini topishimiz kerak”, — deydi Tom."],
+        ["They look at the river. It is fast, dark and deep.", "Ular daryoga qarashadi. U tez, qorong‘i va chuqur."]
+      ]
+    },
+    {
+      "title": "Birgalikda",
+      "words": [
+        {"w": "option", "ipa": "ˈɒpʃn", "pos": "n", "uz": "variant, tanlov", "near": ["choice"], "ex": "The second *option* is cheaper.", "exUz": "Ikkinchi variant arzonroq.", "pic": "🔀"},
+        {"w": "step by step", "ipa": "ˌstep baɪ ˈstep", "pos": "adv", "uz": "qadam-baqadam", "ex": "We learn it *step by step*.", "exUz": "Buni qadam-baqadam o‘rganamiz.", "pic": "👣"},
+        {"w": "teamwork", "ipa": "ˈtiːmwɜːk", "pos": "n", "uz": "jamoaviy ish", "ex": "Good *teamwork* wins games.", "exUz": "O‘yinda yaxshi jamoaviy ish yutadi.", "pic": "🤜🤛"},
+        {"w": "brainstorm", "ipa": "ˈbreɪnstɔːm", "pos": "v", "uz": "birga g‘oya o‘ylamoq", "ex": "Let us *brainstorm* ideas for the party.", "exUz": "Kelinglar, bazm uchun birga g‘oya o‘ylaymiz.", "pic": "🌪️", "hook": "Brain — miya, storm — bo‘ron: miyada g‘oyalar bo‘roni!"},
+        {"w": "attempt", "ipa": "əˈtempt", "pos": "n", "uz": "urinish", "ex": "My third *attempt* was successful.", "exUz": "Uchinchi urinishim muvaffaqiyatli bo‘ldi.", "pic": "🎯"},
+        {"w": "trial and error", "ipa": "ˌtraɪəl ənd ˈerə", "pos": "n", "uz": "sinab ko‘rish usuli", "ex": "We found it by *trial and error*.", "exUz": "Buni sinab-sinab topdik.", "pic": "🧪", "check": "“Sinov va xato usuli” yaxshiroqmi"}
+      ],
+      "story": [
+        ["They brainstorm. A boat? Too dangerous. A balloon? Broken.", "Ular birga o‘ylashadi. Qayiqmi? Xavfli. Sharmi? Yorilgan."],
+        ["“One more option,” says Anna. “My kite!”", "“Yana bitta variant, — deydi Anna. — Varragim!”"],
+        ["The first attempt: the kite falls. The second: it flies!", "Birinchi urinish: varrak tushib ketadi. Ikkinchisi: uchdi!"]
+      ]
+    },
+    {
+      "title": "Qanday muammo?",
+      "words": [
+        {"w": "complicated", "ipa": "ˈkɒmplɪkeɪtɪd", "pos": "adj", "uz": "murakkab", "near": ["difficult", "hard", "tricky"], "ex": "The rules of this game are *complicated*.", "exUz": "Bu o‘yinning qoidalari murakkab.", "pic": "🕸️"},
+        {"w": "tricky", "ipa": "ˈtrɪki", "pos": "adj", "uz": "chalkash, nozik", "near": ["difficult", "complicated"], "ex": "That was a *tricky* question!", "exUz": "Bu chalkash savol edi!", "pic": "🪤"},
+        {"w": "frustrating", "ipa": "frʌˈstreɪtɪŋ", "pos": "adj", "uz": "asabga tegadigan", "near": ["boring"], "ex": "A slow computer is *frustrating*.", "exUz": "Sekin kompyuter asabga tegadi.", "pic": "😤"},
+        {"w": "hopeless", "ipa": "ˈhəʊpləs", "pos": "adj", "uz": "umidsiz", "ex": "It looked *hopeless*, but we won.", "exUz": "Umid yo‘qdek edi, lekin yutdik.", "pic": "🥀"},
+        {"w": "sudden", "ipa": "ˈsʌdn", "pos": "adj", "uz": "to‘satdan, kutilmagan", "near": ["unexpected"], "ex": "There was a *sudden* storm.", "exUz": "To‘satdan bo‘ron turdi.", "pic": "⚡"},
+        {"w": "likely", "ipa": "ˈlaɪkli", "pos": "adj", "uz": "ehtimoli bor", "near": ["possible", "probably"], "ex": "It is *likely* to rain today.", "exUz": "Bugun yomg‘ir yog‘sa kerak.", "pic": "🌧️"}
+      ],
+      "story": [
+        ["On the other side a boy catches the kite with a rope on it.", "Narigi tomonda bir bola arqon bog‘langan varrakni tutib oladi."],
+        ["Now the rope goes from tree to tree.", "Endi arqon daraxtdan daraxtgacha tortilgan."],
+        ["It is tricky, but likely to work. Who goes first?", "Bu nozik ish, lekin o‘xshashi mumkin. Kim birinchi?"]
+      ]
+    },
+    {
+      "title": "Bog‘lab aytamiz",
+      "words": [
+        {"w": "luckily", "ipa": "ˈlʌkɪli", "pos": "adv", "uz": "baxtimizga", "syn": ["fortunately"], "ex": "*Luckily*, the door was open.", "exUz": "Baxtimizga, eshik ochiq edi."},
+        {"w": "as soon as", "ipa": "əz ˈsuːn əz", "pos": "conj", "uz": "-ishi bilanoq", "near": ["when"], "ex": "Call me *as soon as* you arrive.", "exUz": "Yetib borishing bilanoq qo‘ng‘iroq qil."},
+        {"w": "in case", "ipa": "ɪn ˈkeɪs", "pos": "conj", "uz": "ehtiyot shart", "near": ["if"], "ex": "Take a coat *in case* it is cold.", "exUz": "Sovuq bo‘lib qolsa deb palto ol."},
+        {"w": "so that", "ipa": "ˈsəʊ ðət", "pos": "conj", "uz": "-ishi uchun", "near": ["because"], "ex": "Speak loudly *so that* I can hear.", "exUz": "Eshitishim uchun balandroq gapir."},
+        {"w": "even though", "ipa": "ˌiːvn ˈðəʊ", "pos": "conj", "uz": "garchi ... bo‘lsa ham", "syn": ["although"], "ex": "He came *even though* he was tired.", "exUz": "Charchagan bo‘lsa ham keldi."},
+        {"w": "instead of", "ipa": "ɪnˈsted əv", "pos": "prep", "uz": "o‘rniga", "near": ["instead"], "ex": "Drink water *instead of* cola.", "exUz": "Kola o‘rniga suv ich."}
+      ],
+      "story": [
+        ["The doctor goes first, even though she is afraid.", "Qo‘rqsa ham, birinchi bo‘lib shifokor o‘tadi."],
+        ["Luckily, the rope is strong. She arrives at midnight.", "Baxtimizga, arqon mustahkam. U yarim tunda yetib keladi."],
+        ["In the morning Karim drinks tea. “Teamwork!” he smiles.", "Ertalab Karim choy ichib o‘tiribdi. “Jamoaviy ish!” — jilmayadi u."]
+      ]
+    }
+  ]
+}

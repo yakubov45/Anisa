@@ -28,7 +28,9 @@ test("topshiriqdagi namuna xatolar tanib olinadi", () => {
 });
 
 test("so‘zlar soni", () => {
-  expect(Object.fromEntries(langs.map((l) => [l.code, counts(l)]))).toEqual({ en: { A1: 485, A2: 320, B1: 353, B2: 346 }, ru: { A1: 372, A2: 103 } });
+  // Eng kami: mazmun ko‘payishi mumkin, kamaymaydi
+  const kamida: Record<string, Record<string, number>> = { en: { A1: 800, A2: 800, B1: 800, B2: 346 }, ru: { A1: 780, A2: 520, B1: 1000 } };
+  for (const l of langs) for (const [daraja, n] of Object.entries(kamida[l.code])) expect(counts(l)[daraja], `${l.code} ${daraja}`).toBeGreaterThanOrEqual(n);
 });
 
 /* Foydalanuvchi bergan ro‘yxatlar: hamma so‘z darslarda bor */

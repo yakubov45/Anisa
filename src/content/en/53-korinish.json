@@ -1,0 +1,90 @@
+{
+  "id": "korinish",
+  "level": "A2",
+  "order": 19.08,
+  "title": "Tashqi ko‘rinish",
+  "pic": "🪞",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "U qanday ko‘rinadi?",
+      "words": [
+        {"w": "slim", "ipa": "slɪm", "pos": "adj", "uz": "qomati kelishgan, ozg‘in", "near": ["thin"], "ex": "The dancer is tall and *slim*.", "exUz": "Raqqosa baland bo‘yli va ozg‘in.", "pic": "🧍‍♀️"},
+        {"w": "handsome", "ipa": "ˈhænsəm", "pos": "adj", "uz": "kelishgan (yigit)", "near": ["attractive", "beautiful", "pretty"], "ex": "My grandfather was very *handsome*.", "exUz": "Bobom juda kelishgan bo‘lgan.", "pic": "🤴"},
+        {"w": "pretty", "ipa": "ˈprɪti", "pos": "adj", "uz": "chiroyli, yoqimtoy", "near": ["beautiful", "cute", "attractive", "lovely"], "ex": "She has a *pretty* smile.", "exUz": "Uning tabassumi chiroyli.", "pic": "👸"},
+        {"w": "cute", "ipa": "kjuːt", "pos": "adj", "uz": "yoqimtoy", "near": ["pretty", "lovely"], "ex": "What a *cute* puppy!", "exUz": "Qanday yoqimtoy kuchukcha!", "pic": "🐶"},
+        {"w": "ugly", "ipa": "ˈʌɡli", "pos": "adj", "uz": "xunuk", "ex": "The *ugly* duck becomes a beautiful bird.", "exUz": "Xunuk o‘rdakcha go‘zal qushga aylanadi.", "pic": "👹"},
+        {"w": "thin", "ipa": "θɪn", "pos": "adj", "uz": "yupqa, ozg‘in", "near": ["slim"], "ex": "This street cat is very *thin*.", "exUz": "Bu ko‘cha mushugi juda ozg‘in.", "pic": "📏"}
+      ],
+      "story": [
+        ["Laylo has a magic mirror. It can speak.", "Layloning sehrli oynasi bor. U gapira oladi."],
+        ["“You are pretty,” it says, “but your hair is blue.”", "“Chiroylisan, — deydi u, — lekin soching ko‘k”."],
+        ["Laylo touches her hair. It is really blue!", "Laylo sochini ushlaydi. Rostdan ham ko‘k!"]
+      ]
+    },
+    {
+      "title": "Sochlar",
+      "words": [
+        {"w": "blond", "ipa": "blɒnd", "pos": "adj", "uz": "sariq sochli", "ex": "Anna is *blond* and tall.", "exUz": "Anna sariq sochli va baland bo‘yli.", "pic": "👱‍♀️"},
+        {"w": "dark-haired", "ipa": "ˌdɑːk ˈheəd", "pos": "adj", "uz": "qora sochli", "ex": "The *dark-haired* girl is my sister.", "exUz": "Qora sochli qiz — mening singlim.", "pic": "👩🏻"},
+        {"w": "bald", "ipa": "bɔːld", "pos": "adj", "uz": "kal", "ex": "My uncle is *bald* and funny.", "exUz": "Amakimning sochi yo‘q, o‘zi qiziqchi.", "pic": "👨‍🦲"},
+        {"w": "ponytail", "ipa": "ˈpəʊniteɪl", "pos": "n", "uz": "dum qilib bog‘langan soch", "ex": "She has a long *ponytail*.", "exUz": "Uning sochi dum qilib bog‘langan.", "pic": "🐴", "hook": "Pony — kichik ot, tail — dum."},
+        {"w": "plait", "ipa": "plæt", "pos": "n", "uz": "soch o‘rimi", "near": ["ponytail"], "ex": "I have one long *plait*.", "exUz": "Bitta uzun o‘rimim bor.", "scene": "Uch tutam sochni bir-biriga o‘rasan. Nima bo‘ladi?"},
+        {"w": "fringe", "ipa": "frɪndʒ", "pos": "n", "uz": "peshonadagi kalta soch, kokil", "ex": "Her *fringe* is too long.", "exUz": "Kokili juda uzun bo‘lib ketgan.", "scene": "Peshonaga tushib, ko‘zga kiradigan soch.", "check": "“Kokil” to‘g‘rimi yoki “chyolka” tushunarliroqmi"}
+      ],
+      "story": [
+        ["“Make it brown again!” says Laylo.", "“Yana jigarrang qil!” — deydi Laylo."],
+        ["The mirror laughs. Now she is bald!", "Oyna kuladi. Endi uning sochi yo‘q!"],
+        ["Her brother opens the door... “Who are you?”", "Akasi eshikni ochadi... “Kimsan?”"]
+      ]
+    },
+    {
+      "title": "Uslub",
+      "words": [
+        {"w": "elegant", "ipa": "ˈelɪɡənt", "pos": "adj", "uz": "nafis, bashang", "near": ["stylish"], "ex": "Mum is *elegant* in her black dress.", "exUz": "Oyim qora ko‘ylagida nafis ko‘rinadi.", "pic": "👗"},
+        {"w": "stylish", "ipa": "ˈstaɪlɪʃ", "pos": "adj", "uz": "zamonaviy, did bilan kiyingan", "near": ["elegant", "modern"], "ex": "Those sunglasses are *stylish*.", "exUz": "O‘sha quyosh ko‘zoynagi zamonaviy.", "pic": "🕶️"},
+        {"w": "neat", "ipa": "niːt", "pos": "adj", "uz": "saranjom, ozoda", "near": ["tidy", "clean"], "ex": "Her desk is always *neat*.", "exUz": "Uning partasi doim saranjom.", "pic": "✨"},
+        {"w": "messy", "ipa": "ˈmesi", "pos": "adj", "uz": "tartibsiz", "near": ["dirty"], "ex": "My room is *messy* today.", "exUz": "Bugun xonam tartibsiz.", "pic": "🌪️"},
+        {"w": "attractive", "ipa": "əˈtræktɪv", "pos": "adj", "uz": "jozibali", "near": ["pretty", "handsome", "beautiful"], "ex": "The singer is *attractive* and clever.", "exUz": "Qo‘shiqchi jozibali va aqlli.", "pic": "🌟"},
+        {"w": "old-fashioned", "ipa": "ˌəʊld ˈfæʃnd", "pos": "adj", "uz": "eski uslubdagi", "near": ["old"], "ex": "My father loves his *old-fashioned* hat.", "exUz": "Dadam eski uslubdagi shlyapasini yaxshi ko‘radi.", "pic": "🎩"}
+      ],
+      "story": [
+        ["“I am a stylish mirror,” it says. “I like jokes.”", "“Men zamonaviy oynaman, — deydi u. — Hazilni yoqtiraman”."],
+        ["“And I like neat hair!” shouts Laylo.", "“Men esa ozoda sochni yoqtiraman!” — deb baqiradi Laylo."],
+        ["“Then say something nice to me,” says the mirror.", "“Unda menga yaxshi gap ayt”, — deydi oyna."]
+      ]
+    },
+    {
+      "title": "Yuzdagi belgilar",
+      "words": [
+        {"w": "wrinkle", "ipa": "ˈrɪŋkl", "pos": "n", "uz": "ajin", "ex": "Every *wrinkle* tells a story.", "exUz": "Har bir ajinda bir hikoya bor.", "pic": "👵"},
+        {"w": "scar", "ipa": "skɑː", "pos": "n", "uz": "chandiq", "ex": "He has a *scar* on his knee.", "exUz": "Uning tizzasida chandiq bor.", "pic": "🩹"},
+        {"w": "dimple", "ipa": "ˈdɪmpl", "pos": "n", "uz": "kulgich", "ex": "She has a *dimple* when she smiles.", "exUz": "U kulganda yuzida kulgichi bor.", "scene": "Kulganda yanoqda paydo bo‘ladigan kichkina chuqurcha. Bu nima?"},
+        {"w": "eyelash", "ipa": "ˈaɪlæʃ", "pos": "n", "uz": "kiprik", "near": ["eyebrow"], "ex": "There is an *eyelash* on your cheek.", "exUz": "Yanog‘ingda kiprik bor.", "pic": "👁️"},
+        {"w": "make-up", "ipa": "ˈmeɪk ʌp", "pos": "n", "uz": "bo‘yanish, pardoz", "ex": "The actress wears a lot of *make-up*.", "exUz": "Aktrisa ko‘p pardoz qilgan.", "pic": "💄"},
+        {"w": "perfume", "ipa": "ˈpɜːfjuːm", "pos": "n", "uz": "atir", "ex": "This *perfume* is like flowers.", "exUz": "Bu atir gullarga o‘xshaydi.", "pic": "🧴"}
+      ],
+      "story": [
+        ["Laylo thinks. “You have a very nice... shape!”", "Laylo o‘ylaydi. “Sening... shakling juda chiroyli!”"],
+        ["The mirror is happy. It has a dimple!", "Oyna xursand. Uning kulgichi bor ekan!"],
+        ["“Nobody says nice things to me. They look only at themselves!”", "“Hech kim menga yaxshi gap aytmaydi. Faqat o‘ziga qarashadi!”"]
+      ]
+    },
+    {
+      "title": "Bo‘y va yosh",
+      "words": [
+        {"w": "look like", "ipa": "ˈlʊk laɪk", "pos": "v", "uz": "o‘xshamoq", "ex": "You *look like* your father.", "exUz": "Sen dadangga o‘xshaysan.", "pic": "👨‍👦"},
+        {"w": "height", "ipa": "haɪt", "pos": "n", "uz": "bo‘y, balandlik", "ex": "What is your *height*?", "exUz": "Bo‘ying qancha?", "pic": "🦒"},
+        {"w": "weight", "ipa": "weɪt", "pos": "n", "uz": "vazn", "ex": "The *weight* of this bag is ten kilograms.", "exUz": "Bu sumkaning vazni o‘n kilogramm.", "pic": "⚖️"},
+        {"w": "appearance", "ipa": "əˈpɪərəns", "pos": "n", "uz": "tashqi ko‘rinish", "ex": "*Appearance* is not the most important thing.", "exUz": "Tashqi ko‘rinish eng muhim narsa emas.", "scene": "Bo‘yi, sochi, kiyimi: odamga qaraganda ko‘rinadigan hamma narsa."},
+        {"w": "middle-aged", "ipa": "ˌmɪdl ˈeɪdʒd", "pos": "adj", "uz": "o‘rta yoshli", "ex": "Our teacher is a *middle-aged* man.", "exUz": "O‘qituvchimiz o‘rta yoshli kishi.", "scene": "U yosh ham emas, qari ham emas. U qanday?"},
+        {"w": "medium", "ipa": "ˈmiːdiəm", "pos": "adj", "uz": "o‘rtacha", "ex": "I want a *medium* T-shirt, please.", "exUz": "Menga o‘rtacha o‘lchamli futbolka kerak.", "scene": "Katta ham emas, kichik ham emas. Qaysi o‘lcham?"}
+      ],
+      "story": [
+        ["“You are a good friend,” says Laylo to the mirror.", "“Sen yaxshi do‘stsan”, — deydi Laylo oynaga."],
+        ["Her hair comes back. It is brown and neat.", "Sochi qaytib keladi. U jigarrang va ozoda."],
+        ["But every Sunday it is blue again. It is their joke now!", "Lekin har yakshanba u yana ko‘k. Endi bu ularning hazili!"]
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { dayOf } from "@/engine/profile";
 import { langByCode } from "@/lang";
 import { lessonWords, topicWords, type Lang } from "@/lang/pack";
-import { dueWords, isLearned, lessonOpen, TEST_SIZE, topicOpen } from "@/lang/run";
+import { currentTopic, dueWords, isLearned, lessonOpen, TEST_SIZE, topicOpen } from "@/lang/run";
 import { STEPS, type LangTopic } from "@/lang/types";
 import { tilOroli } from "@/lib/orollar";
 import { langOf, useProfile } from "@/lib/store";
@@ -12,6 +12,8 @@ import { Daraja, KeyingiIkon, MavzuQator } from "../qismlar";
 import { Rasm } from "../Rasm";
 import { LangGame } from "./LangGame";
 import { Listen } from "./parts";
+import { HaftaKarta, JoyKarta, KunKarta, useBoshlash, XatKarta } from "./qoshimcha";
+import "./oyin.css";
 
 const BOSQICH: Record<string, string> = { A1: "Birinchi qadamlar", A2: "Kundalik hayot", B1: "Erkin suhbat", B2: "Katta mavzular" };
 /** Tanish so‘zlar va harflar oroli birinchi bosqich bilan birga turadi */
@@ -22,9 +24,11 @@ const YOPIQ = "Yangi mavzu oldingisining sinovidan keyin ochiladi.";
 export function LangOrol({ code, topicId }: { code: string; topicId?: string }) {
   const lang = langByCode(code)!;
   const profile = useProfile();
+  const boshla = useBoshlash(lang);
   if (!profile) return null;
   const lp = langOf(profile, code);
-  const topic = (topicId ? lang.topic(topicId) : lang.topics.find((t) => topicOpen(lp, lang, t.id) && !lp.tests[t.id])) ?? lang.topics.at(-1)!;
+  const topic = (topicId && lang.topic(topicId)) || currentTopic(lp, lang);
+  const bugun = dayOf(new Date());
   const { id, lessons } = topic;
   const uy = `/til/${code}/${id}`;
   const letters = topic.kind === "letters";
@@ -34,9 +38,9 @@ export function LangOrol({ code, topicId }: { code: string; topicId?: string }) 
   const run = lp.runs[id];
   const boshlangan = run && run.segs[run.at].t !== "end" ? run : null;
   // Tilla tugma bitta: boshlangan o‘yin, bo‘lmasa keyingi dars, bo‘lmasa sinov
-  const hozir = !ochiq ? null : boshlangan ? (boshlangan.kind === "dars" ? boshlangan.no : boshlangan.kind) : done < lessons.length ? done : ball ? null : "sinov";
+  const hozir = !ochiq ? null : boshlangan ? (boshlangan.kind === "dars" ? boshlangan.no : boshlangan.kind === "sinov" ? "sinov" : "takror") : done < lessons.length ? done : ball ? null : "sinov";
   const met = topicWords(topic, lang).filter((w) => lp.words[w]);
-  const due = dueWords(lp, dayOf(new Date())).length;
+  const due = dueWords(lp, bugun).length;
 
   const darsNomi = (i: number) =>
     lessons[i].title ?? (
@@ -94,10 +98,11 @@ export function LangOrol({ code, topicId }: { code: string; topicId?: string }) 
         </ol>
         {typeof hozir === "string" && (
           <Link href={`${uy}/${hozir}`} data-sinov={hozir} className="tugma tugma--tilla">
-            {hozir === "sinov" ? "Katta sinov" : "Takrorlash o‘yini"}
+            {hozir === "sinov" ? "Katta sinov" : boshlangan && boshlangan.kind !== "takror" ? "Davom etamiz" : "Takrorlash o‘yini"}
           </Link>
         )}
       </MavzuKarta>
+      <JoyKarta lang={lang} lp={lp} />
 
       {ochiq && hozir !== "sinov" && (
         <MavzuQator
@@ -109,7 +114,19 @@ export function LangOrol({ code, topicId }: { code: string; topicId?: string }) 
         />
       )}
       {met.length >= 4 && hozir !== "takror" && <MavzuQator href={`${uy}/takror`} nom="Takrorlash o‘yini" izoh="O‘tilgan so‘zlar bilan o‘ynaymiz" belgi={{ "data-takror": "" }} />}
+      {met.length >= 4 && !letters && !run && (
+        <button type="button" className="mavzu-qator bosiladi w-full text-left" data-poyga onClick={() => boshla(id, "poyga")}>
+          <span className="mavzu-nom">
+            <b>Poyga</b>
+            <span>Ikki kishi bitta qurilmada o‘ynaydi</span>
+          </span>
+          <KeyingiIkon />
+        </button>
+      )}
       {met.length > 0 && <Words lang={lang} ids={met} />}
+      <KunKarta lang={lang} day={bugun} />
+      <HaftaKarta lang={lang} lp={lp} day={bugun} />
+      <XatKarta lang={lang} lp={lp} />
 
       {[...new Set(lang.topics.map(bosqichi))].map((b) => {
         const list = lang.topics.filter((t) => bosqichi(t) === b);

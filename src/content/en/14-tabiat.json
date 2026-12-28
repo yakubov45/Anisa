@@ -15,7 +15,11 @@
         {"w": "storm", "ipa": "stɔːm", "pos": "n", "uz": "bo‘ron", "ex": "The *storm* is very loud.", "exUz": "Bo‘ron juda shovqinli.", "pic": "⛈️"},
         {"w": "ice", "ipa": "aɪs", "pos": "n", "uz": "muz", "ex": "There is *ice* on the lake.", "exUz": "Ko‘lda muz bor.", "pic": "🧊"}
       ],
-      "story": [] },
+      "story": [
+        ["A small cloud wants to see the world.", "Kichkina bulut dunyoni ko‘rmoqchi."],
+        ["The wind says: “Sit on my back!”", "Shamol deydi: “Orqamga o‘tir!”"],
+        ["They fly over snow and ice.", "Ular qor va muz ustidan uchishadi."]
+      ] },
     { "words": [
         {"w": "temperature", "ipa": "ˈtemprətʃə", "pos": "n", "uz": "harorat", "ex": "The *temperature* is thirty today.", "exUz": "Bugun harorat o‘ttiz.", "pic": "🌡️"},
         {"w": "sun", "ipa": "sʌn", "pos": "n", "uz": "quyosh", "ex": "The *sun* is hot today.", "exUz": "Bugun quyosh issiq.", "pic": "☀️"},
@@ -25,7 +29,11 @@
         {"w": "nature", "ipa": "ˈneɪtʃə", "pos": "n", "uz": "tabiat", "ex": "We love *nature* very much.", "exUz": "Biz tabiatni juda yaxshi ko‘ramiz.", "pic": "🏞️"},
         {"w": "tree", "ipa": "triː", "pos": "n", "uz": "daraxt", "ex": "This *tree* is very old.", "exUz": "Bu daraxt juda qari.", "pic": "🌳"}
       ],
-      "story": [] },
+      "story": [
+        ["At night the cloud meets a star.", "Kechasi bulut yulduzni uchratadi."],
+        ["“I can’t see the trees,” says the star. “Move, please!”", "“Daraxtlarni ko‘ra olmayapman, — deydi yulduz. — Suril, iltimos!”"],
+        ["“Sorry!” The cloud becomes very small.", "“Kechir!” Bulut juda kichrayib oladi."]
+      ] },
     { "words": [
         {"w": "flower", "ipa": "ˈflaʊə", "pos": "n", "uz": "gul", "ex": "This *flower* is for my mother.", "exUz": "Bu gul onam uchun.", "pic": "🌸"},
         {"w": "grass", "ipa": "ɡrɑːs", "pos": "n", "uz": "o‘t, maysa", "ex": "The *grass* is green in spring.", "exUz": "Bahorda maysa yashil.", "pic": "🌱"},
@@ -34,7 +42,11 @@
         {"w": "river", "ipa": "ˈrɪvə", "pos": "n", "uz": "daryo", "ex": "We swim in the *river*.", "exUz": "Biz daryoda suzamiz.", "pic": "🏞️🌊"},
         {"w": "lake", "ipa": "leɪk", "pos": "n", "uz": "ko‘l", "ex": "The *lake* is cold in spring.", "exUz": "Bahorda ko‘l sovuq."}
       ],
-      "story": [] },
+      "story": [
+        ["In the morning they come to a mountain.", "Ertalab ular toqqa kelishadi."],
+        ["A flower cries: “I need water!”", "Bir gul yig‘laydi: “Menga suv kerak!”"],
+        ["The cloud thinks. It has only a little rain.", "Bulut o‘ylaydi. Uning yomg‘iri juda oz."]
+      ] },
     { "words": [
         {"w": "sea", "ipa": "siː", "pos": "n", "uz": "dengiz", "ex": "The *sea* is warm in summer.", "exUz": "Yozda dengiz iliq.", "pic": "🌊"},
         {"w": "ocean", "ipa": "ˈəʊʃn", "pos": "n", "uz": "okean", "ex": "The *ocean* is very deep.", "exUz": "Okean juda chuqur.", "pic": "🐳🌊"},
@@ -43,7 +55,11 @@
         {"w": "animal", "ipa": "ˈænɪml", "pos": "n", "uz": "hayvon", "ex": "What is your favorite *animal*?", "exUz": "Sevimli hayvoning qaysi?", "pic": "🐾"},
         {"w": "bird", "ipa": "bɜːd", "pos": "n", "uz": "qush", "ex": "A *bird* sings in the tree.", "exUz": "Daraxtda qush sayrayapti.", "pic": "🐦"}
       ],
-      "story": [] },
+      "story": [
+        ["It flies to the ocean and drinks and drinks.", "U okeanga uchib borib, ichaveradi, ichaveradi."],
+        ["Now it is big and grey. All the birds are afraid.", "Endi u katta va kulrang. Hamma qush qo‘rqadi."],
+        ["“Don’t worry!” it says. “I am going to a flower.”", "“Xavotir olmanglar! — deydi u. — Gulning oldiga ketyapman”."]
+      ] },
     { "words": [
         {"w": "leaf", "ipa": "liːf", "pos": "n", "uz": "barg", "ex": "A yellow *leaf* is on the grass.", "exUz": "Maysa ustida sariq barg bor.", "pic": "🍁"},
         {"w": "stone", "ipa": "stəʊn", "pos": "n", "uz": "tosh", "ex": "This *stone* is very heavy.", "exUz": "Bu tosh juda og‘ir.", "pic": "🪨"},
@@ -52,7 +68,11 @@
         {"w": "rainbow", "ipa": "ˈreɪnbəʊ", "pos": "n", "uz": "kamalak", "ex": "Look at the *rainbow*!", "exUz": "Kamalakka qara!", "pic": "🌈"},
         {"w": "fire", "ipa": "ˈfaɪə", "pos": "n", "uz": "olov", "ex": "The *fire* is very hot.", "exUz": "Olov juda issiq.", "pic": "🔥"}
       ],
-      "story": [] },
+      "story": [
+        ["It rains on the sand, the stones and the flower.", "Qumga, toshlarga va gulga yomg‘ir yog‘adi."],
+        ["A rainbow comes out over the desert.", "Cho‘l ustida kamalak chiqadi."],
+        ["Now there is a garden. And a very small, happy cloud.", "Endi u yerda bog‘ bor. Va juda kichkina, baxtli bulut."]
+      ] },
     { "words": [
         {"w": "earth", "ipa": "ɜːθ", "pos": "n", "uz": "Yer", "ex": "The *Earth* is our home.", "exUz": "Yer — bizning uyimiz.", "pic": "🌍"},
         {"w": "grow", "ipa": "ɡrəʊ", "pos": "v", "uz": "o‘smoq", "ex": "Flowers *grow* in our garden.", "exUz": "Bog‘imizda gullar o‘sadi.", "pic": "🌱", "act": "Cho‘kkalab, asta “o‘s”"},

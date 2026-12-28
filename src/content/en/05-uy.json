@@ -14,7 +14,11 @@
         {"w": "bedroom", "ipa": "ˈbedruːm", "pos": "n", "uz": "yotoqxona", "ex": "The *bedroom* is warm.", "exUz": "Yotoqxona iliq.", "pic": "🛌"},
         {"w": "bathroom", "ipa": "ˈbɑːθruːm", "pos": "n", "uz": "hammom", "ex": "The *bathroom* is near my room.", "exUz": "Hammom xonam yonida.", "pic": "🛁"}
       ],
-      "story": [] },
+      "story": [
+        ["Ali has a new home. It has ten rooms!", "Alining yangi uyi bor. Unda o‘nta xona bor!"],
+        ["He goes to the kitchen, but it is a bathroom.", "U oshxonaga boradi, lekin u hammom ekan."],
+        ["He goes to the bathroom, but it is a bedroom!", "Hammomga boradi, u esa yotoqxona ekan!"]
+      ] },
     { "words": [
         {"w": "door", "ipa": "dɔː", "pos": "n", "uz": "eshik", "ex": "Please open the *door*.", "exUz": "Iltimos, eshikni och.", "pic": "🚪"},
         {"w": "window", "ipa": "ˈwɪndəʊ", "pos": "n", "uz": "deraza", "ex": "The *window* is open.", "exUz": "Deraza ochiq.", "pic": "🪟"},
@@ -23,7 +27,11 @@
         {"w": "bed", "ipa": "bed", "pos": "n", "uz": "karavot", "ex": "My *bed* is near the window.", "exUz": "Karavotim deraza yonida.", "pic": "🛏️", "near": ["sofa"]},
         {"w": "book", "ipa": "bʊk", "pos": "n", "uz": "kitob", "ex": "This *book* is about cats.", "exUz": "Bu kitob mushuklar haqida.", "pic": "📘"}
       ],
-      "story": [] },
+      "story": [
+        ["A small door is behind the bed.", "Karavot orqasida kichkina eshik bor."],
+        ["Ali opens it and sees a table and a chair.", "Ali uni ochib, stol va stulni ko‘radi."],
+        ["They are very, very small.", "Ular juda-juda kichkina."]
+      ] },
     { "words": [
         {"w": "pen", "ipa": "pen", "pos": "n", "uz": "ruchka", "ex": "My *pen* is blue.", "exUz": "Mening ruchkam ko‘k.", "pic": "🖊️"},
         {"w": "paper", "ipa": "ˈpeɪpə", "pos": "n", "uz": "qog‘oz", "ex": "I need some *paper*.", "exUz": "Menga biroz qog‘oz kerak.", "pic": "📄"},
@@ -32,7 +40,11 @@
         {"w": "key", "ipa": "kiː", "pos": "n", "uz": "kalit", "ex": "The *key* is in my bag.", "exUz": "Kalit sumkamda.", "pic": "🔑"},
         {"w": "lamp", "ipa": "læmp", "pos": "n", "uz": "chiroq", "ex": "The *lamp* is on the table.", "exUz": "Chiroq stol ustida.", "pic": "💡"}
       ],
-      "story": [] },
+      "story": [
+        ["There is a tiny pen and paper on the table.", "Stolda mittigina ruchka va qog‘oz bor."],
+        ["“Please, don’t open my door,” it says.", "“Iltimos, eshigimni ochma”, — deb yozilgan."],
+        ["Ali puts the lamp near and looks again.", "Ali chiroqni yaqin qo‘yib, yana qaraydi."]
+      ] },
     { "words": [
         {"w": "clock", "ipa": "klɒk", "pos": "n", "uz": "devor soati", "ex": "The *clock* is on the wall.", "exUz": "Soat devorda turibdi.", "pic": "🕰️"},
         {"w": "box", "ipa": "bɒks", "pos": "n", "uz": "quti", "ex": "There is a cat in the *box*.", "exUz": "Quti ichida mushuk bor.", "pic": "📦"},
@@ -41,7 +53,11 @@
         {"w": "spoon", "ipa": "spuːn", "pos": "n", "uz": "qoshiq", "ex": "I eat soup with a *spoon*.", "exUz": "Men sho‘rvani qoshiq bilan ichaman.", "pic": "🥄"},
         {"w": "knife", "ipa": "naɪf", "pos": "n", "uz": "pichoq", "ex": "Do not touch the *knife*!", "exUz": "Pichoqqa tegma!", "pic": "🔪"}
       ],
-      "story": [] },
+      "story": [
+        ["He sees a tiny cup, a plate and a spoon.", "U mitti piyola, likopcha va qoshiqni ko‘radi."],
+        ["The tea in the cup is hot!", "Piyoladagi choy issiq!"],
+        ["Who lives here?", "Bu yerda kim yashaydi?"]
+      ] },
     { "words": [
         {"w": "bottle", "ipa": "ˈbɒtl", "pos": "n", "uz": "shisha idish", "ex": "The *bottle* is on the table.", "exUz": "Shisha idish stol ustida.", "pic": "🍼"},
         {"w": "towel", "ipa": "ˈtaʊəl", "pos": "n", "uz": "sochiq", "ex": "My *towel* is yellow.", "exUz": "Mening sochig‘im sariq."},
@@ -50,7 +66,11 @@
         {"w": "picture", "ipa": "ˈpɪktʃə", "pos": "n", "uz": "rasm", "ex": "This *picture* is beautiful.", "exUz": "Bu rasm chiroyli.", "pic": "🖼️"},
         {"w": "fridge", "ipa": "frɪdʒ", "pos": "n", "uz": "muzlatkich", "ex": "The milk is in the *fridge*.", "exUz": "Sut muzlatkichda.", "pic": "🧊"}
       ],
-      "story": [] },
+      "story": [
+        ["A mouse comes with a towel on its head.", "Boshida sochiqli sichqon chiqib keladi."],
+        ["“Hey! I am in the bathroom!” it says.", "“Hoy! Men hammomdaman!” — deydi u."],
+        ["“Sorry!” says Ali. Now he always says “Hello” at the door.", "“Kechirasiz!” — deydi Ali. Endi u eshik oldida doim “Salom” deydi."]
+      ] },
     { "words": [
         {"w": "shelf", "ipa": "ʃelf", "pos": "n", "uz": "javon", "ex": "The books are on the *shelf*.", "exUz": "Kitoblar javonda."},
         {"w": "carpet", "ipa": "ˈkɑːpɪt", "pos": "n", "uz": "gilam", "ex": "The *carpet* is on the floor.", "exUz": "Gilam polda."},

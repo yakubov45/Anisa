@@ -1,0 +1,58 @@
+{
+  "id": "otgan-zamon",
+  "level": "A2",
+  "order": 40,
+  "title": "Kecha nima bo‘ldi?",
+  "pic": "🕰️",
+  "kind": "words",
+  "lessons": [
+    { "rule": "otgan", "words": [
+        {"w": "теря́ть", "ipa": "tʲɪˈrʲatʲ", "pos": "v", "uz": "yo‘qotmoq", "ex": "Не на́до *теря́ть* вре́мя!", "exUz": "Vaqtni yo‘qotmaslik kerak!", "pic": "🕳️", "pair": "потеря́ть"},
+        {"w": "лома́ть", "ipa": "ɫɐˈmatʲ", "pos": "v", "uz": "sindirmoq", "ex": "Нельзя́ *лома́ть* игру́шки.", "exUz": "O‘yinchoqlarni sindirish mumkin emas.", "pic": "💔", "pair": "слома́ть"},
+        {"w": "чини́ть", "ipa": "tɕɪˈnʲitʲ", "pos": "v", "uz": "tuzatmoq (buzilganini)", "ex": "Па́па уме́ет *чини́ть* велосипе́д.", "exUz": "Dadam velosipedni tuzata oladi.", "pic": "🔧", "pair": "почини́ть"},
+        {"w": "пря́тать", "ipa": "ˈprʲatətʲ", "pos": "v", "uz": "yashirmoq", "ex": "Кот лю́бит *пря́тать* мой носо́к.", "exUz": "Mushuk paypog‘imni yashirishni yaxshi ko‘radi.", "pic": "🙈", "pair": "спря́тать", "act": "Qo‘lingni orqangga yashir", "cmd": "Спрячь!"},
+        {"w": "па́дать", "ipa": "ˈpadətʲ", "pos": "v", "uz": "yiqilmoq, tushib ketmoq", "ex": "На льду легко́ *па́дать*.", "exUz": "Muzda yiqilish oson.", "pic": "🤕", "pair": "упа́сть"}
+      ],
+      "story": [["На Ма́рсе ста́рый дом. Кто тут жил?", "Marsda eski uy bor. Bu yerda kim yashagan?"], ["Кто́-то потеря́л ключи́ и слома́л стул.", "Kimdir kalitlarini yo‘qotgan, stulni sindirgan."], ["Э́то бы́ло о́чень давно́.", "Bu juda ko‘p yil oldin bo‘lgan."]] },
+    { "words": [
+        {"w": "приноси́ть", "ipa": "prʲɪnɐˈsʲitʲ", "pos": "v", "uz": "olib kelmoq", "ex": "Де́душка обеща́л *приноси́ть* арбу́з.", "exUz": "Bobom tarvuz olib kelishga va’da berdi.", "pic": "🍉", "pair": "принести́"},
+        {"w": "приходи́ть", "ipa": "prʲɪxɐˈdʲitʲ", "pos": "v", "uz": "kelmoq (piyoda)", "ex": "Не на́до *приходи́ть* по́здно.", "exUz": "Kech kelish kerak emas.", "pic": "🚪", "pair": "прийти́"},
+        {"w": "уходи́ть", "ipa": "ʊxɐˈdʲitʲ", "pos": "v", "uz": "ketmoq (piyoda)", "ex": "Мне пора́ *уходи́ть*.", "exUz": "Ketadigan vaqtim bo‘ldi.", "pic": "👋", "pair": "уйти́"},
+        {"w": "входи́ть", "ipa": "fxɐˈdʲitʲ", "pos": "v", "uz": "kirmoq", "ex": "Мо́жно *входи́ть* в класс?", "exUz": "Sinfga kirsam mumkinmi?", "pic": "🚪", "pair": "войти́"},
+        {"w": "выходи́ть", "ipa": "vɨxɐˈdʲitʲ", "pos": "v", "uz": "chiqmoq", "ex": "Пора́ *выходи́ть* из авто́буса.", "exUz": "Avtobusdan tushish vaqti bo‘ldi.", "pic": "🚌", "pair": "вы́йти", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"}
+      ],
+      "story": [["В до́ме ста́рый дневни́к.", "Uyda eski kundalik bor."], ["«Вчера́ пришёл капита́н. Он принёс се́мя».", "“Kecha kapitan keldi. U urug‘ olib keldi”."], ["Капита́н? Како́й капита́н?", "Kapitanmi? Qaysi kapitan?"]] },
+    { "words": [
+        {"w": "получа́ть", "ipa": "pəɫʊˈtɕatʲ", "pos": "v", "uz": "olmoq (kelgan narsani)", "ex": "Прия́тно *получа́ть* пи́сьма.", "exUz": "Xat olish yoqimli.", "pic": "📬", "pair": "получи́ть", "near": ["брать"]},
+        {"w": "посыла́ть", "ipa": "pəsɨˈɫatʲ", "pos": "v", "uz": "jo‘natmoq", "ex": "Я хочу́ *посыла́ть* откры́тку ба́бушке.", "exUz": "Buvimga otkritka jo‘natmoqchiman.", "pic": "📤", "pair": "посла́ть"},
+        {"w": "оставля́ть", "ipa": "ɐstɐvˈlʲatʲ", "pos": "v", "uz": "qoldirmoq", "ex": "Нельзя́ *оставля́ть* малыша́ одного́.", "exUz": "Kichkintoyni yolg‘iz qoldirish mumkin emas.", "pair": "оста́вить"},
+        {"w": "повторя́ть", "ipa": "pəftɐˈrʲatʲ", "pos": "v", "uz": "takrorlamoq", "ex": "На́до *повторя́ть* но́вые слова́.", "exUz": "Yangi so‘zlarni takrorlash kerak.", "pic": "🔁", "pair": "повтори́ть"},
+        {"w": "учи́ть", "ipa": "ʊˈtɕitʲ", "pos": "v", "uz": "yodlamoq, o‘rganmoq", "ex": "Я люблю́ *учи́ть* но́вые пе́сни.", "exUz": "Yangi qo‘shiq yodlashni yaxshi ko‘raman.", "pic": "📖", "pair": "вы́учить", "near": ["учи́ться"]}
+      ],
+      "story": [["Мо́мик повторя́ет после́днее сло́во: «Верну́сь».", "Momiq oxirgi so‘zni takrorladi: “Qaytaman”."], ["Капита́н оста́вил на столе́ часы́.", "Kapitan stolda soat qoldirgan."], ["Они́ иду́т не туда́!", "Soat... teskari yuryapti!"]] },
+    { "words": [
+        {"w": "случа́ться", "ipa": "sɫʊˈtɕatsːə", "pos": "v", "uz": "sodir bo‘lmoq", "ex": "Хоро́шее мо́жет *случа́ться* ка́ждый день.", "exUz": "Yaxshi narsa har kuni sodir bo‘lishi mumkin.", "pic": "✨", "pair": "случи́ться"},
+        {"w": "замеча́ть", "ipa": "zəmʲɪˈtɕatʲ", "pos": "v", "uz": "payqamoq", "ex": "На́до *замеча́ть* хоро́шее.", "exUz": "Yaxshilikni payqash kerak.", "pic": "👀", "pair": "заме́тить"},
+        {"w": "станови́ться", "ipa": "stənɐˈvʲitsːə", "pos": "v", "uz": "...ga aylanmoq, bo‘lmoq", "ex": "Дни начина́ют *станови́ться* тёплыми.", "exUz": "Kunlar iliq bo‘la boshladi.", "pic": "🌤️", "pair": "стать"},
+        {"w": "исчеза́ть", "ipa": "ɪɕːɪˈzatʲ", "pos": "v", "uz": "g‘oyib bo‘lmoq", "ex": "Фо́кусник уме́ет *исчеза́ть*.", "exUz": "Sehrgar g‘oyib bo‘la oladi.", "pic": "💨", "pair": "исче́знуть"},
+        {"w": "рожда́ться", "ipa": "rɐʐˈdatsːə", "pos": "v", "uz": "tug‘ilmoq", "ex": "Котя́та мо́гут *рожда́ться* весно́й и ле́том.", "exUz": "Mushukchalar bahorda ham, yozda ham tug‘iladi.", "pic": "🐣", "pair": "роди́ться"}
+      ],
+      "story": [["Мо́мик заме́тил: стул опя́ть це́лый.", "Momiq payqadi: stul yana butun."], ["Ста́рый дом стано́вится но́вым!", "Eski uy yangiga aylanyapti!"], ["Сего́дня ста́ло вчера́. Что случи́тся пото́м?", "Bugun kechaga aylandi. Keyin nima bo‘ladi?"]] },
+    { "words": [
+        {"w": "держа́ть", "ipa": "dʲɪrˈʐatʲ", "pos": "v", "uz": "ushlab turmoq", "ex": "На́до *держа́ть* малыша́ за ру́ку.", "exUz": "Kichkintoyni qo‘lidan ushlab turish kerak.", "pic": "🤝", "pair": "подержа́ть", "act": "Qo‘lingda shar ushlab turgandek qil", "cmd": "Держи́!"},
+        {"w": "толка́ть", "ipa": "tɐɫˈkatʲ", "pos": "v", "uz": "itarmoq", "ex": "Нельзя́ *толка́ть* друзе́й.", "exUz": "Do‘stlarni itarish mumkin emas.", "pic": "🫸", "pair": "толкну́ть", "act": "Devorni itargandek qil", "cmd": "Толкни́!"},
+        {"w": "тяну́ть", "ipa": "tʲɪˈnutʲ", "pos": "v", "uz": "tortmoq", "ex": "Верёвку на́до *тяну́ть* вме́сте!", "exUz": "Arqonni birga tortish kerak!", "pic": "🪢", "pair": "потяну́ть", "act": "Arqon tortgandek qil", "cmd": "Тяни́!"},
+        {"w": "стуча́ть", "ipa": "stʊˈtɕatʲ", "pos": "v", "uz": "taqillatmoq", "ex": "На́до *стуча́ть* в дверь.", "exUz": "Eshikni taqillatish kerak.", "pic": "✊", "pair": "постуча́ть", "act": "Stolni ikki marta taqillat", "cmd": "Постучи́!"},
+        {"w": "успева́ть", "ipa": "ʊspʲɪˈvatʲ", "pos": "v", "uz": "ulgurmoq", "ex": "На́до *успева́ть* на уро́к.", "exUz": "Darsga ulgurish kerak.", "pic": "⏱️", "pair": "успе́ть"}
+      ],
+      "story": [["В дверь стуча́т. Мо́мик де́ржит часы́.", "Eshik taqillayapti. Momiq soatni ushlab turibdi."], ["Вхо́дит молодо́й капита́н.", "Yosh kapitan kirib keldi."], ["У него́ лицо́ Мо́мика!", "Uning yuzi Momiqniki!"]] },
+    { "words": [
+        {"w": "давно́", "ipa": "dɐvˈno", "pos": "adv", "uz": "ancha oldin, anchadan beri", "ex": "Мы *давно́* живём в Ташке́нте.", "exUz": "Biz anchadan beri Toshkentda yashaymiz."},
+        {"w": "неда́вно", "ipa": "nʲɪˈdavnə", "pos": "adv", "uz": "yaqinda (bo‘lib o‘tgan)", "ex": "Я *неда́вно* был у ба́бушки.", "exUz": "Yaqinda buvimnikida bo‘ldim."},
+        {"w": "тогда́", "ipa": "tɐɡˈda", "pos": "adv", "uz": "o‘shanda, unda", "ex": "*Тогда́* я был ма́ленький.", "exUz": "O‘shanda men kichkina edim."},
+        {"w": "одна́жды", "ipa": "ɐdˈnaʐdɨ", "pos": "adv", "uz": "bir kuni, bir safar", "ex": "*Одна́жды* кот нашёл очки́.", "exUz": "Bir kuni mushuk ko‘zoynak topib oldi."},
+        {"w": "ра́ньше", "ipa": "ˈranʲʂɨ", "pos": "adv", "uz": "ilgari, avvalroq", "ex": "*Ра́ньше* здесь был лес.", "exUz": "Ilgari bu yer o‘rmon edi."}
+      ],
+      "story": [["«Я твой де́душка, Мо́мик», — говори́т он.", "“Men sening bobongman, Momiq”, — deydi u."], ["«Одна́жды я посади́л на Луне́ де́рево».", "“Bir kuni men Oyda daraxt ekkan edim”."], ["«Э́то де́рево — ва́ша ста́нция!»", "“O‘sha daraxt — sizning stansiyangiz!”"]] }
+  ]
+}

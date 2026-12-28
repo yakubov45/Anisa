@@ -1,0 +1,90 @@
+{
+  "id": "xavfsizlik",
+  "level": "A2",
+  "order": 19.16,
+  "title": "Xavfsizlik",
+  "pic": "🦺",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Favqulodda holat",
+      "words": [
+        {"w": "alarm", "ipa": "əˈlɑːm", "pos": "n", "uz": "xavf signali", "near": ["alarm clock"], "ex": "The *alarm* is ringing! Go outside!", "exUz": "Signal chalinyapti! Tashqariga chiq!", "pic": "🚨"},
+        {"w": "emergency", "ipa": "ɪˈmɜːdʒənsi", "pos": "n", "uz": "favqulodda holat", "ex": "In an *emergency*, call for help.", "exUz": "Favqulodda holatda yordamga chaqir.", "pic": "🆘"},
+        {"w": "first aid", "ipa": "ˌfɜːst ˈeɪd", "pos": "n", "uz": "birinchi yordam", "ex": "We learn *first aid* at school.", "exUz": "Maktabda birinchi yordamni o‘rganamiz.", "pic": "⛑️"},
+        {"w": "bandage", "ipa": "ˈbændɪdʒ", "pos": "n", "uz": "bint", "near": ["plaster"], "ex": "The nurse puts a *bandage* on my arm.", "exUz": "Hamshira qo‘limga bint bog‘laydi.", "pic": "🩹"},
+        {"w": "plaster", "ipa": "ˈplɑːstə", "pos": "n", "uz": "plastir, leykoplastir", "near": ["bandage"], "ex": "I need a *plaster* for my finger.", "exUz": "Barmog‘imga plastir kerak.", "scene": "Barmog‘ingni ozgina kesib olding. Ustiga nima yopishtirasan?"},
+        {"w": "smoke", "ipa": "sməʊk", "pos": "n", "uz": "tutun", "near": ["fire", "dust"], "ex": "There is *smoke* in the kitchen!", "exUz": "Oshxonada tutun bor!", "pic": "🌫️"}
+      ],
+      "story": [
+        ["Tom’s class is with firefighters for one day.", "Tomning sinfi bir kunga o‘t o‘chiruvchilar yonida."],
+        ["“Today you are my team,” says Firefighter Sara.", "“Bugun siz mening jamoamsiz”, — deydi o‘t o‘chiruvchi Sara."],
+        ["Suddenly the alarm rings. Is it a game?", "Birdan signal chalinadi. Bu o‘yinmi?"]
+      ]
+    },
+    {
+      "title": "Himoya anjomlari",
+      "words": [
+        {"w": "helmet", "ipa": "ˈhelmɪt", "pos": "n", "uz": "dubulg‘a, kaska", "ex": "Wear a *helmet* on your bike.", "exUz": "Velosipedda kaska kiy.", "pic": "🪖"},
+        {"w": "life jacket", "ipa": "ˈlaɪf dʒækɪt", "pos": "n", "uz": "qutqaruv nimchasi", "ex": "Put on a *life jacket* in the boat.", "exUz": "Qayiqda qutqaruv nimchasini kiy.", "pic": "🦺", "hook": "Life — hayot, jacket — kurtka: hayotni saqlaydigan kurtka."},
+        {"w": "fire extinguisher", "ipa": "ˈfaɪər ɪkstɪŋɡwɪʃə", "pos": "n", "uz": "o‘t o‘chirgich", "ex": "The *fire extinguisher* is on the wall.", "exUz": "O‘t o‘chirgich devorda.", "pic": "🧯"},
+        {"w": "torch", "ipa": "tɔːtʃ", "pos": "n", "uz": "qo‘l chirog‘i, fonar", "syn": ["flashlight"], "near": ["lamp"], "ex": "Take a *torch*, it is dark there.", "exUz": "Fonar ol, u yer qorong‘i.", "pic": "🔦"},
+        {"w": "rope", "ipa": "rəʊp", "pos": "n", "uz": "arqon", "ex": "This *rope* is long and strong.", "exUz": "Bu arqon uzun va mustahkam.", "pic": "🪢"},
+        {"w": "matches", "ipa": "ˈmætʃɪz", "pos": "n", "uz": "gugurt", "ex": "*Matches* are not toys!", "exUz": "Gugurt o‘yinchoq emas!", "scene": "Kichkina quti, ichida boshi jigarrang cho‘plar. Bolalar unga tegmaydi."}
+      ],
+      "story": [
+        ["“It is not a game!” says Sara. “Take your helmets!”", "“Bu o‘yin emas! — deydi Sara. — Kaskalarni oling!”"],
+        ["There is smoke behind the trees.", "Daraxtlar ortida tutun bor."],
+        ["Tom takes a torch and a rope. They run.", "Tom fonar va arqonni oladi. Ular yugurishadi."]
+      ]
+    },
+    {
+      "title": "Nima bo‘ldi?",
+      "words": [
+        {"w": "slip", "ipa": "slɪp", "pos": "v", "uz": "sirpanib ketmoq", "near": ["fall"], "ex": "Don’t *slip* on the ice!", "exUz": "Muzda sirpanib ketma!", "pic": "🧊"},
+        {"w": "burn", "ipa": "bɜːn", "pos": "v", "uz": "kuydirmoq", "ex": "Don’t *burn* your hand on the stove.", "exUz": "Plitada qo‘lingni kuydirib olma.", "pic": "🔥"},
+        {"w": "bleed", "ipa": "bliːd", "pos": "v", "uz": "qonamoq", "ex": "My nose can *bleed* in hot weather.", "exUz": "Issiqda burnim qonashi mumkin.", "pic": "🩸"},
+        {"w": "drown", "ipa": "draʊn", "pos": "v", "uz": "cho‘kmoq (suvga)", "ex": "Children can *drown* in deep water.", "exUz": "Bolalar chuqur suvda cho‘kib ketishi mumkin.", "scene": "Chuqur suv, suzishni bilmaydi va qutqaruv nimchasi yo‘q. Nima bo‘lishi mumkin?"},
+        {"w": "escape", "ipa": "ɪˈskeɪp", "pos": "v", "uz": "qochib qutulmoq", "near": ["run"], "ex": "We must *escape* from the fire.", "exUz": "Olovdan qochib qutulishimiz kerak.", "pic": "🏃"},
+        {"w": "rescue", "ipa": "ˈreskjuː", "pos": "v", "uz": "qutqarmoq", "near": ["save"], "ex": "Firefighters *rescue* people and animals.", "exUz": "O‘t o‘chiruvchilar odam va hayvonlarni qutqaradi.", "pic": "🚒"}
+      ],
+      "story": [
+        ["A small house is burning. “Help!” shouts someone.", "Kichkina uycha yonyapti. “Yordam bering!” — deb baqiradi kimdir."],
+        ["Sara takes the fire extinguisher. The fire is weak now.", "Sara o‘t o‘chirgichni oladi. Olov endi kuchsiz."],
+        ["On the roof there is... a goat with a red scarf!", "Tomda esa... qizil sharfli echki turibdi!"]
+      ]
+    },
+    {
+      "title": "Xavfli narsalar",
+      "words": [
+        {"w": "sharp", "ipa": "ʃɑːp", "pos": "adj", "uz": "o‘tkir", "ex": "The knife is very *sharp*.", "exUz": "Pichoq juda o‘tkir.", "pic": "🔪"},
+        {"w": "slippery", "ipa": "ˈslɪpəri", "pos": "adj", "uz": "sirpanchiq", "ex": "The wet floor is *slippery*.", "exUz": "Ho‘l pol sirpanchiq.", "pic": "🍌", "hook": "Slip — sirpanmoq, slippery — sirpanchiq."},
+        {"w": "poisonous", "ipa": "ˈpɔɪzənəs", "pos": "adj", "uz": "zaharli", "ex": "This mushroom is *poisonous*.", "exUz": "Bu qo‘ziqorin zaharli.", "pic": "☠️"},
+        {"w": "forbidden", "ipa": "fəˈbɪdn", "pos": "adj", "uz": "taqiqlangan", "ex": "Swimming here is *forbidden*.", "exUz": "Bu yerda cho‘milish taqiqlangan.", "pic": "🚫"},
+        {"w": "electric", "ipa": "ɪˈlektrɪk", "pos": "adj", "uz": "elektr", "ex": "The *electric* cable is dangerous.", "exUz": "Elektr simi xavfli.", "pic": "⚡"},
+        {"w": "injured", "ipa": "ˈɪndʒəd", "pos": "adj", "uz": "jarohatlangan", "ex": "The *injured* bird can’t fly.", "exUz": "Jarohatlangan qush ucha olmaydi.", "pic": "🤕"}
+      ],
+      "story": [
+        ["“The roof is slippery! Don’t move!” says Tom.", "“Uyning tomi sirpanchiq! Qimirlama!” — deydi Tom."],
+        ["He throws the rope. The goat catches it with its teeth.", "U arqonni otadi. Echki uni tishi bilan ushlaydi."],
+        ["One, two, three... Jump!", "Bir, ikki, uch... Sakra!"]
+      ]
+    },
+    {
+      "title": "Ogohlantirish",
+      "words": [
+        {"w": "warning", "ipa": "ˈwɔːnɪŋ", "pos": "n", "uz": "ogohlantirish", "ex": "Read the *warning* on the bottle.", "exUz": "Idishdagi ogohlantirishni o‘qi.", "pic": "⚠️"},
+        {"w": "instruction", "ipa": "ɪnˈstrʌkʃn", "pos": "n", "uz": "ko‘rsatma", "ex": "Follow every *instruction*, please.", "exUz": "Iltimos, har bir ko‘rsatmaga amal qil.", "pic": "📋"},
+        {"w": "watch out", "ipa": "ˌwɒtʃ ˈaʊt", "pos": "v", "uz": "ehtiyot bo‘lmoq", "ex": "*Watch out*! A car is coming!", "exUz": "Ehtiyot bo‘l! Mashina kelyapti!", "pic": "👀"},
+        {"w": "look both ways", "ipa": "ˌlʊk bəʊθ ˈweɪz", "pos": "phr", "uz": "ikki tomonga qaramoq", "ex": "*Look both ways* at the road.", "exUz": "Yo‘lda ikki tomonga qara.", "scene": "Yo‘ldan o‘tishdan oldin boshingni chapga, keyin o‘ngga burasan."},
+        {"w": "keep away", "ipa": "ˌkiːp əˈweɪ", "pos": "v", "uz": "yaqinlashmaslik", "ex": "*Keep away* from the hot stove.", "exUz": "Issiq plitaga yaqinlashma.", "pic": "✋"},
+        {"w": "stay calm", "ipa": "ˌsteɪ ˈkɑːm", "pos": "v", "uz": "vahimaga tushmaslik", "ex": "*Stay calm* and call your parents.", "exUz": "Vahimaga tushma va ota-onangga qo‘ng‘iroq qil.", "pic": "🧘"}
+      ],
+      "story": [
+        ["The goat is safe. It eats Sara’s instructions.", "Echki omon. U Saraning ko‘rsatma qog‘ozini yeyapti."],
+        ["“You stayed calm, team. Good job!” says Sara.", "“Vahimaga tushmadingiz, jamoa. Qoyil!” — deydi Sara."],
+        ["The goat gets a small helmet. Now it is a firefighter too!", "Echkiga kichkina kaska berishadi. Endi u ham o‘t o‘chiruvchi!"]
+      ]
+    }
+  ]
+}

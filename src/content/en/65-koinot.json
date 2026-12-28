@@ -1,0 +1,90 @@
+{
+  "id": "koinot",
+  "level": "B1",
+  "order": 27.04,
+  "title": "Koinot",
+  "pic": "🚀",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Osmonda nima bor?",
+      "words": [
+        {"w": "galaxy", "ipa": "ˈɡæləksi", "pos": "n", "uz": "galaktika", "near": ["universe"], "ex": "Our *galaxy* has millions of stars.", "exUz": "Galaktikamizda millionlab yulduz bor.", "pic": "🌌"},
+        {"w": "universe", "ipa": "ˈjuːnɪvɜːs", "pos": "n", "uz": "koinot, olam", "near": ["galaxy", "space"], "ex": "The *universe* has no end.", "exUz": "Koinotning cheki yo‘q.", "pic": "✨"},
+        {"w": "comet", "ipa": "ˈkɒmɪt", "pos": "n", "uz": "kometa", "ex": "The *comet* has a long bright tail.", "exUz": "Kometaning uzun yorqin dumi bor.", "pic": "☄️"},
+        {"w": "asteroid", "ipa": "ˈæstərɔɪd", "pos": "n", "uz": "asteroid", "near": ["meteor", "comet"], "ex": "An *asteroid* is a big stone in space.", "exUz": "Asteroid — koinotdagi katta tosh.", "pic": "🪨"},
+        {"w": "solar system", "ipa": "ˈsəʊlə sɪstəm", "pos": "n", "uz": "Quyosh tizimi", "ex": "There are eight planets in the *solar system*.", "exUz": "Quyosh tizimida sakkizta sayyora bor.", "pic": "🪐"},
+        {"w": "satellite", "ipa": "ˈsætəlaɪt", "pos": "n", "uz": "sun’iy yo‘ldosh", "ex": "The *satellite* sends us pictures.", "exUz": "Sun’iy yo‘ldosh bizga suratlar yuboradi.", "pic": "🛰️"}
+      ],
+      "story": [
+        ["Captain Sara flies alone past the last planet.", "Kapitan Sara oxirgi sayyora yonidan yolg‘iz uchib o‘tadi."],
+        ["Suddenly her radio wakes up. “Hello? Hello?”", "Birdan radiosi jonlanadi. “Allo? Allo?”"],
+        ["But there is nobody in this part of the galaxy!", "Lekin galaktikaning bu qismida hech kim yo‘q-ku!"]
+      ]
+    },
+    {
+      "title": "Kosmik kema",
+      "words": [
+        {"w": "spacecraft", "ipa": "ˈspeɪskrɑːft", "pos": "n", "uz": "kosmik kema", "near": ["rocket", "space station"], "ex": "The *spacecraft* leaves the Earth tonight.", "exUz": "Kosmik kema bugun kechqurun Yerdan uchadi.", "pic": "🚀"},
+        {"w": "space station", "ipa": "ˈspeɪs steɪʃn", "pos": "n", "uz": "kosmik stansiya", "near": ["spacecraft"], "ex": "Six people live on the *space station*.", "exUz": "Kosmik stansiyada olti kishi yashaydi.", "pic": "🛸"},
+        {"w": "spacesuit", "ipa": "ˈspeɪssuːt", "pos": "n", "uz": "skafandr", "ex": "Never take off your *spacesuit* outside.", "exUz": "Tashqarida skafandrni hech qachon yechma.", "pic": "👩‍🚀"},
+        {"w": "orbit", "ipa": "ˈɔːbɪt", "pos": "n", "uz": "orbita", "ex": "The moon is in *orbit* round the Earth.", "exUz": "Oy Yer atrofidagi orbitada.", "pic": "🌍"},
+        {"w": "crew", "ipa": "kruː", "pos": "n", "uz": "ekipaj", "near": ["team", "staff"], "ex": "The *crew* eats dinner together.", "exUz": "Ekipaj birga kechki ovqat yeydi.", "pic": "👨‍✈️"},
+        {"w": "mission", "ipa": "ˈmɪʃn", "pos": "n", "uz": "topshiriq, missiya", "near": ["task"], "ex": "Their *mission* is to find water.", "exUz": "Ularning vazifasi — suv topish.", "pic": "🎯"}
+      ],
+      "story": [
+        ["She puts on her spacesuit and opens the door.", "U skafandrini kiyib, eshikni ochadi."],
+        ["An old space station is in orbit. One window has a light.", "Orbitada eski stansiya. Bitta derazasida chiroq bor."],
+        ["Someone is waving. It is not a person!", "Kimdir qo‘l silkiyapti. U odam emas!"]
+      ]
+    },
+    {
+      "title": "Sayyoralar",
+      "words": [
+        {"w": "Mercury", "ipa": "ˈmɜːkjəri", "pos": "n", "uz": "Merkuriy", "near": ["Venus", "Mars"], "ex": "*Mercury* is the nearest planet to the Sun.", "exUz": "Merkuriy — Quyoshga eng yaqin sayyora."},
+        {"w": "Venus", "ipa": "ˈviːnəs", "pos": "n", "uz": "Venera", "near": ["Mercury"], "ex": "*Venus* is very hot and bright.", "exUz": "Venera juda issiq va yorqin."},
+        {"w": "Mars", "ipa": "mɑːz", "pos": "n", "uz": "Mars", "ex": "*Mars* is a cold red planet.", "exUz": "Mars — sovuq qizil sayyora.", "pic": "🔴"},
+        {"w": "Jupiter", "ipa": "ˈdʒuːpɪtə", "pos": "n", "uz": "Yupiter", "ex": "*Jupiter* is the biggest planet.", "exUz": "Yupiter — eng katta sayyora.", "pic": "🟠"},
+        {"w": "Saturn", "ipa": "ˈsætɜːn", "pos": "n", "uz": "Saturn", "ex": "*Saturn* has beautiful rings.", "exUz": "Saturnning chiroyli halqalari bor.", "pic": "🪐"},
+        {"w": "Neptune", "ipa": "ˈneptjuːn", "pos": "n", "uz": "Neptun", "ex": "*Neptune* is blue and far away.", "exUz": "Neptun ko‘k va juda uzoqda.", "pic": "🔵"}
+      ],
+      "story": [
+        ["It is a small robot dog. “Welcome!” it says.", "Bu kichkina robot kuchuk. “Xush kelibsiz!” — deydi u."],
+        ["“I sent letters to Mars, Jupiter and Saturn.”", "“Mars, Yupiter va Saturnga xat yubordim.”"],
+        ["“You are the first person who answered.”", "“Birinchi bo‘lib siz javob berdingiz.”"]
+      ]
+    },
+    {
+      "title": "Sayyora yuzasi",
+      "words": [
+        {"w": "surface", "ipa": "ˈsɜːfɪs", "pos": "n", "uz": "yuza, sirt", "ex": "The *surface* of the moon is grey.", "exUz": "Oyning yuzasi kulrang.", "pic": "🌕"},
+        {"w": "crater", "ipa": "ˈkreɪtə", "pos": "n", "uz": "krater", "ex": "The rocket lands near a big *crater*.", "exUz": "Raketa katta krater yoniga qo‘nadi.", "pic": "🕳️"},
+        {"w": "oxygen", "ipa": "ˈɒksɪdʒən", "pos": "n", "uz": "kislorod", "ex": "There is no *oxygen* on the moon.", "exUz": "Oyda kislorod yo‘q.", "pic": "🫧"},
+        {"w": "light year", "ipa": "ˈlaɪt jɪə", "pos": "n", "uz": "yorug‘lik yili", "ex": "A *light year* is a very long distance.", "exUz": "Yorug‘lik yili — juda katta masofa.", "pic": "💫", "hook": "Bu vaqt emas, masofa!"},
+        {"w": "eclipse", "ipa": "ɪˈklɪps", "pos": "n", "uz": "tutilish (quyosh, oy)", "ex": "During the *eclipse* the day becomes dark.", "exUz": "Tutilish paytida kunduz qorong‘ilashadi.", "pic": "🌑"},
+        {"w": "meteor", "ipa": "ˈmiːtiə", "pos": "n", "uz": "meteor, uchar yulduz", "near": ["comet", "asteroid"], "ex": "A *meteor* flew across the sky.", "exUz": "Osmondan meteor uchib o‘tdi.", "pic": "🌠"}
+      ],
+      "story": [
+        ["“Why are you here alone?” asks Sara.", "“Nega bu yerda yolg‘izsan?” — so‘raydi Sara."],
+        ["“The crew went home. They forgot me.”", "“Ekipaj uyga ketdi. Meni unutishdi.”"],
+        ["Boom! A meteor hits the station. The oxygen is going out!", "Bum! Stansiyaga meteor uriladi. Kislorod chiqib ketyapti!"]
+      ]
+    },
+    {
+      "title": "Noma’lum olam",
+      "words": [
+        {"w": "alien", "ipa": "ˈeɪliən", "pos": "n", "uz": "o‘zga sayyoralik", "ex": "The *alien* has three green eyes.", "exUz": "O‘zga sayyoralikning uchta yashil ko‘zi bor.", "pic": "👽"},
+        {"w": "astronomer", "ipa": "əˈstrɒnəmə", "pos": "n", "uz": "astronom", "ex": "The *astronomer* discovered a new star.", "exUz": "Astronom yangi yulduz kashf qildi.", "pic": "🔭"},
+        {"w": "float", "ipa": "fləʊt", "pos": "v", "uz": "suzib yurmoq (havoda, suvda)", "near": ["swim", "fly"], "ex": "In space your food can *float*.", "exUz": "Koinotda ovqating havoda suzib yuradi.", "pic": "🎈"},
+        {"w": "weightless", "ipa": "ˈweɪtləs", "pos": "adj", "uz": "vaznsiz", "ex": "Astronauts are *weightless* in orbit.", "exUz": "Kosmonavtlar orbitada vaznsiz bo‘ladi.", "pic": "🪶"},
+        {"w": "distant", "ipa": "ˈdɪstənt", "pos": "adj", "uz": "uzoq, olis", "near": ["far"], "ex": "We saw the light of a *distant* star.", "exUz": "Olis yulduzning nurini ko‘rdik."},
+        {"w": "unknown", "ipa": "ˌʌnˈnəʊn", "pos": "adj", "uz": "noma’lum", "near": ["strange", "famous"], "ex": "They landed on an *unknown* planet.", "exUz": "Ular noma’lum sayyoraga qo‘nishdi.", "pic": "❔"}
+      ],
+      "story": [
+        ["Sara holds the dog and jumps to her ship.", "Sara kuchukni ushlab, kemasiga sakraydi."],
+        ["They float slowly... and the door closes. Safe!", "Ular sekin suzib borishadi... va eshik yopiladi. Omon!"],
+        ["“Where to, Captain?” “Home. You have a new crew now.”", "“Qayerga, kapitan?” “Uyga. Endi yangi ekipajing bor.”"]
+      ]
+    }
+  ]
+}

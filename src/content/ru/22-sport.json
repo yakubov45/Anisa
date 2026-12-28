@@ -1,0 +1,69 @@
+{
+  "id": "sport",
+  "level": "A1",
+  "order": 22,
+  "title": "Sport",
+  "pic": "🏆",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "спорт", "ipa": "sport", "pos": "n", "uz": "sport", "ex": "Мы с бра́том лю́бим *спорт*.", "exUz": "Akam bilan sportni yaxshi ko‘ramiz.", "pic": "🏅", "g": "m"},
+        {"w": "спортсме́н", "ipa": "spɐrtsˈmʲen", "pos": "n", "uz": "sportchi", "ex": "Мой дя́дя — си́льный *спортсме́н*.", "exUz": "Amakim — kuchli sportchi.", "pic": "🏃‍♂️", "g": "m", "pl": "спортсме́ны"},
+        {"w": "кома́нда", "ipa": "kɐˈmandə", "pos": "n", "uz": "jamoa", "ex": "На́ша *кома́нда* са́мая весёлая.", "exUz": "Jamoamiz eng quvnoq jamoa.", "pic": "👥", "g": "f", "pl": "кома́нды"},
+        {"w": "тре́нер", "ipa": "ˈtrʲenʲɪr", "pos": "n", "uz": "murabbiy", "ex": "Наш *тре́нер* о́чень до́брый.", "exUz": "Murabbiyimiz juda mehribon.", "g": "m", "pl": "тре́неры"},
+        {"w": "игро́к", "ipa": "ɪˈɡrok", "pos": "n", "uz": "o‘yinchi (sportda)", "ex": "Он хоро́ший *игро́к*.", "exUz": "U yaxshi o‘yinchi.", "pic": "⛹️", "g": "m", "pl": "игроки́"},
+        {"w": "гол", "ipa": "ɡoɫ", "pos": "n", "uz": "gol", "ex": "Ура́, э́то *гол*!", "exUz": "Ura, bu gol!", "pic": "🥅", "g": "m", "pl": "голы́"}
+      ],
+      "story": [["На ста́нции сего́дня футбо́л!", "Bugun stansiyada futbol!"], ["Но в кома́нде нет одного́ игрока́.", "Lekin jamoada bitta o‘yinchi yetishmayapti."], ["«Мо́мик, иди́ к нам!»", "“Momiq, bizga kel!”"]] },
+    { "words": [
+        {"w": "баскетбо́л", "ipa": "bəskʲɪdˈboɫ", "pos": "n", "uz": "basketbol", "ex": "По́сле уро́ков у нас *баскетбо́л*.", "exUz": "Darsdan keyin bizda basketbol bor.", "pic": "🏀", "g": "m"},
+        {"w": "волейбо́л", "ipa": "vəlʲɪjˈboɫ", "pos": "n", "uz": "voleybol", "ex": "На пля́же идёт *волейбо́л*.", "exUz": "Plyajda voleybol bo‘lyapti.", "pic": "🏐", "g": "m"},
+        {"w": "те́ннис", "ipa": "ˈtʲenʲːɪs", "pos": "n", "uz": "tennis", "ex": "Па́па лю́бит *те́ннис*.", "exUz": "Dadam tennisni yaxshi ko‘radi.", "pic": "🎾", "g": "m"},
+        {"w": "хокке́й", "ipa": "xɐkˈkʲej", "pos": "n", "uz": "xokkey", "ex": "Зимо́й мы смо́трим *хокке́й*.", "exUz": "Qishda biz xokkey ko‘ramiz.", "pic": "🏒", "g": "m"},
+        {"w": "ша́хматы", "ipa": "ˈʂaxmətɨ", "pos": "n", "uz": "shaxmat", "ex": "Де́душка лю́бит *ша́хматы*.", "exUz": "Bobom shaxmatni yaxshi ko‘radi.", "pic": "♟️", "g": "pl"},
+        {"w": "бокс", "ipa": "boks", "pos": "n", "uz": "boks", "ex": "*Бокс* — э́то тру́дный спорт.", "exUz": "Boks — qiyin sport.", "pic": "🥊", "g": "m"}
+      ],
+      "story": [["На ста́нции мяч лети́т вверх!", "Stansiyada to‘p tepaga uchadi!"], ["Футбо́л, баскетбо́л — всё в во́здухе.", "Futbol, basketbol — hammasi havoda."], ["«А где мяч?» Мяч на ла́мпе!", "“To‘p qani?” To‘p chiroq ustida!"]] },
+    { "words": [
+        {"w": "пла́вание", "ipa": "ˈpɫavənʲɪje", "pos": "n", "uz": "suzish", "ex": "Моя́ сестра́ лю́бит *пла́вание*.", "exUz": "Singlim suzishni yaxshi ko‘radi.", "pic": "🏊‍♀️", "g": "n"},
+        {"w": "гимна́стика", "ipa": "ɡʲɪmˈnastʲɪkə", "pos": "n", "uz": "gimnastika", "ex": "По утра́м у нас *гимна́стика*.", "exUz": "Ertalablari bizda gimnastika bo‘ladi.", "pic": "🤸", "g": "f"},
+        {"w": "борьба́", "ipa": "bɐrʲˈba", "pos": "n", "uz": "kurash", "ex": "Наш люби́мый спорт — *борьба́*.", "exUz": "Sevimli sportimiz — kurash.", "pic": "🤼", "g": "f"},
+        {"w": "бег", "ipa": "bʲek", "pos": "n", "uz": "yugurish", "ex": "У́тром у меня́ *бег* в па́рке.", "exUz": "Ertalab men parkda yuguraman.", "pic": "👟", "g": "m"},
+        {"w": "лы́жи", "ipa": "ˈɫɨʐɨ", "pos": "n", "uz": "chang‘i", "ex": "Зимо́й па́па берёт *лы́жи*.", "exUz": "Qishda dadam chang‘i oladi.", "pic": "🎿", "g": "pl"},
+        {"w": "коньки́", "ipa": "kɐnʲˈkʲi", "pos": "n", "uz": "konki", "ex": "Мне нужны́ но́вые *коньки́*.", "exUz": "Menga yangi konki kerak.", "pic": "⛸️", "g": "m", "pl": "коньки́"}
+      ],
+      "story": [["Тре́нер — ста́рый космона́вт.", "Murabbiy — keksa kosmonavt."], ["«Снача́ла бег! Пото́м пла́вание в во́здухе!»", "“Avval yugurish! Keyin havoda suzish!”"], ["Мо́мик лети́т... пря́мо в торт!", "Momiq uchib ketyapti... to‘g‘ri tortga!"]] },
+    { "words": [
+        {"w": "побе́да", "ipa": "pɐˈbʲedə", "pos": "n", "uz": "g‘alaba", "ex": "Ура́, э́то на́ша *побе́да*!", "exUz": "Ura, bu bizning g‘alabamiz!", "pic": "✌️", "g": "f", "pl": "побе́ды"},
+        {"w": "меда́ль", "ipa": "mʲɪˈdalʲ", "pos": "n", "uz": "medal", "ex": "У бра́та больша́я *меда́ль*.", "exUz": "Akamning katta medali bor.", "pic": "🥇", "g": "f", "pl": "меда́ли"},
+        {"w": "ку́бок", "ipa": "ˈkubək", "pos": "n", "uz": "kubok", "ex": "На́ша кома́нда берёт *ку́бок*.", "exUz": "Jamoamiz kubokni oldi.", "pic": "🏆", "g": "m", "pl": "ку́бки"},
+        {"w": "матч", "ipa": "matɕ", "pos": "n", "uz": "o‘yin, match", "ex": "Сего́дня ва́жный *матч*.", "exUz": "Bugun muhim o‘yin bor.", "pic": "🏟️", "g": "m", "pl": "ма́тчи"},
+        {"w": "фина́л", "ipa": "fʲɪˈnaɫ", "pos": "n", "uz": "final", "ex": "За́втра большо́й *фина́л*!", "exUz": "Ertaga katta final!", "g": "m", "pl": "фина́лы"}
+      ],
+      "story": [["Матч! Два — два.", "O‘yin! Ikki — ikki."], ["После́дняя мину́та. Мяч у Мо́мика!", "Oxirgi daqiqa. To‘p Momiqda!"], ["Но что э́то? Воро́та закры́ты!", "Lekin bu nima? Darvoza yopiq!"]] },
+    { "words": [
+        {"w": "воро́та", "ipa": "vɐˈrotə", "pos": "n", "uz": "darvoza", "ex": "Мяч лети́т пря́мо в *воро́та*!", "exUz": "To‘p to‘g‘ri darvozaga uchyapti!", "pic": "🥅", "g": "pl"},
+        {"w": "се́тка", "ipa": "ˈsʲetkə", "pos": "n", "uz": "to‘r", "ex": "На площа́дке но́вая *се́тка*.", "exUz": "Maydonchada yangi to‘r bor.", "g": "f", "pl": "се́тки"},
+        {"w": "раке́тка", "ipa": "rɐˈkʲetkə", "pos": "n", "uz": "raketka", "ex": "У меня́ лёгкая *раке́тка*.", "exUz": "Raketkam yengil.", "pic": "🏓", "g": "f", "pl": "раке́тки"},
+        {"w": "шлем", "ipa": "ʂlʲem", "pos": "n", "uz": "shlem, dubulg‘a", "ex": "На велосипе́де ну́жен *шлем*.", "exUz": "Velosipedda shlem kerak.", "pic": "⛑️", "g": "m", "pl": "шле́мы"},
+        {"w": "кроссо́вки", "ipa": "krɐsˈsofkʲɪ", "pos": "n", "uz": "krossovka", "ex": "У меня́ бе́лые *кроссо́вки*.", "exUz": "Mening krossovkam oq.", "pic": "👟", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["В воро́тах сиди́т кот в шле́ме.", "Darvozada shlem kiygan mushuk o‘tiribdi."], ["«Я не игро́к. Я тут сплю».", "“Men o‘yinchi emasman. Men bu yerda uxlayman”."], ["Все смею́тся. Матч ещё идёт!", "Hamma kulyapti. O‘yin hali davom etyapti!"]] },
+    { "words": [
+        {"w": "броса́ть", "ipa": "brɐˈsatʲ", "pos": "v", "uz": "otmoq, tashlamoq", "ex": "Нельзя́ *броса́ть* мяч в окно́.", "exUz": "To‘pni derazaga otish mumkin emas.", "pair": "бро́сить", "act": "Ko‘rinmas to‘pni ot"},
+        {"w": "лови́ть", "ipa": "ɫɐˈvʲitʲ", "pos": "v", "uz": "tutib olmoq", "ex": "Кот лю́бит *лови́ть* мяч.", "exUz": "Mushuk to‘pni tutishni yaxshi ko‘radi.", "pair": "пойма́ть", "act": "Ko‘rinmas to‘pni ilib ol"},
+        {"w": "побежда́ть", "ipa": "pəbʲɪʐˈdatʲ", "pos": "v", "uz": "yutmoq, g‘alaba qilmoq", "ex": "Мы лю́бим *побежда́ть* вме́сте.", "exUz": "Biz birga yutishni yaxshi ko‘ramiz.", "pic": "🏆", "pair": "победи́ть", "act": "Ikki qo‘lingni baland ko‘tar"},
+        {"w": "ката́ться", "ipa": "kɐˈtatsːə", "pos": "v", "uz": "uchmoq (konkida, velosipedda)", "ex": "Я люблю́ *ката́ться* на велосипе́де.", "exUz": "Men velosiped uchishni yaxshi ko‘raman.", "pic": "🚴", "pair": "поката́ться", "act": "Velosiped haydagandek oyog‘ingni aylantir"},
+        {"w": "тренирова́ться", "ipa": "trʲɪnʲɪrɐˈvatsːə", "pos": "v", "uz": "mashq qilmoq", "ex": "На́до мно́го *тренирова́ться*.", "exUz": "Ko‘p mashq qilish kerak.", "pic": "🏋️", "pair": "потренирова́ться", "act": "3 marta o‘tirib tur", "cmd": "Трениру́йся!", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"}
+      ],
+      "story": [["Мо́мик броса́ет мяч. Кот лю́бит лови́ть!", "Momiq to‘pni otdi. Mushuk esa tutishni yaxshi ko‘radi!"], ["Кот лети́т за мячо́м... Воро́та откры́ты!", "Mushuk to‘p ortidan uchdi... Darvoza ochiq!"], ["Гол! Побе́да! Но где ку́бок?", "Gol! G‘alaba! Lekin kubok qani?"]] },
+    { "words": [
+        {"w": "ло́вкий", "ipa": "ˈɫofkʲɪj", "pos": "adj", "uz": "epchil", "ex": "Кот бы́стрый и *ло́вкий*.", "exUz": "Mushuk tez va epchil."},
+        {"w": "сме́лый", "ipa": "ˈsmʲeɫɨj", "pos": "adj", "uz": "jasur", "ex": "Космона́вт си́льный и *сме́лый*.", "exUz": "Kosmonavt kuchli va jasur.", "pic": "🦸"},
+        {"w": "заря́дка", "ipa": "zɐˈrʲatkə", "pos": "n", "uz": "badantarbiya", "ex": "У́тром у нас весёлая *заря́дка*.", "exUz": "Ertalab bizda quvnoq badantarbiya bo‘ladi.", "pic": "🤸‍♂️", "g": "f", "pl": "заря́дки"},
+        {"w": "пра́вило", "ipa": "ˈpravʲɪɫə", "pos": "n", "uz": "qoida", "ex": "Э́то ва́жное *пра́вило* и́гры.", "exUz": "Bu o‘yinning muhim qoidasi.", "pic": "📏", "g": "n", "pl": "пра́вила"},
+        {"w": "упражне́ние", "ipa": "ʊprɐʐˈnʲenʲɪje", "pos": "n", "uz": "mashq", "ex": "Э́то *упражне́ние* о́чень лёгкое.", "exUz": "Bu mashq juda oson.", "pic": "💪", "g": "n", "pl": "упражне́ния"}
+      ],
+      "story": [["В ку́бке спит ма́ленькая мы́шка.", "Kubokda kichkina sichqoncha uxlayapti."], ["«Ой! У меня́ заря́дка то́лько в де́сять».", "“Voy! Badantarbiyam faqat soat o‘nda”."], ["На ку́бке слова́: «Са́мый сме́лый — ты».", "Kubokda yozuv bor: “Eng jasuri — sensan”."]] }
+  ]
+}

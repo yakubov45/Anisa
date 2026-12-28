@@ -1,0 +1,87 @@
+{
+  "id": "pul-tejash",
+  "level": "B1",
+  "order": 53,
+  "title": "Pulni tejash",
+  "pic": "🐷",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "копи́лка", "ipa": "kɐˈpʲiɫkə", "pos": "n", "uz": "pul qutisi, kopilka", "ex": "У меня́ есть *копи́лка* в фо́рме кота́.", "exUz": "Mushuk shaklidagi pul qutim bor.", "pic": "🐷", "g": "f", "pl": "копи́лки"},
+        {"w": "бюдже́т", "ipa": "bʲʊdˈʐɛt", "pos": "n", "uz": "byudjet", "ex": "Ма́ма счита́ет семе́йный *бюдже́т*.", "exUz": "Oyim oila byudjetini hisoblayapti.", "pic": "🧮", "g": "m", "pl": "бюдже́ты"},
+        {"w": "дохо́д", "ipa": "dɐˈxot", "pos": "n", "uz": "daromad", "ex": "Магази́н прино́сит хоро́ший *дохо́д*.", "exUz": "Do‘kon yaxshi daromad keltiradi.", "pic": "📈", "g": "m", "pl": "дохо́ды"},
+        {"w": "расхо́д", "ipa": "rɐsˈxot", "pos": "n", "uz": "xarajat", "ex": "Но́вый телефо́н — большо́й *расхо́д*.", "exUz": "Yangi telefon — katta xarajat.", "pic": "📉", "g": "m", "pl": "расхо́ды"},
+        {"w": "су́мма", "ipa": "ˈsumːə", "pos": "n", "uz": "summa, miqdor", "ex": "Кака́я *су́мма* на че́ке?", "exUz": "Chekdagi summa qancha?", "pic": "🧾", "g": "f", "pl": "су́ммы"},
+        {"w": "сбереже́ния", "ipa": "zbʲɪrʲɪˈʐɛnʲɪjə", "pos": "n", "uz": "jamg‘arma", "ex": "В копи́лке мои́ *сбереже́ния*.", "exUz": "Qutida mening jamg‘armam bor.", "pic": "💰", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["В подва́ле стои́т больша́я копи́лка в фо́рме бегемо́та.", "Yerto‘lada begemot shaklidagi pul qutisi turibdi."], ["Она́ огро́мная и по́лная моне́т.", "U juda katta va tangaga to‘la."], ["«Корми́те меня́ — и я помогу́», — говори́т она́.", "“Meni boqsangiz, yordam beraman”, — deydi u."]] },
+    { "words": [
+        {"w": "копи́ть", "ipa": "kɐˈpʲitʲ", "pos": "v", "uz": "pul yig‘moq, jamg‘armoq", "ex": "Я на́чал *копи́ть* на велосипе́д.", "exUz": "Velosiped uchun pul yig‘a boshladim.", "pic": "🚲", "pair": "накопи́ть"},
+        {"w": "вкла́дывать", "ipa": "ˈfkɫadɨvətʲ", "pos": "v", "uz": "solmoq, sarmoya qilmoq", "ex": "Поле́зно *вкла́дывать* де́ньги в кни́ги.", "exUz": "Pulni kitobga sarflash foydali.", "pic": "📚", "pair": "вложи́ть"},
+        {"w": "расхо́довать", "ipa": "rɐsˈxodəvətʲ", "pos": "v", "uz": "sarflamoq", "ex": "На́до *расхо́довать* во́ду разу́мно.", "exUz": "Suvni oqilona sarflash kerak.", "pic": "🚰", "pair": "израсхо́довать", "near": ["тра́тить"]},
+        {"w": "ода́лживать", "ipa": "ɐˈdaɫʐɨvətʲ", "pos": "v", "uz": "qarzga bermoq", "ex": "Не люблю́ *ода́лживать* де́ньги.", "exUz": "Qarzga pul berishni yoqtirmayman.", "pic": "🤲", "pair": "одолжи́ть"},
+        {"w": "возвраща́ть", "ipa": "vəzvrɐˈɕːatʲ", "pos": "v", "uz": "qaytarmoq", "ex": "На́до *возвраща́ть* кни́ги во́время.", "exUz": "Kitoblarni vaqtida qaytarish kerak.", "pic": "🔙", "pair": "верну́ть"}
+      ],
+      "story": [["Ка́ждый кладёт одну́ моне́ту в день.", "Har kim kuniga bitta tanga soladi."], ["Че́рез неде́лю бегемо́т стал тепле́е.", "Bir haftadan keyin begemot iliqlashdi."], ["Че́рез ме́сяц он улыбну́лся!", "Bir oydan keyin u jilmaydi!"]] },
+    { "words": [
+        {"w": "банкома́т", "ipa": "bənkɐˈmat", "pos": "n", "uz": "bankomat", "ex": "*Банкома́т* стои́т у вхо́да.", "exUz": "Bankomat kiraverishda turibdi.", "pic": "🏧", "g": "m", "pl": "банкома́ты"},
+        {"w": "счёт в ба́нке", "ipa": "ɕːɵt f ˈbankʲe", "pos": "phr", "uz": "bankdagi hisob", "ex": "У па́пы есть *счёт в ба́нке*.", "exUz": "Dadamning bankda hisobi bor.", "pic": "🏦", "g": "m"},
+        {"w": "креди́т", "ipa": "krʲɪˈdʲit", "pos": "n", "uz": "kredit", "ex": "Сосе́ди взя́ли *креди́т* на дом.", "exUz": "Qo‘shnilar uy uchun kredit olishdi.", "pic": "🏠", "g": "m", "pl": "креди́ты"},
+        {"w": "долг", "ipa": "doɫk", "pos": "n", "uz": "qarz", "ex": "*Долг* на́до отдава́ть.", "exUz": "Qarzni qaytarish kerak.", "pic": "🧾", "g": "m", "pl": "долги́"},
+        {"w": "проце́нт", "ipa": "prɐˈtsɛnt", "pos": "n", "uz": "foiz", "ex": "Оди́н *проце́нт* — э́то о́чень ма́ло.", "exUz": "Bir foiz — bu juda oz.", "pic": "💯", "g": "m", "pl": "проце́нты"},
+        {"w": "валю́та", "ipa": "vɐˈlʲʉtə", "pos": "n", "uz": "valyuta", "ex": "До́ллар — э́то *валю́та*.", "exUz": "Dollar — bu valyuta.", "pic": "💱", "g": "f", "pl": "валю́ты"}
+      ],
+      "story": [["Прихо́дит лис: «Да́йте мне моне́ты!»", "Tulki keldi: “Menga tangalarni bering!”"], ["«За́втра верну́ в два ра́за бо́льше!»", "“Ertaga ikki barobar qilib qaytaraman!”"], ["Кот уже́ открыва́ет копи́лку...", "Mushuk esa qutini ochyapti..."]] },
+    { "words": [
+        {"w": "бога́тый", "ipa": "bɐˈɡatɨj", "pos": "adj", "uz": "boy", "ex": "*Бога́тый* челове́к постро́ил шко́лу.", "exUz": "Boy odam maktab qurdi.", "pic": "🤑"},
+        {"w": "бе́дный", "ipa": "ˈbʲednɨj", "pos": "adj", "uz": "kambag‘al, bechora", "ex": "Жил оди́н *бе́дный* рыба́к.", "exUz": "Bir kambag‘al baliqchi yashagan ekan.", "pic": "🎣"},
+        {"w": "вы́годный", "ipa": "ˈvɨɡədnɨj", "pos": "adj", "uz": "foydali, qulay (narxi)", "ex": "Э́то *вы́годный* обме́н.", "exUz": "Bu foydali almashuv.", "pic": "🤝"},
+        {"w": "эконо́мный", "ipa": "ɪkɐˈnomnɨj", "pos": "adj", "uz": "tejamkor", "ex": "Мой де́душка *эконо́мный*: он бережёт свет.", "exUz": "Bobom tejamkor: chiroqni asraydi.", "pic": "🕯️"},
+        {"w": "ли́шний", "ipa": "ˈlʲiʂnʲɪj", "pos": "adj", "uz": "ortiqcha", "ex": "У тебя́ есть *ли́шний* каранда́ш?", "exUz": "Ortiqcha qalaming bormi?", "pic": "✏️"}
+      ],
+      "story": [["«Стой! — говори́т мы́шка. — Э́то вы́годно ко́му?»", "“To‘xta! — deydi sichqoncha. — Bu kimga foydali?”"], ["Лис молчи́т и смо́трит в пол.", "Tulki jim, yerga qarab turibdi."], ["«Мне... Я бе́дный и у меня́ долги́».", "“Menga... Men kambag‘alman va qarzim bor”."]] },
+    { "words": [
+        {"w": "необходи́мый", "ipa": "nʲɪɐpxɐˈdʲimɨj", "pos": "adj", "uz": "zarur", "ex": "Хлеб — *необходи́мый* проду́кт.", "exUz": "Non — zarur mahsulot.", "pic": "🍞", "near": ["ну́жный"]},
+        {"w": "жела́ние", "ipa": "ʐɨˈɫanʲɪje", "pos": "n", "uz": "istak, xohish", "ex": "Моё *жела́ние* — больша́я соба́ка.", "exUz": "Istagim — katta it.", "pic": "🌠", "g": "n", "pl": "жела́ния"},
+        {"w": "потре́бность", "ipa": "pɐˈtrʲebnəstʲ", "pos": "n", "uz": "ehtiyoj", "ex": "Сон — э́то *потре́бность*, а не лень.", "exUz": "Uyqu — bu ehtiyoj, dangasalik emas.", "pic": "🛏️", "g": "f", "pl": "потре́бности"},
+        {"w": "вы́бор", "ipa": "ˈvɨbər", "pos": "n", "uz": "tanlov", "ex": "Э́то тру́дный *вы́бор*.", "exUz": "Bu qiyin tanlov.", "pic": "🔀", "g": "m"},
+        {"w": "эконо́мия", "ipa": "ɪkɐˈnomʲɪjə", "pos": "n", "uz": "tejamkorlik", "ex": "Вот э́то *эконо́мия*: две па́ры за одну́ це́ну!", "exUz": "Tejash deb shuni aytadi: bir narxga ikki juft!", "pic": "🏷️", "g": "f"},
+        {"w": "разу́мный", "ipa": "rɐˈzumnɨj", "pos": "adj", "uz": "oqilona, aqlli", "ex": "Э́то *разу́мный* план.", "exUz": "Bu oqilona reja.", "pic": "🧠", "near": ["у́мный", "му́дрый"]}
+      ],
+      "story": [["Мо́мик ду́мает: э́то жела́ние и́ли потре́бность?", "Momiq o‘ylayapti: bu istakmi yoki ehtiyoj?"], ["Ли́су нужны́ не моне́ты, а рабо́та.", "Tulkiga tanga emas, ish kerak."], ["«Уме́ешь счита́ть?» — «Лу́чше всех!»", "“Hisoblashni bilasanmi?” — “Hammadan zo‘r!”"]] },
+    { "words": [
+        {"w": "нало́г", "ipa": "nɐˈɫok", "pos": "n", "uz": "soliq", "ex": "С зарпла́ты пла́тят *нало́г*.", "exUz": "Oylikdan soliq to‘lanadi.", "pic": "🏛️", "g": "m", "pl": "нало́ги"},
+        {"w": "при́быль", "ipa": "ˈprʲibɨlʲ", "pos": "n", "uz": "foyda (puldan)", "ex": "У магази́на хоро́шая *при́быль*.", "exUz": "Do‘konning foydasi yaxshi.", "pic": "💹", "g": "f"},
+        {"w": "убы́ток", "ipa": "ʊˈbɨtək", "pos": "n", "uz": "zarar (puldan)", "ex": "Плохо́й день: у магази́на *убы́ток*.", "exUz": "Yomon kun: do‘kon zarar ko‘rdi.", "pic": "🔻", "g": "m", "pl": "убы́тки"},
+        {"w": "рассро́чка", "ipa": "rɐsːˈrotɕkə", "pos": "n", "uz": "bo‘lib to‘lash", "ex": "На э́тот холоди́льник есть *рассро́чка*.", "exUz": "Bu muzlatkichni bo‘lib to‘lasa bo‘ladi.", "pic": "📆", "g": "f"},
+        {"w": "банкно́та", "ipa": "bɐnkˈnotə", "pos": "n", "uz": "qog‘oz pul", "ex": "В кошельке́ но́вая *банкно́та*.", "exUz": "Hamyonda yangi qog‘oz pul bor.", "pic": "💵", "g": "f", "pl": "банкно́ты"},
+        {"w": "копе́йка", "ipa": "kɐˈpʲejkə", "pos": "n", "uz": "tiyin, kopeyka", "ex": "*Копе́йка* рубль бережёт.", "exUz": "Tiyin so‘mni asraydi.", "pic": "🪙", "g": "f", "pl": "копе́йки"}
+      ],
+      "story": [["Лис стал бухга́лтером ста́нции.", "Tulki stansiyaning buxgalteri bo‘ldi."], ["Он нашёл ли́шний расхо́д: торт для зе́ркала!", "U ortiqcha xarajat topdi: ko‘zgu uchun tort!"], ["«Там же сиди́т кот!» — удиви́лся кот.", "“U yerda mushuk o‘tiribdi-ku!” — hayron bo‘ldi mushuk."]] },
+    { "words": [
+        {"w": "торгова́ться", "ipa": "tərɡɐˈvatsːə", "pos": "v", "uz": "savdolashmoq", "ex": "На ры́нке все лю́бят *торгова́ться*.", "exUz": "Bozorda hamma savdolashishni yaxshi ko‘radi.", "pic": "🗣️", "pair": "поторгова́ться", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "откла́дывать", "ipa": "ɐtˈkɫadɨvətʲ", "pos": "v", "uz": "olib qo‘ymoq; keyinga surmoq", "ex": "Я учу́сь *откла́дывать* часть де́нег.", "exUz": "Pulning bir qismini olib qo‘yishni o‘rganyapman.", "pic": "🫙", "pair": "отложи́ть"},
+        {"w": "же́ртвовать", "ipa": "ˈʐɛrtvəvətʲ", "pos": "v", "uz": "ehson qilmoq", "ex": "Мо́жно *же́ртвовать* ста́рые игру́шки.", "exUz": "Eski o‘yinchoqlarni ehson qilsa bo‘ladi.", "pic": "🎁", "pair": "поже́ртвовать"},
+        {"w": "обходи́ться", "ipa": "ɐpxɐˈdʲitsːə", "pos": "v", "uz": "kifoyalanmoq, busiz ham yashamoq", "ex": "Я могу́ *обходи́ться* без конфе́т.", "exUz": "Konfetsiz ham yura olaman.", "pic": "🍭", "pair": "обойти́сь"},
+        {"w": "рассчи́тывать", "ipa": "rɐsˈɕːitɨvətʲ", "pos": "v", "uz": "hisoblab chiqmoq", "ex": "На́до *рассчи́тывать* свои́ си́лы.", "exUz": "Kuchingni hisobga olish kerak.", "pic": "📐", "pair": "рассчита́ть"}
+      ],
+      "story": [["Оста́лось ма́ло моне́т до звезды́.", "Yulduzgacha oz tanga qoldi."], ["Да, они́ ко́пят на пода́рок ба́бушке!", "Ha, ular buviga sovg‘a uchun yig‘ishyapti!"], ["Ма́ленькая звезда́ мо́жет стать ла́мпой.", "Mitti yulduz chiroq bo‘la oladi."]] },
+    { "words": [
+        {"w": "фина́нсы", "ipa": "fʲɪˈnansɨ", "pos": "n", "uz": "moliya", "ex": "Дире́ктор счита́ет *фина́нсы* шко́лы.", "exUz": "Direktor maktab moliyasini hisoblayapti.", "pic": "💼", "g": "pl"},
+        {"w": "подсчёт", "ipa": "pɐtˈɕːɵt", "pos": "n", "uz": "hisob-kitob", "ex": "*Подсчёт* моне́т за́нял час.", "exUz": "Tangalarni sanash bir soat oldi.", "pic": "🔢", "g": "m", "pl": "подсчёты"},
+        {"w": "благотвори́тельность", "ipa": "bɫəɡətvɐˈrʲitʲɪlʲnəstʲ", "pos": "n", "uz": "xayriya", "ex": "*Благотвори́тельность* помога́ет больны́м де́тям.", "exUz": "Xayriya kasal bolalarga yordam beradi.", "pic": "💝", "g": "f"},
+        {"w": "нали́чные", "ipa": "nɐˈlʲitɕnɨje", "pos": "n", "uz": "naqd pul", "ex": "У тебя́ есть *нали́чные*?", "exUz": "Naqd puling bormi?", "pic": "💵", "g": "pl"},
+        {"w": "сто́имость", "ipa": "ˈstoɪməstʲ", "pos": "n", "uz": "narx, qiymat", "ex": "*Сто́имость* биле́та — сто рубле́й.", "exUz": "Chiptaning narxi — yuz rubl.", "pic": "🎫", "g": "f"},
+        {"w": "ме́лочь", "ipa": "ˈmʲeɫətɕ", "pos": "n", "uz": "mayda pul", "ex": "В карма́не то́лько *ме́лочь*.", "exUz": "Cho‘ntakda faqat mayda pul bor.", "pic": "🪙", "g": "f"}
+      ],
+      "story": [["Звезда́ узна́ла и смеётся: «Я сама́ приду́!»", "Yulduz bilib qoldi va kuldi: “O‘zim boraman!”"], ["«Дру́жба не име́ет цены́».", "“Do‘stlikning narxi yo‘q”."], ["Что де́лать с моне́тами? Все смо́трят на ли́са.", "Tangalarni nima qilamiz? Hamma tulkiga qaradi."]] },
+    { "words": [
+        {"w": "ще́дрость", "ipa": "ˈɕːedrəstʲ", "pos": "n", "uz": "saxiylik", "ex": "Спаси́бо за ва́шу *ще́дрость*!", "exUz": "Saxiyligingiz uchun rahmat!", "pic": "🫴", "g": "f"},
+        {"w": "жа́дность", "ipa": "ˈʐadnəstʲ", "pos": "n", "uz": "xasislik, ochko‘zlik", "ex": "*Жа́дность* меша́ет дру́жбе.", "exUz": "Ochko‘zlik do‘stlikka xalaqit beradi.", "pic": "🐲", "g": "f"},
+        {"w": "бога́тство", "ipa": "bɐˈɡatstvə", "pos": "n", "uz": "boylik", "ex": "Здоро́вье — э́то то́же *бога́тство*.", "exUz": "Sog‘liq ham boylik.", "pic": "👑", "g": "n", "pl": "бога́тства"},
+        {"w": "бе́дность", "ipa": "ˈbʲednəstʲ", "pos": "n", "uz": "kambag‘allik", "ex": "*Бе́дность* — э́то не сты́дно.", "exUz": "Kambag‘allik uyat emas.", "pic": "🥣", "g": "f"},
+        {"w": "иму́щество", "ipa": "ɪˈmuɕːɪstvə", "pos": "n", "uz": "mol-mulk", "ex": "Дом — э́то на́ше *иму́щество*.", "exUz": "Uy — bizning mol-mulkimiz.", "pic": "🏡", "g": "n"}
+      ],
+      "story": [["«На шко́лу для зелёных дете́й!» — говори́т лис.", "“Mitti yashil bolalar maktabiga!” — dedi tulki."], ["Бегемо́т откры́л рот, моне́ты запе́ли.", "Begemot og‘zini ochdi, tangalar kuylab yubordi."], ["Учи́тель Мо́мик, пора́ на уро́к!", "Momiq o‘qituvchi, darsga vaqt bo‘ldi!"]] }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "munosabatlar",
+  "level": "B1",
+  "order": 27.08,
+  "title": "Munosabatlar",
+  "pic": "👨‍👩‍👧",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Qarindoshlar",
+      "words": [
+        {"w": "sibling", "ipa": "ˈsɪblɪŋ", "pos": "n", "uz": "aka-uka, opa-singil", "near": ["brother", "sister"], "ex": "I have one *sibling*, a brother.", "exUz": "Mening bitta akam bor, xolos.", "pic": "👧👦"},
+        {"w": "relative", "ipa": "ˈrelətɪv", "pos": "n", "uz": "qarindosh", "near": ["family"], "ex": "A *relative* from Samarkand is here.", "exUz": "Samarqanddan qarindoshimiz keldi.", "pic": "👪"},
+        {"w": "only child", "ipa": "ˌəʊnli ˈtʃaɪld", "pos": "n", "uz": "yolg‘iz farzand", "ex": "Tom is an *only child*.", "exUz": "Tom oilada yolg‘iz farzand.", "pic": "👦"},
+        {"w": "generation", "ipa": "ˌdʒenəˈreɪʃn", "pos": "n", "uz": "avlod", "ex": "My *generation* loves video games.", "exUz": "Mening avlodim video o‘yinlarni yaxshi ko‘radi.", "pic": "👵👩👧"},
+        {"w": "ancestor", "ipa": "ˈænsestə", "pos": "n", "uz": "ajdod", "near": ["grandfather"], "ex": "My *ancestor* was a farmer.", "exUz": "Ajdodim dehqon bo‘lgan.", "pic": "🏺"},
+        {"w": "couple", "ipa": "ˈkʌpl", "pos": "n", "uz": "er-xotin, juftlik", "near": ["pair"], "ex": "The old *couple* lives next door.", "exUz": "Keksa er-xotin qo‘shni uyda yashaydi.", "pic": "👫"}
+      ],
+      "story": [
+        ["Anna finds an old photo in grandmother’s drawer.", "Anna buvisining tortmasidan eski surat topadi."],
+        ["There are two girls with the same face!", "Unda yuzi bir xil ikki qiz bor!"],
+        ["“But grandma has no siblings...” thinks Anna.", "“Lekin buvimning opa-singlisi yo‘q-ku...” — deb o‘ylaydi Anna."]
+      ]
+    },
+    {
+      "title": "Oila quramiz",
+      "words": [
+        {"w": "get married", "ipa": "ˌɡet ˈmærid", "pos": "v", "uz": "turmush qurmoq", "ex": "They want to *get married* in May.", "exUz": "Ular mayda turmush qurmoqchi.", "pic": "💍"},
+        {"w": "engaged", "ipa": "ɪnˈɡeɪdʒd", "pos": "adj", "uz": "unashtirilgan", "ex": "My cousin is *engaged*.", "exUz": "Amakivachcham unashtirilgan.", "pic": "💎"},
+        {"w": "divorced", "ipa": "dɪˈvɔːst", "pos": "adj", "uz": "ajrashgan", "ex": "Her parents are *divorced*, but still friends.", "exUz": "Ota-onasi ajrashgan, lekin hali ham do‘st."},
+        {"w": "single", "ipa": "ˈsɪŋɡl", "pos": "adj", "uz": "turmush qurmagan; bitta", "ex": "My uncle is *single* and happy.", "exUz": "Amakim uylanmagan va baxtli.", "pic": "1️⃣"},
+        {"w": "bride", "ipa": "braɪd", "pos": "n", "uz": "kelin", "near": ["groom"], "ex": "The *bride* wears a white dress.", "exUz": "Kelin oq ko‘ylak kiygan.", "pic": "👰"},
+        {"w": "groom", "ipa": "ɡruːm", "pos": "n", "uz": "kuyov", "near": ["bride"], "ex": "The *groom* is a little nervous.", "exUz": "Kuyov biroz hayajonda.", "pic": "🤵"}
+      ],
+      "story": [
+        ["“Who is she?” asks Anna. Grandmother sits down.", "“Bu kim?” — so‘raydi Anna. Buvisi o‘tiradi."],
+        ["“My twin, Maria. She got married and went far away.”", "“Egizagim, Mariya. Turmushga chiqib, uzoqqa ketgan.”"],
+        ["“We quarrelled at the wedding. Sixty years ago.”", "“To‘yda janjallashib qolganmiz. Oltmish yil oldin.”"]
+      ]
+    },
+    {
+      "title": "Yonma-yon",
+      "words": [
+        {"w": "count on", "ipa": "ˈkaʊnt ɒn", "pos": "v", "uz": "suyanmoq, ishonmoq", "near": ["believe", "trust"], "ex": "You can *count on* me.", "exUz": "Menga ishonsang bo‘ladi.", "pic": "🤝"},
+        {"w": "let down", "ipa": "ˌlet ˈdaʊn", "pos": "v", "uz": "umidini puchga chiqarmoq", "near": ["disappointed"], "ex": "Don’t *let down* your team.", "exUz": "Jamoangni uyaltirib qo‘yma.", "pic": "😞"},
+        {"w": "get along", "ipa": "ˌɡet əˈlɒŋ", "pos": "v", "uz": "chiqishmoq (kelishib yashamoq)", "near": ["get on with"], "ex": "My cat and dog *get along* well.", "exUz": "Mushugim bilan itim inoq yashaydi.", "pic": "🐶🐱"},
+        {"w": "stand up for", "ipa": "ˌstænd ˈʌp fə", "pos": "v", "uz": "himoya qilmoq (yonini olmoq)", "near": ["protect"], "ex": "I always *stand up for* my brother.", "exUz": "Men doim ukamning yonini olaman.", "pic": "🛡️"},
+        {"w": "take care of", "ipa": "ˌteɪk ˈkeər əv", "pos": "v", "uz": "g‘amxo‘rlik qilmoq", "near": ["look after"], "ex": "We *take care of* our grandparents.", "exUz": "Bobo-buvimizga g‘amxo‘rlik qilamiz.", "pic": "🧑‍🍼"},
+        {"w": "bring up", "ipa": "ˌbrɪŋ ˈʌp", "pos": "v", "uz": "tarbiyalamoq, katta qilmoq", "near": ["grow up"], "ex": "Parents *bring up* their children with love.", "exUz": "Ota-onalar bolalarini mehr bilan katta qiladi.", "pic": "🌱"}
+      ],
+      "story": [
+        ["“You must call her!” says Anna. “Count on me.”", "“Unga qo‘ng‘iroq qilishingiz kerak! — deydi Anna. — Menga ishoning”."],
+        ["She searches online all night.", "U tun bo‘yi internetdan qidiradi."],
+        ["In the morning she finds a name and a number...", "Ertalab bitta ism va raqam topadi..."]
+      ]
+    },
+    {
+      "title": "Yurakdagi so‘zlar",
+      "words": [
+        {"w": "respectful", "ipa": "rɪˈspektfl", "pos": "adj", "uz": "hurmat bilan muomala qiladigan", "near": ["polite"], "ex": "Be *respectful* to older people.", "exUz": "Kattalarga hurmat bilan muomala qil.", "pic": "🙇‍♂️"},
+        {"w": "close-knit", "ipa": "ˌkləʊs ˈnɪt", "pos": "adj", "uz": "ahil, inoq", "ex": "We are a *close-knit* family.", "exUz": "Biz ahil oilamiz.", "pic": "🧶"},
+        {"w": "sympathy", "ipa": "ˈsɪmpəθi", "pos": "n", "uz": "hamdardlik", "near": ["kindness", "support"], "ex": "She listened with *sympathy*.", "exUz": "U hamdardlik bilan tingladi.", "pic": "🫂", "hook": "Diqqat: bu “simpatiya” emas, hamdardlik!"},
+        {"w": "kindness", "ipa": "ˈkaɪndnəs", "pos": "n", "uz": "mehribonlik", "near": ["sympathy"], "ex": "I will never forget your *kindness*.", "exUz": "Mehribonligingni hech qachon unutmayman.", "pic": "💖"},
+        {"w": "disappointment", "ipa": "ˌdɪsəˈpɔɪntmənt", "pos": "n", "uz": "hafsalasi pir bo‘lish", "near": ["regret"], "ex": "What a *disappointment*: no snow again!", "exUz": "Afsus, yana qor yo‘q! Hafsalam pir bo‘ldi.", "pic": "😕"},
+        {"w": "tolerant", "ipa": "ˈtɒlərənt", "pos": "adj", "uz": "bag‘rikeng", "near": ["patient", "calm"], "ex": "A *tolerant* person listens to everyone.", "exUz": "Bag‘rikeng odam hammani tinglaydi.", "pic": "🕊️"}
+      ],
+      "story": [
+        ["“Hello?” says an old voice. Grandmother starts to cry.", "“Allo?” — deydi keksa ovoz. Buvisi yig‘lab yuboradi."],
+        ["“Maria, I am sorry.” “No, I am sorry!”", "“Mariya, meni kechir.” “Yo‘q, sen meni kechir!”"],
+        ["In June two old girls with the same face sit together.", "Iyunda yuzi bir xil ikki keksa “qiz” yonma-yon o‘tiribdi."]
+      ]
+    }
+  ]
+}

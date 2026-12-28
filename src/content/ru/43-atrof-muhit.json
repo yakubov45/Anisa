@@ -1,0 +1,87 @@
+{
+  "id": "atrof-muhit",
+  "level": "B1",
+  "order": 43,
+  "title": "Atrof-muhit",
+  "pic": "♻️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "плане́та", "ipa": "pɫɐˈnʲetə", "pos": "n", "uz": "sayyora", "ex": "Земля́ — на́ша о́бщая *плане́та*.", "exUz": "Yer — umumiy sayyoramiz.", "pic": "🌍", "g": "f", "pl": "плане́ты"},
+        {"w": "кли́мат", "ipa": "ˈklʲimət", "pos": "n", "uz": "iqlim", "ex": "У нас тёплый *кли́мат*.", "exUz": "Iqlimimiz iliq.", "pic": "🌡️", "g": "m"},
+        {"w": "эколо́гия", "ipa": "ɪkɐˈɫoɡʲɪjə", "pos": "n", "uz": "ekologiya", "ex": "*Эколо́гия* изуча́ет жизнь приро́ды.", "exUz": "Ekologiya tabiat hayotini o‘rganadi.", "pic": "🌱", "g": "f"},
+        {"w": "загрязне́ние", "ipa": "zəɡrʲɪzˈnʲenʲɪje", "pos": "n", "uz": "ifloslanish", "ex": "*Загрязне́ние* во́здуха опа́сно для люде́й.", "exUz": "Havoning ifloslanishi odamlar uchun xavfli.", "pic": "🏭", "g": "n"},
+        {"w": "окружа́ющая среда́", "ipa": "ɐkrʊˈʐajʊɕːəjə srʲɪˈda", "pos": "phr", "uz": "atrof-muhit", "ex": "Нам важна́ чи́стая *окружа́ющая среда́*.", "exUz": "Bizga toza atrof-muhit muhim.", "pic": "🌳", "g": "f"},
+        {"w": "атмосфе́ра", "ipa": "ɐtmɐsˈfʲerə", "pos": "n", "uz": "atmosfera", "ex": "У Земли́ есть *атмосфе́ра*, а у Луны́ нет.", "exUz": "Yerda atmosfera bor, Oyda esa yo‘q.", "pic": "🌫️", "g": "f", "pl": "атмосфе́ры"}
+      ],
+      "story": [["Из окна́ ста́нции видна́ Земля́.", "Stansiya derazasidan Yer ko‘rinadi."], ["На ней появи́лось се́рое пятно́.", "Unda kulrang dog‘ paydo bo‘ldi."], ["«Плане́те пло́хо», — ти́хо говори́т де́рево.", "“Sayyora betob”, — deydi daraxt sekin."]] },
+    { "words": [
+        {"w": "заво́д", "ipa": "zɐˈvot", "pos": "n", "uz": "zavod", "ex": "За го́родом рабо́тает большо́й *заво́д*.", "exUz": "Shahar tashqarisida katta zavod ishlaydi.", "pic": "🏭", "g": "m", "pl": "заво́ды"},
+        {"w": "дым", "ipa": "dɨm", "pos": "n", "uz": "tutun", "ex": "Над кры́шей чёрный *дым*.", "exUz": "Tom ustida qora tutun bor.", "pic": "💨", "g": "m", "pl": "дымы́"},
+        {"w": "отхо́ды", "ipa": "ɐtˈxodɨ", "pos": "n", "uz": "chiqindi", "ex": "*Отхо́ды* нельзя́ броса́ть в ре́ку.", "exUz": "Chiqindini daryoga tashlash mumkin emas.", "pic": "🗑️", "g": "pl"},
+        {"w": "пла́стик", "ipa": "ˈpɫastʲɪk", "pos": "n", "uz": "plastik", "ex": "*Пла́стик* живёт в земле́ три́ста лет.", "exUz": "Plastik yerda uch yuz yil yotadi.", "pic": "🥤", "g": "m"},
+        {"w": "сва́лка", "ipa": "ˈsvaɫkə", "pos": "n", "uz": "axlatxona", "ex": "За ле́сом была́ больша́я *сва́лка*.", "exUz": "O‘rmon ortida katta axlatxona bor edi.", "pic": "🚮", "g": "f", "pl": "сва́лки"},
+        {"w": "то́пливо", "ipa": "ˈtoplʲɪvə", "pos": "n", "uz": "yoqilg‘i", "ex": "Раке́те ну́жно но́вое *то́пливо*.", "exUz": "Raketaga yangi yoqilg‘i kerak.", "pic": "⛽", "g": "n"}
+      ],
+      "story": [["Мо́мик лети́т туда́, где се́рое пятно́.", "Momiq kulrang dog‘ turgan joyga uchdi."], ["Там заво́д. Но рабо́чих нет, то́лько дым.", "U yerda zavod bor. Ishchilar yo‘q, faqat tutun."], ["Кто включи́л его́ но́чью?", "Uni tunda kim yoqqan?"]] },
+    { "words": [
+        {"w": "за́суха", "ipa": "ˈzasʊxə", "pos": "n", "uz": "qurg‘oqchilik", "ex": "Ле́том была́ си́льная *за́суха*.", "exUz": "Yozda kuchli qurg‘oqchilik bo‘ldi.", "pic": "🏜️", "g": "f", "pl": "за́сухи"},
+        {"w": "наводне́ние", "ipa": "nəvɐdˈnʲenʲɪje", "pos": "n", "uz": "suv toshqini", "ex": "По́сле дожде́й начало́сь *наводне́ние*.", "exUz": "Yomg‘irlardan keyin suv toshqini boshlandi.", "pic": "🌊", "g": "n", "pl": "наводне́ния"},
+        {"w": "урага́н", "ipa": "ʊrɐˈɡan", "pos": "n", "uz": "dovul", "ex": "Си́льный *урага́н* слома́л дере́вья.", "exUz": "Kuchli dovul daraxtlarni sindirdi.", "pic": "🌪️", "g": "m", "pl": "урага́ны"},
+        {"w": "катастро́фа", "ipa": "kətɐsˈtrofə", "pos": "n", "uz": "falokat", "ex": "Для рыб э́то настоя́щая *катастро́фа*.", "exUz": "Baliqlar uchun bu haqiqiy falokat.", "pic": "💥", "g": "f", "pl": "катастро́фы"},
+        {"w": "лави́на", "ipa": "ɫɐˈvʲinə", "pos": "n", "uz": "qor ko‘chkisi", "ex": "В гора́х была́ больша́я *лави́на*.", "exUz": "Tog‘da qor ko‘chkisi bo‘ldi.", "pic": "🏔️", "g": "f", "pl": "лави́ны"}
+      ],
+      "story": [["Река́ у заво́да ста́ла чёрной.", "Zavod yonidagi daryo qop-qora bo‘lib qolibdi."], ["«Мы не мо́жем дыша́ть!» — пла́чут ры́бы.", "“Nafas ololmayapmiz!” — deb yig‘lashdi baliqlar."], ["Ско́ро мо́жет случи́ться катастро́фа.", "Tez orada falokat bo‘lishi mumkin."]] },
+    { "words": [
+        {"w": "эне́ргия", "ipa": "ɪˈnʲerɡʲɪjə", "pos": "n", "uz": "energiya", "ex": "Ве́тер — э́то чи́стая *эне́ргия*.", "exUz": "Shamol — toza energiya.", "pic": "⚡", "g": "f", "pl": "эне́ргии"},
+        {"w": "нефть", "ipa": "nʲeftʲ", "pos": "n", "uz": "neft", "ex": "Лю́ди беру́т из земли́ *нефть*.", "exUz": "Yerdan neft qazib olinadi.", "pic": "🛢️", "g": "f"},
+        {"w": "газ", "ipa": "ɡas", "pos": "n", "uz": "gaz", "ex": "На ку́хне есть *газ* и горя́чая вода́.", "exUz": "Oshxonada gaz va issiq suv bor.", "pic": "🔥", "g": "m"},
+        {"w": "у́голь", "ipa": "ˈuɡəlʲ", "pos": "n", "uz": "ko‘mir", "ex": "Ра́ньше поезда́ е́ли чёрный *у́голь*.", "exUz": "Ilgari poyezdlar qora ko‘mir “yegan”.", "g": "m"},
+        {"w": "со́лнечная батаре́я", "ipa": "ˈsoɫnʲɪtɕnəjə bətɐˈrʲejə", "pos": "phr", "uz": "quyosh paneli", "ex": "На кры́ше стои́т *со́лнечная батаре́я*.", "exUz": "Tomda quyosh paneli turibdi.", "pic": "☀️", "g": "f"}
+      ],
+      "story": [["Внутри́ заво́да сиди́т желе́зный драко́н.", "Zavod ichida temir ajdar o‘tiribdi."], ["Он ест у́голь и де́лает дым.", "U ko‘mir yeb, tutun chiqaryapti."], ["«Я не зна́ю друго́й еды́», — говори́т он.", "“Boshqa ovqatni bilmayman”, — deydi u."]] },
+    { "words": [
+        {"w": "бере́чь", "ipa": "bʲɪˈrʲetɕ", "pos": "v", "uz": "asramoq", "ex": "На́до *бере́чь* во́ду и лес.", "exUz": "Suv va o‘rmonni asrash kerak.", "pic": "💧", "pair": "сбере́чь"},
+        {"w": "загрязня́ть", "ipa": "zəɡrʲɪzˈnʲatʲ", "pos": "v", "uz": "ifloslantirmoq", "ex": "Нельзя́ *загрязня́ть* ре́ки.", "exUz": "Daryolarni ifloslantirish mumkin emas.", "pic": "🚱", "pair": "загрязни́ть"},
+        {"w": "перераба́тывать", "ipa": "pʲɪrʲɪrɐˈbatɨvətʲ", "pos": "v", "uz": "qayta ishlamoq", "ex": "Бума́гу мо́жно *перераба́тывать*.", "exUz": "Qog‘ozni qayta ishlasa bo‘ladi.", "pic": "♻️", "pair": "перерабо́тать"},
+        {"w": "эконо́мить", "ipa": "ɪkɐˈnomʲɪtʲ", "pos": "v", "uz": "tejamoq", "ex": "Мы у́чимся *эконо́мить* свет.", "exUz": "Biz chiroqni tejashni o‘rganyapmiz.", "pic": "💡", "pair": "сэконо́мить"},
+        {"w": "уничтожа́ть", "ipa": "ʊnʲɪʂtɐˈʐatʲ", "pos": "v", "uz": "yo‘q qilmoq", "ex": "Нельзя́ *уничтожа́ть* леса́.", "exUz": "O‘rmonlarni yo‘q qilish mumkin emas.", "pic": "🪓", "pair": "уничто́жить"},
+        {"w": "сортирова́ть", "ipa": "sərtʲɪrɐˈvatʲ", "pos": "v", "uz": "saralamoq", "ex": "Мы на́чали *сортирова́ть* му́сор до́ма.", "exUz": "Uyda axlatni saralay boshladik.", "pic": "🗂️", "pair": "рассортирова́ть"}
+      ],
+      "story": [["«Попро́буй со́лнечный свет», — предлага́ет Мо́мик.", "“Quyosh nurini tatib ko‘r”, — deb taklif qildi Momiq."], ["Драко́н открыва́ет рот... Вку́сно!", "Ajdar og‘zini ochdi... Mazali!"], ["Он бо́льше не загрязня́ет ре́ку. Но э́то не всё.", "U endi daryoni ifloslantirmaydi. Lekin bu hali hammasi emas."]] },
+    { "words": [
+        {"w": "запове́дник", "ipa": "zəpɐˈvʲednʲɪk", "pos": "n", "uz": "qo‘riqxona", "ex": "В гора́х есть большо́й *запове́дник*.", "exUz": "Tog‘da katta qo‘riqxona bor.", "pic": "🏞️", "g": "m", "pl": "запове́дники"},
+        {"w": "ре́дкий", "ipa": "ˈrʲetkʲɪj", "pos": "adj", "uz": "noyob, siyrak", "ex": "Сне́жный барс — *ре́дкий* зверь.", "exUz": "Qor qoploni — noyob hayvon.", "pic": "🐆"},
+        {"w": "Кра́сная кни́га", "ipa": "ˈkrasnəjə ˈknʲiɡə", "pos": "phr", "uz": "Qizil kitob", "ex": "Есть така́я *Кра́сная кни́га*: в ней ре́дкие живо́тные.", "exUz": "Qizil kitob bor: unda noyob hayvonlar yozilgan.", "pic": "📕", "g": "f"},
+        {"w": "хи́щник", "ipa": "ˈxʲiɕːnʲɪk", "pos": "n", "uz": "yirtqich", "ex": "Волк — э́то *хи́щник*.", "exUz": "Bo‘ri — yirtqich hayvon.", "pic": "🐺", "g": "m", "pl": "хи́щники"},
+        {"w": "браконье́р", "ipa": "brəkɐˈnʲjer", "pos": "n", "uz": "brakonyer (noqonuniy ovchi)", "ex": "*Браконье́р* — враг ле́са.", "exUz": "Brakonyer — o‘rmonning dushmani.", "pic": "🚫", "g": "m", "pl": "браконье́ры"}
+      ],
+      "story": [["На де́реве запи́ска от бе́лого ба́рса.", "Daraxtda oq qoplondan xat bor."], ["«Меня́ записа́ли в Кра́сную кни́гу. Нас ма́ло».", "“Meni Qizil kitobga yozishdi. Biz ozmiz”."], ["«Помоги́те найти́ моего́ бра́та!»", "“Ukamni topishga yordam bering!”"]] },
+    { "words": [
+        {"w": "глоба́льный", "ipa": "ɡɫɐˈbalʲnɨj", "pos": "adj", "uz": "global, butun dunyoga oid", "ex": "Кли́мат — э́то *глоба́льный* вопро́с.", "exUz": "Iqlim — global masala.", "pic": "🌐"},
+        {"w": "вре́дный", "ipa": "ˈvrʲednɨj", "pos": "adj", "uz": "zararli", "ex": "Э́тот дым о́чень *вре́дный*.", "exUz": "Bu tutun juda zararli.", "pic": "☠️", "near": ["опа́сный"]},
+        {"w": "приро́дный", "ipa": "prʲɪˈrodnɨj", "pos": "adj", "uz": "tabiiy", "ex": "Вода́ — э́то *приро́дный* ресу́рс.", "exUz": "Suv — tabiiy resurs.", "pic": "🍃"},
+        {"w": "экологи́ческий", "ipa": "ɪkəɫɐˈɡʲitɕɪskʲɪj", "pos": "adj", "uz": "ekologik", "ex": "У нас в шко́ле *экологи́ческий* клуб.", "exUz": "Maktabimizda ekologik klub bor.", "pic": "🌿"},
+        {"w": "глубо́кий", "ipa": "ɡɫʊˈbokʲɪj", "pos": "adj", "uz": "chuqur", "ex": "Осторо́жно, здесь *глубо́кий* снег.", "exUz": "Ehtiyot bo‘l, bu yerda qor chuqur.", "pic": "🕳️"},
+        {"w": "стекля́нный", "ipa": "stʲɪˈklʲanːɨj", "pos": "adj", "uz": "shisha(dan qilingan)", "ex": "На столе́ *стекля́нный* стака́н.", "exUz": "Stolda shisha stakan bor.", "pic": "🥛"}
+      ],
+      "story": [["Снег глубо́кий, следы́ уже́ почти́ не видны́.", "Qor chuqur, izlar deyarli ko‘rinmaydi."], ["Вдруг Мо́мик слы́шит ти́хий звук.", "Birdan Momiq past tovush eshitdi."], ["В ста́рой пеще́ре сиди́т ма́ленький барс!", "Eski g‘orda kichkina qoplon o‘tiribdi!"]] },
+    { "words": [
+        {"w": "урожа́й", "ipa": "ʊrɐˈʐaj", "pos": "n", "uz": "hosil", "ex": "О́сенью мы собира́ем *урожа́й*.", "exUz": "Kuzda hosil yig‘amiz.", "pic": "🌾", "g": "m", "pl": "урожа́и"},
+        {"w": "се́льское хозя́йство", "ipa": "ˈsʲelʲskəje xɐˈzʲajstvə", "pos": "phr", "uz": "qishloq xo‘jaligi", "ex": "В Узбекиста́не ва́жно *се́льское хозя́йство*.", "exUz": "O‘zbekistonda qishloq xo‘jaligi muhim.", "pic": "🚜", "g": "n"},
+        {"w": "удобре́ние", "ipa": "ʊdɐˈbrʲenʲɪje", "pos": "n", "uz": "o‘g‘it", "ex": "Расте́ниям ну́жно *удобре́ние*.", "exUz": "O‘simliklarga o‘g‘it kerak.", "pic": "🪴", "g": "n", "pl": "удобре́ния"},
+        {"w": "пусты́ня", "ipa": "pʊsˈtɨnʲə", "pos": "n", "uz": "cho‘l, sahro", "ex": "В Узбекиста́не есть жа́ркая *пусты́ня*.", "exUz": "O‘zbekistonda issiq cho‘l bor.", "pic": "🏜️", "g": "f", "pl": "пусты́ни"},
+        {"w": "джу́нгли", "ipa": "ˈdʐunɡlʲɪ", "pos": "n", "uz": "jungli", "ex": "Обезья́ны живу́т в джу́нглях. Э́то *джу́нгли*.", "exUz": "Maymunlar junglida yashaydi. Bu jungli.", "pic": "🌴", "g": "pl"},
+        {"w": "боло́то", "ipa": "bɐˈɫotə", "pos": "n", "uz": "botqoq", "ex": "Лягу́шка лю́бит тёплое *боло́то*.", "exUz": "Qurbaqa iliq botqoqni yaxshi ko‘radi.", "pic": "🐸", "g": "n", "pl": "боло́та"}
+      ],
+      "story": [["Бра́тья вме́сте! «Как вас благодари́ть?»", "Aka-uka birga! “Sizga qanday rahmat aytsak ekan?”"], ["«Покажи́те лю́дям, как краси́в ваш лес».", "“Odamlarga o‘rmoningiz qanchalik chiroyliligini ko‘rsating”."], ["Барс даёт Мо́мику семена́ для пусты́ни.", "Qoplon Momiqqa cho‘l uchun urug‘lar berdi."]] },
+    { "words": [
+        {"w": "ресу́рс", "ipa": "rʲɪˈsurs", "pos": "n", "uz": "resurs, boylik", "ex": "Вода́ — са́мый ва́жный *ресу́рс*.", "exUz": "Suv — eng muhim boylik.", "pic": "💧", "g": "m", "pl": "ресу́рсы"},
+        {"w": "волонтёр", "ipa": "vəɫɐnˈtʲɵr", "pos": "n", "uz": "ko‘ngilli", "ex": "Ка́ждый *волонтёр* сажа́ет де́рево.", "exUz": "Har bir ko‘ngilli daraxt ekadi.", "pic": "🙋", "g": "m", "pl": "волонтёры"},
+        {"w": "прое́кт", "ipa": "prɐˈjekt", "pos": "n", "uz": "loyiha", "ex": "Наш шко́льный *прое́кт* гото́в.", "exUz": "Maktab loyihamiz tayyor.", "pic": "📋", "g": "m", "pl": "прое́кты"},
+        {"w": "бу́дущее", "ipa": "ˈbudʊɕːɪje", "pos": "n", "uz": "kelajak", "ex": "Мы ду́маем про *бу́дущее* плане́ты.", "exUz": "Biz sayyora kelajagi haqida o‘ylaymiz.", "pic": "🔮", "g": "n"},
+        {"w": "поколе́ние", "ipa": "pəkɐˈlʲenʲɪje", "pos": "n", "uz": "avlod", "ex": "Но́вое *поколе́ние* лю́бит приро́ду.", "exUz": "Yangi avlod tabiatni sevadi.", "pic": "👨‍👩‍👧", "g": "n", "pl": "поколе́ния"}
+      ],
+      "story": [["Сто волонтёров сажа́ют семена́.", "Yuzta ko‘ngilli urug‘ ekyapti."], ["Че́рез год здесь бу́дет зелёный сад.", "Bir yildan keyin bu yerda yashil bog‘ bo‘ladi."], ["Се́рое пятно́ исче́зло. Земля́ улыба́ется!", "Kulrang dog‘ yo‘qoldi. Yer jilmayyapti!"]] }
+  ]
+}

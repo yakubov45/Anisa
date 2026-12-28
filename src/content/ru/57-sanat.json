@@ -1,0 +1,87 @@
+{
+  "id": "sanat",
+  "level": "B1",
+  "order": 57,
+  "title": "San’at",
+  "pic": "🎨",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "иску́сство", "ipa": "ɪsˈkusːtvə", "pos": "n", "uz": "san’at", "ex": "Му́зыка — э́то то́же *иску́сство*.", "exUz": "Musiqa ham san’at.", "pic": "🎨", "g": "n", "pl": "иску́сства"},
+        {"w": "жи́вопись", "ipa": "ˈʐɨvəpʲɪsʲ", "pos": "n", "uz": "rangtasvir", "ex": "Мой де́душка лю́бит *жи́вопись*.", "exUz": "Bobom rangtasvirni yaxshi ko‘radi.", "pic": "🖼️", "g": "f"},
+        {"w": "скульпту́ра", "ipa": "skʊlʲpˈturə", "pos": "n", "uz": "haykal", "ex": "В па́рке стои́т бе́лая *скульпту́ра*.", "exUz": "Parkda oq haykal turibdi.", "pic": "🗿", "g": "f", "pl": "скульпту́ры"},
+        {"w": "ску́льптор", "ipa": "ˈskulʲptər", "pos": "n", "uz": "haykaltarosh", "ex": "*Ску́льптор* де́лает льва из ка́мня.", "exUz": "Haykaltarosh toshdan sher yasayapti.", "pic": "🧑‍🎨", "g": "m", "pl": "ску́льпторы"},
+        {"w": "архитекту́ра", "ipa": "ɐrxʲɪtʲɪkˈturə", "pos": "n", "uz": "me’morchilik", "ex": "*Архитекту́ра* Самарка́нда о́чень краси́вая.", "exUz": "Samarqand me’morchiligi juda chiroyli.", "pic": "🕌", "g": "f"},
+        {"w": "галере́я", "ipa": "ɡəlʲɪˈrʲejə", "pos": "n", "uz": "galereya", "ex": "Сего́дня откры́лась но́вая *галере́я*.", "exUz": "Bugun yangi galereya ochildi.", "pic": "🏛️", "g": "f", "pl": "галере́и"}
+      ],
+      "story": [["Внутри́ карти́ны всё из кра́ски.", "Rasm ichida hammasi bo‘yoqdan."], ["Мо́ре настоя́щее, но на рука́х кра́ска.", "Dengiz haqiqiy, lekin qo‘lda bo‘yoq qoladi."], ["На берегу́ стои́т худо́жник без лица́.", "Qirg‘oqda yuzsiz rassom turibdi."]] },
+    { "words": [
+        {"w": "кисть", "ipa": "kʲistʲ", "pos": "n", "uz": "mo‘yqalam", "ex": "Мне нужна́ то́нкая *кисть*.", "exUz": "Menga ingichka mo‘yqalam kerak.", "pic": "🖌️", "g": "f", "pl": "ки́сти"},
+        {"w": "пали́тра", "ipa": "pɐˈlʲitrə", "pos": "n", "uz": "palitra", "ex": "У худо́жника ста́рая *пали́тра*.", "exUz": "Rassomning palitrasi eski.", "pic": "🎨", "g": "f", "pl": "пали́тры"},
+        {"w": "холст", "ipa": "xoɫst", "pos": "n", "uz": "kanva, mato (rasm uchun)", "ex": "Бе́лый *холст* ждёт худо́жника.", "exUz": "Oq kanva rassomni kutyapti.", "pic": "🖼️", "g": "m", "pl": "холсты́"},
+        {"w": "ра́ма", "ipa": "ˈramə", "pos": "n", "uz": "rom, ramka", "ex": "У карти́ны золота́я *ра́ма*.", "exUz": "Rasmning romi tillarang.", "pic": "🪟", "g": "f", "pl": "ра́мы"},
+        {"w": "отте́нок", "ipa": "ɐtˈtʲenək", "pos": "n", "uz": "tus", "ex": "Э́то друго́й *отте́нок* си́него.", "exUz": "Bu ko‘kning boshqa tusi.", "pic": "🔵", "g": "m", "pl": "отте́нки"}
+      ],
+      "story": [["«Я рисова́л всех, а себя́ забы́л», — говори́т он.", "“Hammani chizdim, o‘zimni unutdim”, — deydi u."], ["Мо́мик берёт кисть и пали́тру.", "Momiq mo‘yqalam va palitrani oldi."], ["С чего́ нача́ть? С улы́бки!", "Nimadan boshlash kerak? Tabassumdan!"]] },
+    { "words": [
+        {"w": "пейза́ж", "ipa": "pʲɪjˈzaʂ", "pos": "n", "uz": "manzara (rasmi)", "ex": "На стене́ осе́нний *пейза́ж*.", "exUz": "Devorda kuzgi manzara bor.", "pic": "🏞️", "g": "m", "pl": "пейза́жи"},
+        {"w": "натюрмо́рт", "ipa": "nətʲʊrˈmort", "pos": "n", "uz": "natyurmort", "ex": "Гру́ша и ча́шка — э́то *натюрмо́рт*.", "exUz": "Nok va piyola — bu natyurmort.", "pic": "🍐", "g": "m", "pl": "натюрмо́рты"},
+        {"w": "автопортре́т", "ipa": "ɐftəpɐrˈtrʲet", "pos": "n", "uz": "avtoportret", "ex": "Худо́жник пи́шет *автопортре́т*.", "exUz": "Rassom avtoportret chizyapti.", "pic": "🪞", "g": "m", "pl": "автопортре́ты"},
+        {"w": "набро́сок", "ipa": "nɐˈbrosək", "pos": "n", "uz": "qoralama rasm", "ex": "Э́то бы́стрый *набро́сок*, не карти́на.", "exUz": "Bu tez chizilgan qoralama, tayyor rasm emas.", "pic": "✏️", "g": "m", "pl": "набро́ски"},
+        {"w": "моза́ика", "ipa": "mɐˈzaɪkə", "pos": "n", "uz": "mozaika", "ex": "На стене́ я́ркая *моза́ика*.", "exUz": "Devorda yorqin mozaika bor.", "pic": "🔷", "g": "f", "pl": "моза́ики"},
+        {"w": "ста́туя", "ipa": "ˈstatʊjə", "pos": "n", "uz": "haykal", "ex": "В це́нтре за́ла дре́вняя *ста́туя*.", "exUz": "Zal o‘rtasida qadimgi haykal bor.", "pic": "🗽", "g": "f", "pl": "ста́туи", "near": ["скульпту́ра"]}
+      ],
+      "story": [["Улы́бка гото́ва. Глаза́ рису́ет мы́шка.", "Tabassum tayyor. Ko‘zlarini sichqoncha chizyapti."], ["Нос рису́ет кот. Получи́лся нос кота́!", "Burnini mushuk chizdi. Mushuk burni chiqdi!"], ["Худо́жник смо́трит в во́ду и смеётся.", "Rassom suvga qarab kulib yubordi."]] },
+    { "words": [
+        {"w": "компози́тор", "ipa": "kəmpɐˈzʲitər", "pos": "n", "uz": "bastakor", "ex": "*Компози́тор* написа́л но́вую мело́дию.", "exUz": "Bastakor yangi kuy yozdi.", "pic": "🎼", "g": "m", "pl": "компози́торы"},
+        {"w": "дирижёр", "ipa": "dʲɪrʲɪˈʐor", "pos": "n", "uz": "dirijyor", "ex": "*Дирижёр* по́днял ру́ку: тишина́.", "exUz": "Dirijyor qo‘lini ko‘tardi: jimlik.", "pic": "🎶", "g": "m", "pl": "дирижёры"},
+        {"w": "бале́т", "ipa": "bɐˈlʲet", "pos": "n", "uz": "balet", "ex": "Мы смо́трим *бале́т* в теа́тре.", "exUz": "Biz teatrda balet ko‘ryapmiz.", "pic": "🩰", "g": "m", "pl": "бале́ты"},
+        {"w": "балери́на", "ipa": "bəlʲɪˈrʲinə", "pos": "n", "uz": "balerina", "ex": "*Балери́на* танцу́ет на сце́не.", "exUz": "Balerina sahnada raqsga tushyapti.", "pic": "🩰", "g": "f", "pl": "балери́ны"},
+        {"w": "о́пера", "ipa": "ˈopʲɪrə", "pos": "n", "uz": "opera", "ex": "В теа́тре сего́дня *о́пера*.", "exUz": "Bugun teatrda opera bor.", "pic": "🎭", "g": "f", "pl": "о́перы"}
+      ],
+      "story": [["Но в карти́не нет зву́ков. Совсе́м.", "Lekin rasmda tovush yo‘q. Umuman."], ["Компози́тор ушёл и забра́л их.", "Bastakor ketib, ularni olib ketgan."], ["Мо́ре живо́е, а шу́ма нет...", "Dengiz tirik, shovqini esa yo‘q..."]] },
+    { "words": [
+        {"w": "тво́рчество", "ipa": "ˈtvortɕɪstvə", "pos": "n", "uz": "ijod", "ex": "В на́шем клу́бе лю́бят *тво́рчество*.", "exUz": "Klubimizda ijodni yaxshi ko‘rishadi.", "pic": "✂️", "g": "n"},
+        {"w": "вдохнове́ние", "ipa": "vdəxnɐˈvʲenʲɪje", "pos": "n", "uz": "ilhom", "ex": "*Вдохнове́ние* пришло́ но́чью.", "exUz": "Ilhom tunda keldi.", "pic": "💡", "g": "n"},
+        {"w": "шеде́вр", "ipa": "ʂɨˈdʲevr", "pos": "n", "uz": "shoh asar", "ex": "Рису́нок малыша́ — настоя́щий *шеде́вр*!", "exUz": "Kichkintoyning rasmi — haqiqiy shoh asar!", "pic": "🏆", "g": "m", "pl": "шеде́вры"},
+        {"w": "произведе́ние", "ipa": "prɐɪzvʲɪˈdʲenʲɪje", "pos": "n", "uz": "asar", "ex": "Э́то изве́стное *произведе́ние* о войне́.", "exUz": "Bu urush haqidagi mashhur asar.", "pic": "📖", "g": "n", "pl": "произведе́ния"},
+        {"w": "жанр", "ipa": "ʐanr", "pos": "n", "uz": "janr", "ex": "Мой люби́мый *жанр* — ска́зка.", "exUz": "Sevimli janrim — ertak.", "pic": "📚", "g": "m", "pl": "жа́нры"},
+        {"w": "стиль", "ipa": "stʲilʲ", "pos": "n", "uz": "uslub", "ex": "У неё свой *стиль*.", "exUz": "Uning o‘z uslubi bor.", "pic": "👗", "g": "m", "pl": "сти́ли"}
+      ],
+      "story": [["Друзья́ де́лают зву́ки са́ми: Мо́мик поёт, как мо́ре.", "Do‘stlar tovushni o‘zlari chiqaryapti: Momiq dengizdek kuylayapti."], ["Кот поёт за птиц.", "Mushuk qushlar o‘rniga kuylayapti."], ["О́чень стра́нно, но краси́во!", "Juda g‘alati, lekin chiroyli!"]] },
+    { "words": [
+        {"w": "лепи́ть", "ipa": "lʲɪˈpʲitʲ", "pos": "v", "uz": "yasamoq (loydan, qordan)", "ex": "Де́ти лю́бят *лепи́ть* звере́й из пластили́на.", "exUz": "Bolalar plastilindan hayvon yasashni yaxshi ko‘radi.", "pic": "☃️", "pair": "слепи́ть"},
+        {"w": "раскра́шивать", "ipa": "rɐsˈkraʂɨvətʲ", "pos": "v", "uz": "bo‘yamoq", "ex": "Малы́ш лю́бит *раскра́шивать* карти́нки.", "exUz": "Kichkintoy rasm bo‘yashni yaxshi ko‘radi.", "pic": "🖍️", "pair": "раскра́сить"},
+        {"w": "снима́ться", "ipa": "snʲɪˈmatsːə", "pos": "v", "uz": "suratga (filmga) tushmoq", "ex": "Я хочу́ *снима́ться* в кино́.", "exUz": "Men kinoda o‘ynamoqchiman.", "pic": "🎥", "pair": "сня́ться"},
+        {"w": "исполня́ть", "ipa": "ɪspɐɫˈnʲatʲ", "pos": "v", "uz": "ijro etmoq; bajarmoq", "ex": "Орке́стр бу́дет *исполня́ть* гимн.", "exUz": "Orkestr madhiyani ijro etadi.", "pic": "🎻", "pair": "испо́лнить"},
+        {"w": "вдохновля́ть", "ipa": "vdəxnɐvˈlʲatʲ", "pos": "v", "uz": "ilhomlantirmoq", "ex": "Приро́да уме́ет *вдохновля́ть* худо́жников.", "exUz": "Tabiat rassomlarni ilhomlantira oladi.", "pic": "🌅", "pair": "вдохнови́ть"},
+        {"w": "восхища́ться", "ipa": "vəsxʲɪˈɕːatsːə", "pos": "v", "uz": "qoyil qolmoq", "ex": "Мо́жно до́лго *восхища́ться* э́той карти́ной.", "exUz": "Bu rasmga uzoq qoyil qolsa bo‘ladi.", "pic": "😍", "pair": "восхити́ться"}
+      ],
+      "story": [["Компози́тор слы́шит их и возвраща́ется.", "Bastakor ularni eshitib, qaytib keldi."], ["«Ваш кот вдохновля́ет меня́!»", "“Mushugingiz meni ilhomlantiryapti!”"], ["Он пи́шет о́перу «Кот и мо́ре».", "U “Mushuk va dengiz” operasini yozyapti."]] },
+    { "words": [
+        {"w": "абстра́ктный", "ipa": "ɐpsˈtraktnɨj", "pos": "adj", "uz": "mavhum", "ex": "Э́то *абстра́ктный* рису́нок: круг и ли́ния.", "exUz": "Bu mavhum rasm: doira va chiziq.", "pic": "🔴"},
+        {"w": "класси́ческий", "ipa": "kɫɐsˈsʲitɕɪskʲɪj", "pos": "adj", "uz": "klassik", "ex": "Мне нра́вится *класси́ческий* та́нец.", "exUz": "Menga klassik raqs yoqadi.", "pic": "🎻"},
+        {"w": "худо́жественный", "ipa": "xʊˈdoʐɨstvʲɪnːɨj", "pos": "adj", "uz": "badiiy", "ex": "Мы смо́трим *худо́жественный* фильм.", "exUz": "Biz badiiy film ko‘ryapmiz.", "pic": "🎞️"},
+        {"w": "тала́нтливый", "ipa": "tɐˈɫantlʲɪvɨj", "pos": "adj", "uz": "iste’dodli", "ex": "Твой брат о́чень *тала́нтливый*!", "exUz": "Akang juda iste’dodli!", "pic": "🌟"},
+        {"w": "великоле́пный", "ipa": "vʲɪlʲɪkɐˈlʲepnɨj", "pos": "adj", "uz": "muhtasham", "ex": "Како́й *великоле́пный* дворе́ц!", "exUz": "Qanday muhtasham saroy!", "pic": "🏰", "near": ["краси́вый"]},
+        {"w": "изя́щный", "ipa": "ɪˈzʲaɕːnɨj", "pos": "adj", "uz": "nafis", "ex": "У неё *изя́щный* по́черк.", "exUz": "Uning yozuvi nafis.", "pic": "🖋️", "near": ["элега́нтный"]}
+      ],
+      "story": [["Тепе́рь карти́на жива́я и гро́мкая.", "Endi rasm jonli va baland ovozli."], ["Но как вы́йти? Ра́ма закры́та!", "Lekin qanday chiqamiz? Rom yopiq!"], ["Худо́жник рису́ет дверь. О́чень ста́рую дверь.", "Rassom eshik chizdi. Juda eski eshik."]] },
+    { "words": [
+        {"w": "театра́льный", "ipa": "tʲɪɐˈtralʲnɨj", "pos": "adj", "uz": "teatrga oid", "ex": "В шко́ле есть *театра́льный* клуб.", "exUz": "Maktabda teatr to‘garagi bor.", "pic": "🎭"},
+        {"w": "декора́ция", "ipa": "dʲɪkɐˈratsɨjə", "pos": "n", "uz": "dekoratsiya", "ex": "На сце́не *декора́ция*: лес и луна́.", "exUz": "Sahnada dekoratsiya: o‘rmon va oy.", "pic": "🌲", "g": "f", "pl": "декора́ции"},
+        {"w": "за́навес", "ipa": "ˈzanəvʲɪs", "pos": "n", "uz": "parda (sahna)", "ex": "Кра́сный *за́навес* открыва́ется.", "exUz": "Qizil parda ochilyapti.", "pic": "🎭", "g": "m", "pl": "за́навесы"},
+        {"w": "антра́кт", "ipa": "ɐnˈtrakt", "pos": "n", "uz": "antrakt, tanaffus", "ex": "По́сле пе́рвой ча́сти бу́дет *антра́кт*.", "exUz": "Birinchi qismdan keyin antrakt bo‘ladi.", "pic": "⏸️", "g": "m", "pl": "антра́кты"},
+        {"w": "аплодисме́нты", "ipa": "ɐpɫədʲɪsˈmʲentɨ", "pos": "n", "uz": "qarsaklar", "ex": "По́сле пе́сни гро́мкие *аплодисме́нты*!", "exUz": "Qo‘shiqdan keyin gulduros qarsaklar!", "pic": "👏", "g": "pl"}
+      ],
+      "story": [["За две́рью — декора́ция дре́внего го́рода.", "Eshik ortida — qadimgi shahar dekoratsiyasi."], ["Нет, э́то не декора́ция!", "Yo‘q, bu dekoratsiya emas!"], ["Э́то настоя́щий ры́нок, ты́сячу лет наза́д.", "Bu ming yil oldingi haqiqiy bozor."]] },
+    { "words": [
+        {"w": "колле́кция", "ipa": "kɐɫˈlʲektsɨjə", "pos": "n", "uz": "kolleksiya, to‘plam", "ex": "У па́пы *колле́кция* ста́рых моне́т.", "exUz": "Dadamda eski tangalar to‘plami bor.", "pic": "🪙", "g": "f", "pl": "колле́кции"},
+        {"w": "экспона́т", "ipa": "ɪkspɐˈnat", "pos": "n", "uz": "eksponat", "ex": "Не тро́гай *экспона́т* рука́ми!", "exUz": "Eksponatga qo‘l tekkizma!", "pic": "🏺", "g": "m", "pl": "экспона́ты"},
+        {"w": "реставра́тор", "ipa": "rʲɪstɐvˈratər", "pos": "n", "uz": "restavrator, ta’mirlovchi", "ex": "*Реставра́тор* чи́стит ста́рую карти́ну.", "exUz": "Restavrator eski rasmni tozalayapti.", "pic": "🖼️", "g": "m", "pl": "реставра́торы"},
+        {"w": "красота́", "ipa": "krəsɐˈta", "pos": "n", "uz": "go‘zallik", "ex": "Кака́я *красота́* вокру́г!", "exUz": "Atrofda qanday go‘zallik!", "pic": "🌸", "g": "f"},
+        {"w": "фанта́зия", "ipa": "fɐnˈtazʲɪjə", "pos": "n", "uz": "xayolot", "ex": "У малыша́ бога́тая *фанта́зия*.", "exUz": "Kichkintoyning xayoloti boy.", "pic": "🦄", "g": "f", "pl": "фанта́зии"}
+      ],
+      "story": [["Мо́мик оставля́ет худо́жнику свой каранда́ш.", "Momiq rassomga qalamini qoldirdi."], ["«Береги́ фанта́зию», — говори́т тот.", "“Xayolotingni asra”, — dedi u."], ["Дверь закры́лась. Здра́вствуй, исто́рия!", "Eshik yopildi. Salom, tarix!"]] }
+  ]
+}

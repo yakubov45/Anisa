@@ -1,0 +1,61 @@
+{
+  "id": "sonlar-2",
+  "level": "A1",
+  "order": 17,
+  "title": "Sonlar: 11 dan 1000 gacha",
+  "pic": "🔢",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "оди́ннадцать", "ipa": "ɐˈdʲinːətsətʲ", "pos": "num", "uz": "o‘n bir", "ex": "Моему́ бра́ту *оди́ннадцать* лет.", "exUz": "Akam o‘n bir yoshda.", "scene": "11"},
+        {"w": "двена́дцать", "ipa": "dvʲɪˈnatsətʲ", "pos": "num", "uz": "o‘n ikki", "ex": "В году́ *двена́дцать* ме́сяцев.", "exUz": "Bir yilda o‘n ikki oy bor.", "scene": "12"},
+        {"w": "трина́дцать", "ipa": "trʲɪˈnatsətʲ", "pos": "num", "uz": "o‘n uch", "ex": "В кла́ссе *трина́дцать* де́вочек.", "exUz": "Sinfda o‘n uchta qiz bola bor.", "scene": "13"},
+        {"w": "четы́рнадцать", "ipa": "tɕɪˈtɨrnətsətʲ", "pos": "num", "uz": "o‘n to‘rt", "ex": "В авто́бусе *четы́рнадцать* челове́к.", "exUz": "Avtobusda o‘n to‘rt kishi bor.", "scene": "14"},
+        {"w": "пятна́дцать", "ipa": "pʲɪtˈnatsətʲ", "pos": "num", "uz": "o‘n besh", "ex": "Уро́к бу́дет че́рез *пятна́дцать* мину́т.", "exUz": "Dars o‘n besh daqiqadan keyin bo‘ladi.", "scene": "15"},
+        {"w": "шестна́дцать", "ipa": "ʂɨstˈnatsətʲ", "pos": "num", "uz": "o‘n olti", "ex": "У меня́ *шестна́дцать* карандаше́й.", "exUz": "Menda o‘n oltita qalam bor.", "scene": "16"}
+      ],
+      "story": [["Ра́дио говори́т: «Двена́дцать, трина́дцать...»", "Radio: “O‘n ikki, o‘n uch...” deydi."], ["Мо́мик пи́шет чи́сла.", "Momiq sonlarni yozyapti."], ["Почему́ нет числа́ четы́рнадцать?", "Nega o‘n to‘rt soni yo‘q?"]] },
+    { "words": [
+        {"w": "семна́дцать", "ipa": "sʲɪmˈnatsətʲ", "pos": "num", "uz": "o‘n yetti", "ex": "Мое́й сестре́ *семна́дцать* лет.", "exUz": "Opam o‘n yetti yoshda.", "scene": "17"},
+        {"w": "восемна́дцать", "ipa": "vəsʲɪmˈnatsətʲ", "pos": "num", "uz": "o‘n sakkiz", "ex": "На столе́ *восемна́дцать* конфе́т.", "exUz": "Stolda o‘n sakkizta konfet bor.", "scene": "18"},
+        {"w": "девятна́дцать", "ipa": "dʲɪvʲɪtˈnatsətʲ", "pos": "num", "uz": "o‘n to‘qqiz", "ex": "Сего́дня *девятна́дцать* гра́дусов тепла́.", "exUz": "Bugun o‘n to‘qqiz daraja iliq.", "scene": "19"},
+        {"w": "три́дцать", "ipa": "ˈtrʲitsətʲ", "pos": "num", "uz": "o‘ttiz", "ex": "В ме́сяце *три́дцать* дней.", "exUz": "Bir oyda o‘ttiz kun bor.", "scene": "30"},
+        {"w": "со́рок", "ipa": "ˈsorək", "pos": "num", "uz": "qirq", "ex": "Уро́к идёт *со́рок* мину́т.", "exUz": "Dars qirq daqiqa davom etadi.", "scene": "40"},
+        {"w": "пятьдеся́т", "ipa": "pʲɪdʲːɪˈsʲat", "pos": "num", "uz": "ellik", "ex": "В кни́ге *пятьдеся́т* страни́ц.", "exUz": "Kitobda ellik bet bor.", "scene": "50"}
+      ],
+      "story": [["Мы́шка говори́т: «Я зна́ю!»", "Sichqoncha: “Men bilaman!” deydi."], ["«Четы́рнадцать — э́то дом».", "“O‘n to‘rt — bu uy”."], ["Они́ иду́т на у́лицу. Вот дом!", "Ular ko‘chaga chiqishdi. Mana uy!"]] },
+    { "words": [
+        {"w": "шестьдеся́т", "ipa": "ʂɨzdʲːɪˈsʲat", "pos": "num", "uz": "oltmish", "ex": "В ча́се *шестьдеся́т* мину́т.", "exUz": "Bir soatda oltmish daqiqa bor.", "scene": "60"},
+        {"w": "се́мьдесят", "ipa": "ˈsʲemʲdʲɪsʲɪt", "pos": "num", "uz": "yetmish", "ex": "Мое́й ба́бушке *се́мьдесят* лет.", "exUz": "Buvim yetmish yoshda.", "scene": "70"},
+        {"w": "во́семьдесят", "ipa": "ˈvosʲɪmʲdʲɪsʲɪt", "pos": "num", "uz": "sakson", "ex": "Де́душке уже́ *во́семьдесят* лет.", "exUz": "Bobom sakson yoshga kirdi.", "scene": "80"},
+        {"w": "девяно́сто", "ipa": "dʲɪvʲɪˈnostə", "pos": "num", "uz": "to‘qson", "ex": "Э́тому до́му *девяно́сто* лет.", "exUz": "Bu uy to‘qson yillik.", "scene": "90"},
+        {"w": "ты́сяча", "ipa": "ˈtɨsʲɪtɕə", "pos": "num", "uz": "ming", "ex": "Э́та кни́га сто́ит *ты́сяча* су́мов.", "exUz": "Bu kitob ming so‘m turadi.", "g": "f", "pl": "ты́сячи", "scene": "1000"}
+      ],
+      "story": [["В до́ме девяно́сто ключе́й!", "Uyda to‘qsonta kalit bor!"], ["Но дверь одна́.", "Lekin eshik bitta."], ["Како́й ключ ну́жен?", "Qaysi kalit kerak?"]] },
+    { "words": [
+        {"w": "пе́рвый", "ipa": "ˈpʲervɨj", "pos": "adj", "uz": "birinchi", "ex": "Сего́дня мой *пе́рвый* уро́к.", "exUz": "Bugun mening birinchi darsim.", "pic": "🥇"},
+        {"w": "второ́й", "ipa": "ftɐˈroj", "pos": "adj", "uz": "ikkinchi", "ex": "Э́то мой *второ́й* вопро́с.", "exUz": "Bu mening ikkinchi savolim.", "pic": "🥈"},
+        {"w": "тре́тий", "ipa": "ˈtrʲetʲɪj", "pos": "adj", "uz": "uchinchi", "ex": "Наш *тре́тий* уро́к — му́зыка.", "exUz": "Uchinchi darsimiz — musiqa.", "pic": "🥉"},
+        {"w": "четвёртый", "ipa": "tɕɪtˈvʲɵrtɨj", "pos": "adj", "uz": "to‘rtinchi", "ex": "Мой брат у́чится в шко́ле *четвёртый* год.", "exUz": "Akam maktabda to‘rtinchi yil o‘qiyapti."},
+        {"w": "пя́тый", "ipa": "ˈpʲatɨj", "pos": "adj", "uz": "beshinchi", "ex": "Мы ждём *пя́тый* авто́бус.", "exUz": "Biz beshinchi avtobusni kutyapmiz."}
+      ],
+      "story": [["Пе́рвый ключ не тот.", "Birinchi kalit u emas."], ["Второ́й ключ то́же не тот.", "Ikkinchi kalit ham u emas."], ["Тре́тий ключ... Дверь откры́та!", "Uchinchi kalit... Eshik ochildi!"]] },
+    { "words": [
+        {"w": "число́", "ipa": "tɕɪsˈɫo", "pos": "n", "uz": "son", "ex": "Семь — моё люби́мое *число́*.", "exUz": "Yetti — mening sevimli sonim.", "pic": "🔢", "g": "n", "pl": "чи́сла", "near": ["но́мер"]},
+        {"w": "но́мер", "ipa": "ˈnomʲɪr", "pos": "n", "uz": "raqam", "ex": "Како́й у тебя́ *но́мер* телефо́на?", "exUz": "Telefon raqaming nechchi?", "pic": "📱", "g": "m", "pl": "номера́", "near": ["число́"]},
+        {"w": "полови́на", "ipa": "pəɫɐˈvʲinə", "pos": "n", "uz": "yarim, yarmi", "ex": "Вот *полови́на* я́блока.", "exUz": "Mana olmaning yarmi.", "g": "f"},
+        {"w": "па́ра", "ipa": "ˈparə", "pos": "n", "uz": "juft", "ex": "Мне нужна́ но́вая *па́ра* о́буви.", "exUz": "Menga yangi juft oyoq kiyim kerak.", "pic": "👟", "g": "f", "pl": "па́ры"},
+        {"w": "ноль", "ipa": "nolʲ", "pos": "n", "uz": "nol", "ex": "У меня́ *ноль* конфе́т!", "exUz": "Menda nolta konfet bor!", "pic": "0️⃣", "g": "m", "pl": "нули́"}
+      ],
+      "story": [["В ко́мнате тёмный стол.", "Xonada qora stol bor."], ["На столе́ но́мер: оди́н, ноль, ноль.", "Stolda raqam bor: bir, nol, nol."], ["«Э́то но́мер ста́нции!» — говори́т мы́шка.", "“Bu stansiya raqami!” — deydi sichqoncha."]] },
+    { "words": [
+        {"w": "раз", "ipa": "ras", "pos": "n", "uz": "marta", "ex": "Скажи́ э́то ещё оди́н *раз*.", "exUz": "Buni yana bir marta ayt.", "pic": "🔁", "g": "m", "pl": "разы́"},
+        {"w": "снача́ла", "ipa": "snɐˈtɕaɫə", "pos": "adv", "uz": "avval, dastlab", "ex": "*Снача́ла* уро́ки, пото́м игра́.", "exUz": "Avval darslar, keyin o‘yin.", "near": ["пото́м"]},
+        {"w": "пото́м", "ipa": "pɐˈtom", "pos": "adv", "uz": "keyin", "ex": "Снача́ла суп, *пото́м* торт.", "exUz": "Avval sho‘rva, keyin tort.", "near": ["снача́ла"]},
+        {"w": "после́дний", "ipa": "pɐsˈlʲednʲɪj", "pos": "adj", "uz": "oxirgi", "ex": "Э́то *после́дний* уро́к сего́дня.", "exUz": "Bu bugungi oxirgi dars.", "pic": "🏁"},
+        {"w": "сле́дующий", "ipa": "ˈslʲedʊjʊɕːɪj", "pos": "adj", "uz": "keyingi", "ex": "Кто *сле́дующий*? Я!", "exUz": "Keyingisi kim? Men!", "pic": "⏭️"},
+        {"w": "полчаса́", "ipa": "pəɫtɕɪˈsa", "pos": "n", "uz": "yarim soat", "ex": "Я бу́ду до́ма че́рез *полчаса́*.", "exUz": "Men yarim soatdan keyin uyda bo‘laman.", "g": "m", "scene": "30 daqiqa", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["Мо́мик звони́т оди́н раз. Пото́м второ́й раз.", "Momiq bir marta qo‘ng‘iroq qildi. Keyin ikkinchi marta."], ["«Здра́вствуйте! Э́то ста́нция».", "“Assalomu alaykum! Bu stansiya”."], ["«Ты пе́рвый, Мо́мик! Мы ждём тебя́».", "“Sen birinchisan, Momiq! Biz seni kutyapmiz”."]] }
+  ]
+}

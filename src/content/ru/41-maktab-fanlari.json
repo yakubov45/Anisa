@@ -1,0 +1,59 @@
+{
+  "id": "maktab-fanlari",
+  "level": "A2",
+  "order": 41,
+  "title": "Maktab fanlari",
+  "pic": "📚",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "матема́тика", "ipa": "mətʲɪˈmatʲɪkə", "pos": "n", "uz": "matematika", "ex": "Мой люби́мый уро́к — *матема́тика*.", "exUz": "Sevimli darsim — matematika.", "pic": "➗", "g": "f"},
+        {"w": "литерату́ра", "ipa": "lʲɪtʲɪrɐˈturə", "pos": "n", "uz": "adabiyot", "ex": "За́втра у нас *литерату́ра*.", "exUz": "Ertaga bizda adabiyot darsi bor.", "pic": "📚", "g": "f"},
+        {"w": "геогра́фия", "ipa": "ɡʲɪɐˈɡrafʲɪjə", "pos": "n", "uz": "geografiya", "ex": "*Геогра́фия* расска́зывает о стра́нах.", "exUz": "Geografiya mamlakatlar haqida hikoya qiladi.", "pic": "🌍", "g": "f"},
+        {"w": "биоло́гия", "ipa": "bʲɪɐˈɫoɡʲɪjə", "pos": "n", "uz": "biologiya", "ex": "*Биоло́гия* расска́зывает о живо́тных.", "exUz": "Biologiya hayvonlar haqida hikoya qiladi.", "pic": "🧬", "g": "f"},
+        {"w": "фи́зика", "ipa": "ˈfʲizʲɪkə", "pos": "n", "uz": "fizika", "ex": "Брат говори́т, что *фи́зика* лёгкая.", "exUz": "Akam fizika oson, deydi.", "pic": "🧲", "g": "f"}
+      ],
+      "story": [["Де́рево задаёт вопро́сы, как учи́тель.", "Daraxt o‘qituvchidek savol beryapti."], ["Пе́рвая ве́тка — матема́тика, втора́я — геогра́фия.", "Birinchi shox — matematika, ikkinchisi — geografiya."], ["За ка́ждый отве́т — оди́н лист све́та.", "Har bir javobga — bitta nurli barg."]] },
+    { "words": [
+        {"w": "хи́мия", "ipa": "ˈxʲimʲɪjə", "pos": "n", "uz": "kimyo", "ex": "Сего́дня у нас после́дний уро́к — *хи́мия*.", "exUz": "Bugun oxirgi darsimiz — kimyo.", "pic": "⚗️", "g": "f"},
+        {"w": "информа́тика", "ipa": "ɪnfɐrˈmatʲɪkə", "pos": "n", "uz": "informatika", "ex": "По среда́м у нас *информа́тика*.", "exUz": "Chorshanba kunlari bizda informatika bor.", "pic": "💻", "g": "f"},
+        {"w": "рисова́ние", "ipa": "rʲɪsɐˈvanʲɪje", "pos": "n", "uz": "rasm darsi", "ex": "По́сле матема́тики бу́дет *рисова́ние*.", "exUz": "Matematikadan keyin rasm darsi bo‘ladi.", "pic": "🖌️", "g": "n"},
+        {"w": "физкульту́ра", "ipa": "fʲɪskʊlʲˈturə", "pos": "n", "uz": "jismoniy tarbiya", "ex": "Сего́дня у нас весёлая *физкульту́ра*.", "exUz": "Bugun bizda quvnoq jismoniy tarbiya darsi bor.", "pic": "🤾", "g": "f"},
+        {"w": "исто́рия", "ipa": "ɪsˈtorʲɪjə", "pos": "n", "uz": "tarix, hikoya", "ex": "Э́то ста́рая *исто́рия* на́шей страны́.", "exUz": "Bu mamlakatimizning qadimiy tarixi.", "pic": "📜", "g": "f", "pl": "исто́рии"}
+      ],
+      "story": [["Физкульту́ра: Мо́мик пры́гает на Ма́рсе.", "Jismoniy tarbiya: Momiq Marsda sakrayapti."], ["Раз — и он на кры́ше!", "Bir sakrab tomga chiqib qoldi!"], ["С кры́ши ви́дно всё де́рево. Одна́ ве́тка суха́я.", "Tomdan butun daraxt ko‘rinadi. Bitta shoxi quruq."]] },
+    { "words": [
+        {"w": "зада́ние", "ipa": "zɐˈdanʲɪje", "pos": "n", "uz": "vazifa, topshiriq", "ex": "Учи́тель даёт но́вое *зада́ние*.", "exUz": "O‘qituvchi yangi topshiriq berdi.", "pic": "📝", "g": "n", "pl": "зада́ния"},
+        {"w": "оши́бка", "ipa": "ɐˈʂɨpkə", "pos": "n", "uz": "xato", "ex": "Одна́ *оши́бка* — э́то не стра́шно.", "exUz": "Bitta xato — qo‘rqinchli emas.", "pic": "💡", "g": "f", "pl": "оши́бки"},
+        {"w": "оце́нка", "ipa": "ɐˈtsɛnkə", "pos": "n", "uz": "baho", "ex": "У меня́ хоро́шая *оце́нка*.", "exUz": "Mening bahom yaxshi.", "pic": "💯", "g": "f", "pl": "оце́нки"},
+        {"w": "приме́р", "ipa": "prʲɪˈmʲer", "pos": "n", "uz": "misol", "ex": "Э́тот *приме́р* о́чень лёгкий.", "exUz": "Bu misol juda oson.", "pic": "➕", "g": "m", "pl": "приме́ры"},
+        {"w": "зада́ча", "ipa": "zɐˈdatɕə", "pos": "n", "uz": "masala", "ex": "Э́то тру́дная *зада́ча* про по́езд.", "exUz": "Bu poyezd haqida qiyin masala.", "pic": "🧮", "g": "f", "pl": "зада́чи"}
+      ],
+      "story": [["Почему́ ве́тка суха́я? Там оши́бка!", "Nega shox quruq? U yerda xato bor!"], ["В ста́ром приме́ре: два и два — пять.", "Eski misolda: ikki qo‘shuv ikki — besh."], ["Мо́мик исправля́ет. Ве́тка опя́ть зелёная!", "Momiq tuzatdi. Shox yana ko‘kardi!"]] },
+    { "words": [
+        {"w": "уче́бник", "ipa": "ʊˈtɕebnʲɪk", "pos": "n", "uz": "darslik", "ex": "В рюкзаке́ но́вый *уче́бник*.", "exUz": "Ryukzakda yangi darslik bor.", "pic": "📗", "g": "m", "pl": "уче́бники"},
+        {"w": "слова́рь", "ipa": "sɫɐˈvarʲ", "pos": "n", "uz": "lug‘at", "ex": "Э́то ру́сский *слова́рь*.", "exUz": "Bu ruscha lug‘at.", "pic": "📖", "g": "m", "pl": "словари́"},
+        {"w": "дневни́к", "ipa": "dnʲɪvˈnʲik", "pos": "n", "uz": "kundalik", "ex": "Учи́тель пи́шет оце́нку в *дневни́к*.", "exUz": "O‘qituvchi bahoni kundalikka yozadi.", "pic": "📔", "g": "m", "pl": "дневники́"},
+        {"w": "гло́бус", "ipa": "ˈɡɫobʊs", "pos": "n", "uz": "globus", "ex": "На столе́ учи́теля большо́й *гло́бус*.", "exUz": "O‘qituvchining stolida katta globus bor.", "pic": "🌐", "g": "m", "pl": "гло́бусы"},
+        {"w": "калькуля́тор", "ipa": "kəlʲkʊˈlʲatər", "pos": "n", "uz": "kalkulyator", "ex": "Не на́до брать *калькуля́тор*, счита́й сам!", "exUz": "Kalkulyator olma, o‘zing hisobla!", "pic": "🧮", "g": "m", "pl": "калькуля́торы"}
+      ],
+      "story": [["Под де́ревом лежа́т дневни́к и гло́бус.", "Daraxt tagida kundalik va globus yotibdi."], ["Гло́бус пока́зывает не Зе́млю. А что э́то?", "Globus Yerni ko‘rsatmayapti. Bu nima ekan?"], ["В дневнике́ — рису́нок зелёного лица́.", "Kundalikda yashil yuz rasmi bor."]] },
+    { "words": [
+        {"w": "скла́дывать", "ipa": "ˈskɫadɨvətʲ", "pos": "v", "uz": "qo‘shmoq (sonlarni), taxlamoq", "ex": "Мы у́чимся *скла́дывать* чи́сла.", "exUz": "Biz sonlarni qo‘shishni o‘rganyapmiz.", "pic": "➕", "pair": "сложи́ть"},
+        {"w": "вычита́ть", "ipa": "vɨtɕɪˈtatʲ", "pos": "v", "uz": "ayirmoq", "ex": "От десяти́ легко́ *вычита́ть* оди́н.", "exUz": "O‘ndan birni ayirish oson.", "pic": "➖", "pair": "вы́честь"},
+        {"w": "проверя́ть", "ipa": "prəvʲɪˈrʲatʲ", "pos": "v", "uz": "tekshirmoq", "ex": "На́до *проверя́ть* ка́ждый отве́т.", "exUz": "Har bir javobni tekshirish kerak.", "pic": "✅", "pair": "прове́рить"},
+        {"w": "исправля́ть", "ipa": "ɪsprɐvˈlʲatʲ", "pos": "v", "uz": "tuzatmoq (xatoni)", "ex": "Оши́бку мо́жно *исправля́ть*.", "exUz": "Xatoni tuzatsa bo‘ladi.", "pic": "✏️", "pair": "испра́вить", "near": ["чини́ть"]},
+        {"w": "запомина́ть", "ipa": "zəpəmʲɪˈnatʲ", "pos": "v", "uz": "esda saqlamoq, yodlab qolmoq", "ex": "Я люблю́ *запомина́ть* стихи́.", "exUz": "She’r yodlashni yaxshi ko‘raman.", "pic": "🧠", "pair": "запо́мнить", "near": ["учи́ть", "по́мнить"]}
+      ],
+      "story": [["«Сложи́ все ли́стья», — говори́т де́рево.", "“Hamma barglarni qo‘sh”, — deydi daraxt."], ["Мо́мик скла́дывает и проверя́ет: сто!", "Momiq qo‘shib, tekshirdi: roppa-rosa yuzta!"], ["Де́рево открыва́ет после́днюю дверь: класс!", "Daraxt oxirgi eshikni ochdi: sinf ekan!"]] },
+    { "words": [
+        {"w": "звоно́к", "ipa": "zvɐˈnok", "pos": "n", "uz": "qo‘ng‘iroq", "ex": "В шко́ле гро́мкий *звоно́к*.", "exUz": "Maktabda qo‘ng‘iroq baland chalinadi.", "pic": "🔔", "g": "m", "pl": "звонки́"},
+        {"w": "переме́на", "ipa": "pʲɪrʲɪˈmʲenə", "pos": "n", "uz": "tanaffus", "ex": "Ура́, больша́я *переме́на*!", "exUz": "Ura, katta tanaffus!", "pic": "🥪", "g": "f", "pl": "переме́ны"},
+        {"w": "па́рта", "ipa": "ˈpartə", "pos": "n", "uz": "parta", "ex": "Моя́ *па́рта* у окна́.", "exUz": "Partam deraza yonida.", "g": "f", "pl": "па́рты"},
+        {"w": "предложе́ние", "ipa": "prʲɪdɫɐˈʐɛnʲɪje", "pos": "n", "uz": "gap (yozma), taklif", "ex": "Напиши́ одно́ коро́ткое *предложе́ние*.", "exUz": "Bitta qisqa gap yoz.", "pic": "✍️", "g": "n", "pl": "предложе́ния"},
+        {"w": "страни́ца", "ipa": "strɐˈnʲitsə", "pos": "n", "uz": "bet, sahifa", "ex": "Откро́й кни́гу, *страни́ца* пять.", "exUz": "Kitobni och, beshinchi bet.", "pic": "📄", "g": "f", "pl": "страни́цы"},
+        {"w": "бу́ква", "ipa": "ˈbukvə", "pos": "n", "uz": "harf", "ex": "«А» — пе́рвая *бу́ква*.", "exUz": "“A” — birinchi harf.", "pic": "🔤", "g": "f", "pl": "бу́квы"}
+      ],
+      "story": [["Звоно́к! За па́ртами сидя́т ма́ленькие зелёные де́ти.", "Qo‘ng‘iroq! Partalarda mitti yashil bolalar o‘tiribdi."], ["«Здра́вствуйте, учи́тель Мо́мик!»", "“Assalomu alaykum, Momiq o‘qituvchi!”"], ["Учи́тель?! Но он сам ещё у́чится!", "O‘qituvchimi?! Axir uning o‘zi hali o‘qiyapti-ku!"]] }
+  ]
+}

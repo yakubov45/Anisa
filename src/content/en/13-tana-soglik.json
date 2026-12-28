@@ -15,7 +15,11 @@
         {"w": "nose", "ipa": "nəʊz", "pos": "n", "uz": "burun", "ex": "My *nose* is cold.", "exUz": "Burnim sovuq.", "pic": "👃"},
         {"w": "mouth", "ipa": "maʊθ", "pos": "n", "uz": "og‘iz", "ex": "Open your *mouth*, please.", "exUz": "Iltimos, og‘zingni och.", "pic": "👄"}
       ],
-      "story": [] },
+      "story": [
+        ["One morning Ali looks in the mirror.", "Bir kuni ertalab Ali oynaga qaraydi."],
+        ["His nose is not on his face!", "Burni yuzida yo‘q!"],
+        ["“Mum! My nose ran away!”", "“Oyi! Burnim qochib ketdi!”"]
+      ] },
     { "words": [
         {"w": "tooth", "ipa": "tuːθ", "pos": "n", "uz": "tish", "ex": "The baby has one *tooth*.", "exUz": "Chaqaloqning bitta tishi bor.", "pic": "🦷"},
         {"w": "hand", "ipa": "hænd", "pos": "n", "uz": "qo‘l (kaft)", "ex": "Give me your *hand*.", "exUz": "Qo‘lingni ber.", "pic": "✋"},
@@ -24,7 +28,11 @@
         {"w": "foot", "ipa": "fʊt", "pos": "n", "uz": "oyoq (tovon)", "ex": "The shoe is on my *foot*.", "exUz": "Poyabzal oyog‘imda.", "pic": "🦶"},
         {"w": "back", "ipa": "bæk", "pos": "n", "uz": "orqa, bel", "ex": "My bag is on my *back*.", "exUz": "Sumkam orqamda."}
       ],
-      "story": [] },
+      "story": [
+        ["Ali runs to the street. His foot hurts.", "Ali ko‘chaga yuguradi. Oyog‘i og‘riydi."],
+        ["The nose sits on a bench and eats a cake.", "Burun o‘rindiqda o‘tirib, tort yeyapti."],
+        ["“I am tired of your cold hands,” it says.", "“Sovuq qo‘llaringdan charchadim”, — deydi u."]
+      ] },
     { "words": [
         {"w": "heart", "ipa": "hɑːt", "pos": "n", "uz": "yurak", "ex": "I have a big *heart*.", "exUz": "Mening yuragim katta.", "pic": "❤️"},
         {"w": "stomach", "ipa": "ˈstʌmək", "pos": "n", "uz": "oshqozon, qorin", "ex": "My *stomach* is empty.", "exUz": "Qornim bo‘sh."},
@@ -33,7 +41,11 @@
         {"w": "neck", "ipa": "nek", "pos": "n", "uz": "bo‘yin", "ex": "The giraffe has a long *neck*.", "exUz": "Jirafaning bo‘yni uzun."},
         {"w": "knee", "ipa": "niː", "pos": "n", "uz": "tizza", "ex": "My *knee* hurts today.", "exUz": "Bugun tizzam og‘riyapti."}
       ],
-      "story": [] },
+      "story": [
+        ["“You never wash me!” says the nose.", "“Meni hech yuvmaysan!” — deydi burun."],
+        ["Ali’s stomach says: “I am hungry too!”", "Alining qorni deydi: “Men ham ochman!”"],
+        ["His hair says nothing. It is sleeping.", "Sochi indamaydi. U uxlayapti."]
+      ] },
     { "words": [
         {"w": "health", "ipa": "helθ", "pos": "n", "uz": "sog‘liq", "ex": "*Health* is very important.", "exUz": "Sog‘liq juda muhim.", "pic": "🍏"},
         {"w": "pain", "ipa": "peɪn", "pos": "n", "uz": "og‘riq", "ex": "I have a *pain* in my leg.", "exUz": "Oyog‘imda og‘riq bor."},
@@ -42,7 +54,11 @@
         {"w": "cough", "ipa": "kɒf", "pos": "n", "uz": "yo‘tal", "ex": "He has a bad *cough*.", "exUz": "Uning yomon yo‘tali bor.", "pic": "😷"},
         {"w": "medicine", "ipa": "ˈmedsn", "pos": "n", "uz": "dori", "ex": "Take this *medicine* after lunch.", "exUz": "Bu dorini tushlikdan keyin ich.", "pic": "💊"}
       ],
-      "story": [] },
+      "story": [
+        ["“I am sorry,” says Ali. “Please come back.”", "“Kechir, — deydi Ali. — Iltimos, qaytib kel”."],
+        ["“Do you have medicine for a cough?”", "“Yo‘talga doring bormi?”"],
+        ["“Your nose has a cold!” says his mother.", "“Burning shamollabdi!” — deydi oyisi."]
+      ] },
     { "words": [
         {"w": "pharmacy", "ipa": "ˈfɑːməsi", "pos": "n", "uz": "dorixona", "ex": "The *pharmacy* is near the hospital.", "exUz": "Dorixona kasalxona yaqinida."},
         {"w": "nurse", "ipa": "nɜːs", "pos": "n", "uz": "hamshira", "ex": "The *nurse* is very kind.", "exUz": "Hamshira juda mehribon.", "pic": "👩‍⚕️"},
@@ -51,7 +67,11 @@
         {"w": "healthy", "ipa": "ˈhelθi", "pos": "adj", "uz": "sog‘lom", "ex": "Fruit is a *healthy* food.", "exUz": "Meva — sog‘lom ovqat.", "pic": "🥦"},
         {"w": "sick", "ipa": "sɪk", "pos": "adj", "uz": "kasal", "ex": "My brother is *sick* today.", "exUz": "Bugun ukam kasal.", "pic": "🤢"}
       ],
-      "story": [] },
+      "story": [
+        ["The nurse puts the nose back on his face.", "Hamshira burunni yuziga joylab qo‘yadi."],
+        ["Ali wakes up. It was a dream!", "Ali uyg‘onadi. Bu tush ekan!"],
+        ["He runs to wash his nose. Now it is healthy.", "U burnini yuvgani yuguradi. Endi burni sog‘lom."]
+      ] },
     { "words": [
         {"w": "tired", "ipa": "ˈtaɪəd", "pos": "adj", "uz": "charchagan", "ex": "I am very *tired* now.", "exUz": "Men hozir juda charchaganman.", "pic": "🥱"},
         {"w": "hungry", "ipa": "ˈhʌŋɡri", "pos": "adj", "uz": "och", "ex": "The cat is *hungry*.", "exUz": "Mushuk och.", "pic": "😋"},

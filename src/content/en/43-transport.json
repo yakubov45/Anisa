@@ -1,0 +1,90 @@
+{
+  "id": "transport",
+  "level": "A1",
+  "order": 11.7,
+  "title": "Transport",
+  "pic": "🚗",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Yo‘ldagi mashinalar",
+      "words": [
+        {"w": "tram", "ipa": "træm", "pos": "n", "uz": "tramvay", "ex": "The *tram* is red and slow.", "exUz": "Tramvay qizil va sekin.", "pic": "🚋"},
+        {"w": "motorbike", "ipa": "ˈməʊtəbaɪk", "pos": "n", "uz": "mototsikl", "ex": "My uncle has a black *motorbike*.", "exUz": "Amakimning qora mototsikli bor.", "pic": "🏍️", "hook": "Motor + bike: motorli velosiped."},
+        {"w": "scooter", "ipa": "ˈskuːtə", "pos": "n", "uz": "samokat", "ex": "I ride my *scooter* to school.", "exUz": "Maktabga samokatda boraman.", "pic": "🛴"},
+        {"w": "helicopter", "ipa": "ˈhelɪkɒptə", "pos": "n", "uz": "vertolyot", "ex": "A *helicopter* can stop in the sky.", "exUz": "Vertolyot osmonda to‘xtab tura oladi.", "pic": "🚁"},
+        {"w": "tractor", "ipa": "ˈtræktə", "pos": "n", "uz": "traktor", "ex": "The farmer has a green *tractor*.", "exUz": "Fermerning yashil traktori bor.", "pic": "🚜"},
+        {"w": "van", "ipa": "væn", "pos": "n", "uz": "furgon", "ex": "There are ten boxes in the *van*.", "exUz": "Furgonda o‘nta quti bor.", "pic": "🚐"}
+      ],
+      "story": [
+        ["Tom and Anna play a game: “Name the car!”", "Tom va Anna “Mashinani top!” o‘yinini o‘ynashadi."],
+        ["“A tram! A tractor! A van!” says Anna.", "“Tramvay! Traktor! Furgon!” — deydi Anna."],
+        ["Look! The van has no driver. But it goes!", "Qara! Furgonda haydovchi yo‘q. Lekin u yuryapti!"]
+      ]
+    },
+    {
+      "title": "Katta va tez transport",
+      "words": [
+        {"w": "metro", "ipa": "ˈmetrəʊ", "pos": "n", "uz": "metro", "ex": "The *metro* in Tashkent is beautiful.", "exUz": "Toshkent metrosi chiroyli.", "pic": "🚇"},
+        {"w": "ambulance", "ipa": "ˈæmbjələns", "pos": "n", "uz": "tez yordam mashinasi", "ex": "The *ambulance* goes to the hospital.", "exUz": "Tez yordam kasalxonaga ketyapti.", "pic": "🚑"},
+        {"w": "fire engine", "ipa": "ˈfaɪər endʒɪn", "pos": "n", "uz": "o‘t o‘chirish mashinasi", "ex": "The *fire engine* is big and red.", "exUz": "O‘t o‘chirish mashinasi katta va qizil.", "pic": "🚒"},
+        {"w": "minibus", "ipa": "ˈmɪnibʌs", "pos": "n", "uz": "mikroavtobus", "near": ["van", "bus"], "ex": "Nine people are in the *minibus*.", "exUz": "Mikroavtobusda to‘qqiz kishi bor.", "scene": "Avtobusning kichkina ukasi. Bu nima?", "hook": "Mini + bus: kichkina avtobus."},
+        {"w": "ferry", "ipa": "ˈferi", "pos": "n", "uz": "parom", "near": ["ship"], "ex": "The *ferry* takes cars and people.", "exUz": "Parom mashina va odamlarni tashiydi.", "pic": "⛴️"},
+        {"w": "yacht", "ipa": "jɒt", "pos": "n", "uz": "yaxta", "near": ["boat"], "ex": "They have a white *yacht*.", "exUz": "Ularning oq yaxtasi bor.", "pic": "🛥️", "hook": "“Yot” deb o‘qiladi: ch harflari uxlab qolgan."}
+      ],
+      "story": [
+        ["The van goes to the metro, then to the hospital.", "Furgon metroga, keyin kasalxonaga boradi."],
+        ["Tom and Anna run after it. An ambulance stops.", "Tom va Anna uning ortidan yuguradi. Tez yordam to‘xtaydi."],
+        ["“Get in!” says the doctor. “I want that van too!”", "“Mashinaga chiqing!” — deydi shifokor. “O‘sha furgon menga ham kerak!”"]
+      ]
+    },
+    {
+      "title": "Mashinaning qismlari",
+      "words": [
+        {"w": "seat", "ipa": "siːt", "pos": "n", "uz": "o‘rindiq", "ex": "This *seat* is for my grandmother.", "exUz": "Bu o‘rindiq buvim uchun.", "pic": "💺"},
+        {"w": "engine", "ipa": "ˈendʒɪn", "pos": "n", "uz": "motor", "ex": "The *engine* is very hot.", "exUz": "Motor juda issiq.", "scene": "Mashinaning yuragi. U “vrrr” deydi va mashina yuradi."},
+        {"w": "brake", "ipa": "breɪk", "pos": "n", "uz": "tormoz", "ex": "Push the *brake* and stop!", "exUz": "Tormozni bos va to‘xta!", "pic": "🛑", "hook": "Break — sindirmoq, brake — tormoz. Aytilishi bir xil!"},
+        {"w": "horn", "ipa": "hɔːn", "pos": "n", "uz": "signal (mashinaniki)", "ex": "The bus has a big *horn*.", "exUz": "Avtobusning signali katta.", "pic": "📯"},
+        {"w": "seat belt", "ipa": "ˈsiːt belt", "pos": "n", "uz": "xavfsizlik kamari", "ex": "Where is your *seat belt*, Tom?", "exUz": "Xavfsizlik kamaring qani, Tom?", "scene": "Mashinaga o‘tirding. Birinchi bo‘lib nimani taqasan?"},
+        {"w": "tyre", "ipa": "ˈtaɪə", "pos": "n", "uz": "shina", "near": ["wheel"], "ex": "My bike has a new *tyre*.", "exUz": "Velosipedimning yangi shinasi bor.", "pic": "🛞"}
+      ],
+      "story": [
+        ["Tom puts on his seat belt. The engine starts.", "Tom kamarini taqadi. Motor yoqiladi."],
+        ["The van stops. Its door is open.", "Furgon to‘xtaydi. Eshigi ochiq."],
+        ["On the seat there is a very small robot!", "O‘rindiqda juda kichkina robot o‘tiribdi!"]
+      ]
+    },
+    {
+      "title": "Yo‘l bo‘yida",
+      "words": [
+        {"w": "bus stop", "ipa": "ˈbʌs stɒp", "pos": "n", "uz": "avtobus bekati", "ex": "I wait at the *bus stop*.", "exUz": "Men bekatda kutaman.", "pic": "🚏"},
+        {"w": "car park", "ipa": "ˈkɑː pɑːk", "pos": "n", "uz": "avtoturargoh", "ex": "Our car is in the *car park*.", "exUz": "Mashinamiz avtoturargohda.", "pic": "🅿️", "hook": "Park — bog‘. Car park — mashinalar “bog‘i”."},
+        {"w": "petrol", "ipa": "ˈpetrəl", "pos": "n", "uz": "benzin", "ex": "We need *petrol* for the car.", "exUz": "Mashinaga benzin kerak.", "pic": "⛽"},
+        {"w": "platform", "ipa": "ˈplætfɔːm", "pos": "n", "uz": "platforma, perron", "ex": "The train is at *platform* two.", "exUz": "Poyezd ikkinchi platformada.", "pic": "🚉"},
+        {"w": "crossing", "ipa": "ˈkrɒsɪŋ", "pos": "n", "uz": "piyodalar o‘tish joyi", "ex": "We walk at the *crossing*.", "exUz": "Biz o‘tish joyidan yuramiz.", "pic": "🚸"},
+        {"w": "motorway", "ipa": "ˈməʊtəweɪ", "pos": "n", "uz": "avtomagistral", "ex": "Cars go fast on the *motorway*.", "exUz": "Avtomagistralda mashinalar tez yuradi.", "pic": "🛣️"}
+      ],
+      "story": [
+        ["“Hello! I am Bolt,” says the robot.", "“Salom! Men Boltman”, — deydi robot."],
+        ["“I need petrol. I look for a car park.”", "“Menga benzin kerak. Avtoturargoh qidiryapman.”"],
+        ["But Bolt can’t read! He stops at the zoo.", "Lekin Bolt o‘qiy olmaydi! U hayvonot bog‘ida to‘xtaydi."]
+      ]
+    },
+    {
+      "title": "Haydaymiz!",
+      "words": [
+        {"w": "drive", "ipa": "draɪv", "pos": "v", "uz": "haydamoq (mashina)", "near": ["ride", "steer"], "ex": "My mother can *drive* a bus.", "exUz": "Onam avtobus hayday oladi.", "scene": "Rulni ushlab, yo‘lga qarab ketyapsan. Nima qilyapsan?", "act": "Rulni ushlab, mashina hayda"},
+        {"w": "sail", "ipa": "seɪl", "pos": "v", "uz": "suzmoq (kemada)", "near": ["swim"], "ex": "We *sail* to a small town.", "exUz": "Kichkina shaharga suzib boramiz.", "pic": "⛵", "act": "Qayiqda chayqalib suz"},
+        {"w": "land", "ipa": "lænd", "pos": "v", "uz": "qo‘nmoq", "ex": "The planes *land* at the airport.", "exUz": "Samolyotlar aeroportga qo‘nadi.", "pic": "🛬", "act": "Qanot yozib, sekin yerga qo‘n"},
+        {"w": "steer", "ipa": "stɪə", "pos": "v", "uz": "boshqarmoq (rul bilan)", "ex": "I can *steer* the small boat.", "exUz": "Kichik qayiqni boshqara olaman.", "scene": "Rulni o‘ngga burasan, mashina o‘ngga yuradi.", "act": "Rulni o‘ngga, keyin chapga bur"},
+        {"w": "slow down", "ipa": "ˌsləʊ ˈdaʊn", "pos": "v", "uz": "sekinlashmoq", "ex": "*Slow down*! There is a school here.", "exUz": "Sekinlash! Bu yerda maktab bor.", "pic": "🐌", "act": "Yurishingni sekinlat"},
+        {"w": "speed up", "ipa": "ˌspiːd ˈʌp", "pos": "v", "uz": "tezlashmoq", "ex": "We *speed up* on the motorway.", "exUz": "Avtomagistralda tezlashamiz.", "pic": "💨", "act": "Joyingda borgan sari tezroq yugur"}
+      ],
+      "story": [
+        ["Tom can read. He helps Bolt drive.", "Tom o‘qiy oladi. U Boltga haydashga yordam beradi."],
+        ["“Slow down! Now left! Now stop!”", "“Sekinlash! Endi chapga! Endi to‘xta!”"],
+        ["The van is home. Bolt gives Tom a small red horn.", "Furgon uyda. Bolt Tomga kichkina qizil signal beradi."]
+      ]
+    }
+  ]
+}

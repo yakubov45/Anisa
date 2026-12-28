@@ -15,7 +15,11 @@
         {"w": "homework", "ipa": "ˈhəʊmwɜːk", "pos": "n", "uz": "uy vazifasi", "ex": "My *homework* is ready.", "exUz": "Uy vazifam tayyor."},
         {"w": "dictionary", "ipa": "ˈdɪkʃənri", "pos": "n", "uz": "lug‘at", "ex": "This word is in the *dictionary*.", "exUz": "Bu so‘z lug‘atda bor.", "pic": "📕"}
       ],
-      "story": [] },
+      "story": [
+        ["Bolt the robot must take a test today.", "Robot Bolt bugun test topshirishi kerak."],
+        ["The subject is “How to be funny.”", "Fan nomi — “Qanday kulgili bo‘lish”."],
+        ["His dictionary does not have a joke.", "Uning lug‘atida bitta ham hazil yo‘q."]
+      ] },
     { "words": [
         {"w": "language", "ipa": "ˈlæŋɡwɪdʒ", "pos": "n", "uz": "til", "ex": "English is a beautiful *language*.", "exUz": "Ingliz tili — chiroyli til.", "pic": "🗣️"},
         {"w": "mistake", "ipa": "mɪˈsteɪk", "pos": "n", "uz": "xato", "ex": "A *mistake* helps you to learn.", "exUz": "Xato o‘rganishga yordam beradi.", "pic": "❌"},
@@ -25,7 +29,11 @@
         {"w": "boss", "ipa": "bɒs", "pos": "n", "uz": "rahbar, boshliq", "ex": "The *boss* is in the office.", "exUz": "Rahbar ofisda.", "near": ["guide", "manager"]},
         {"w": "colleague", "ipa": "ˈkɒliːɡ", "pos": "n", "uz": "hamkasb", "ex": "My *colleague* helps me.", "exUz": "Hamkasbim menga yordam beradi."}
       ],
-      "story": [] },
+      "story": [
+        ["“My job is to work. I don’t laugh,” says Bolt.", "“Mening ishim — mehnat. Men kulmayman”, — deydi Bolt."],
+        ["He asks his boss a question: “What is funny?”", "U boshlig‘iga savol beradi: “Kulgili nima?”"],
+        ["“Your mistake in this letter,” she laughs.", "“Mana bu xatdagi xatoing”, — deb kuladi u."]
+      ] },
     { "words": [
         {"w": "meeting", "ipa": "ˈmiːtɪŋ", "pos": "n", "uz": "uchrashuv, majlis", "ex": "The *meeting* is at ten.", "exUz": "Majlis soat o‘nda."},
         {"w": "salary", "ipa": "ˈsæləri", "pos": "n", "uz": "maosh", "ex": "Her *salary* is good.", "exUz": "Uning maoshi yaxshi."},
@@ -35,7 +43,11 @@
         {"w": "news", "ipa": "njuːz", "pos": "n", "uz": "yangiliklar", "ex": "I have good *news*!", "exUz": "Yaxshi yangilik bor!", "pic": "📰"},
         {"w": "hobby", "ipa": "ˈhɒbi", "pos": "n", "uz": "sevimli mashg‘ulot", "ex": "My *hobby* is music.", "exUz": "Sevimli mashg‘ulotim — musiqa."}
       ],
-      "story": [] },
+      "story": [
+        ["Bolt reads the letter again.", "Bolt xatni qayta o‘qiydi."],
+        ["It says: “Dear Boss, I love my celery.”", "Unda: “Hurmatli boshliq, men selderimni yaxshi ko‘raman”, — deyilgan."],
+        ["He wanted to write “salary”! Everyone laughs.", "U “maoshimni” deb yozmoqchi edi! Hamma kuladi."]
+      ] },
     { "words": [
         {"w": "sport", "ipa": "spɔːt", "pos": "n", "uz": "sport", "ex": "Football is my favorite *sport*.", "exUz": "Futbol — sevimli sportim.", "pic": "🏅"},
         {"w": "song", "ipa": "sɒŋ", "pos": "n", "uz": "qo‘shiq", "ex": "This *song* is very old.", "exUz": "Bu qo‘shiq juda eski.", "pic": "🎵"},
@@ -44,7 +56,11 @@
         {"w": "party", "ipa": "ˈpɑːti", "pos": "n", "uz": "ziyofat, kecha", "ex": "The *party* is at our house.", "exUz": "Ziyofat bizning uyda.", "pic": "🥳"},
         {"w": "explain", "ipa": "ɪkˈspleɪn", "pos": "v", "uz": "tushuntirmoq", "ex": "Please *explain* this word.", "exUz": "Iltimos, bu so‘zni tushuntir."}
       ],
-      "story": [] },
+      "story": [
+        ["At the party Bolt sings a song without words.", "Bazmda Bolt so‘zsiz qo‘shiq aytadi."],
+        ["“Beep, beep, boop!” His friends can’t stop laughing.", "“Bip, bip, bup!” Do‘stlari kulgidan to‘xtay olmaydi."],
+        ["“Is this funny? Please explain,” he says.", "“Bu kulgilimi? Iltimos, tushuntiring”, — deydi u."]
+      ] },
     { "words": [
         {"w": "describe", "ipa": "dɪˈskraɪb", "pos": "v", "uz": "tasvirlamoq", "ex": "*Describe* your room to me.", "exUz": "Menga xonangni tasvirlab ber."},
         {"w": "repeat", "ipa": "rɪˈpiːt", "pos": "v", "uz": "takrorlamoq", "ex": "Please *repeat* the word.", "exUz": "Iltimos, so‘zni takrorla.", "pic": "🔁", "act": "Oxirgi so‘zni 3 marta takrorla"},
@@ -53,7 +69,11 @@
         {"w": "check", "ipa": "tʃek", "pos": "v", "uz": "tekshirmoq", "ex": "*Check* your answer again.", "exUz": "Javobingni yana tekshir.", "pic": "✔️", "near": ["confirm", "inspect", "investigate", "verify"]},
         {"w": "finish", "ipa": "ˈfɪnɪʃ", "pos": "v", "uz": "tugatmoq", "ex": "I *finish* my homework at six.", "exUz": "Uy vazifamni oltida tugataman.", "pic": "🏁"}
       ],
-      "story": [] },
+      "story": [
+        ["“Don’t describe a joke,” says Tom. “Feel it!”", "“Hazilni ta’riflama, — deydi Tom. — His qil!”"],
+        ["Bolt repeats it to remember: “Ha. Ha. Ha.”", "Bolt eslab qolish uchun takrorlaydi: “Ha. Ha. Ha.”"],
+        ["He finishes the test. He gets ten from ten!", "U testni tugatadi. O‘ndan o‘n oladi!"]
+      ] },
     { "words": [
         {"w": "begin", "ipa": "bɪˈɡɪn", "pos": "v", "uz": "boshlamoq", "ex": "We *begin* the lesson now.", "exUz": "Biz darsni hozir boshlaymiz.", "near": ["start"]},
         {"w": "continue", "ipa": "kənˈtɪnjuː", "pos": "v", "uz": "davom ettirmoq", "ex": "We *continue* our story.", "exUz": "Biz hikoyamizni davom ettiramiz.", "pic": "▶️", "near": ["go on"]},

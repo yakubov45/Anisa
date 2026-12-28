@@ -67,6 +67,14 @@ async function step(page: Page, code: string, topic: string, right = true) {
   const t = r.queue[0];
   if (t.session) return sentence(page, t.session, right);
   if (r.phase === "right") return click(page, "[data-keyingi]");
+  if (t.game === "bozor") {
+    // Savatda qolgan xato narsalar avval qaytariladi, keyin to‘g‘risi solinadi
+    const tugadi = page.locator("[data-esladim]");
+    if (await tugadi.count()) return tugadi.click();
+    for (const olish = page.locator(".oyin-savat button"); await olish.count(); ) await olish.first().click();
+    for (let i = 0; i < t.count; i++) await click(page, `[data-variant="${right ? t.words[0] : t.options.find((o: string) => o !== t.words[0])}"]`);
+    return click(page, "[data-tayyor]");
+  }
   if (r.phase === "help") {
     for (let i = 0; i < r.help.length; i++) await click(page, "[data-esladim]");
     return;
@@ -82,10 +90,28 @@ async function step(page: Page, code: string, topic: string, right = true) {
     for (const l of right ? letters : [...letters].reverse()) await page.locator(`[data-harf="${t.kind === "yoz" ? l.toLowerCase() : l}"]:not([disabled])`).first().click();
     return click(page, "[data-tayyor]");
   }
+  if (t.game === "aks") return click(page, "[data-aytdim]");
+  if (t.game === "hikoya") {
+    while (await page.locator('[data-yol="0"]').count()) await click(page, '[data-yol="0"]');
+    return;
+  }
+  if (t.game === "krossvord") {
+    const yozildi = new Set<string>();
+    for (const [i, w] of t.cross.entries()) {
+      await click(page, `[data-soz="${i}"]`);
+      for (const [n, l] of [...w.text].entries()) {
+        const joy = w.down ? `${w.x},${w.y + n}` : `${w.x + n},${w.y}`;
+        if (!yozildi.has(joy)) await click(page, `[data-harf="${l}"]`);
+        yozildi.add(joy);
+      }
+    }
+    return click(page, "[data-tayyor]");
+  }
+  if (t.game === "detektiv") return click(page, `[data-variant="${right ? id : t.suspects.find((k: any) => k.id !== id).id}"]`);
   if (t.game === "josus") {
-    for (const b of await page.locator('[data-josus="true"]').all()) await b.click();
     return click(page, `[data-variant="${right ? t.sign.read : t.sign.fake}"]`);
   }
+  if (t.game === "uylar" || t.game === "qoshimcha") return right ? click(page, `[data-variant="${id}"]`) : page.locator(`[data-vidjet="${t.game}"] [data-variant]:not([data-variant="${id}"])`).first().click();
   return click(page, `[data-variant="${right ? id : t.options.find((o: string) => o !== id)}"]`);
 }
 

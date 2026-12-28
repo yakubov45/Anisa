@@ -1,0 +1,74 @@
+{
+  "id": "reklama",
+  "level": "B1",
+  "order": 27.13,
+  "title": "Reklama",
+  "pic": "📢",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Brend dunyosi",
+      "words": [
+        {"w": "brand", "ipa": "brænd", "pos": "n", "uz": "brend, marka", "near": ["logo"], "ex": "This *brand* makes good shoes.", "exUz": "Bu brend yaxshi poyabzal ishlab chiqaradi.", "pic": "👟"},
+        {"w": "logo", "ipa": "ˈləʊɡəʊ", "pos": "n", "uz": "logotip, belgi", "near": ["brand"], "ex": "Their *logo* is a green leaf.", "exUz": "Ularning logotipi — yashil barg.", "pic": "🍃"},
+        {"w": "slogan", "ipa": "ˈsləʊɡən", "pos": "n", "uz": "shior", "ex": "The *slogan* is easy to remember.", "exUz": "Shiorni eslab qolish oson.", "pic": "💬"},
+        {"w": "poster", "ipa": "ˈpəʊstə", "pos": "n", "uz": "plakat, afisha", "near": ["billboard", "picture"], "ex": "There is a concert *poster* on the wall.", "exUz": "Devorda konsert afishasi osilgan.", "pic": "🖼️"},
+        {"w": "billboard", "ipa": "ˈbɪlbɔːd", "pos": "n", "uz": "reklama taxtasi (ko‘chadagi)", "near": ["poster"], "ex": "A big *billboard* stands by the road.", "exUz": "Yo‘l bo‘yida katta reklama taxtasi turibdi.", "pic": "🛣️"},
+        {"w": "commercial", "ipa": "kəˈmɜːʃl", "pos": "n", "uz": "televizor reklamasi", "near": ["advertisement"], "ex": "The *commercial* is louder than the film.", "exUz": "Reklama filmdan ham balandroq.", "pic": "📺"}
+      ],
+      "story": [
+        ["Momiq makes lemon juice. Nobody buys it.", "Momiq limon sharbati yasaydi. Hech kim olmaydi."],
+        ["“You need a brand!” says the clever fox.", "“Senga brend kerak!” — deydi ayyor tulki."],
+        ["In the morning Momiq sees his own face on a billboard.", "Ertalab Momiq reklama taxtasida o‘z yuzini ko‘radi."]
+      ]
+    },
+    {
+      "title": "Reklama qilamiz",
+      "words": [
+        {"w": "advertise", "ipa": "ˈædvətaɪz", "pos": "v", "uz": "reklama qilmoq", "ex": "They *advertise* toys before the holidays.", "exUz": "Bayram oldidan o‘yinchoqlarni reklama qilishadi.", "pic": "📣"},
+        {"w": "exaggerate", "ipa": "ɪɡˈzædʒəreɪt", "pos": "v", "uz": "oshirib yubormoq, bo‘rttirmoq", "ex": "Don’t *exaggerate*, it was a small fish!", "exUz": "Oshirib yuborma, baliq kichkina edi-ku!", "pic": "🎣"},
+        {"w": "sponsor", "ipa": "ˈspɒnsə", "pos": "n", "uz": "homiy", "ex": "A juice company is our team’s *sponsor*.", "exUz": "Jamoamiz homiysi — sharbat kompaniyasi.", "pic": "🤝"},
+        {"w": "sample", "ipa": "ˈsɑːmpl", "pos": "n", "uz": "namuna (sinab ko‘rish uchun)", "near": ["example"], "ex": "Try a free *sample* of cheese.", "exUz": "Pishloqning bepul namunasini tatib ko‘r.", "pic": "🧀"},
+        {"w": "leaflet", "ipa": "ˈliːflət", "pos": "n", "uz": "varaqa", "near": ["poster"], "ex": "He gave me a *leaflet* about the zoo.", "exUz": "U menga hayvonot bog‘i haqida varaqa berdi.", "pic": "📃"},
+        {"w": "label", "ipa": "ˈleɪbl", "pos": "n", "uz": "yorliq", "ex": "Read the *label* on the bottle.", "exUz": "Idishdagi yorliqni o‘qi.", "pic": "🏷️"}
+      ],
+      "story": [
+        ["“This lemon juice makes you fly!” says the poster.", "“Bu sharbat seni uchiradi!” — deyilgan plakatda."],
+        ["“That is not true,” says Momiq. “Don’t exaggerate!”", "“Bu yolg‘on, — deydi Momiq. — Oshirib yuborma!”"],
+        ["But a hundred people are waiting at the door...", "Lekin eshik oldida yuz kishi kutib turibdi..."]
+      ]
+    },
+    {
+      "title": "Taklif",
+      "words": [
+        {"w": "free trial", "ipa": "ˌfriː ˈtraɪəl", "pos": "n", "uz": "bepul sinov muddati", "near": ["sample"], "ex": "The app has a weekly *free trial*.", "exUz": "Ilovaning haftalik bepul sinovi bor.", "pic": "🆓"},
+        {"w": "special offer", "ipa": "ˌspeʃl ˈɒfə", "pos": "n", "uz": "maxsus taklif", "near": ["discount", "bargain", "sale"], "ex": "*Special offer*: two pizzas for one price!", "exUz": "Maxsus taklif: bir narxga ikkita pitsa!", "pic": "🎉"},
+        {"w": "limited", "ipa": "ˈlɪmɪtɪd", "pos": "adj", "uz": "cheklangan", "ex": "The number of seats is *limited*.", "exUz": "O‘rinlar soni cheklangan.", "pic": "⏳"},
+        {"w": "best-selling", "ipa": "ˌbest ˈselɪŋ", "pos": "adj", "uz": "eng ko‘p sotiladigan", "near": ["popular"], "ex": "This is a *best-selling* toy.", "exUz": "Bu — eng ko‘p sotiladigan o‘yinchoq.", "pic": "🥇"},
+        {"w": "brand-new", "ipa": "ˌbrænd ˈnjuː", "pos": "adj", "uz": "yap-yangi", "near": ["new"], "ex": "He has a *brand-new* bike.", "exUz": "Uning yap-yangi velosipedi bor.", "pic": "✨"},
+        {"w": "luxury", "ipa": "ˈlʌkʃəri", "pos": "n", "uz": "hashamat, dabdaba", "ex": "A big pool at home is a *luxury*.", "exUz": "Uyda katta basseyn — hashamat.", "pic": "🛥️"}
+      ],
+      "story": [
+        ["They drink... and they do not fly.", "Ular ichishadi... lekin uchishmaydi."],
+        ["“I want a refund!” shouts a man. Everyone is angry.", "“Pulimni qaytaring!” — deb baqiradi bir odam. Hamma jahldor."],
+        ["The fox is not there. Momiq is alone.", "Tulki yo‘q. Momiq yolg‘iz."]
+      ]
+    },
+    {
+      "title": "Ishonsa bo‘ladimi?",
+      "words": [
+        {"w": "misleading", "ipa": "ˌmɪsˈliːdɪŋ", "pos": "adj", "uz": "chalg‘ituvchi", "ex": "The picture on the box is *misleading*.", "exUz": "Qutidagi rasm chalg‘ituvchi.", "pic": "🤥"},
+        {"w": "catchy", "ipa": "ˈkætʃi", "pos": "adj", "uz": "tilga tushadigan, esda qoladigan", "ex": "That song is so *catchy*!", "exUz": "O‘sha qo‘shiq darrov esda qoladi!", "pic": "🎵"},
+        {"w": "eye-catching", "ipa": "ˈaɪ kætʃɪŋ", "pos": "adj", "uz": "ko‘zga tashlanadigan", "near": ["bright"], "ex": "The yellow poster is *eye-catching*.", "exUz": "Sariq plakat ko‘zga yaqqol tashlanadi.", "pic": "👀"},
+        {"w": "tempting", "ipa": "ˈtemptɪŋ", "pos": "adj", "uz": "o‘ziga tortadigan, jozibali", "near": ["attractive"], "ex": "The warm bread smells *tempting*.", "exUz": "Issiq nonning hidi ishtahani ochadi.", "pic": "🍞"},
+        {"w": "quantity", "ipa": "ˈkwɒntəti", "pos": "n", "uz": "miqdor", "near": ["quality"], "ex": "Quality is more important than *quantity*.", "exUz": "Sifat miqdordan muhimroq.", "pic": "📦"},
+        {"w": "product", "ipa": "ˈprɒdʌkt", "pos": "n", "uz": "mahsulot", "ex": "Our best *product* is honey.", "exUz": "Eng yaxshi mahsulotimiz — asal.", "pic": "🛒"}
+      ],
+      "story": [
+        ["“The poster was misleading. I am sorry,” says Momiq.", "“Plakat chalg‘ituvchi edi. Kechiringlar”, — deydi Momiq."],
+        ["“But it is made from real lemons. The sample is free.”", "“Lekin u haqiqiy limondan. Namunasi bepul.”"],
+        ["Now his slogan is: “You will not fly. You will smile.”", "Endi uning shiori: “Uchmaysan. Jilmayasan”."]
+      ]
+    }
+  ]
+}

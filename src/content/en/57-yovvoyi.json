@@ -1,0 +1,90 @@
+{
+  "id": "yovvoyi",
+  "level": "A2",
+  "order": 19.12,
+  "title": "Yovvoyi hayvonlar",
+  "pic": "🦁",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Katta va kuchli",
+      "words": [
+        {"w": "leopard", "ipa": "ˈlepəd", "pos": "n", "uz": "qoplon", "near": ["snow leopard", "cheetah"], "ex": "The *leopard* sleeps in a tree.", "exUz": "Qoplon daraxtda uxlaydi.", "pic": "🐆", "hook": "“Lepəd”: o harfi o‘tda yashiringan."},
+        {"w": "cheetah", "ipa": "ˈtʃiːtə", "pos": "n", "uz": "gepard", "near": ["leopard", "tiger"], "ex": "The *cheetah* is the fastest runner.", "exUz": "Gepard — eng tez yuguruvchi.", "scene": "Dog‘li tanasi bor, mashinadek tez yuguradi. Bu qaysi hayvon?"},
+        {"w": "hippo", "ipa": "ˈhɪpəʊ", "pos": "n", "uz": "begemot", "ex": "The *hippo* sits in the river all day.", "exUz": "Begemot kun bo‘yi daryoda o‘tiradi.", "pic": "🦛"},
+        {"w": "rhino", "ipa": "ˈraɪnəʊ", "pos": "n", "uz": "karkidon", "ex": "A *rhino* has a horn on its nose.", "exUz": "Karkidonning burnida shoxi bor.", "pic": "🦏"},
+        {"w": "gorilla", "ipa": "ɡəˈrɪlə", "pos": "n", "uz": "gorilla", "ex": "The *gorilla* is strong but gentle.", "exUz": "Gorilla kuchli, lekin muloyim.", "pic": "🦍"},
+        {"w": "kangaroo", "ipa": "ˌkæŋɡəˈruː", "pos": "n", "uz": "kenguru", "ex": "The *kangaroo* has a baby in its pocket.", "exUz": "Kenguruning “cho‘ntagida” bolasi bor.", "pic": "🦘"}
+      ],
+      "story": [
+        ["Tom and Laylo are in Africa with Uncle Ali.", "Tom va Laylo Ali amaki bilan Afrikada."],
+        ["A cheetah runs next to their car. So fast!", "Mashina yonida gepard yuguryapti. Qanday tez!"],
+        ["It stops and looks at Tom’s sandwich.", "U to‘xtab, Tomning sendvichiga qaraydi."]
+      ]
+    },
+    {
+      "title": "O‘rmonda",
+      "words": [
+        {"w": "deer", "ipa": "dɪə", "pos": "n", "uz": "bug‘u", "ex": "A *deer* drinks from the river.", "exUz": "Bug‘u daryodan suv ichyapti.", "pic": "🦌"},
+        {"w": "squirrel", "ipa": "ˈskwɪrəl", "pos": "n", "uz": "olmaxon", "ex": "The *squirrel* hides a nut.", "exUz": "Olmaxon yong‘oqni yashiradi.", "pic": "🐿️"},
+        {"w": "bat", "ipa": "bæt", "pos": "n", "uz": "ko‘rshapalak", "ex": "A *bat* sleeps with its head down.", "exUz": "Ko‘rshapalak boshi pastda uxlaydi.", "pic": "🦇"},
+        {"w": "koala", "ipa": "kəʊˈɑːlə", "pos": "n", "uz": "koala", "ex": "The *koala* sleeps twenty hours a day.", "exUz": "Koala kuniga yigirma soat uxlaydi.", "pic": "🐨"},
+        {"w": "panda", "ipa": "ˈpændə", "pos": "n", "uz": "panda", "ex": "The *panda* eats leaves all day.", "exUz": "Panda kun bo‘yi barg yeydi.", "pic": "🐼"},
+        {"w": "beaver", "ipa": "ˈbiːvə", "pos": "n", "uz": "qunduz", "ex": "The *beaver* builds a house on the river.", "exUz": "Qunduz daryoda uy quradi.", "pic": "🦫"}
+      ],
+      "story": [
+        ["The cheetah takes the sandwich and runs away.", "Gepard sendvichni olib qochadi."],
+        ["“Hey! That was my lunch!” shouts Tom.", "“Hey! Bu mening tushligim edi!” — deb baqiradi Tom."],
+        ["A squirrel in a tree laughs and throws a nut.", "Daraxtdagi olmaxon kulib, yong‘oq otadi."]
+      ]
+    },
+    {
+      "title": "Qushlar",
+      "words": [
+        {"w": "parrot", "ipa": "ˈpærət", "pos": "n", "uz": "to‘tiqush", "ex": "My *parrot* can say “Hello!”", "exUz": "To‘tiqushim “Hello!” deya oladi.", "pic": "🦜"},
+        {"w": "peacock", "ipa": "ˈpiːkɒk", "pos": "n", "uz": "tovus", "ex": "The *peacock* has a beautiful tail.", "exUz": "Tovusning dumi chiroyli.", "pic": "🦚"},
+        {"w": "swan", "ipa": "swɒn", "pos": "n", "uz": "oqqush", "ex": "A white *swan* swims on the lake.", "exUz": "Ko‘lda oqqush suzyapti.", "pic": "🦢"},
+        {"w": "seagull", "ipa": "ˈsiːɡʌl", "pos": "n", "uz": "chayka, baliqchi qush", "ex": "A *seagull* takes my chips!", "exUz": "Baliqchi qush kartoshkamni olib qochdi!", "pic": "🐦", "check": "“Chayka” yoki “baliqchi qush”"},
+        {"w": "flamingo", "ipa": "fləˈmɪŋɡəʊ", "pos": "n", "uz": "flamingo", "ex": "The *flamingo* stands on one leg.", "exUz": "Flamingo bir oyoqda turadi.", "pic": "🦩"},
+        {"w": "ostrich", "ipa": "ˈɒstrɪtʃ", "pos": "n", "uz": "tuyaqush", "ex": "An *ostrich* can’t fly, but it runs fast.", "exUz": "Tuyaqush ucha olmaydi, lekin tez yuguradi.", "scene": "U qush, lekin uchmaydi. Bo‘yi uzun, tuxumi juda katta."}
+      ],
+      "story": [
+        ["Now they are lost. There is no road here.", "Endi ular adashdi. Bu yerda yo‘l yo‘q."],
+        ["A parrot sits on the car. “Turn left! Turn left!”", "Mashinaga to‘tiqush qo‘nadi. “Chapga buril! Chapga!”"],
+        ["Can they believe a parrot?", "To‘tiqushga ishonsa bo‘ladimi?"]
+      ]
+    },
+    {
+      "title": "Suvda va qumda",
+      "words": [
+        {"w": "seal", "ipa": "siːl", "pos": "n", "uz": "tyulen", "ex": "The *seal* plays with a ball.", "exUz": "Tyulen koptok bilan o‘ynaydi.", "pic": "🦭"},
+        {"w": "octopus", "ipa": "ˈɒktəpəs", "pos": "n", "uz": "sakkizoyoq", "ex": "An *octopus* has eight arms.", "exUz": "Sakkizoyoqning sakkizta qo‘li bor.", "pic": "🐙"},
+        {"w": "jellyfish", "ipa": "ˈdʒelifɪʃ", "pos": "n", "uz": "meduza", "ex": "Don’t touch the *jellyfish*!", "exUz": "Meduzaga tegma!", "pic": "🪼", "hook": "Jelly — jele, fish — baliq: jeledek “baliq”."},
+        {"w": "crab", "ipa": "kræb", "pos": "n", "uz": "qisqichbaqa", "ex": "The *crab* walks to the side.", "exUz": "Qisqichbaqa yonga qarab yuradi.", "pic": "🦀"},
+        {"w": "scorpion", "ipa": "ˈskɔːpiən", "pos": "n", "uz": "chayon", "ex": "A *scorpion* hides under the stone.", "exUz": "Tosh tagida chayon yashiringan.", "pic": "🦂"},
+        {"w": "lizard", "ipa": "ˈlɪzəd", "pos": "n", "uz": "kaltakesak", "ex": "The *lizard* sits in the sun.", "exUz": "Kaltakesak oftobda o‘tiribdi.", "pic": "🦎"}
+      ],
+      "story": [
+        ["They turn left. There is a beach and a small seal.", "Ular chapga burilishadi. U yerda sohil va kichkina tyulen."],
+        ["The seal is alone. Its mother is behind the big stones.", "Tyulen yolg‘iz. Onasi katta toshlar ortida."],
+        ["“Turn right! Turn right!” says the parrot to the seal.", "“O‘ngga buril! O‘ngga!” — deydi to‘tiqush tyulenga."]
+      ]
+    },
+    {
+      "title": "Hayvonlar hayoti",
+      "words": [
+        {"w": "wild", "ipa": "waɪld", "pos": "adj", "uz": "yovvoyi", "ex": "*Wild* animals don’t live in houses.", "exUz": "Yovvoyi hayvonlar uyda yashamaydi.", "pic": "🌴"},
+        {"w": "hunt", "ipa": "hʌnt", "pos": "v", "uz": "ov qilmoq", "ex": "Lions *hunt* at night.", "exUz": "Sherlar kechasi ov qiladi.", "pic": "🏹"},
+        {"w": "paw", "ipa": "pɔː", "pos": "n", "uz": "panja", "ex": "The cat washes its *paw*.", "exUz": "Mushuk panjasini yuvyapti.", "pic": "🐾"},
+        {"w": "tail", "ipa": "teɪl", "pos": "n", "uz": "dum", "ex": "The dog is happy: look at its *tail*!", "exUz": "It xursand: dumiga qara!", "pic": "🐕"},
+        {"w": "wing", "ipa": "wɪŋ", "pos": "n", "uz": "qanot", "ex": "The bird has a white *wing*.", "exUz": "Qushning qanoti oq.", "pic": "🪽"},
+        {"w": "nest", "ipa": "nest", "pos": "n", "uz": "uya, in", "ex": "There are three eggs in the *nest*.", "exUz": "Uyada uchta tuxum bor.", "pic": "🪺"}
+      ],
+      "story": [
+        ["The baby seal finds its mother. What a hug!", "Tyulen bolasi onasini topadi. Qanday quchoq!"],
+        ["“Good parrot! You are a good guide,” says Laylo.", "“Barakalla, to‘tiqush! Haqiqiy gidsan”, — deydi Laylo."],
+        ["“Where is my sandwich?” says the parrot in Tom’s voice.", "“Mening sendvichim qani?” — deydi to‘tiqush Tomning ovozida."]
+      ]
+    }
+  ]
+}

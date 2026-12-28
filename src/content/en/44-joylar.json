@@ -1,0 +1,90 @@
+{
+  "id": "joylar",
+  "level": "A1",
+  "order": 11.8,
+  "title": "Atrofimizdagi joylar",
+  "pic": "🏰",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Do‘konlar va idoralar",
+      "words": [
+        {"w": "bakery", "ipa": "ˈbeɪkəri", "pos": "n", "uz": "novvoyxona", "ex": "The *bakery* has hot bread.", "exUz": "Novvoyxonada issiq non bor.", "pic": "🥖"},
+        {"w": "post office", "ipa": "ˈpəʊst ɒfɪs", "pos": "n", "uz": "pochta", "ex": "My letter is at the *post office*.", "exUz": "Xatim pochtada.", "pic": "🏤"},
+        {"w": "toy shop", "ipa": "ˈtɔɪ ʃɒp", "pos": "n", "uz": "o‘yinchoqlar do‘koni", "ex": "The *toy shop* is open today.", "exUz": "O‘yinchoqlar do‘koni bugun ochiq.", "pic": "🪀"},
+        {"w": "bookshop", "ipa": "ˈbʊkʃɒp", "pos": "n", "uz": "kitob do‘koni", "ex": "We buy books at the *bookshop*.", "exUz": "Kitob do‘konidan kitob olamiz.", "pic": "📚"},
+        {"w": "playground", "ipa": "ˈpleɪɡraʊnd", "pos": "n", "uz": "bolalar maydonchasi", "ex": "The *playground* is near our house.", "exUz": "Bolalar maydonchasi uyimiz yonida.", "pic": "🛝", "hook": "Play — o‘ynamoq, ground — yer. O‘ynaydigan yer!"},
+        {"w": "police station", "ipa": "pəˈliːs steɪʃn", "pos": "n", "uz": "militsiya bo‘limi", "ex": "The *police station* is on this street.", "exUz": "Militsiya bo‘limi shu ko‘chada.", "pic": "🚓", "check": "“Militsiya bo‘limi” yoki “politsiya bo‘limi”"}
+      ],
+      "story": [
+        ["Laylo has a letter for her cousin.", "Layloda amakivachchasi uchun xat bor."],
+        ["She goes to the post office. It is closed!", "U pochtaga boradi. Pochta yopiq!"],
+        ["A cat sits at the door. It has a small bag.", "Eshik oldida mushuk o‘tiribdi. Uning kichkina sumkasi bor."]
+      ]
+    },
+    {
+      "title": "Ajoyib joylar",
+      "words": [
+        {"w": "circus", "ipa": "ˈsɜːkəs", "pos": "n", "uz": "sirk", "ex": "There are funny people in the *circus*.", "exUz": "Sirkda kulgili odamlar bor.", "pic": "🎪"},
+        {"w": "castle", "ipa": "ˈkɑːsl", "pos": "n", "uz": "qal’a, qasr", "ex": "The *castle* is on the mountain.", "exUz": "Qal’a tog‘ ustida.", "pic": "🏰", "hook": "“Kasl”: t harfi qal’ada berkinib olgan."},
+        {"w": "palace", "ipa": "ˈpæləs", "pos": "n", "uz": "saroy", "near": ["castle"], "ex": "The king has a big *palace*.", "exUz": "Podshohning katta saroyi bor.", "scene": "Podshoh yashaydigan juda katta va chiroyli uy. Bu nima?"},
+        {"w": "tower", "ipa": "ˈtaʊə", "pos": "n", "uz": "minora", "ex": "The *tower* is old and tall.", "exUz": "Minora qadimiy va baland.", "pic": "🗼"},
+        {"w": "aquarium", "ipa": "əˈkweəriəm", "pos": "n", "uz": "akvarium", "ex": "I see a shark in the *aquarium*.", "exUz": "Akvariumda akulani ko‘ryapman.", "pic": "🐠"},
+        {"w": "theme park", "ipa": "ˈθiːm pɑːk", "pos": "n", "uz": "attraksionlar bog‘i", "ex": "We have fun at the *theme park*.", "exUz": "Attraksionlar bog‘ida maza qilamiz.", "pic": "🎡"}
+      ],
+      "story": [
+        ["The cat runs to the castle. Laylo runs after it.", "Mushuk qal’aga yuguradi. Laylo uning ortidan yuguradi."],
+        ["The cat goes up the tower and stops.", "Mushuk minoraga chiqib to‘xtaydi."],
+        ["It opens the bag. There are a hundred letters!", "U sumkani ochadi. Unda yuzta xat bor!"]
+      ]
+    },
+    {
+      "title": "Qishloqda",
+      "words": [
+        {"w": "farm", "ipa": "fɑːm", "pos": "n", "uz": "ferma", "ex": "There are ten cows on the *farm*.", "exUz": "Fermada o‘nta sigir bor.", "pic": "🚜", "hook": "Fermer ferma’da ishlaydi: farmer — farm."},
+        {"w": "barn", "ipa": "bɑːn", "pos": "n", "uz": "omborxona, og‘il", "ex": "The horses sleep in the *barn*.", "exUz": "Otlar og‘ilda uxlaydi.", "pic": "🛖", "check": "“Og‘il” yoki “omborxona”: qaysi biri to‘g‘riroq"},
+        {"w": "field", "ipa": "fiːld", "pos": "n", "uz": "dala", "ex": "The farmer works in the *field*.", "exUz": "Fermer dalada ishlaydi.", "pic": "🌾"},
+        {"w": "pond", "ipa": "pɒnd", "pos": "n", "uz": "hovuz", "near": ["pool", "lake"], "ex": "The ducks swim in the *pond*.", "exUz": "O‘rdaklar hovuzda suzadi.", "pic": "🦆"},
+        {"w": "path", "ipa": "pɑːθ", "pos": "n", "uz": "so‘qmoq", "near": ["street"], "ex": "This *path* goes to the river.", "exUz": "Bu so‘qmoq daryoga olib boradi.", "pic": "🥾"},
+        {"w": "fence", "ipa": "fens", "pos": "n", "uz": "panjara, devor", "ex": "The goat jumps over the *fence*.", "exUz": "Echki panjaradan sakraydi.", "scene": "Uy atrofida turadi, echki undan sakrab o‘tadi. Bu nima?"}
+      ],
+      "story": [
+        ["“Are you the post office?” says Laylo. “Meow,” says the cat.", "“Sen pochtamisan?” — deydi Laylo. “Miyov”, — deydi mushuk."],
+        ["They walk on a small path to the farm.", "Ular so‘qmoqdan fermaga borishadi."],
+        ["A letter for the cow! But the cow can’t read.", "Sigirga xat! Lekin sigir o‘qiy olmaydi."]
+      ]
+    },
+    {
+      "title": "Shahar markazida",
+      "words": [
+        {"w": "mosque", "ipa": "mɒsk", "pos": "n", "uz": "masjid", "ex": "The *mosque* is blue and white.", "exUz": "Masjid ko‘k va oq.", "pic": "🕌"},
+        {"w": "monument", "ipa": "ˈmɒnjumənt", "pos": "n", "uz": "yodgorlik", "ex": "This *monument* is very old.", "exUz": "Bu yodgorlik juda qadimiy.", "pic": "🗽"},
+        {"w": "fountain", "ipa": "ˈfaʊntən", "pos": "n", "uz": "favvora", "ex": "The *fountain* is cool in summer.", "exUz": "Yozda favvora salqin.", "pic": "⛲"},
+        {"w": "bazaar", "ipa": "bəˈzɑː", "pos": "n", "uz": "bozor", "syn": ["market"], "ex": "We buy fruit at the *bazaar*.", "exUz": "Bozordan meva olamiz.", "pic": "🧺", "hook": "Bazaar — bozor! Bu so‘z sharqdan borgan."},
+        {"w": "gate", "ipa": "ɡeɪt", "pos": "n", "uz": "darvoza", "near": ["door"], "ex": "Open the *gate*, please.", "exUz": "Iltimos, darvozani och.", "scene": "Hovliga kirishdagi katta eshik. Bu nima?"},
+        {"w": "bench", "ipa": "bentʃ", "pos": "n", "uz": "skameyka", "ex": "Two old men sit on the *bench*.", "exUz": "Skameykada ikki chol o‘tiribdi.", "pic": "🪑"}
+      ],
+      "story": [
+        ["The cat sits on a bench near the fountain.", "Mushuk favvora yonidagi skameykada o‘tiradi."],
+        ["“One more letter,” says Laylo. She reads the name.", "“Yana bitta xat”, — deydi Laylo. U ismni o‘qiydi."],
+        ["“To Laylo.” It is for her!", "“Layloga”. Bu xat unga!"]
+      ]
+    },
+    {
+      "title": "Qayerda?",
+      "words": [
+        {"w": "nearby", "ipa": "ˌnɪəˈbaɪ", "pos": "adv", "uz": "yaqin atrofda", "near": ["near"], "ex": "There is a cafe *nearby*.", "exUz": "Yaqin atrofda kafe bor.", "scene": "Do‘kon uyimizdan besh qadam. U qayerda?"},
+        {"w": "centre", "ipa": "ˈsentə", "pos": "n", "uz": "markaz", "syn": ["center"], "ex": "We live in the *centre* of town.", "exUz": "Shahar markazida yashaymiz.", "pic": "🎯"},
+        {"w": "entrance", "ipa": "ˈentrəns", "pos": "n", "uz": "kirish joyi", "ex": "The *entrance* is on the left.", "exUz": "Kirish joyi chap tomonda.", "pic": "🚪"},
+        {"w": "exit", "ipa": "ˈeksɪt", "pos": "n", "uz": "chiqish joyi", "ex": "Where is the *exit*, please?", "exUz": "Chiqish joyi qayerda?", "scene": "Kinoteatrda yashil yozuv yonib turadi. U qayerni ko‘rsatadi?"},
+        {"w": "lift", "ipa": "lɪft", "pos": "n", "uz": "lift", "ex": "The *lift* goes to floor nine.", "exUz": "Lift to‘qqizinchi qavatga chiqadi.", "pic": "🛗"},
+        {"w": "far", "ipa": "fɑː", "pos": "adv", "uz": "uzoq", "ex": "The sea is *far* from here.", "exUz": "Dengiz bu yerdan uzoq.", "scene": "Bobomning qishlog‘iga uch soat yuramiz. U qayerda?"}
+      ],
+      "story": [
+        ["“Come to the entrance of the circus!” says the letter.", "“Sirkning kirish joyiga kel!” — deyiladi xatda."],
+        ["Laylo goes there. All her friends are at the gate!", "Laylo u yerga boradi. Hamma do‘stlari darvoza oldida!"],
+        ["“Happy birthday!” they say. The cat has a cake.", "“Tug‘ilgan kuning bilan!” — deyishadi. Mushukda tort bor."]
+      ]
+    }
+  ]
+}

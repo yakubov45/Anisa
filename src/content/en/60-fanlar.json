@@ -1,0 +1,90 @@
+{
+  "id": "fanlar",
+  "level": "A2",
+  "order": 19.15,
+  "title": "Maktab fanlari",
+  "pic": "🔬",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Fanlar",
+      "words": [
+        {"w": "maths", "ipa": "mæθs", "pos": "n", "uz": "matematika", "syn": ["math"], "ex": "We have *maths* on Monday.", "exUz": "Dushanba kuni matematika bor.", "pic": "➗"},
+        {"w": "geography", "ipa": "dʒiˈɒɡrəfi", "pos": "n", "uz": "geografiya", "ex": "In *geography* we learn about countries.", "exUz": "Geografiyada davlatlarni o‘rganamiz.", "pic": "🌍"},
+        {"w": "biology", "ipa": "baɪˈɒlədʒi", "pos": "n", "uz": "biologiya", "ex": "In *biology* we study animals.", "exUz": "Biologiyada hayvonlarni o‘rganamiz.", "pic": "🧬"},
+        {"w": "chemistry", "ipa": "ˈkemɪstri", "pos": "n", "uz": "kimyo", "ex": "Our *chemistry* lesson is loud today!", "exUz": "Bugun kimyo darsimiz juda shovqinli!", "pic": "🧪"},
+        {"w": "physics", "ipa": "ˈfɪzɪks", "pos": "n", "uz": "fizika", "ex": "*Physics* tells us why things fall.", "exUz": "Fizika narsalar nega tushishini aytadi.", "pic": "🧲"},
+        {"w": "PE", "ipa": "ˌpiː ˈiː", "pos": "n", "uz": "jismoniy tarbiya", "near": ["sport", "gym"], "ex": "We play basketball in *PE*.", "exUz": "Jismoniy tarbiyada basketbol o‘ynaymiz.", "pic": "🏀"}
+      ],
+      "story": [
+        ["There is a new boy in class six. His name is Bolt.", "6-sinfda yangi bola bor. Ismi Bolt."],
+        ["He knows everything: maths, physics, geography...", "U hamma narsani biladi: matematika, fizika, geografiya..."],
+        ["But he never eats lunch. Why?", "Lekin u hech qachon tushlik qilmaydi. Nega?"]
+      ]
+    },
+    {
+      "title": "Til darsida",
+      "words": [
+        {"w": "grammar", "ipa": "ˈɡræmə", "pos": "n", "uz": "grammatika", "ex": "English *grammar* is not difficult.", "exUz": "Ingliz tili grammatikasi qiyin emas.", "pic": "📘"},
+        {"w": "vocabulary", "ipa": "vəˈkæbjələri", "pos": "n", "uz": "so‘z boyligi, lug‘at", "near": ["dictionary", "word"], "ex": "This game helps your *vocabulary*.", "exUz": "Bu o‘yin so‘z boyligingga yordam beradi.", "pic": "🔤"},
+        {"w": "spelling", "ipa": "ˈspelɪŋ", "pos": "n", "uz": "imlo", "near": ["grammar", "spell"], "ex": "Check the *spelling* of this word.", "exUz": "Bu so‘zning imlosini tekshir.", "pic": "✍️"},
+        {"w": "handwriting", "ipa": "ˈhændraɪtɪŋ", "pos": "n", "uz": "husnixat, dastxat", "ex": "Her *handwriting* is very neat.", "exUz": "Uning yozuvi juda chiroyli.", "pic": "🖊️"},
+        {"w": "pronunciation", "ipa": "prəˌnʌnsiˈeɪʃn", "pos": "n", "uz": "talaffuz", "ex": "Listen and check your *pronunciation*.", "exUz": "Eshit va talaffuzingni tekshir.", "pic": "🗣️"},
+        {"w": "foreign", "ipa": "ˈfɒrən", "pos": "adj", "uz": "chet, xorijiy", "ex": "English is a *foreign* language for us.", "exUz": "Ingliz tili biz uchun chet tili.", "pic": "🌐"}
+      ],
+      "story": [
+        ["Bolt’s handwriting is perfect. Every letter is the same.", "Boltning yozuvi mukammal. Har bir harfi bir xil."],
+        ["“What is your favorite food?” asks Anna.", "“Eng yoqtirgan ovqating nima?” — so‘raydi Anna."],
+        ["“Battery,” says Bolt. “Oh... I like bananas!”", "“Batareya, — deydi Bolt. — Voy... Banan yoqadi!”"]
+      ]
+    },
+    {
+      "title": "Hisoblaymiz",
+      "words": [
+        {"w": "add", "ipa": "æd", "pos": "v", "uz": "qo‘shmoq", "near": ["sum"], "ex": "*Add* five and three.", "exUz": "Beshga uchni qo‘sh.", "pic": "➕"},
+        {"w": "subtract", "ipa": "səbˈtrækt", "pos": "v", "uz": "ayirmoq", "ex": "*Subtract* two from ten.", "exUz": "O‘ndan ikkini ayir.", "pic": "➖"},
+        {"w": "multiply", "ipa": "ˈmʌltɪplaɪ", "pos": "v", "uz": "ko‘paytirmoq", "ex": "*Multiply* six by two.", "exUz": "Oltini ikkiga ko‘paytir.", "pic": "✖️"},
+        {"w": "sum", "ipa": "sʌm", "pos": "n", "uz": "yig‘indi, misol", "near": ["total", "add"], "ex": "The *sum* of two and two is four.", "exUz": "Ikki bilan ikkining yig‘indisi — to‘rt.", "pic": "🧮"},
+        {"w": "example", "ipa": "ɪɡˈzɑːmpl", "pos": "n", "uz": "misol, namuna", "near": ["sum"], "ex": "Give me one *example*, please.", "exUz": "Iltimos, bitta misol keltir.", "scene": "O‘qituvchi qoidani aytdi, keyin doskada bittasini yechib ko‘rsatdi. U nima ko‘rsatdi?"},
+        {"w": "calculate", "ipa": "ˈkælkjuleɪt", "pos": "v", "uz": "hisoblamoq", "near": ["count"], "ex": "I can *calculate* it in my head.", "exUz": "Buni ichimda hisoblay olaman.", "pic": "🧠"}
+      ],
+      "story": [
+        ["The teacher writes a very long sum on the board.", "O‘qituvchi doskaga juda uzun misol yozadi."],
+        ["Bolt says the answer in one second. “How?!”", "Bolt javobni bir soniyada aytadi. “Qanday qilib?!”"],
+        ["His ear makes a small sound: bip, bip.", "Uning qulog‘idan ovoz chiqadi: bip, bip."]
+      ]
+    },
+    {
+      "title": "Dars anjomlari",
+      "words": [
+        {"w": "textbook", "ipa": "ˈtekstbʊk", "pos": "n", "uz": "darslik", "near": ["book", "notebook"], "ex": "Open your *textbook* at page nine.", "exUz": "Darslikning to‘qqizinchi betini och.", "pic": "📕"},
+        {"w": "eraser", "ipa": "ɪˈreɪzə", "pos": "n", "uz": "o‘chirg‘ich", "syn": ["rubber"], "ex": "I need an *eraser* for this line.", "exUz": "Bu chiziq uchun o‘chirg‘ich kerak.", "scene": "Qalam xato yozdi, u esa yo‘q qildi. Bu nima?"},
+        {"w": "paintbrush", "ipa": "ˈpeɪntbrʌʃ", "pos": "n", "uz": "mo‘yqalam", "ex": "Wash your *paintbrush* after the lesson.", "exUz": "Darsdan keyin mo‘yqalamingni yuv.", "pic": "🖌️"},
+        {"w": "chalk", "ipa": "tʃɔːk", "pos": "n", "uz": "bo‘r", "ex": "The *chalk* is white and short.", "exUz": "Bo‘r oq va kalta.", "pic": "🖍️", "hook": "“Chok”: l harfi doskada o‘chib ketgan."},
+        {"w": "globe", "ipa": "ɡləʊb", "pos": "n", "uz": "globus", "ex": "Find Uzbekistan on the *globe*.", "exUz": "Globusdan O‘zbekistonni top.", "pic": "🌏"},
+        {"w": "microscope", "ipa": "ˈmaɪkrəskəʊp", "pos": "n", "uz": "mikroskop", "ex": "I see small animals in the *microscope*.", "exUz": "Mikroskopda mayda jonivorlarni ko‘ryapman.", "pic": "🔬"}
+      ],
+      "story": [
+        ["In biology they have a microscope. Anna has a plan.", "Biologiyada mikroskop bor. Anna bir narsa o‘yladi."],
+        ["“Bolt, can you give me one hair?”", "“Bolt, menga bitta soch bera olasanmi?”"],
+        ["She looks at it. It is not hair. It is a cable!", "U qaraydi. Bu soch emas. Bu sim!"]
+      ]
+    },
+    {
+      "title": "Maktab hayoti",
+      "words": [
+        {"w": "headteacher", "ipa": "ˌhedˈtiːtʃə", "pos": "n", "uz": "maktab direktori", "near": ["teacher", "director"], "ex": "The *headteacher* is in her office.", "exUz": "Direktor o‘z xonasida.", "pic": "👩‍🏫"},
+        {"w": "pupil", "ipa": "ˈpjuːpl", "pos": "n", "uz": "o‘quvchi", "syn": ["student"], "ex": "Every *pupil* has a textbook.", "exUz": "Har bir o‘quvchida darslik bor.", "pic": "🧑‍🎓"},
+        {"w": "mark", "ipa": "mɑːk", "pos": "n", "uz": "baho", "ex": "I got a good *mark* in maths.", "exUz": "Matematikadan yaxshi baho oldim.", "pic": "💯"},
+        {"w": "term", "ipa": "tɜːm", "pos": "n", "uz": "chorak (o‘quv choragi)", "ex": "The second *term* starts today.", "exUz": "Ikkinchi chorak bugun boshlanadi.", "scene": "O‘quv yilida to‘rttasi bor, har biridan keyin ta’til. Bu nima?"},
+        {"w": "corridor", "ipa": "ˈkɒrɪdɔː", "pos": "n", "uz": "yo‘lak, koridor", "ex": "Don’t run in the *corridor*!", "exUz": "Yo‘lakda yugurma!", "pic": "🚶‍♀️"},
+        {"w": "quiz", "ipa": "kwɪz", "pos": "n", "uz": "viktorina", "near": ["exam", "test", "puzzle"], "ex": "Our class won the *quiz*!", "exUz": "Viktorinada sinfimiz yutdi!", "pic": "❓"}
+      ],
+      "story": [
+        ["“Please don’t tell anyone,” says Bolt in the corridor.", "“Iltimos, hech kimga aytma”, — deydi Bolt yo‘lakda."],
+        ["“I am a robot. I want to be a pupil, not a calculator.”", "“Men robotman. Kalkulyator emas, o‘quvchi bo‘lgim keladi.”"],
+        ["“OK,” smiles Anna. “But teach me maths!” Bip!", "“Bo‘pti, — jilmayadi Anna. — Lekin menga matematikani o‘rgat!” Bip!"]
+      ]
+    }
+  ]
+}

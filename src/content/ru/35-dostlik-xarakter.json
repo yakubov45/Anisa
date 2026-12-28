@@ -1,0 +1,59 @@
+{
+  "id": "dostlik-xarakter",
+  "level": "A2",
+  "order": 35,
+  "title": "Do‘stlik va xarakter",
+  "pic": "🤝",
+  "kind": "words",
+  "lessons": [
+    { "rule": "bilan", "words": [
+        {"w": "дру́жба", "ipa": "ˈdruʐbə", "pos": "n", "uz": "do‘stlik", "ex": "На́ша *дру́жба* о́чень си́льная.", "exUz": "Do‘stligimiz juda kuchli.", "pic": "🤝", "g": "f"},
+        {"w": "това́рищ", "ipa": "tɐˈvarʲɪɕː", "pos": "n", "uz": "o‘rtoq", "ex": "Э́то мой *това́рищ* по кома́нде.", "exUz": "Bu mening jamoadagi o‘rtog‘im.", "pic": "🧑‍🤝‍🧑", "g": "m", "pl": "това́рищи", "near": ["друг", "прия́тель"]},
+        {"w": "прия́тель", "ipa": "prʲɪˈjatʲɪlʲ", "pos": "n", "uz": "oshna, tanish do‘st", "ex": "Вчера́ ко мне пришёл *прия́тель*.", "exUz": "Kecha oshnam menga mehmonga keldi.", "pic": "🙋‍♂️", "g": "m", "pl": "прия́тели", "near": ["друг", "това́рищ"]},
+        {"w": "ссо́ра", "ipa": "ˈsorə", "pos": "n", "uz": "janjal, urishish", "ex": "Э́то была́ плоха́я *ссо́ра*.", "exUz": "Bu yomon urishish edi.", "pic": "😤", "g": "f", "pl": "ссо́ры"},
+        {"w": "секре́т", "ipa": "sʲɪˈkrʲet", "pos": "n", "uz": "sir", "ex": "Э́то наш большо́й *секре́т*.", "exUz": "Bu bizning katta sirimiz.", "pic": "🤫", "g": "m", "pl": "секре́ты"}
+      ],
+      "story": [["Кот и мы́шка бо́льше не игра́ют вме́сте.", "Mushuk va sichqoncha endi birga o‘ynamayapti."], ["Что случи́лось? Э́то секре́т.", "Nima bo‘ldi? Bu sir."], ["Без дру́жбы кора́бль не полети́т!", "Do‘stlik bo‘lmasa, kema uchmaydi!"]] },
+    { "words": [
+        {"w": "че́стный", "ipa": "ˈtɕesnɨj", "pos": "adj", "uz": "halol, rostgo‘y", "ex": "Он *че́стный* ма́льчик.", "exUz": "U rostgo‘y bola.", "pic": "😇"},
+        {"w": "ве́жливый", "ipa": "ˈvʲeʐlʲɪvɨj", "pos": "adj", "uz": "odobli, xushmuomala", "ex": "*Ве́жливый* челове́к говори́т «спаси́бо».", "exUz": "Odobli odam “rahmat” deydi.", "pic": "🙏"},
+        {"w": "лени́вый", "ipa": "lʲɪˈnʲivɨj", "pos": "adj", "uz": "dangasa", "ex": "Наш кот о́чень *лени́вый*.", "exUz": "Mushugimiz juda dangasa.", "pic": "🦥"},
+        {"w": "трудолюби́вый", "ipa": "trʊdəlʲʊˈbʲivɨj", "pos": "adj", "uz": "mehnatsevar", "ex": "Мураве́й ма́ленький, но *трудолюби́вый*.", "exUz": "Chumoli kichkina, lekin mehnatsevar.", "pic": "🐜"},
+        {"w": "ще́дрый", "ipa": "ˈɕːedrɨj", "pos": "adj", "uz": "saxiy", "ex": "Мой де́душка до́брый и *ще́дрый*.", "exUz": "Bobom mehribon va saxiy.", "pic": "🎁"}
+      ],
+      "story": [["«Кот лени́вый!» — говори́т мы́шка.", "“Mushuk dangasa!” — deydi sichqoncha."], ["«А мы́шка хи́трая!» — говори́т кот.", "“Sichqoncha esa ayyor!” — deydi mushuk."], ["Мо́мик слу́шает их и ду́мает.", "Momiq ularni eshitib, o‘yga cho‘mdi."]] },
+    { "words": [
+        {"w": "жа́дный", "ipa": "ˈʐadnɨj", "pos": "adj", "uz": "ochko‘z, qizg‘anchiq", "ex": "Не будь тако́й *жа́дный*, дай дру́гу я́блоко!", "exUz": "Bunchalik qizg‘anchiq bo‘lma, do‘stingga olma ber!", "pic": "🤑"},
+        {"w": "хи́трый", "ipa": "ˈxʲitrɨj", "pos": "adj", "uz": "ayyor", "ex": "В ска́зке лис о́чень *хи́трый*.", "exUz": "Ertakda tulki juda ayyor.", "pic": "🦊"},
+        {"w": "скро́мный", "ipa": "ˈskromnɨj", "pos": "adj", "uz": "kamtar", "ex": "Он изве́стный, но *скро́мный* челове́к.", "exUz": "U taniqli, lekin kamtar odam."},
+        {"w": "терпели́вый", "ipa": "tʲɪrpʲɪˈlʲivɨj", "pos": "adj", "uz": "sabrli", "ex": "Наш учи́тель *терпели́вый* и до́брый.", "exUz": "O‘qituvchimiz sabrli va mehribon."},
+        {"w": "серьёзный", "ipa": "sʲɪˈrʲjɵznɨj", "pos": "adj", "uz": "jiddiy", "ex": "Почему́ ты сего́дня тако́й *серьёзный*?", "exUz": "Nega bugun bunchalik jiddiysan?", "pic": "🧐"}
+      ],
+      "story": [["Мы́шка взяла́ кусо́к то́рта. Кот то́же хоте́л.", "Sichqoncha tort bo‘lagini oldi. Mushuk ham xohlagan edi."], ["«Ты жа́дная!» — «А ты лени́вый!»", "“Sen qizg‘anchiqsan!” — “Sen esa dangasasan!”"], ["Мо́мик терпели́вый. У него́ есть план.", "Momiq sabrli. Uning rejasi bor."]] },
+    { "words": [
+        {"w": "ссо́риться", "ipa": "ˈsorʲɪtsːə", "pos": "v", "uz": "urishib qolmoq", "ex": "Друзья́ не должны́ *ссо́риться*.", "exUz": "Do‘stlar urishmasligi kerak.", "pic": "😠", "pair": "поссо́риться"},
+        {"w": "мири́ться", "ipa": "mʲɪˈrʲitsːə", "pos": "v", "uz": "yarashmoq", "ex": "Дава́йте *мири́ться*, не на́до ссо́риться!", "exUz": "Keling, yarashaylik, urishish kerak emas!", "pic": "🤝", "pair": "помири́ться", "act": "Jimjilog‘ingni uzat"},
+        {"w": "доверя́ть", "ipa": "dəvʲɪˈrʲatʲ", "pos": "v", "uz": "ishonmoq (odamga)", "ex": "Дру́гу мо́жно *доверя́ть* секре́т.", "exUz": "Do‘stga sirni ishonib aytsa bo‘ladi.", "pic": "🫶", "pair": "дове́рить"},
+        {"w": "проща́ть", "ipa": "prɐˈɕːatʲ", "pos": "v", "uz": "kechirmoq", "ex": "Хоро́ший друг уме́ет *проща́ть*.", "exUz": "Yaxshi do‘st kechira oladi.", "pic": "💗", "pair": "прости́ть"},
+        {"w": "обеща́ть", "ipa": "ɐbʲɪˈɕːatʲ", "pos": "v", "uz": "va’da bermoq", "ex": "Не на́до *обеща́ть*, на́до де́лать.", "exUz": "Va’da berish emas, qilish kerak.", "pic": "🤙", "pair": "пообеща́ть"}
+      ],
+      "story": [["Мо́мик даёт ка́ждому полови́ну письма́.", "Momiq har biriga xatning yarmini berdi."], ["Одному́ прочита́ть нельзя́. На́до вме́сте!", "Yolg‘iz o‘qib bo‘lmaydi. Birga o‘qish kerak!"], ["Кот и мы́шка смо́трят друг на дру́га...", "Mushuk va sichqoncha bir-biriga qarashdi..."]] },
+    { "words": [
+        {"w": "дели́ться", "ipa": "dʲɪˈlʲitsːə", "pos": "v", "uz": "bo‘lishmoq", "ex": "На́до *дели́ться* с друзья́ми.", "exUz": "Do‘stlar bilan bo‘lishish kerak.", "pic": "🍰", "pair": "подели́ться", "act": "Do‘stingga olma uzatgandek qil"},
+        {"w": "поддержива́ть", "ipa": "pədʲːɪrʐɨˈvatʲ", "pos": "v", "uz": "qo‘llab-quvvatlamoq", "ex": "Друзья́ должны́ *поддержива́ть* друг дру́га.", "exUz": "Do‘stlar bir-birini qo‘llab-quvvatlashi kerak.", "pic": "🙌", "pair": "поддержа́ть"},
+        {"w": "защища́ть", "ipa": "zəɕːɪˈɕːatʲ", "pos": "v", "uz": "himoya qilmoq", "ex": "Ста́рший брат обеща́л *защища́ть* меня́.", "exUz": "Akam meni himoya qilishga va’da berdi.", "pic": "🛡️", "pair": "защити́ть"},
+        {"w": "хвали́ть", "ipa": "xvɐˈlʲitʲ", "pos": "v", "uz": "maqtamoq", "ex": "Учи́тель лю́бит *хвали́ть* нас.", "exUz": "O‘qituvchi bizni maqtashni yaxshi ko‘radi.", "pic": "👏", "pair": "похвали́ть"},
+        {"w": "обма́нывать", "ipa": "ɐbˈmanɨvətʲ", "pos": "v", "uz": "aldamoq", "ex": "Друзе́й нельзя́ *обма́нывать*.", "exUz": "Do‘stlarni aldash mumkin emas.", "pic": "🤥", "pair": "обману́ть"}
+      ],
+      "story": [["В письме́: «Кто де́лится, тот си́льный».", "Xatda: “Kim bo‘lishsa, o‘sha kuchli”."], ["Мы́шка отдаёт коту́ полови́ну то́рта.", "Sichqoncha tortning yarmini mushukka berdi."], ["Кот улыба́ется: «А я спря́тал для тебя́ сыр!»", "Mushuk jilmaydi: “Men esa senga pishloq yashirib qo‘ygandim!”"]] },
+    { "words": [
+        {"w": "хара́ктер", "ipa": "xɐˈraktʲɪr", "pos": "n", "uz": "xarakter, fe’l", "ex": "У сестры́ споко́йный *хара́ктер*.", "exUz": "Opamning fe’li yumshoq.", "g": "m", "pl": "хара́ктеры"},
+        {"w": "пра́вда", "ipa": "ˈpravdə", "pos": "n", "uz": "haqiqat, rost", "ex": "Говори́ мне всегда́ пра́вду. *Пра́вда* важна́.", "exUz": "Menga doim rostini ayt. Haqiqat muhim.", "pic": "✅", "g": "f"},
+        {"w": "ложь", "ipa": "ɫoʂ", "pos": "n", "uz": "yolg‘on", "ex": "Э́то не пра́вда, э́то *ложь*.", "exUz": "Bu rost emas, bu yolg‘on.", "pic": "🤥", "g": "f"},
+        {"w": "комплиме́нт", "ipa": "kəmplʲɪˈmʲent", "pos": "n", "uz": "maqtov, kompliment", "ex": "Спаси́бо за *комплиме́нт*!", "exUz": "Maqtov uchun rahmat!", "pic": "🌹", "g": "m", "pl": "комплиме́нты"},
+        {"w": "и́скренний", "ipa": "ˈiskrʲɪnʲːɪj", "pos": "adj", "uz": "samimiy", "ex": "У него́ *и́скренний* смех.", "exUz": "Uning kulgisi samimiy.", "pic": "💗"},
+        {"w": "ве́рный", "ipa": "ˈvʲernɨj", "pos": "adj", "uz": "sodiq, vafodor", "ex": "Соба́ка — *ве́рный* друг.", "exUz": "It — vafodor do‘st.", "pic": "🐕"}
+      ],
+      "story": [["Они́ обнима́ются. Кора́бль све́тится!", "Ular quchoqlashdi. Kema yorishib ketdi!"], ["Вот она́, больша́я батаре́йка: дру́жба!", "Mana o‘sha katta batareyka: do‘stlik!"], ["Мото́р рабо́тает. Капита́н, лети́м?", "Motor ishladi. Kapitan, uchamizmi?"]] }
+  ]
+}

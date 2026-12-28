@@ -1,0 +1,69 @@
+{
+  "id": "meva-sabzavot",
+  "level": "A1",
+  "order": 18,
+  "title": "Meva, sabzavot va shirinliklar",
+  "pic": "🍓",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "фрукт", "ipa": "frukt", "pos": "n", "uz": "meva", "ex": "Я́блоко — э́то вку́сный *фрукт*.", "exUz": "Olma — mazali meva.", "pic": "🍎", "g": "m", "pl": "фру́кты"},
+        {"w": "о́вощ", "ipa": "ˈovəɕː", "pos": "n", "uz": "sabzavot", "ex": "Огуре́ц — э́то зелёный *о́вощ*.", "exUz": "Bodring — yashil sabzavot.", "pic": "🥦", "g": "m", "pl": "о́вощи"},
+        {"w": "апельси́н", "ipa": "ɐpʲɪlʲˈsʲin", "pos": "n", "uz": "apelsin", "ex": "Э́тот *апельси́н* о́чень сла́дкий.", "exUz": "Bu apelsin juda shirin.", "pic": "🍊", "g": "m", "pl": "апельси́ны"},
+        {"w": "пе́рсик", "ipa": "ˈpʲersʲɪk", "pos": "n", "uz": "shaftoli", "ex": "Я хочу́ большо́й *пе́рсик*.", "exUz": "Men katta shaftoli xohlayman.", "pic": "🍑", "g": "m", "pl": "пе́рсики"},
+        {"w": "ви́шня", "ipa": "ˈvʲiʂnʲə", "pos": "n", "uz": "olcha", "ex": "В саду́ кра́сная *ви́шня*.", "exUz": "Bog‘da qizil olcha bor.", "pic": "🍒", "g": "f", "pl": "ви́шни"},
+        {"w": "сад", "ipa": "sat", "pos": "n", "uz": "bog‘", "ex": "У ба́бушки большо́й *сад*.", "exUz": "Buvimning katta bog‘i bor.", "pic": "🌳", "g": "m", "pl": "сады́"}
+      ],
+      "story": [["Мо́мик идёт в сад.", "Momiq bog‘ga ketyapti."], ["Там ви́шня, пе́рсик и... ра́дио!", "U yerda olcha, shaftoli va... radio bor!"], ["Кто слу́шает ра́дио в саду́?", "Bog‘da radioni kim tinglayapti?"]] },
+    { "words": [
+        {"w": "клубни́ка", "ipa": "kɫʊbˈnʲikə", "pos": "n", "uz": "qulupnay", "ex": "У до́ма сла́дкая *клубни́ка*.", "exUz": "Uy yonida shirin qulupnay bor.", "pic": "🍓", "g": "f"},
+        {"w": "ды́ня", "ipa": "ˈdɨnʲə", "pos": "n", "uz": "qovun", "ex": "На́ша *ды́ня* о́чень вку́сная.", "exUz": "Qovunimiz juda mazali.", "pic": "🍈", "g": "f", "pl": "ды́ни"},
+        {"w": "грана́т", "ipa": "ɡrɐˈnat", "pos": "n", "uz": "anor", "ex": "Дай мне кра́сный *грана́т*.", "exUz": "Menga qizil anor ber.", "g": "m", "pl": "грана́ты"},
+        {"w": "абрико́с", "ipa": "ɐbrʲɪˈkos", "pos": "n", "uz": "o‘rik", "ex": "Э́тот *абрико́с* ма́ленький и сла́дкий.", "exUz": "Bu o‘rik kichkina va shirin.", "g": "m", "pl": "абрико́сы"},
+        {"w": "сли́ва", "ipa": "ˈslʲivə", "pos": "n", "uz": "olxo‘ri", "ex": "Э́то си́няя *сли́ва*.", "exUz": "Bu ko‘k olxo‘ri.", "g": "f", "pl": "сли́вы"},
+        {"w": "я́года", "ipa": "ˈjaɡədə", "pos": "n", "uz": "rezavor meva", "ex": "Клубни́ка — э́то сла́дкая *я́года*.", "exUz": "Qulupnay — shirin rezavor meva.", "pic": "🫐", "g": "f", "pl": "я́годы", "check": "Uzbekcha \"rezavor meva\" bolaga tushunarlimi?"}
+      ],
+      "story": [["Э́то ма́ленький ёжик!", "Bu kichkina tipratikan ekan!"], ["У него́ на спине́ сли́ва и абрико́с.", "Uning orqasida olxo‘ri va o‘rik bor."], ["«Ра́дио не моё», — говори́т он.", "“Radio meniki emas”, — deydi u."]] },
+    { "words": [
+        {"w": "капу́ста", "ipa": "kɐˈpustə", "pos": "n", "uz": "karam", "ex": "Кро́лик лю́бит, когда́ есть *капу́ста*.", "exUz": "Quyon karam borligini yaxshi ko‘radi.", "pic": "🥬", "g": "f"},
+        {"w": "пе́рец", "ipa": "ˈpʲerʲɪts", "pos": "n", "uz": "qalampir", "ex": "Осторо́жно, э́то го́рький *пе́рец*!", "exUz": "Ehtiyot bo‘l, bu achchiq qalampir!", "pic": "🌶️", "g": "m", "pl": "пе́рцы"},
+        {"w": "чесно́к", "ipa": "tɕɪsˈnok", "pos": "n", "uz": "sarimsoq", "ex": "Ба́бушка лю́бит *чесно́к*.", "exUz": "Buvim sarimsoqni yaxshi ko‘radi.", "pic": "🧄", "g": "m"},
+        {"w": "ты́ква", "ipa": "ˈtɨkvə", "pos": "n", "uz": "qovoq", "ex": "Кака́я больша́я жёлтая *ты́ква*!", "exUz": "Qanday katta sariq qovoq!", "pic": "🎃", "g": "f", "pl": "ты́квы"},
+        {"w": "кукуру́за", "ipa": "kʊkʊˈruzə", "pos": "n", "uz": "makkajo‘xori", "ex": "Ле́том у нас есть *кукуру́за*.", "exUz": "Yozda bizda makkajo‘xori bo‘ladi.", "pic": "🌽", "g": "f"}
+      ],
+      "story": [["За до́мом больша́я ты́ква.", "Uy orqasida katta qovoq bor."], ["В ты́кве ма́ленькое окно́!", "Qovoqda kichkina deraza bor!"], ["Кто там живёт?", "U yerda kim yashaydi?"]] },
+    { "words": [
+        {"w": "гриб", "ipa": "ɡrʲip", "pos": "n", "uz": "qo‘ziqorin", "ex": "Под де́ревом большо́й *гриб*.", "exUz": "Daraxt tagida katta qo‘ziqorin bor.", "pic": "🍄", "g": "m", "pl": "грибы́"},
+        {"w": "оре́х", "ipa": "ɐˈrʲex", "pos": "n", "uz": "yong‘oq", "ex": "Бе́лка ест *оре́х*.", "exUz": "Olmaxon yong‘oq yeyapti.", "pic": "🌰", "g": "m", "pl": "оре́хи"},
+        {"w": "изю́м", "ipa": "ɪˈzʲʉm", "pos": "n", "uz": "mayiz", "ex": "Де́душка даёт де́тям *изю́м*.", "exUz": "Bobom bolalarga mayiz beradi.", "g": "m"},
+        {"w": "свёкла", "ipa": "ˈsvʲɵkɫə", "pos": "n", "uz": "lavlagi", "ex": "Кра́сная *свёкла* нужна́ для су́па.", "exUz": "Sho‘rva uchun qizil lavlagi kerak.", "g": "f"},
+        {"w": "реди́ска", "ipa": "rʲɪˈdʲiskə", "pos": "n", "uz": "rediska", "ex": "Ма́ленькая *реди́ска* уже́ в сала́те.", "exUz": "Kichkina rediska salatda.", "g": "f"}
+      ],
+      "story": [["Тук, тук, тук! Дверь открыва́ет бе́лка.", "Tuq, tuq, tuq! Eshikni olmaxon ochdi."], ["«Э́то ва́ше ра́дио?» — «Нет, моё то́лько э́то: гриб и оре́х».", "“Bu radio siznikimi?” — “Yo‘q, menikisi faqat bu: qo‘ziqorin va yong‘oq”."], ["«Э́то ра́дио космона́вта!»", "“Bu kosmonavtning radiosi!”"]] },
+    { "words": [
+        {"w": "пече́нье", "ipa": "pʲɪˈtɕenʲje", "pos": "n", "uz": "pechenye", "ex": "К ча́ю есть вку́сное *пече́нье*.", "exUz": "Choyga mazali pechenye bor.", "pic": "🍪", "g": "n"},
+        {"w": "пиро́г", "ipa": "pʲɪˈrok", "pos": "n", "uz": "pirog", "ex": "Ма́ма гото́вит я́блочный *пиро́г*.", "exUz": "Oyim olmali pirog tayyorlayapti.", "pic": "🥧", "g": "m", "pl": "пироги́"},
+        {"w": "бу́лочка", "ipa": "ˈbuɫətɕkə", "pos": "n", "uz": "bulochka", "ex": "Све́жая *бу́лочка* лежи́т на таре́лке.", "exUz": "Yangi bulochka likopchada turibdi.", "pic": "🥐", "g": "f", "pl": "бу́лочки"},
+        {"w": "варе́нье", "ipa": "vɐˈrʲenʲje", "pos": "n", "uz": "murabbo", "ex": "На хле́бе сла́дкое *варе́нье*.", "exUz": "Non ustida shirin murabbo bor.", "g": "n"},
+        {"w": "смета́на", "ipa": "smʲɪˈtanə", "pos": "n", "uz": "smetana", "ex": "В борще́ бе́лая *смета́на*.", "exUz": "Borshda oq smetana bor.", "g": "f"},
+        {"w": "йо́гурт", "ipa": "ˈjoɡʊrt", "pos": "n", "uz": "yogurt", "ex": "На за́втрак у меня́ *йо́гурт*.", "exUz": "Nonushtaga menda yogurt bor.", "g": "m", "pl": "йо́гурты"}
+      ],
+      "story": [["Бе́лка даёт Мо́мику пиро́г.", "Olmaxon Momiqqa pirog berdi."], ["В пироге́ ма́ленький ключ!", "Pirogning ichida kichkina kalit bor!"], ["А где дверь?", "Eshik qani?"]] },
+    { "words": [
+        {"w": "колбаса́", "ipa": "kəɫbɐˈsa", "pos": "n", "uz": "kolbasa", "ex": "Кот ви́дит: там *колбаса́*!", "exUz": "Mushuk ko‘ryapti: u yerda kolbasa bor!", "pic": "🌭", "g": "f", "pl": "колба́сы"},
+        {"w": "курага́", "ipa": "kʊrɐˈɡa", "pos": "n", "uz": "turshak", "ex": "*Курага́* — э́то сухо́й абрико́с.", "exUz": "Turshak — bu quruq o‘rik.", "g": "f"},
+        {"w": "мука́", "ipa": "mʊˈka", "pos": "n", "uz": "un", "ex": "Для хле́ба нужна́ *мука́*.", "exUz": "Non uchun un kerak.", "g": "f"},
+        {"w": "борщ", "ipa": "borɕː", "pos": "n", "uz": "borsh", "ex": "Кра́сный *борщ* со смета́ной.", "exUz": "Smetanali qizil borsh.", "pic": "🍲", "g": "m", "pl": "борщи́"},
+        {"w": "бутербро́д", "ipa": "bʊtʲɪrˈbrot", "pos": "n", "uz": "buterbrod", "ex": "Я беру́ в шко́лу *бутербро́д*.", "exUz": "Men maktabga buterbrod olaman.", "pic": "🥪", "g": "m", "pl": "бутербро́ды"}
+      ],
+      "story": [["Ключ открыва́ет ста́рый шкаф.", "Kalit eski shkafni ochdi."], ["В шкафу́ бутербро́д и письмо́.", "Shkafda buterbrod va xat bor."], ["«Ешь и иди́ к реке́!»", "“Yegin-da, daryoga bor!”"]] },
+    { "words": [
+        {"w": "голо́дный", "ipa": "ɡɐˈɫodnɨj", "pos": "adj", "uz": "och, qorni och", "ex": "Мой кот всегда́ *голо́дный*.", "exUz": "Mushugim doim och.", "pic": "😿"},
+        {"w": "го́рький", "ipa": "ˈɡorʲkʲɪj", "pos": "adj", "uz": "achchiq", "ex": "Э́тот огуре́ц *го́рький*.", "exUz": "Bu bodring achchiq."},
+        {"w": "солёный", "ipa": "sɐˈlʲɵnɨj", "pos": "adj", "uz": "sho‘r", "ex": "Почему́ суп тако́й *солёный*?", "exUz": "Nega sho‘rva bunchalik sho‘r?", "pic": "🧂"},
+        {"w": "ки́слый", "ipa": "ˈkʲisɫɨj", "pos": "adj", "uz": "nordon", "ex": "Лимо́н о́чень *ки́слый*.", "exUz": "Limon juda nordon.", "pic": "🍋"},
+        {"w": "сухо́й", "ipa": "sʊˈxoj", "pos": "adj", "uz": "quruq", "ex": "Э́тот хлеб ста́рый и *сухо́й*.", "exUz": "Bu non eski va quruq."}
+      ],
+      "story": [["Мо́мик голо́дный. Он ест бутербро́д.", "Momiq och. U buterbrod yeyapti."], ["Ой, бутербро́д о́чень солёный!", "Voy, buterbrod juda sho‘r!"], ["У реки́ его́ ждёт вода́... и ло́дка.", "Daryoda uni suv... va qayiq kutyapti."]] }
+  ]
+}

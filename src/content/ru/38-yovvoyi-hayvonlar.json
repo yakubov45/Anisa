@@ -1,0 +1,59 @@
+{
+  "id": "yovvoyi-hayvonlar",
+  "level": "A2",
+  "order": 38,
+  "title": "Yovvoyi hayvonlar",
+  "pic": "🦒",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "жира́ф", "ipa": "ʐɨˈraf", "pos": "n", "uz": "jirafa", "ex": "*Жира́ф* ест ли́стья с высо́ких дере́вьев.", "exUz": "Jirafa baland daraxtlarning bargini yeydi.", "pic": "🦒", "g": "m", "pl": "жира́фы"},
+        {"w": "зе́бра", "ipa": "ˈzʲebrə", "pos": "n", "uz": "zebra", "ex": "*Зе́бра* похо́жа на ло́шадь.", "exUz": "Zebra otga o‘xshaydi.", "pic": "🦓", "g": "f", "pl": "зе́бры"},
+        {"w": "бегемо́т", "ipa": "bʲɪɡʲɪˈmot", "pos": "n", "uz": "begemot", "ex": "В реке́ спит *бегемо́т*.", "exUz": "Daryoda begemot uxlayapti.", "pic": "🦛", "g": "m", "pl": "бегемо́ты"},
+        {"w": "носоро́г", "ipa": "nəsɐˈrok", "pos": "n", "uz": "karkidon", "ex": "В зоопа́рке живёт си́льный *носоро́г*.", "exUz": "Hayvonot bog‘ida kuchli karkidon yashaydi.", "pic": "🦏", "g": "m", "pl": "носоро́ги"},
+        {"w": "кенгуру́", "ipa": "kʲɪnɡʊˈru", "pos": "n", "uz": "kenguru", "ex": "*Кенгуру́* пры́гает о́чень высоко́.", "exUz": "Kenguru juda baland sakraydi.", "pic": "🦘", "g": "m"}
+      ],
+      "story": [["Следы́ фо́кусника иду́т к жира́фам.", "Sehrgarning izlari jirafalar tomon ketgan."], ["«Вы ви́дели челове́ка в ма́ске?»", "“Niqobli odamni ko‘rdingizmi?”"], ["Жира́ф смо́трит све́рху: «Он у реки́!»", "Jirafa tepadan qaradi: “U daryo bo‘yida!”"]] },
+    { "words": [
+        {"w": "пингви́н", "ipa": "pʲɪnɡˈvʲin", "pos": "n", "uz": "pingvin", "ex": "На льду стои́т *пингви́н*.", "exUz": "Muzda pingvin turibdi.", "pic": "🐧", "g": "m", "pl": "пингви́ны"},
+        {"w": "дельфи́н", "ipa": "dʲɪlʲˈfʲin", "pos": "n", "uz": "delfin", "ex": "*Дельфи́н* о́чень у́мный и весёлый.", "exUz": "Delfin juda aqlli va quvnoq.", "pic": "🐬", "g": "m", "pl": "дельфи́ны"},
+        {"w": "кит", "ipa": "kʲit", "pos": "n", "uz": "kit", "ex": "Са́мое большо́е живо́тное — *кит*.", "exUz": "Eng katta hayvon — kit.", "pic": "🐳", "g": "m", "pl": "киты́"},
+        {"w": "аку́ла", "ipa": "ɐˈkuɫə", "pos": "n", "uz": "akula", "ex": "В мо́ре живёт больша́я *аку́ла*.", "exUz": "Dengizda katta akula yashaydi.", "pic": "🦈", "g": "f", "pl": "аку́лы"},
+        {"w": "осьмино́г", "ipa": "ɐsʲmʲɪˈnok", "pos": "n", "uz": "sakkizoyoq", "ex": "У него́ во́семь ног. Э́то *осьмино́г*.", "exUz": "Uning sakkizta oyog‘i bor. Bu sakkizoyoq.", "pic": "🐙", "g": "m", "pl": "осьмино́ги"}
+      ],
+      "story": [["Река́ идёт в океа́н. Фо́кусник уже́ в ло́дке!", "Daryo okeanga quyiladi. Sehrgar allaqachon qayiqda!"], ["«Дельфи́н, помоги́ нам!»", "“Delfin, bizga yordam ber!”"], ["Осьмино́г де́ржит ло́дку восемью́ нога́ми.", "Sakkizoyoq qayiqni sakkizta oyog‘i bilan ushlab turibdi."]] },
+    { "words": [
+        {"w": "бе́лка", "ipa": "ˈbʲeɫkə", "pos": "n", "uz": "olmaxon", "ex": "На де́реве ры́жая *бе́лка*.", "exUz": "Daraxtda malla olmaxon bor.", "pic": "🐿️", "g": "f", "pl": "бе́лки"},
+        {"w": "оле́нь", "ipa": "ɐˈlʲenʲ", "pos": "n", "uz": "bug‘u", "ex": "В лесу́ живёт краси́вый *оле́нь*.", "exUz": "O‘rmonda chiroyli bug‘u yashaydi.", "pic": "🦌", "g": "m", "pl": "оле́ни"},
+        {"w": "крокоди́л", "ipa": "krəkɐˈdʲiɫ", "pos": "n", "uz": "timsoh", "ex": "Осторо́жно, в воде́ *крокоди́л*!", "exUz": "Ehtiyot bo‘l, suvda timsoh bor!", "pic": "🐊", "g": "m", "pl": "крокоди́лы"},
+        {"w": "па́нда", "ipa": "ˈpandə", "pos": "n", "uz": "panda", "ex": "Больша́я *па́нда* ест це́лый день.", "exUz": "Katta panda kun bo‘yi yeydi.", "pic": "🐼", "g": "f", "pl": "па́нды", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "лету́чая мышь", "ipa": "lʲɪˈtutɕəjə mɨʂ", "pos": "phr", "uz": "ko‘rshapalak", "ex": "Днём *лету́чая мышь* спит.", "exUz": "Kunduzi ko‘rshapalak uxlaydi.", "pic": "🦇", "g": "f"}
+      ],
+      "story": [["В ло́дке то́лько ма́ска. А где фо́кусник?", "Qayiqda faqat niqob bor. Sehrgar qani?"], ["Лету́чая мышь лети́т к ста́рому де́реву.", "Ko‘rshapalak keksa daraxt tomon uchdi."], ["«Там кто́-то пла́чет», — говори́т бе́лка.", "“U yerda kimdir yig‘layapti”, — deydi olmaxon."]] },
+    { "words": [
+        {"w": "орёл", "ipa": "ɐˈrʲɵɫ", "pos": "n", "uz": "burgut", "ex": "Над гора́ми лета́ет *орёл*.", "exUz": "Tog‘lar ustida burgut uchyapti.", "pic": "🦅", "g": "m", "pl": "орлы́"},
+        {"w": "попуга́й", "ipa": "pəpʊˈɡaj", "pos": "n", "uz": "to‘ti", "ex": "*Попуга́й* говори́т: «Приве́т!»", "exUz": "To‘ti: “Salom!” deydi.", "pic": "🦜", "g": "m", "pl": "попуга́и"},
+        {"w": "а́ист", "ipa": "ˈaɪst", "pos": "n", "uz": "laylak", "ex": "На кры́ше живёт бе́лый *а́ист*.", "exUz": "Tomda oq laylak yashaydi.", "pic": "🪽", "g": "m", "pl": "а́исты"},
+        {"w": "воробе́й", "ipa": "vərɐˈbʲej", "pos": "n", "uz": "chumchuq", "ex": "*Воробе́й* ма́ленький, но сме́лый.", "exUz": "Chumchuq kichkina, lekin jasur.", "pic": "🐦", "g": "m", "pl": "воробьи́"},
+        {"w": "го́лубь", "ipa": "ˈɡoɫʊpʲ", "pos": "n", "uz": "kaptar", "ex": "На окне́ сиди́т бе́лый *го́лубь*.", "exUz": "Derazada oq kaptar o‘tiribdi.", "pic": "🕊️", "g": "m", "pl": "го́луби"}
+      ],
+      "story": [["Попуга́й повторя́ет: «Ключ у меня́! У меня́!»", "To‘ti takrorlayapti: “Kalit menda! Menda!”"], ["«Кто э́то сказа́л, попуга́й?»", "“Buni kim aytdi, to‘ti?”"], ["«Фо́кусник! Он внизу́, под де́ревом!»", "“Sehrgar! U pastda, daraxt tagida!”"]] },
+    { "words": [
+        {"w": "мураве́й", "ipa": "mʊrɐˈvʲej", "pos": "n", "uz": "chumoli", "ex": "*Мураве́й* несёт большо́й лист.", "exUz": "Chumoli katta barg olib ketyapti.", "pic": "🐜", "g": "m", "pl": "муравьи́"},
+        {"w": "пау́к", "ipa": "pɐˈuk", "pos": "n", "uz": "o‘rgimchak", "ex": "В углу́ живёт *пау́к*.", "exUz": "Burchakda o‘rgimchak yashaydi.", "pic": "🕷️", "g": "m", "pl": "пауки́"},
+        {"w": "кома́р", "ipa": "kɐˈmar", "pos": "n", "uz": "chivin", "ex": "Но́чью я слы́шал, как поёт *кома́р*.", "exUz": "Tunda chivinning g‘ing‘illaganini eshitdim.", "pic": "🦟", "g": "m", "pl": "комары́"},
+        {"w": "му́ха", "ipa": "ˈmuxə", "pos": "n", "uz": "pashsha", "ex": "На окне́ сиди́т *му́ха*.", "exUz": "Derazada pashsha o‘tiribdi.", "pic": "🪰", "g": "f", "pl": "му́хи"},
+        {"w": "жук", "ipa": "ʐuk", "pos": "n", "uz": "qo‘ng‘iz", "ex": "По траве́ ползёт зелёный *жук*.", "exUz": "Maysada yashil qo‘ng‘iz o‘rmalayapti.", "pic": "🪲", "g": "m", "pl": "жуки́"}
+      ],
+      "story": [["Под де́ревом сиди́т ма́ленький пау́к.", "Daraxt tagida kichkina o‘rgimchak o‘tiribdi."], ["Э́то и есть фо́кусник! Он пока́зывал фо́кусы оди́н.", "Sehrgar shu ekan! U yolg‘iz o‘zi fokus ko‘rsatib yurgan ekan."], ["«Со мной никто́ не дру́жит», — говори́т он.", "“Men bilan hech kim do‘st bo‘lmaydi”, — deydi u."]] },
+    { "words": [
+        {"w": "хвост", "ipa": "xvost", "pos": "n", "uz": "dum", "ex": "У лисы́ дли́нный *хвост*.", "exUz": "Tulkining dumi uzun.", "pic": "🦊", "g": "m", "pl": "хвосты́"},
+        {"w": "крыло́", "ipa": "krɨˈɫo", "pos": "n", "uz": "qanot", "ex": "У пти́цы бе́лое *крыло́*.", "exUz": "Qushning qanoti oq.", "pic": "🪽", "g": "n", "pl": "кры́лья"},
+        {"w": "ла́па", "ipa": "ˈɫapə", "pos": "n", "uz": "panja", "ex": "У медве́дя больша́я *ла́па*.", "exUz": "Ayiqning panjasi katta.", "pic": "🐾", "g": "f", "pl": "ла́пы"},
+        {"w": "клюв", "ipa": "klʲʉf", "pos": "n", "uz": "tumshuq (qushniki)", "ex": "У у́тки жёлтый *клюв*.", "exUz": "O‘rdakning tumshug‘i sariq.", "pic": "🦆", "g": "m", "pl": "клю́вы"},
+        {"w": "гнездо́", "ipa": "ɡnʲɪzˈdo", "pos": "n", "uz": "in, uya", "ex": "На де́реве пти́чье *гнездо́*.", "exUz": "Daraxtda qush uyasi bor.", "pic": "🪺", "g": "n", "pl": "гнёзда"},
+        {"w": "шерсть", "ipa": "ʂɛrstʲ", "pos": "n", "uz": "jun", "ex": "У овцы́ тёплая *шерсть*.", "exUz": "Qo‘yning juni issiq.", "pic": "🐑", "g": "f"}
+      ],
+      "story": [["Мо́мик даёт ему́ ру́ку, мы́шка — ла́пу.", "Momiq unga qo‘lini, sichqoncha panjasini berdi."], ["«Тепе́рь у тебя́ есть друзья́».", "“Endi do‘stlaring bor”."], ["Пау́к отдаёт ключ. Лети́м на Марс!", "O‘rgimchak kalitni qaytardi. Marsga uchdik!"]] }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "munosabatlar",
+  "level": "B1",
+  "order": 51,
+  "title": "Munosabatlar",
+  "pic": "🤝",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "отноше́ния", "ipa": "ɐtnɐˈʂɛnʲɪjə", "pos": "n", "uz": "munosabatlar", "ex": "У нас хоро́шие *отноше́ния* с сосе́дями.", "exUz": "Qo‘shnilar bilan munosabatimiz yaxshi.", "pic": "💞", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "конфли́кт", "ipa": "kɐnˈflʲikt", "pos": "n", "uz": "nizo, janjal", "ex": "Их *конфли́кт* был и́з-за мяча́.", "exUz": "Ularning janjali to‘p tufayli bo‘lgan.", "pic": "💢", "g": "m", "pl": "конфли́кты"},
+        {"w": "оби́да", "ipa": "ɐˈbʲidə", "pos": "n", "uz": "xafagarchilik, gina", "ex": "Ста́рая *оби́да* прошла́.", "exUz": "Eski gina o‘tib ketdi.", "pic": "😞", "g": "f", "pl": "оби́ды"},
+        {"w": "извине́ние", "ipa": "ɪzvʲɪˈnʲenʲɪje", "pos": "n", "uz": "uzr", "ex": "Вот моё *извине́ние*: я сде́лал пло́хо.", "exUz": "Mana mening uzrim: men yomon ish qildim.", "pic": "🙇", "g": "n", "pl": "извине́ния"},
+        {"w": "подде́ржка", "ipa": "pɐdˈdʲerʂkə", "pos": "n", "uz": "qo‘llab-quvvatlash", "ex": "Мне нужна́ твоя́ *подде́ржка*.", "exUz": "Menga sening qo‘llab-quvvatlashing kerak.", "pic": "🫂", "g": "f"},
+        {"w": "забо́та", "ipa": "zɐˈbotə", "pos": "n", "uz": "g‘amxo‘rlik", "ex": "Ма́мина *забо́та* всегда́ ря́дом.", "exUz": "Onaning g‘amxo‘rligi doim yonimda.", "pic": "🤱", "g": "f", "pl": "забо́ты"}
+      ],
+      "story": [["Ло́жный Мо́мик сиди́т оди́н в саду́.", "Soxta Momiq bog‘da yolg‘iz o‘tiribdi."], ["Э́то ро́бот. Он сде́лал лицо́ Мо́мика сам.", "Bu robot. Momiqning yuzini o‘zi yasagan."], ["«Я хоте́л, что́бы меня́ то́же люби́ли».", "“Meni ham yaxshi ko‘rishlarini xohlagandim”."]] },
+    { "words": [
+        {"w": "подро́сток", "ipa": "pɐˈdrostək", "pos": "n", "uz": "o‘smir", "ex": "Мой брат уже́ *подро́сток*.", "exUz": "Akam endi o‘smir.", "pic": "🧑", "g": "m", "pl": "подро́стки"},
+        {"w": "рове́сник", "ipa": "rɐˈvʲesnʲɪk", "pos": "n", "uz": "tengdosh", "ex": "Тиму́р — мой *рове́сник*.", "exUz": "Timur — mening tengdoshim.", "pic": "👬", "g": "m", "pl": "рове́сники"},
+        {"w": "незнако́мец", "ipa": "nʲɪznɐˈkomʲɪts", "pos": "n", "uz": "notanish odam", "ex": "У двери́ стои́т *незнако́мец*.", "exUz": "Eshik oldida notanish odam turibdi.", "pic": "🕴️", "g": "m", "pl": "незнако́мцы"},
+        {"w": "ро́дственник", "ipa": "ˈrotstvʲɪnʲːɪk", "pos": "n", "uz": "qarindosh", "ex": "Из Хи́вы прие́хал наш *ро́дственник*.", "exUz": "Xivadan qarindoshimiz keldi.", "pic": "👨‍👩‍👧", "g": "m", "pl": "ро́дственники"},
+        {"w": "знако́мый", "ipa": "znɐˈkomɨj", "pos": "n", "uz": "tanish odam", "ex": "Э́то мой ста́рый *знако́мый*.", "exUz": "Bu mening eski tanishim.", "pic": "👋", "g": "m", "pl": "знако́мые", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["Мо́мик сади́тся ря́дом с ро́ботом.", "Momiq robotning yoniga o‘tirdi."], ["«Мы не ро́дственники и не рове́сники».", "“Biz qarindosh ham, tengdosh ham emasmiz”."], ["«Но мы мо́жем стать друзья́ми».", "“Lekin do‘st bo‘lishimiz mumkin”."]] },
+    { "words": [
+        {"w": "о́бщий", "ipa": "ˈopɕːɪj", "pos": "adj", "uz": "umumiy", "ex": "У нас с бра́том *о́бщий* стол.", "exUz": "Akam bilan stolimiz bitta.", "pic": "🫱"},
+        {"w": "бли́зкий", "ipa": "ˈblʲiskʲɪj", "pos": "adj", "uz": "yaqin", "ex": "Он мой са́мый *бли́зкий* друг.", "exUz": "U mening eng yaqin do‘stim.", "pic": "🫂"},
+        {"w": "взаи́мный", "ipa": "vzɐˈimnɨj", "pos": "adj", "uz": "o‘zaro", "ex": "У них *взаи́мный* интере́с.", "exUz": "Ularning qiziqishi o‘zaro.", "pic": "↔️"},
+        {"w": "дру́жеский", "ipa": "ˈdruʐɨskʲɪj", "pos": "adj", "uz": "do‘stona", "ex": "Спаси́бо за *дру́жеский* сове́т.", "exUz": "Do‘stona maslahat uchun rahmat.", "pic": "🤗"},
+        {"w": "семе́йный", "ipa": "sʲɪˈmʲejnɨj", "pos": "adj", "uz": "oilaviy", "ex": "Сего́дня у нас *семе́йный* пра́здник.", "exUz": "Bugun bizda oilaviy bayram.", "pic": "👪"},
+        {"w": "чужо́й", "ipa": "tɕʊˈʐoj", "pos": "adj", "uz": "begona, birovning", "ex": "Э́то *чужо́й* зонт, не мой.", "exUz": "Bu birovning soyaboni, meniki emas.", "pic": "🌂"}
+      ],
+      "story": [["У них есть о́бщий секре́т: о́ба лю́бят сыр.", "Ularning umumiy siri bor: ikkovi ham pishloqni yaxshi ko‘radi."], ["Но други́е ро́боты не ве́рят ему́.", "Lekin boshqa robotlar unga ishonmaydi."], ["«Он чужо́й! Он обману́л нас!»", "“U begona! U bizni aldadi!”"]] },
+    { "words": [
+        {"w": "ла́дить", "ipa": "ˈɫadʲɪtʲ", "pos": "v", "uz": "chiqishmoq, til topishmoq", "ex": "Ва́жно *ла́дить* с сосе́дями.", "exUz": "Qo‘shnilar bilan chiqishish muhim.", "pic": "😌", "pair": "пола́дить"},
+        {"w": "знако́миться", "ipa": "znɐˈkomʲɪtsːə", "pos": "v", "uz": "tanishmoq", "ex": "Я люблю́ *знако́миться* с но́выми людьми́.", "exUz": "Yangi odamlar bilan tanishishni yaxshi ko‘raman.", "pic": "🙋", "pair": "познако́миться"},
+        {"w": "расстава́ться", "ipa": "rəsːtɐˈvatsːə", "pos": "v", "uz": "ajralmoq, xayrlashmoq", "ex": "Гру́стно *расстава́ться* с друзья́ми.", "exUz": "Do‘stlardan ajralish qayg‘uli.", "pic": "👋", "pair": "расста́ться"},
+        {"w": "забо́титься", "ipa": "zɐˈbotʲɪtsːə", "pos": "v", "uz": "g‘amxo‘rlik qilmoq", "ex": "На́до *забо́титься* о ба́бушке.", "exUz": "Buviga g‘amxo‘rlik qilish kerak.", "pic": "🧣", "pair": "позабо́титься"},
+        {"w": "извиня́ться", "ipa": "ɪzvʲɪˈnʲatsːə", "pos": "v", "uz": "uzr so‘ramoq", "ex": "Не сты́дно *извиня́ться* пе́рвым.", "exUz": "Birinchi bo‘lib uzr so‘rash uyat emas.", "pic": "🙏", "pair": "извини́ться"}
+      ],
+      "story": [["«Тебе́ на́до извини́ться», — говори́т мы́шка.", "“Uzr so‘rashing kerak”, — deydi sichqoncha."], ["Ро́бот идёт к други́м. Ему́ стра́шно.", "Robot boshqalarning oldiga ketyapti. U qo‘rqyapti."], ["«Прости́те. Я не хочу́ быть чужи́м».", "“Kechiring. Begona bo‘lishni xohlamayman”."]] },
+    { "words": [
+        {"w": "доброта́", "ipa": "dəbrɐˈta", "pos": "n", "uz": "mehribonlik", "ex": "Мне нра́вится твоя́ *доброта́*.", "exUz": "Mehribonliging menga yoqadi.", "pic": "💗", "g": "f"},
+        {"w": "че́стность", "ipa": "ˈtɕesnəstʲ", "pos": "n", "uz": "halollik, rostgo‘ylik", "ex": "В дру́жбе важна́ *че́стность*.", "exUz": "Do‘stlikda rostgo‘ylik muhim.", "pic": "🤝", "g": "f"},
+        {"w": "ре́вность", "ipa": "ˈrʲevnəstʲ", "pos": "n", "uz": "rashk", "ex": "Ко́шка се́рдится на малыша́: э́то *ре́вность*.", "exUz": "Mushuk chaqaloqdan jahli chiqyapti: bu rashk.", "pic": "😾", "g": "f"},
+        {"w": "за́висть", "ipa": "ˈzavʲɪstʲ", "pos": "n", "uz": "hasad", "ex": "*За́висть* меша́ет дру́жбе.", "exUz": "Hasad do‘stlikka xalaqit beradi.", "pic": "😒", "g": "f"},
+        {"w": "благода́рность", "ipa": "bɫəɡɐˈdarnəstʲ", "pos": "n", "uz": "minnatdorlik", "ex": "Э́ти цветы́ — моя́ *благода́рность* учи́телю.", "exUz": "Bu gullar — o‘qituvchimga minnatdorligim.", "pic": "💐", "g": "f"},
+        {"w": "уваже́ние", "ipa": "ʊvɐˈʐɛnʲɪje", "pos": "n", "uz": "hurmat", "ex": "К ста́ршим ну́жно *уваже́ние*.", "exUz": "Kattalarga hurmat kerak.", "pic": "🎩", "g": "n"}
+      ],
+      "story": [["Ро́боты молча́т до́лго. О́чень до́лго.", "Robotlar uzoq jim turishdi. Juda uzoq."], ["Пото́м са́мый ма́ленький даёт ему́ ви́нтик.", "Keyin eng kichigi unga vintcha berdi."], ["У ро́ботов э́то знак дру́жбы!", "Robotlarda bu do‘stlik belgisi!"]] },
+    { "words": [
+        {"w": "свида́ние", "ipa": "svʲɪˈdanʲɪje", "pos": "n", "uz": "uchrashuv", "ex": "У де́душки и ба́бушки сего́дня *свида́ние* в па́рке.", "exUz": "Bugun bobom bilan buvimning parkda uchrashuvi bor.", "pic": "🌹", "g": "n", "pl": "свида́ния"},
+        {"w": "встре́ча", "ipa": "ˈfstrʲetɕə", "pos": "n", "uz": "uchrashuv, uchrashish", "ex": "На́ша *встре́ча* бу́дет в пять.", "exUz": "Uchrashuvimiz soat beshda bo‘ladi.", "pic": "🕔", "g": "f", "pl": "встре́чи"},
+        {"w": "разгово́р", "ipa": "rəzɡɐˈvor", "pos": "n", "uz": "suhbat", "ex": "У нас был до́лгий *разгово́р*.", "exUz": "Uzoq suhbatlashdik.", "pic": "💬", "g": "m", "pl": "разгово́ры"},
+        {"w": "приве́тствие", "ipa": "prʲɪˈvʲetstvʲɪje", "pos": "n", "uz": "salomlashish, salom", "ex": "Мне прия́тно твоё *приве́тствие*.", "exUz": "Saloming menga yoqimli.", "pic": "🙌", "g": "n", "pl": "приве́тствия"},
+        {"w": "обще́ние", "ipa": "ɐpˈɕːenʲɪje", "pos": "n", "uz": "muloqot", "ex": "Де́тям ну́жно живо́е *обще́ние*.", "exUz": "Bolalarga jonli muloqot kerak.", "pic": "🗣️", "g": "n"},
+        {"w": "одино́чество", "ipa": "ɐdʲɪˈnotɕɪstvə", "pos": "n", "uz": "yolg‘izlik", "ex": "Друзья́ побежда́ют *одино́чество*.", "exUz": "Do‘stlar yolg‘izlikni yengadi.", "pic": "🌧️", "g": "n"}
+      ],
+      "story": [["Ве́чером у них до́лгий разгово́р.", "Kechqurun ular uzoq suhbatlashdi."], ["«Кто тебя́ сде́лал?» — «Не по́мню».", "“Seni kim yasagan?” — “Eslolmayman”."], ["На спине́ у него́ слова́: «Для Мо́мика».", "Orqasida so‘zlar bor: “Momiq uchun”."]] },
+    { "words": [
+        {"w": "терпе́ние", "ipa": "tʲɪrˈpʲenʲɪje", "pos": "n", "uz": "sabr", "ex": "Рыбаку́ ну́жно *терпе́ние*.", "exUz": "Baliqchiga sabr kerak.", "pic": "🎣", "g": "n"},
+        {"w": "понима́ние", "ipa": "pənʲɪˈmanʲɪje", "pos": "n", "uz": "tushunish, hamdardlik", "ex": "Спаси́бо за твоё *понима́ние*.", "exUz": "Tushunganing uchun rahmat.", "pic": "🫶", "g": "n"},
+        {"w": "согла́сие", "ipa": "sɐˈɡɫasʲɪje", "pos": "n", "uz": "rozilik, ahillik", "ex": "В на́шей семье́ мир и *согла́сие*.", "exUz": "Oilamizda tinchlik va ahillik bor.", "pic": "🕊️", "g": "n"},
+        {"w": "ве́рность", "ipa": "ˈvʲernəstʲ", "pos": "n", "uz": "sadoqat", "ex": "У соба́ки больша́я *ве́рность*.", "exUz": "Itning sadoqati katta.", "pic": "🐕", "g": "f"},
+        {"w": "ра́зница", "ipa": "ˈraznʲɪtsə", "pos": "n", "uz": "farq", "ex": "Кака́я *ра́зница* ме́жду ни́ми?", "exUz": "Ularning orasida qanday farq bor?", "pic": "🔍", "g": "f", "pl": "ра́зницы"},
+        {"w": "влия́ние", "ipa": "vlʲɪˈjanʲɪje", "pos": "n", "uz": "ta’sir", "ex": "У друзе́й большо́е *влия́ние* на нас.", "exUz": "Do‘stlarning bizga ta’siri katta.", "pic": "🧭", "g": "n", "pl": "влия́ния"}
+      ],
+      "story": [["Его́ сде́лали де́душка и ба́бушка!", "Uni bobo va buvi yasagan ekan!"], ["Э́то бы́ло давно́, они́ бы́ли молоды́е.", "Bu ancha oldin, ular yoshligida bo‘lgan."], ["Зна́чит, он Мо́мику почти́ дя́дя!", "Demak, u Momiqqa deyarli amaki!"]] },
+    { "words": [
+        {"w": "успока́ивать", "ipa": "ʊspɐˈkaɪvətʲ", "pos": "v", "uz": "tinchlantirmoq", "ex": "Ма́ма уме́ет *успока́ивать* малыша́.", "exUz": "Oyim kichkintoyni tinchlantira oladi.", "pic": "🤫", "pair": "успоко́ить"},
+        {"w": "обнима́ться", "ipa": "ɐbnʲɪˈmatsːə", "pos": "v", "uz": "quchoqlashmoq", "ex": "Они́ лю́бят *обнима́ться* при встре́че.", "exUz": "Ular uchrashganda quchoqlashishni yaxshi ko‘radi.", "pic": "🤗", "pair": "обня́ться"},
+        {"w": "сочу́вствовать", "ipa": "sɐˈtɕustvəvətʲ", "pos": "v", "uz": "hamdard bo‘lmoq", "ex": "Друг уме́ет *сочу́вствовать*.", "exUz": "Do‘st hamdard bo‘la oladi.", "pic": "🥹", "pair": "посочу́вствовать", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "дразни́ть", "ipa": "drɐzˈnʲitʲ", "pos": "v", "uz": "masxara qilmoq, mazax qilmoq", "ex": "Нельзя́ *дразни́ть* сла́бых.", "exUz": "Kuchsizlarni mazax qilish mumkin emas.", "pic": "😜", "pair": "подразни́ть"},
+        {"w": "выруча́ть", "ipa": "vɨrʊˈtɕatʲ", "pos": "v", "uz": "qiyin paytda yordam bermoq", "ex": "Друзья́ всегда́ должны́ *выруча́ть* друг дру́га.", "exUz": "Do‘stlar doim bir-biriga yordam berishi kerak.", "pic": "🛟", "pair": "вы́ручить", "near": ["помога́ть"]}
+      ],
+      "story": [["Все обнима́ются, да́же ёжик.", "Hamma quchoqlashyapti, hatto tipratikan ham."], ["(Осторо́жно, он о́стрый!)", "(Ehtiyot bo‘l, u tikanli!)"], ["Ро́бот-дя́дя получи́л и́мя: Ви́нтик.", "Amaki robotga ism qo‘yildi: Vintcha."]] },
+    { "words": [
+        {"w": "дру́жный", "ipa": "ˈdruʐnɨj", "pos": "adj", "uz": "ahil, inoq", "ex": "У нас *дру́жный* класс.", "exUz": "Sinfimiz ahil.", "pic": "👫"},
+        {"w": "равноду́шный", "ipa": "rəvnɐˈduʂnɨj", "pos": "adj", "uz": "befarq", "ex": "Он не злой, про́сто *равноду́шный*.", "exUz": "U yomon emas, shunchaki befarq.", "pic": "😐"},
+        {"w": "забо́тливый", "ipa": "zɐˈbotlʲɪvɨj", "pos": "adj", "uz": "g‘amxo‘r", "ex": "У меня́ *забо́тливый* па́па.", "exUz": "Dadam g‘amxo‘r.", "pic": "👨‍👧"},
+        {"w": "эгои́ст", "ipa": "ɪɡɐˈist", "pos": "n", "uz": "xudbin", "ex": "*Эгои́ст* ду́мает то́лько о себе́.", "exUz": "Xudbin faqat o‘zini o‘ylaydi.", "pic": "🪞", "g": "m", "pl": "эгои́сты"},
+        {"w": "открове́нный", "ipa": "ɐtkrɐˈvʲenːɨj", "pos": "adj", "uz": "ochiq, samimiy", "ex": "У нас был *открове́нный* разгово́р.", "exUz": "Ochiq suhbatlashdik.", "pic": "🫀", "near": ["и́скренний"]}
+      ],
+      "story": [["Ста́нция тепе́рь дру́жная, как семья́.", "Stansiya endi oiladek ahil."], ["Но но́чью Ви́нтик упа́л и не встаёт.", "Lekin tunda Vintcha yiqilib, turolmay qoldi."], ["«Врача́!» — кричи́т мы́шка.", "“Shifokor!” — deb qichqirdi sichqoncha."]] }
+  ]
+}

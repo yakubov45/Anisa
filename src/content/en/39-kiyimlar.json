@@ -1,0 +1,127 @@
+{
+  "id": "kiyimlar",
+  "level": "A1",
+  "order": 11.3,
+  "title": "Kiyimlar",
+  "pic": "👕",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Har kungi kiyim",
+      "words": [
+        {"w": "T-shirt", "ipa": "ˈtiː ʃɜːt", "pos": "n", "uz": "futbolka", "ex": "My *T-shirt* is blue.", "exUz": "Mening futbolkam ko‘k.", "pic": "👕", "hook": "Yoyib qo‘ysang, T harfiga o‘xshaydi!"},
+        {"w": "sweater", "ipa": "ˈswetə", "pos": "n", "uz": "sviter", "syn": ["jumper"], "ex": "This *sweater* is very warm.", "exUz": "Bu sviter juda issiq.", "scene": "Buvim jun ipdan issiq kiyim to‘qidi. Uni boshdan kiyaman. Bu nima?", "hook": "“Sveta”: Sveta xolaning sviteri."},
+        {"w": "shorts", "ipa": "ʃɔːts", "pos": "n", "uz": "shorti", "ex": "I play football in *shorts*.", "exUz": "Men shortida futbol o‘ynayman.", "pic": "🩳", "hook": "Short — kalta, shorts — kalta shim."},
+        {"w": "cap", "ipa": "kæp", "pos": "n", "uz": "kepka", "near": ["hat"], "ex": "He has a red *cap*.", "exUz": "Uning qizil kepkasi bor.", "pic": "🧢", "hook": "“Kep”: kepkaning yarmi!"},
+        {"w": "trainers", "ipa": "ˈtreɪnəz", "pos": "n", "uz": "krossovka", "syn": ["sneakers"], "near": ["shoe", "boots"], "ex": "I run in my new *trainers*.", "exUz": "Men yangi krossovkamda yuguraman.", "pic": "👟", "hook": "Trener ham shu poyabzalni kiyadi."},
+        {"w": "belt", "ipa": "belt", "pos": "n", "uz": "kamar", "ex": "This *belt* is too long.", "exUz": "Bu kamar juda uzun.", "scene": "Shiming tushib ketyapti. Belingga nima taqasan?", "hook": "Belga taqiladi — belt!"}
+      ],
+      "story": [
+        ["It is seven o’clock. Tom wakes up late.", "Soat yetti. Tom kech uyg‘onadi."],
+        ["His T-shirt is not on the chair. His cap is not on the shelf.", "Futbolkasi stulda yo‘q. Kepkasi javonda yo‘q."],
+        ["He looks under the bed. There is one trainer.", "U karavot tagiga qaraydi. U yerda bitta krossovka bor."],
+        ["“Who has my clothes?” says Tom.", "“Kiyimlarim kimda?” — deydi Tom."]
+      ]
+    },
+    {
+      "title": "Uyda va bayramda",
+      "words": [
+        {"w": "pyjamas", "ipa": "pəˈdʒɑːməz", "pos": "n", "uz": "pijama", "ex": "The baby is in yellow *pyjamas*.", "exUz": "Chaqaloq sariq pijamada.", "scene": "Uxlashdan oldin kiyadigan yumshoq kiyim. Bu nima?", "hook": "O‘zbekchada ham deyarli shunday: pijama."},
+        {"w": "slippers", "ipa": "ˈslɪpəz", "pos": "n", "uz": "shippak", "near": ["sandals"], "ex": "My *slippers* are near the bed.", "exUz": "Shippagim karavot yonida.", "scene": "Uyga kirding, tuflini yechding. Endi oyog‘ingga nima kiyasan?", "hook": "Slip — sirpanmoq: shippak silliq polda sirpanadi."},
+        {"w": "sandals", "ipa": "ˈsændlz", "pos": "n", "uz": "sandal", "ex": "I have brown *sandals* for summer.", "exUz": "Yozga jigarrang sandalim bor.", "pic": "👡"},
+        {"w": "tie", "ipa": "taɪ", "pos": "n", "uz": "galstuk", "ex": "My father has a blue *tie*.", "exUz": "Otamning ko‘k galstugi bor.", "pic": "👔", "hook": "“Tay”: bo‘yinga taqiladigan uzun “til”."},
+        {"w": "suit", "ipa": "suːt", "pos": "n", "uz": "kostyum-shim", "ex": "The man in the *suit* is tall.", "exUz": "Kostyumdagi odam baland bo‘yli.", "pic": "🤵", "hook": "“Suut”: sutdek oq ko‘ylak ustidan kiyiladi."},
+        {"w": "uniform", "ipa": "ˈjuːnɪfɔːm", "pos": "n", "uz": "maktab formasi", "ex": "Our school *uniform* is black and white.", "exUz": "Maktab formamiz oq-qora.", "scene": "Maktabda hamma bir xil kiyinadi. Bu kiyim nima deyiladi?", "hook": "Uni — bir, form — shakl: hammada bir xil."}
+      ],
+      "story": [
+        ["Tom goes to school in pyjamas and slippers!", "Tom maktabga pijama va shippakda boradi!"],
+        ["“Where is your uniform, Tom?” says the teacher.", "“Formang qani, Tom?” — deydi o‘qituvchi."],
+        ["The door opens. A small dog comes in.", "Eshik ochiladi. Kichkina it kirib keladi."],
+        ["The dog has a tie... Tom’s tie!", "Itda galstuk bor... Tomning galstugi!"]
+      ]
+    },
+    {
+      "title": "Sport va qish uchun",
+      "words": [
+        {"w": "hoodie", "ipa": "ˈhʊdi", "pos": "n", "uz": "kapyushonli kofta", "near": ["hood", "sweater"], "ex": "I like my grey *hoodie*.", "exUz": "Menga kulrang kapyushonli koftam yoqadi.", "scene": "Sport koftasi, orqasida qalpog‘i ham bor. Bu nima?"},
+        {"w": "swimsuit", "ipa": "ˈswɪmsuːt", "pos": "n", "uz": "cho‘milish kiyimi", "ex": "Her *swimsuit* is green.", "exUz": "Uning cho‘milish kiyimi yashil.", "pic": "🩱", "hook": "Swim — suzmoq, suit — kiyim."},
+        {"w": "tights", "ipa": "taɪts", "pos": "n", "uz": "kolgotka", "near": ["tight"], "ex": "These *tights* are warm.", "exUz": "Bu kolgotka issiq.", "scene": "Qizlar sovuqda ko‘ylak tagidan oyog‘iga kiyadi. Bu nima?"},
+        {"w": "mittens", "ipa": "ˈmɪtnz", "pos": "n", "uz": "bir barmoqli qo‘lqop", "near": ["gloves"], "ex": "The kitten has three *mittens*.", "exUz": "Mushukchaning uchta qo‘lqopi bor.", "scene": "Bosh barmoq alohida, to‘rt barmoq birga turadigan qo‘lqop. Bu nima?"},
+        {"w": "tracksuit", "ipa": "ˈtræksuːt", "pos": "n", "uz": "sport kiyimi", "ex": "We run in a *tracksuit*.", "exUz": "Biz sport kiyimida yuguramiz.", "scene": "Jismoniy tarbiya darsi bor. Kofta va shimi bir xil kiyimni kiyding. Bu nima?"},
+        {"w": "vest", "ipa": "vest", "pos": "n", "uz": "nimcha", "ex": "His *vest* is green and warm.", "exUz": "Nimchasi yashil va issiq.", "pic": "🦺", "hook": "Yengi yo‘q kiyim: nimcha — kiyimning “nimi”."}
+      ],
+      "story": [
+        ["The dog runs away in a tracksuit.", "It sport kiyimida qochib ketadi."],
+        ["Tom runs after him in slippers. It is not easy!", "Tom uning orqasidan shippakda chopadi. Bu oson emas!"],
+        ["They run to an old house.", "Ular eski uyga yugurib boradi."],
+        ["A mitten is on the door. It is Tom’s mitten too!", "Eshikda qo‘lqop osilib turibdi. U ham Tomniki!"]
+      ]
+    },
+    {
+      "title": "Kiyimning qismlari",
+      "words": [
+        {"w": "sleeve", "ipa": "sliːv", "pos": "n", "uz": "yeng", "ex": "The *sleeve* is too short.", "exUz": "Yengi juda kalta.", "scene": "Ko‘ylakning qo‘l kiradigan joyi. Bu nima?"},
+        {"w": "collar", "ipa": "ˈkɒlə", "pos": "n", "uz": "yoqa", "ex": "The dog has a red *collar*.", "exUz": "Itning qizil bo‘yinbog‘i bor.", "scene": "Ko‘ylakning bo‘yin atrofidagi joyi. Itlarning bo‘yniga ham taqiladi. Bu nima?", "hook": "Color — rang, collar — yoqa. Bitta harf farq qiladi!", "check": "Misolda collar — it bo‘yinbog‘i, tarjimada “yoqa”. Ikkala ma’no ham berilsinmi?"},
+        {"w": "zip", "ipa": "zɪp", "pos": "n", "uz": "molniya (kiyimda)", "ex": "Close the *zip*, it is cold!", "exUz": "Molniyani yop, havo sovuq!", "scene": "“Zzzip!” deb yopiladi, kurtkada bo‘ladi. Bu nima?", "hook": "Yopilganda “zzzip!” deydi."},
+        {"w": "hood", "ipa": "hʊd", "pos": "n", "uz": "kapyushon", "near": ["hoodie"], "ex": "My coat has a *hood*.", "exUz": "Paltomning kapyushoni bor.", "scene": "Yomg‘ir yog‘yapti, soyabon yo‘q. Kurtkangdagi nimani boshingga kiyasan?"},
+        {"w": "shoelace", "ipa": "ˈʃuːleɪs", "pos": "n", "uz": "tufli ipi", "ex": "Your *shoelace* is open!", "exUz": "Tufling ipi yechilib ketibdi!", "scene": "Tuflingda uzun ip osilib turibdi. Uni bog‘lamasang, yiqilasan. Bu nima?", "hook": "Shoe — tufli, lace — ip."},
+        {"w": "pair", "ipa": "peə", "pos": "n", "uz": "juft", "ex": "I want one *pair* of shoes.", "exUz": "Menga bir juft tufli kerak.", "pic": "🧦", "hook": "Paypoq hech qachon yolg‘iz yurmaydi — pair!"}
+      ],
+      "story": [
+        ["Tom opens the door slowly.", "Tom eshikni sekin ochadi."],
+        ["There are clothes in the room: a pair of shoes, a coat, a hood...", "Xona to‘la kiyim: bir juft tufli, palto, kapyushon..."],
+        ["In the coat there are five small dogs!", "Palto ichida beshta kuchukcha yotibdi!"],
+        ["“Oh!” says Tom. “They are cold.”", "“Voy! — deydi Tom. — Ular sovqotibdi”."]
+      ]
+    },
+    {
+      "title": "Kiyim bilan nima qilamiz?",
+      "words": [
+        {"w": "fold", "ipa": "fəʊld", "pos": "v", "uz": "taxlamoq, buklamoq", "ex": "*Fold* the paper two times.", "exUz": "Qog‘ozni ikki marta bukla.", "scene": "Futbolkang yuvildi va quridi. Javonga qo‘yishdan oldin nima qilasan?", "act": "Kiyim taxlagandek qil"},
+        {"w": "hang", "ipa": "hæŋ", "pos": "v", "uz": "osib qo‘ymoq", "ex": "*Hang* your coat here, please.", "exUz": "Paltongni shu yerga il, iltimos.", "scene": "Paltongni yechding. Uni ilgakka nima qilasan?", "act": "Ilgakka palto ilgandek qil"},
+        {"w": "dress up", "ipa": "dres ˈʌp", "pos": "phr", "uz": "yasanib kiyinmoq", "ex": "We *dress up* for my birthday.", "exUz": "Biz tug‘ilgan kunga yasanib kiyinamiz.", "scene": "Bugun bayram. Eng chiroyli kiyimingni kiyyapsan. Nima qilyapsan?", "act": "Yoqangni to‘g‘rilab, chiroyli tur"},
+        {"w": "try on", "ipa": "traɪ ˈɒn", "pos": "phr", "uz": "kiyib ko‘rmoq", "ex": "Can I *try on* this sweater?", "exUz": "Bu sviterni kiyib ko‘rsam maylimi?", "scene": "Do‘konda sviter yoqdi. Olishdan oldin nima qilasan?", "act": "Sviter kiygandek qil"},
+        {"w": "tidy", "ipa": "ˈtaɪdi", "pos": "v", "uz": "yig‘ishtirmoq", "ex": "I *tidy* my room on Sunday.", "exUz": "Yakshanba kuni xonamni yig‘ishtiraman.", "scene": "Xonang alg‘ov-dalg‘ov. Mehmon kelguncha nima qilasan?", "hook": "“Taydi”: hammasi joyida — tayyor!", "act": "Stolingdagi bitta narsani joyiga qo‘y"}
+      ],
+      "story": [
+        ["Tom folds his sweater and makes a bed for the small dogs.", "Tom sviterini taxlab, kuchukchalarga joy qiladi."],
+        ["The mother dog looks at him. She is happy.", "Ona it unga qaraydi. U xursand."],
+        ["“Take my cap too,” says Tom.", "“Kepkamni ham olinglar”, — deydi Tom."],
+        ["Then he sees a gold box under the clothes.", "Keyin u kiyimlar tagida tilla quticha ko‘radi."]
+      ]
+    },
+    {
+      "title": "Taqinchoqlar",
+      "words": [
+        {"w": "necklace", "ipa": "ˈnekləs", "pos": "n", "uz": "marjon", "ex": "Her *necklace* is very old.", "exUz": "Uning marjoni juda eski.", "pic": "📿", "hook": "Neck — bo‘yin: bo‘yinga taqiladi."},
+        {"w": "bracelet", "ipa": "ˈbreɪslət", "pos": "n", "uz": "bilakuzuk", "ex": "I make a *bracelet* for my friend.", "exUz": "Men do‘stimga bilakuzuk yasayman.", "scene": "Qo‘lga taqiladi, uzuk emas, undan katta. Bu nima?"},
+        {"w": "earring", "ipa": "ˈɪərɪŋ", "pos": "n", "uz": "sirg‘a", "ex": "One *earring* is on the table.", "exUz": "Bitta sirg‘a stol ustida.", "scene": "Quloqqa taqiladi va yaltiraydi. Bu nima?", "hook": "Ear — quloq, ring — uzuk: quloq uzugi."},
+        {"w": "crown", "ipa": "kraʊn", "pos": "n", "uz": "toj", "ex": "The lion has a gold *crown*.", "exUz": "Sherning tilla toji bor.", "pic": "👑"},
+        {"w": "mask", "ipa": "mɑːsk", "pos": "n", "uz": "niqob", "ex": "Who is under this *mask*?", "exUz": "Bu niqob tagida kim bor?", "pic": "🎭"},
+        {"w": "costume", "ipa": "ˈkɒstjuːm", "pos": "n", "uz": "maxsus kiyim, kostyum", "near": ["suit"], "ex": "My brother has a bear *costume*.", "exUz": "Ukamning ayiq kostyumi bor.", "scene": "Bayramda ayiq yoki kosmonavt bo‘lib kiyinding. Bu kiyim nima?"}
+      ],
+      "story": [
+        ["In the box there is a crown and a mask.", "Quticha ichida toj va niqob bor."],
+        ["“This is from the circus!” says Tom’s teacher.", "“Bu sirkniki-ku!” — deydi Tomning o‘qituvchisi."],
+        ["“They are looking for the lion costume.”", "“Ular sher kostyumini qidirishyapti”."],
+        ["Tom looks at the small dogs. One is in the lion costume!", "Tom kuchukchalarga qaraydi. Bittasi sher kostyumida!"]
+      ]
+    },
+    {
+      "title": "Qanaqa kiyim?",
+      "words": [
+        {"w": "tight", "ipa": "taɪt", "pos": "adj", "uz": "tor", "near": ["tights"], "ex": "These shoes are too *tight*.", "exUz": "Bu tufli juda tor.", "scene": "O‘tgan yilgi tufling oyog‘ingni siqyapti. U qanday bo‘lib qoldi?"},
+        {"w": "loose", "ipa": "luːs", "pos": "adj", "uz": "keng, bo‘sh", "ex": "His T-shirt is long and *loose*.", "exUz": "Uning futbolkasi uzun va keng.", "scene": "Akangning futbolkasini kiyding, ichida suzib yuribsan. U qanday?", "hook": "“Luus”: ikkita o — keng ikki teshik."},
+        {"w": "striped", "ipa": "straɪpt", "pos": "adj", "uz": "yo‘l-yo‘l", "ex": "The zebra is *striped*.", "exUz": "Zebra yo‘l-yo‘l.", "pic": "🦓"},
+        {"w": "wool", "ipa": "wʊl", "pos": "n", "uz": "jun", "ex": "The sheep gives us *wool*.", "exUz": "Qo‘y bizga jun beradi.", "pic": "🧶"},
+        {"w": "cotton", "ipa": "ˈkɒtn", "pos": "n", "uz": "paxta", "ex": "My summer shirt is *cotton*.", "exUz": "Yozgi ko‘ylagim paxtadan.", "scene": "O‘zbekiston dalalarida o‘sadi, oppoq va yumshoq. Futbolka shundan tikiladi. Bu nima?", "hook": "“Kotn”: oppoq momiqdan qilingan matn."}
+      ],
+      "story": [
+        ["The circus is happy. The striped mask is back too.", "Sirk xursand. Yo‘l-yo‘l niqob ham qaytdi."],
+        ["“Thank you, Tom! Do you want to see the circus?”", "“Rahmat, Tom! Sirkni ko‘rmoqchimisan?”"],
+        ["“Seven chairs, please,” says Tom.", "“Yettita stul bering, iltimos”, — deydi Tom."],
+        ["Now six dogs sit in the circus. They all have wool caps!", "Endi sirkda oltita it o‘tiribdi. Hammasi jun shapkada!"]
+      ]
+    }
+  ]
+}

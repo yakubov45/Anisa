@@ -1,0 +1,90 @@
+{
+  "id": "restoran",
+  "level": "A2",
+  "order": 19.02,
+  "title": "Restoranda",
+  "pic": "🍽️",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Restoranga keldik",
+      "words": [
+        {"w": "menu", "ipa": "ˈmenjuː", "pos": "n", "uz": "taomnoma, menyu", "ex": "Can I see the *menu*, please?", "exUz": "Taomnomani ko‘rsam maylimi?", "pic": "📋"},
+        {"w": "waiter", "ipa": "ˈweɪtə", "pos": "n", "uz": "ofitsiant (yigit)", "near": ["waitress"], "ex": "The *waiter* brings two cups of tea.", "exUz": "Ofitsiant ikki piyola choy keltiradi.", "pic": "🤵", "hook": "U buyurtmangni kutadi: wait — kutmoq."},
+        {"w": "waitress", "ipa": "ˈweɪtrəs", "pos": "n", "uz": "ofitsiant (qiz)", "near": ["waiter"], "ex": "The *waitress* is friendly and quick.", "exUz": "Ofitsiant qiz xushmuomala va chaqqon.", "pic": "💁‍♀️"},
+        {"w": "chef", "ipa": "ʃef", "pos": "n", "uz": "bosh oshpaz", "near": ["cook"], "ex": "The *chef* tastes the soup.", "exUz": "Bosh oshpaz sho‘rvani tatib ko‘radi.", "pic": "👨‍🍳", "hook": "“Shef”: oshxonadagi boshliq."},
+        {"w": "tip", "ipa": "tɪp", "pos": "n", "uz": "choychaqa", "ex": "We leave a *tip* for the waiter.", "exUz": "Ofitsiantga choychaqa qoldiramiz.", "scene": "Hisobni to‘lading va ofitsiantga ozgina qo‘shimcha pul qoldirding."},
+        {"w": "starter", "ipa": "ˈstɑːtə", "pos": "n", "uz": "birinchi yengil taom", "ex": "My *starter* is a small salad.", "exUz": "Birinchi taomim — kichkina salat.", "pic": "🥗", "hook": "Start — boshlamoq: ovqat shundan boshlanadi."}
+      ],
+      "story": [
+        ["Momiq is a waiter today. It is his first day.", "Bugun Momiq ofitsiant. Bu uning birinchi kuni."],
+        ["The chef gives him ten plates. “Be careful!”", "Oshpaz unga o‘nta likopcha beradi. “Ehtiyot bo‘l!”"],
+        ["A cat walks between his legs... Oh no!", "Mushuk uning oyoqlari orasidan o‘tadi... Voy!"]
+      ]
+    },
+    {
+      "title": "Nima yeymiz?",
+      "words": [
+        {"w": "main course", "ipa": "ˌmeɪn ˈkɔːs", "pos": "n", "uz": "asosiy taom", "ex": "The *main course* is chicken with rice.", "exUz": "Asosiy taom — guruchli tovuq.", "pic": "🍛"},
+        {"w": "dessert", "ipa": "dɪˈzɜːt", "pos": "n", "uz": "desert, shirinlik", "ex": "We have ice cream for *dessert*.", "exUz": "Desertga muzqaymoq yeymiz.", "pic": "🍰", "hook": "Dessert’da ikkita s bor: ikki marta shirin! Desert’da bitta: cho‘l."},
+        {"w": "steak", "ipa": "steɪk", "pos": "n", "uz": "steyk", "ex": "My father wants a big *steak*.", "exUz": "Dadamga katta steyk kerak.", "pic": "🥩"},
+        {"w": "noodles", "ipa": "ˈnuːdlz", "pos": "n", "uz": "lag‘mon, ugra", "ex": "These *noodles* are very long.", "exUz": "Bu ugra juda uzun.", "pic": "🍜"},
+        {"w": "sauce", "ipa": "sɔːs", "pos": "n", "uz": "sous, qayla", "ex": "I like red *sauce* with meat.", "exUz": "Go‘sht bilan qizil sousni yoqtiraman.", "pic": "🥫"},
+        {"w": "chips", "ipa": "tʃɪps", "pos": "n", "uz": "qovurilgan kartoshka", "ex": "The *chips* are hot and yellow.", "exUz": "Kartoshka issiq va sarg‘ish.", "pic": "🍟", "check": "Britancha chips = amerikacha fries"}
+      ],
+      "story": [
+        ["The plates fly up. One, two, three... Momiq catches them!", "Likopchalar uchib ketadi. Bir, ikki, uch... Momiq ularni ilib oladi!"],
+        ["The guests clap. But the noodles are on the lamp.", "Mehmonlar qarsak chaladi. Lekin ugra chiroqda osilib turibdi."],
+        ["And who eats the steak under the table?", "Stol tagida steykni kim yeyapti?"]
+      ]
+    },
+    {
+      "title": "Stol ustida",
+      "words": [
+        {"w": "fork", "ipa": "fɔːk", "pos": "n", "uz": "vilka", "ex": "I eat cake with a *fork*.", "exUz": "Tortni vilka bilan yeyman.", "pic": "🍴"},
+        {"w": "napkin", "ipa": "ˈnæpkɪn", "pos": "n", "uz": "salfetka", "ex": "Take a *napkin* for your hands.", "exUz": "Qo‘lingga salfetka ol.", "pic": "🧻"},
+        {"w": "tray", "ipa": "treɪ", "pos": "n", "uz": "patnis", "near": ["plate"], "ex": "The *tray* is full of cups.", "exUz": "Patnis piyolalarga to‘la.", "scene": "Ofitsiant piyolalarni uning ustida ko‘tarib keladi. Bu nima?"},
+        {"w": "jug", "ipa": "dʒʌɡ", "pos": "n", "uz": "ko‘za", "near": ["bottle"], "ex": "There is cold water in the *jug*.", "exUz": "Ko‘zada sovuq suv bor.", "pic": "🏺"},
+        {"w": "straw", "ipa": "strɔː", "pos": "n", "uz": "naycha (ichish uchun)", "ex": "I drink juice with a *straw*.", "exUz": "Sharbatni naycha bilan ichaman.", "pic": "🥤"},
+        {"w": "tablecloth", "ipa": "ˈteɪblklɒθ", "pos": "n", "uz": "dasturxon", "ex": "The *tablecloth* is white and clean.", "exUz": "Dasturxon oppoq va toza.", "scene": "Stol ustiga yoziladigan mato. Ovqat uning ustiga qo‘yiladi."}
+      ],
+      "story": [
+        ["Momiq looks under the tablecloth. It is the cat!", "Momiq dasturxon tagiga qaraydi. Bu o‘sha mushuk!"],
+        ["The cat has a napkin and a fork.", "Mushukda salfetka va vilka bor."],
+        ["“More sauce, please,” it says politely.", "“Yana sous bering, iltimos”, — deydi u odob bilan."]
+      ]
+    },
+    {
+      "title": "Mazasi qanday?",
+      "words": [
+        {"w": "spicy", "ipa": "ˈspaɪsi", "pos": "adj", "uz": "achchiq, ziravorli", "near": ["hot"], "ex": "This soup is too *spicy* for me.", "exUz": "Bu sho‘rva men uchun juda achchiq.", "pic": "🌶️"},
+        {"w": "salty", "ipa": "ˈsɔːlti", "pos": "adj", "uz": "sho‘r", "ex": "The sea water is *salty*.", "exUz": "Dengiz suvi sho‘r.", "pic": "🧂", "hook": "Salt — tuz, salty — tuzli."},
+        {"w": "bitter", "ipa": "ˈbɪtə", "pos": "adj", "uz": "taxir", "near": ["sour"], "ex": "This medicine is *bitter*.", "exUz": "Bu dori taxir.", "scene": "Dori ichding va basharang burishdi. Mazasi qanday?"},
+        {"w": "raw", "ipa": "rɔː", "pos": "adj", "uz": "xom", "ex": "Don’t eat *raw* meat.", "exUz": "Xom go‘sht yema.", "pic": "🍣"},
+        {"w": "fried", "ipa": "fraɪd", "pos": "adj", "uz": "qovurilgan", "ex": "I like *fried* eggs for breakfast.", "exUz": "Nonushtaga qovurilgan tuxumni yoqtiraman.", "pic": "🍳"},
+        {"w": "boiled", "ipa": "bɔɪld", "pos": "adj", "uz": "qaynatilgan", "near": ["fried"], "ex": "*Boiled* potatoes are healthy.", "exUz": "Qaynatilgan kartoshka foydali.", "scene": "Qozondagi suvda pishgan tuxum yoki kartoshka. U qovurilganmi?"}
+      ],
+      "story": [
+        ["The cat tastes the soup. “It is too salty!”", "Mushuk sho‘rvani tatib ko‘radi. “Juda sho‘r!”"],
+        ["The chef is angry. “Who says that?”", "Oshpazning jahli chiqadi. “Kim aytdi buni?”"],
+        ["He tastes it too. His face becomes green.", "U ham tatib ko‘radi. Yuzi ko‘karib ketadi."]
+      ]
+    },
+    {
+      "title": "Oshxonada",
+      "words": [
+        {"w": "bake", "ipa": "beɪk", "pos": "v", "uz": "pishirmoq (pechda)", "near": ["cook", "fry", "boil"], "ex": "We *bake* bread on Fridays.", "exUz": "Juma kunlari non yopamiz.", "pic": "🥐", "act": "Pechga non yopgandek qil"},
+        {"w": "boil", "ipa": "bɔɪl", "pos": "v", "uz": "qaynatmoq", "near": ["cook", "fry", "bake"], "ex": "*Boil* the water for tea.", "exUz": "Choyga suv qaynat.", "pic": "♨️", "act": "Barmoqlaring bilan suv qaynaganini ko‘rsat"},
+        {"w": "fry", "ipa": "fraɪ", "pos": "v", "uz": "qovurmoq", "near": ["cook", "boil", "bake"], "ex": "I can *fry* an egg.", "exUz": "Men tuxum qovura olaman.", "pic": "🥘", "act": "Tovani silkit"},
+        {"w": "stir", "ipa": "stɜː", "pos": "v", "uz": "aralashtirmoq (qoshiq bilan)", "near": ["mix"], "ex": "*Stir* the soup with a big spoon.", "exUz": "Sho‘rvani katta qoshiq bilan aralashtir.", "pic": "🥄", "act": "Qozon kavla"},
+        {"w": "chop", "ipa": "tʃɒp", "pos": "v", "uz": "to‘g‘ramoq", "near": ["cut"], "ex": "*Chop* the onion and the carrot.", "exUz": "Piyoz va sabzini to‘g‘ra.", "pic": "🔪", "act": "Kaftingni pichoq qilib, to‘g‘ra"},
+        {"w": "pour", "ipa": "pɔː", "pos": "v", "uz": "quymoq", "ex": "*Pour* the milk into the cup.", "exUz": "Sutni piyolaga quy.", "pic": "🫗", "act": "Choynakdan choy quy"}
+      ],
+      "story": [
+        ["“Teach me!” says the chef. The cat puts on a hat.", "“Menga o‘rgat!” — deydi oshpaz. Mushuk qalpoq kiyadi."],
+        ["“Chop this. Stir that. Pour it slowly.”", "“Buni to‘g‘ra. Uni aralashtir. Sekin quy.”"],
+        ["Now the restaurant has a new name: “The Fat Cat”.", "Endi restoranning yangi nomi bor: “Semiz mushuk”."]
+      ]
+    }
+  ]
+}

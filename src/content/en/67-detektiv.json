@@ -1,0 +1,90 @@
+{
+  "id": "detektiv",
+  "level": "B1",
+  "order": 27.06,
+  "title": "Detektiv",
+  "pic": "🕵️",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Ish boshlandi",
+      "words": [
+        {"w": "detective", "ipa": "dɪˈtektɪv", "pos": "n", "uz": "izquvar, detektiv", "ex": "The *detective* writes everything down.", "exUz": "Izquvar hamma narsani yozib oladi.", "pic": "🕵️"},
+        {"w": "clue", "ipa": "kluː", "pos": "n", "uz": "ishora, iz", "near": ["evidence"], "ex": "This button is an important *clue*.", "exUz": "Bu tugma — muhim ishora.", "pic": "🔎"},
+        {"w": "mystery", "ipa": "ˈmɪstəri", "pos": "n", "uz": "sir, jumboq", "near": ["secret", "puzzle"], "ex": "It is a *mystery*: where is the cake?", "exUz": "Bu jumboq: tort qayerda?", "pic": "❓"},
+        {"w": "suspect", "ipa": "ˈsʌspekt", "pos": "n", "uz": "gumonlanuvchi", "near": ["thief"], "ex": "The first *suspect* is the cook.", "exUz": "Birinchi gumonlanuvchi — oshpaz.", "pic": "👤"},
+        {"w": "witness", "ipa": "ˈwɪtnəs", "pos": "n", "uz": "guvoh", "ex": "The *witness* saw a red car.", "exUz": "Guvoh qizil mashinani ko‘rgan.", "pic": "👁️"},
+        {"w": "victim", "ipa": "ˈvɪktɪm", "pos": "n", "uz": "jabrlanuvchi", "ex": "The *victim* lost all his money.", "exUz": "Jabrlanuvchi hamma pulini yo‘qotdi.", "pic": "🤕"}
+      ],
+      "story": [
+        ["Detective Fox has a new mystery.", "Izquvar Tulkida yangi jumboq bor."],
+        ["The queen’s birthday cake is missing!", "Malikaning tug‘ilgan kun torti yo‘qoldi!"],
+        ["There are three suspects: the cook, the pilot and the cat.", "Uchta gumonlanuvchi: oshpaz, uchuvchi va mushuk."]
+      ]
+    },
+    {
+      "title": "O‘g‘ri kim?",
+      "words": [
+        {"w": "thief", "ipa": "θiːf", "pos": "n", "uz": "o‘g‘ri", "near": ["burglar", "pickpocket"], "ex": "The *thief* took my bike.", "exUz": "O‘g‘ri velosipedimni olib ketdi.", "pic": "🦹"},
+        {"w": "burglar", "ipa": "ˈbɜːɡlə", "pos": "n", "uz": "uyga tushgan o‘g‘ri", "near": ["thief"], "ex": "The *burglar* came through the window.", "exUz": "O‘g‘ri derazadan kirdi.", "pic": "🪟"},
+        {"w": "steal", "ipa": "stiːl", "pos": "v", "uz": "o‘g‘irlamoq", "near": ["take"], "ex": "It is a crime to *steal*.", "exUz": "O‘g‘irlash — jinoyat.", "pic": "💰"},
+        {"w": "arrest", "ipa": "əˈrest", "pos": "v", "uz": "hibsga olmoq", "ex": "The police *arrest* the thief.", "exUz": "Militsiya o‘g‘rini hibsga oladi.", "pic": "🚔"},
+        {"w": "prison", "ipa": "ˈprɪzn", "pos": "n", "uz": "qamoqxona", "ex": "He was in *prison* for two years.", "exUz": "U ikki yil qamoqxonada bo‘ldi.", "pic": "⛓️"},
+        {"w": "robbery", "ipa": "ˈrɒbəri", "pos": "n", "uz": "talonchilik", "near": ["crime"], "ex": "There was a *robbery* at the bank.", "exUz": "Bankda talonchilik bo‘ldi.", "pic": "🏦"}
+      ],
+      "story": [
+        ["“I didn’t steal it!” cries the cook.", "“Men o‘g‘irlamadim!” — deb yig‘laydi oshpaz."],
+        ["“I was in the sky,” says the pilot.", "“Men osmonda edim”, — deydi uchuvchi."],
+        ["The cat says nothing. It washes its white paw.", "Mushuk indamaydi. Oq panjasini yuvyapti."]
+      ]
+    },
+    {
+      "title": "Izlar",
+      "words": [
+        {"w": "fingerprint", "ipa": "ˈfɪŋɡəprɪnt", "pos": "n", "uz": "barmoq izi", "near": ["footprint"], "ex": "The *fingerprint* is on the cup.", "exUz": "Barmoq izi piyolada qolgan.", "pic": "☝️"},
+        {"w": "footprint", "ipa": "ˈfʊtprɪnt", "pos": "n", "uz": "oyoq izi", "near": ["fingerprint"], "ex": "I see a *footprint* in the snow.", "exUz": "Qorda oyoq izini ko‘ryapman.", "pic": "👣"},
+        {"w": "magnifying glass", "ipa": "ˈmæɡnɪfaɪɪŋ ɡlɑːs", "pos": "n", "uz": "lupa", "ex": "He looks through his *magnifying glass*.", "exUz": "U lupasidan qarayapti.", "pic": "🔍"},
+        {"w": "disguise", "ipa": "dɪsˈɡaɪz", "pos": "n", "uz": "niqoblanish, boshqa qiyofa", "near": ["mask", "costume"], "ex": "The beard was a *disguise*!", "exUz": "Soqol niqob ekan!", "pic": "🥸"},
+        {"w": "alibi", "ipa": "ˈæləbaɪ", "pos": "n", "uz": "alibi", "ex": "His *alibi* is good: he was at school.", "exUz": "Alibisi yaxshi: u maktabda bo‘lgan.", "pic": "🏫", "hook": "“Men u yerda emas edim!” degan isbot."},
+        {"w": "motive", "ipa": "ˈməʊtɪv", "pos": "n", "uz": "sabab (jinoyat sababi)", "near": ["reason", "cause"], "ex": "What was the thief’s *motive*?", "exUz": "O‘g‘rining maqsadi nima edi?"}
+      ],
+      "story": [
+        ["Detective Fox takes his magnifying glass.", "Izquvar Tulki lupasini oladi."],
+        ["A small footprint goes to the garden. Not a shoe, a paw!", "Kichkina iz bog‘ga boradi. Tufli emas, panja!"],
+        ["But the cat’s paws are clean. Is it a disguise?", "Lekin mushukning panjasi toza. Bu niqobmi?"]
+      ]
+    },
+    {
+      "title": "Aybdormi?",
+      "words": [
+        {"w": "guilty", "ipa": "ˈɡɪlti", "pos": "adj", "uz": "aybdor", "near": ["innocent"], "ex": "The *guilty* man looked at the floor.", "exUz": "Aybdor odam yerga qaradi.", "pic": "😔"},
+        {"w": "innocent", "ipa": "ˈɪnəsnt", "pos": "adj", "uz": "aybsiz", "near": ["guilty"], "ex": "The cook was *innocent*.", "exUz": "Oshpaz aybsiz ekan.", "pic": "😇"},
+        {"w": "suspicious", "ipa": "səˈspɪʃəs", "pos": "adj", "uz": "shubhali", "near": ["strange"], "ex": "A *suspicious* man is behind the tree.", "exUz": "Daraxt ortida shubhali odam turibdi.", "pic": "🤨"},
+        {"w": "mysterious", "ipa": "mɪˈstɪəriəs", "pos": "adj", "uz": "sirli", "near": ["strange", "unknown", "secret"], "ex": "I got a *mysterious* letter today.", "exUz": "Bugun sirli xat oldim.", "pic": "✉️"},
+        {"w": "hidden", "ipa": "ˈhɪdn", "pos": "adj", "uz": "yashirin", "near": ["secret"], "ex": "There is a *hidden* door behind the clock.", "exUz": "Soat ortida yashirin eshik bor.", "pic": "🚪"},
+        {"w": "puzzled", "ipa": "ˈpʌzld", "pos": "adj", "uz": "boshi qotgan", "near": ["surprised"], "ex": "The teacher looked *puzzled*.", "exUz": "O‘qituvchining boshi qotdi.", "pic": "😕"}
+      ],
+      "story": [
+        ["Behind the flowers there is a hidden door.", "Gullar ortida yashirin eshik bor."],
+        ["Detective Fox hears a suspicious noise: “Mmm!”", "Izquvar Tulki shubhali ovoz eshitadi: “Mmm!”"],
+        ["He opens the door... “You?! I am puzzled!”", "U eshikni ochadi... “Sizmi?! Hech narsa tushunmadim!”"]
+      ]
+    },
+    {
+      "title": "Ish yopildi",
+      "words": [
+        {"w": "chase", "ipa": "tʃeɪs", "pos": "v", "uz": "quvmoq", "near": ["follow"], "ex": "The police *chase* a black car.", "exUz": "Militsiya qora mashinani quvyapti.", "pic": "🏎️"},
+        {"w": "spy", "ipa": "spaɪ", "pos": "n", "uz": "josus", "near": ["detective"], "ex": "The *spy* has a camera in his button.", "exUz": "Josusning tugmasida kamera bor.", "pic": "🕶️"},
+        {"w": "trap", "ipa": "træp", "pos": "n", "uz": "tuzoq", "ex": "We made a *trap* for the thief.", "exUz": "O‘g‘riga tuzoq qo‘ydik.", "pic": "🪤"},
+        {"w": "reward", "ipa": "rɪˈwɔːd", "pos": "n", "uz": "mukofot", "near": ["prize"], "ex": "The *reward* is a hundred dollars.", "exUz": "Mukofot — yuz dollar.", "pic": "💰"},
+        {"w": "confess", "ipa": "kənˈfes", "pos": "v", "uz": "tan olmoq (aybini)", "syn": ["admit"], "ex": "At last he decided to *confess*.", "exUz": "Nihoyat, u aybini tan olmoqchi bo‘ldi.", "pic": "🙇"},
+        {"w": "sneak", "ipa": "sniːk", "pos": "v", "uz": "pisib kirmoq", "ex": "I *sneak* into the kitchen at night.", "exUz": "Kechasi oshxonaga pisib kiraman.", "pic": "🐾", "act": "Oyoq uchida, tovushsiz yur"}
+      ],
+      "story": [
+        ["It is the Queen! There is chocolate on her nose.", "Bu malikaning o‘zi! Burnida shokolad bor."],
+        ["“I confess,” she says. “I did not want to share.”", "“Tan olaman, — deydi u. — Bo‘lishgim kelmadi”."],
+        ["“The end,” smiles the fox. His reward is one slice.", "“Ish yopildi”, — jilmayadi tulki. Mukofoti — bir tilim tort."]
+      ]
+    }
+  ]
+}

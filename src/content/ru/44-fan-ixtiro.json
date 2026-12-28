@@ -1,0 +1,87 @@
+{
+  "id": "fan-ixtiro",
+  "level": "B1",
+  "order": 44,
+  "title": "Fan va ixtirolar",
+  "pic": "🔬",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "нау́ка", "ipa": "nɐˈukə", "pos": "n", "uz": "fan, ilm", "ex": "*Нау́ка* помога́ет нам понима́ть мир.", "exUz": "Fan bizga dunyoni tushunishga yordam beradi.", "pic": "🔬", "g": "f", "pl": "нау́ки"},
+        {"w": "экспериме́нт", "ipa": "ɪkspʲɪrʲɪˈmʲent", "pos": "n", "uz": "tajriba, eksperiment", "ex": "Мы де́лаем *экспериме́нт* с водо́й.", "exUz": "Biz suv bilan tajriba qilyapmiz.", "pic": "🧪", "g": "m", "pl": "экспериме́нты"},
+        {"w": "лаборато́рия", "ipa": "ɫəbərɐˈtorʲɪjə", "pos": "n", "uz": "laboratoriya", "ex": "В университе́те но́вая *лаборато́рия*.", "exUz": "Universitetda yangi laboratoriya bor.", "pic": "🧫", "g": "f", "pl": "лаборато́рии"},
+        {"w": "микроско́п", "ipa": "mʲɪkrɐsˈkop", "pos": "n", "uz": "mikroskop", "ex": "Че́рез *микроско́п* ви́дно ма́ленькие кле́тки.", "exUz": "Mikroskopda kichkina hujayralar ko‘rinadi.", "pic": "🔬", "g": "m", "pl": "микроско́пы"},
+        {"w": "иссле́дование", "ipa": "ɪsːˈlʲedəvənʲɪje", "pos": "n", "uz": "tadqiqot", "ex": "Э́то ва́жное *иссле́дование* о здоро́вье.", "exUz": "Bu sog‘liq haqidagi muhim tadqiqot.", "pic": "📊", "g": "n", "pl": "иссле́дования"},
+        {"w": "иссле́дователь", "ipa": "ɪsːˈlʲedəvətʲɪlʲ", "pos": "n", "uz": "tadqiqotchi", "ex": "*Иссле́дователь* изуча́ет жизнь пингви́нов.", "exUz": "Tadqiqotchi pingvinlar hayotini o‘rganyapti.", "pic": "🧑‍🔬", "g": "m", "pl": "иссле́дователи"}
+      ],
+      "story": [["На ста́нции нашли́ дверь без но́мера.", "Stansiyada raqamsiz eshik topildi."], ["За ней — ста́рая лаборато́рия де́да.", "Uning ortida — boboning eski laboratoriyasi."], ["На столе́ экспериме́нт. Он ещё идёт!", "Stolda tajriba turibdi. U hali davom etyapti!"]] },
+    { "words": [
+        {"w": "откры́тие", "ipa": "ɐtˈkrɨtʲɪje", "pos": "n", "uz": "kashfiyot, ochilish", "ex": "Учёный сде́лал большо́е *откры́тие*.", "exUz": "Olim katta kashfiyot qildi.", "pic": "💡", "g": "n", "pl": "откры́тия"},
+        {"w": "изобрете́ние", "ipa": "ɪzəbrʲɪˈtʲenʲɪje", "pos": "n", "uz": "ixtiro", "ex": "Колесо́ — о́чень ста́рое *изобрете́ние*.", "exUz": "G‘ildirak — juda qadimgi ixtiro.", "pic": "🛞", "g": "n", "pl": "изобрете́ния"},
+        {"w": "изобрета́тель", "ipa": "ɪzəbrʲɪˈtatʲɪlʲ", "pos": "n", "uz": "ixtirochi", "ex": "*Изобрета́тель* постро́ил пе́рвый самолёт.", "exUz": "Ixtirochi birinchi samolyotni yasagan.", "pic": "🧑‍🔧", "g": "m", "pl": "изобрета́тели"},
+        {"w": "изобрета́ть", "ipa": "ɪzəbrʲɪˈtatʲ", "pos": "v", "uz": "ixtiro qilmoq", "ex": "Мой друг лю́бит *изобрета́ть* ро́ботов.", "exUz": "Do‘stim robotlar ixtiro qilishni yaxshi ko‘radi.", "pic": "🤖", "pair": "изобрести́"},
+        {"w": "создава́ть", "ipa": "səzdɐˈvatʲ", "pos": "v", "uz": "yaratmoq", "ex": "Прия́тно *создава́ть* что́-то но́вое.", "exUz": "Yangi narsa yaratish yoqimli.", "pic": "🎨", "pair": "созда́ть"}
+      ],
+      "story": [["«Э́то моё лу́чшее изобрете́ние», — написа́л дед.", "“Bu mening eng yaxshi ixtirom”, — deb yozgan bobo."], ["Ря́дом стои́т ма́ленькая маши́на с рулём.", "Yonida rulli kichkina mashina turibdi."], ["На ней сло́во: «Вчера́».", "Unda “Kecha” degan so‘z bor."]] },
+    { "words": [
+        {"w": "а́том", "ipa": "ˈatəm", "pos": "n", "uz": "atom", "ex": "*А́том* — о́чень ма́ленькая части́ца.", "exUz": "Atom — juda kichik zarra.", "pic": "⚛️", "g": "m", "pl": "а́томы"},
+        {"w": "кле́тка", "ipa": "ˈklʲetkə", "pos": "n", "uz": "hujayra, katak", "ex": "Э́то жива́я *кле́тка* расте́ния.", "exUz": "Bu o‘simlikning tirik hujayrasi.", "pic": "🧬", "g": "f", "pl": "кле́тки"},
+        {"w": "части́ца", "ipa": "tɕɪsˈtʲitsə", "pos": "n", "uz": "zarra", "ex": "В во́здухе лета́ет *части́ца* пы́ли.", "exUz": "Havoda chang zarrasi uchib yuribdi.", "pic": "✨", "g": "f", "pl": "части́цы"},
+        {"w": "вещество́", "ipa": "vʲɪɕːɪstˈvo", "pos": "n", "uz": "modda", "ex": "В э́том стака́не опа́сное *вещество́*.", "exUz": "Bu stakanda xavfli modda bor.", "pic": "⚗️", "g": "n", "pl": "вещества́"},
+        {"w": "жи́дкость", "ipa": "ˈʐɨtkəstʲ", "pos": "n", "uz": "suyuqlik", "ex": "Вода́ и молоко́ — э́то *жи́дкость*.", "exUz": "Suv va sut — suyuqlik.", "pic": "💧", "g": "f", "pl": "жи́дкости"},
+        {"w": "ка́псула", "ipa": "ˈkapsʊɫə", "pos": "n", "uz": "kapsula", "ex": "В ко́смос лети́т ма́ленькая *ка́псула*.", "exUz": "Koinotga kichkina kapsula uchyapti.", "pic": "💊", "g": "f", "pl": "ка́псулы"}
+      ],
+      "story": [["В маши́не гори́т си́няя жи́дкость.", "Mashinada ko‘k suyuqlik yonib turibdi."], ["Мо́мик смо́трит на неё че́рез микроско́п.", "Momiq unga mikroskopda qaradi."], ["В ка́ждой части́це — ма́ленькие часы́!", "Har bir zarrada — mitti soat!"]] },
+    { "words": [
+        {"w": "тео́рия", "ipa": "tʲɪˈorʲɪjə", "pos": "n", "uz": "nazariya", "ex": "У меня́ есть *тео́рия*, почему́ кот гру́стный.", "exUz": "Mushuk nega xafaligi haqida nazariyam bor.", "pic": "💭", "g": "f", "pl": "тео́рии"},
+        {"w": "доказа́тельство", "ipa": "dəkɐˈzatʲɪlʲstvə", "pos": "n", "uz": "dalil, isbot", "ex": "Где твоё *доказа́тельство*?", "exUz": "Daliling qani?", "pic": "📎", "g": "n", "pl": "доказа́тельства"},
+        {"w": "фо́рмула", "ipa": "ˈformʊɫə", "pos": "n", "uz": "formula", "ex": "На доске́ дли́нная *фо́рмула*.", "exUz": "Doskada uzun formula bor.", "pic": "🧮", "g": "f", "pl": "фо́рмулы"},
+        {"w": "факт", "ipa": "fakt", "pos": "n", "uz": "fakt, bo‘lgan narsa", "ex": "Э́то интере́сный *факт* о слона́х.", "exUz": "Bu fillar haqida qiziqarli fakt.", "pic": "📌", "g": "m", "pl": "фа́кты"},
+        {"w": "результа́т", "ipa": "rʲɪzʊlʲˈtat", "pos": "n", "uz": "natija", "ex": "Мы ждём *результа́т* ана́лиза.", "exUz": "Biz tahlil natijasini kutyapmiz.", "pic": "🎯", "g": "m", "pl": "результа́ты"}
+      ],
+      "story": [["У Мо́мика есть тео́рия: э́то маши́на вре́мени.", "Momiqning nazariyasi bor: bu vaqt mashinasi."], ["«Ну́жно доказа́тельство», — говори́т ро́бот.", "“Dalil kerak”, — deydi robot."], ["Кот уже́ нажа́л кно́пку...", "Mushuk esa tugmani bosib bo‘libdi..."]] },
+    { "words": [
+        {"w": "мета́лл", "ipa": "mʲɪˈtaɫː", "pos": "n", "uz": "metall", "ex": "Э́тот *мета́лл* о́чень лёгкий.", "exUz": "Bu metall juda yengil.", "pic": "🔩", "g": "m", "pl": "мета́ллы"},
+        {"w": "желе́зо", "ipa": "ʐɨˈlʲezə", "pos": "n", "uz": "temir", "ex": "*Желе́зо* тяжёлое и твёрдое.", "exUz": "Temir og‘ir va qattiq.", "pic": "⚙️", "g": "n"},
+        {"w": "зо́лото", "ipa": "ˈzoɫətə", "pos": "n", "uz": "oltin, tilla", "ex": "*Зо́лото* доро́же, чем серебро́.", "exUz": "Oltin kumushdan qimmatroq.", "pic": "🥇", "g": "n"},
+        {"w": "серебро́", "ipa": "sʲɪrʲɪˈbro", "pos": "n", "uz": "kumush", "ex": "*Серебро́* деше́вле, чем зо́лото.", "exUz": "Kumush oltindan arzonroq.", "pic": "🥈", "g": "n"},
+        {"w": "магни́т", "ipa": "mɐɡˈnʲit", "pos": "n", "uz": "magnit", "ex": "На холоди́льнике виси́т *магни́т*.", "exUz": "Muzlatkichda magnit osilgan.", "pic": "🧲", "g": "m", "pl": "магни́ты"},
+        {"w": "алма́з", "ipa": "ɐɫˈmas", "pos": "n", "uz": "olmos", "ex": "*Алма́з* — са́мый твёрдый ка́мень.", "exUz": "Olmos — eng qattiq tosh.", "pic": "💎", "g": "m", "pl": "алма́зы"}
+      ],
+      "story": [["Раз — и вокру́г золото́й го́род!", "Bir zumda atrof oltin shaharga aylandi!"], ["До́ма из серебра́, а лю́ди в желе́зе.", "Uylar kumushdan, odamlar esa temir kiyimda."], ["«Ка́жется, мы в про́шлом», — ти́хо говори́т ро́бот.", "“Nazarimda, o‘tmishga tushib qoldik”, — deb dedi robot sekin."]] },
+    { "words": [
+        {"w": "дви́гатель", "ipa": "ˈdvʲiɡətʲɪlʲ", "pos": "n", "uz": "dvigatel, motor", "ex": "У раке́ты мо́щный *дви́гатель*.", "exUz": "Raketaning motori kuchli.", "pic": "🚀", "g": "m", "pl": "дви́гатели"},
+        {"w": "механи́зм", "ipa": "mʲɪxɐˈnʲizm", "pos": "n", "uz": "mexanizm", "ex": "Внутри́ часо́в сло́жный *механи́зм*.", "exUz": "Soat ichida murakkab mexanizm bor.", "pic": "⚙️", "g": "m", "pl": "механи́змы"},
+        {"w": "дета́ль", "ipa": "dʲɪˈtalʲ", "pos": "n", "uz": "detal, qism", "ex": "Потеря́лась одна́ *дета́ль* ро́бота.", "exUz": "Robotning bitta qismi yo‘qoldi.", "pic": "🔩", "g": "f", "pl": "дета́ли"},
+        {"w": "прибо́р", "ipa": "prʲɪˈbor", "pos": "n", "uz": "asbob", "ex": "Э́тот *прибо́р* измеря́ет температу́ру.", "exUz": "Bu asbob haroratni o‘lchaydi.", "pic": "🌡️", "g": "m", "pl": "прибо́ры"},
+        {"w": "устро́йство", "ipa": "ʊsˈtrojstvə", "pos": "n", "uz": "qurilma", "ex": "Э́то но́вое *устро́йство* для до́ма.", "exUz": "Bu uy uchun yangi qurilma.", "pic": "📱", "g": "n", "pl": "устро́йства"}
+      ],
+      "story": [["Дви́гатель слома́лся, одна́ дета́ль потеря́лась.", "Motor buzildi, bitta qism yo‘qoldi."], ["«Без неё мы не вернёмся домо́й!»", "“Usiz uyga qaytolmaymiz!”"], ["Дета́ль уже́ но́сит коро́ль. На голове́!", "O‘sha qismni qirol taqib yuribdi. Boshida!"]] },
+    { "words": [
+        {"w": "изуча́ть", "ipa": "ɪzʊˈtɕatʲ", "pos": "v", "uz": "o‘rganmoq", "ex": "Я хочу́ *изуча́ть* звёзды.", "exUz": "Men yulduzlarni o‘rganmoqchiman.", "pic": "🔭", "pair": "изучи́ть", "near": ["учи́ться", "учи́ть"]},
+        {"w": "наблюда́ть", "ipa": "nəblʲʊˈdatʲ", "pos": "v", "uz": "kuzatmoq", "ex": "Ве́село *наблюда́ть* за муравья́ми.", "exUz": "Chumolilarni kuzatish maroqli.", "pic": "👀", "pair": "понаблюда́ть"},
+        {"w": "дока́зывать", "ipa": "dɐˈkazɨvətʲ", "pos": "v", "uz": "isbotlamoq", "ex": "Учёные лю́бят всё *дока́зывать*.", "exUz": "Olimlar hamma narsani isbotlashni yaxshi ko‘radi.", "pic": "📐", "pair": "доказа́ть"},
+        {"w": "сра́внивать", "ipa": "ˈsravnʲɪvətʲ", "pos": "v", "uz": "solishtirmoq", "ex": "Не на́до *сра́внивать* себя́ с други́ми.", "exUz": "O‘zingni boshqalar bilan solishtirma.", "pic": "⚖️", "pair": "сравни́ть"},
+        {"w": "предполага́ть", "ipa": "prʲɪtpəɫɐˈɡatʲ", "pos": "v", "uz": "taxmin qilmoq", "ex": "Мо́жно то́лько *предполага́ть*, что там бы́ло.", "exUz": "U yerda nima bo‘lganini faqat taxmin qilsa bo‘ladi.", "pic": "🤔", "pair": "предположи́ть"},
+        {"w": "соединя́ть", "ipa": "sɐjɪdʲɪˈnʲatʲ", "pos": "v", "uz": "ulamoq, birlashtirmoq", "ex": "На́до *соединя́ть* э́ти два про́вода.", "exUz": "Bu ikki simni ulash kerak.", "pic": "🔌", "pair": "соедини́ть"}
+      ],
+      "story": [["«Ва́ша коро́на — э́то часть маши́ны».", "“Tojingiz — mashinaning qismi”."], ["Коро́ль не ве́рит: «Докажи́те!»", "Qirol ishonmadi: “Isbotlang!”"], ["Мо́мик соединя́ет дета́ли. Маши́на поёт!", "Momiq qismlarni uladi. Mashina kuylab yubordi!"]] },
+    { "words": [
+        {"w": "нау́чный", "ipa": "nɐˈutɕnɨj", "pos": "adj", "uz": "ilmiy", "ex": "Па́па чита́ет *нау́чный* журна́л.", "exUz": "Dadam ilmiy jurnal o‘qiyapti.", "pic": "📘"},
+        {"w": "техни́ческий", "ipa": "tʲɪxˈnʲitɕɪskʲɪj", "pos": "adj", "uz": "texnik", "ex": "Ну́жен *техни́ческий* па́спорт маши́ны.", "exUz": "Mashinaning texnik pasporti kerak.", "pic": "🔧"},
+        {"w": "то́чный", "ipa": "ˈtotɕnɨj", "pos": "adj", "uz": "aniq", "ex": "Мне ну́жен *то́чный* отве́т.", "exUz": "Menga aniq javob kerak.", "pic": "🎯"},
+        {"w": "автомати́ческий", "ipa": "ɐftəmɐˈtʲitɕɪskʲɪj", "pos": "adj", "uz": "avtomatik", "ex": "В магази́не *автомати́ческий* вход.", "exUz": "Do‘konning kirishi avtomatik.", "pic": "🚪"},
+        {"w": "мо́щный", "ipa": "ˈmoɕːnɨj", "pos": "adj", "uz": "kuchli, quvvatli", "ex": "У э́того грузовика́ *мо́щный* дви́гатель.", "exUz": "Bu yuk mashinasining motori kuchli.", "pic": "💪", "near": ["си́льный"]},
+        {"w": "уника́льный", "ipa": "ʊnʲɪˈkalʲnɨj", "pos": "adj", "uz": "noyob, yagona", "ex": "Э́то *уника́льный* ка́мень с Ма́рса.", "exUz": "Bu Marsdan kelgan noyob tosh.", "pic": "💠", "near": ["ре́дкий"]}
+      ],
+      "story": [["Коро́ль да́рит Мо́мику уника́льный ка́мень.", "Qirol Momiqqa noyob tosh sovg‘a qildi."], ["На нём то́чный рису́нок ста́нции.", "Unda stansiyaning aniq rasmi bor."], ["Но ста́нцию постро́или то́лько че́рез ты́сячу лет!", "Lekin stansiya ming yildan keyin qurilgan-ku!"]] },
+    { "words": [
+        {"w": "ла́мпочка", "ipa": "ˈɫampətɕkə", "pos": "n", "uz": "lampochka", "ex": "В ко́мнате гори́т *ла́мпочка*.", "exUz": "Xonada lampochka yonib turibdi.", "pic": "💡", "g": "f", "pl": "ла́мпочки"},
+        {"w": "батаре́я", "ipa": "bətɐˈrʲejə", "pos": "n", "uz": "batareya, isitgich", "ex": "Зимо́й тёплая *батаре́я* — ра́дость для кота́.", "exUz": "Qishda issiq batareya — mushuk uchun quvonch.", "pic": "🔋", "g": "f", "pl": "батаре́и"},
+        {"w": "иску́сственный", "ipa": "ɪsˈkusːtvʲɪnːɨj", "pos": "adj", "uz": "sun’iy", "ex": "Э́то не ро́за, э́то *иску́сственный* цвето́к.", "exUz": "Bu atirgul emas, sun’iy gul.", "pic": "🥀"},
+        {"w": "интелле́кт", "ipa": "ɪntʲɪɫˈlʲekt", "pos": "n", "uz": "aql, intellekt", "ex": "У ро́бота иску́сственный *интелле́кт*.", "exUz": "Robotning intellekti sun’iy.", "pic": "🧠", "g": "m"},
+        {"w": "реа́кция", "ipa": "rʲɪˈaktsɨjə", "pos": "n", "uz": "reaksiya", "ex": "У вратаря́ бы́страя *реа́кция*.", "exUz": "Darvozabonning reaksiyasi tez.", "pic": "⚡", "g": "f", "pl": "реа́кции"}
+      ],
+      "story": [["Батаре́я почти́ зако́нчилась. Бы́стро домо́й!", "Batareya tugay deb qoldi. Tez uyga!"], ["Лаборато́рия исче́зла. Но ка́мень оста́лся.", "Laboratoriya yo‘qoldi. Lekin tosh qoldi."], ["Но́чью он на́чал свети́ться...", "Tunda u nur socha boshladi..."]] }
+  ]
+}

@@ -15,7 +15,11 @@
         {"w": "green", "ipa": "ɡriːn", "pos": "adj", "uz": "yashil", "ex": "The tree is *green*.", "exUz": "Daraxt yashil.", "pic": "🟩"},
         {"w": "yellow", "ipa": "ˈjeləʊ", "pos": "adj", "uz": "sariq", "ex": "The sun is *yellow*.", "exUz": "Quyosh sariq.", "pic": "🟨"}
       ],
-      "story": [] },
+      "story": [
+        ["The white cat walks in the snow.", "Oq mushuk qorda yuradi."],
+        ["“Where are you?” ask the children.", "“Qayerdasan?” — so‘raydi bolalar."],
+        ["They see only two green eyes!", "Ular faqat ikkita yashil ko‘zni ko‘radi!"]
+      ] },
     { "words": [
         {"w": "brown", "ipa": "braʊn", "pos": "adj", "uz": "jigarrang", "ex": "The bear is *brown*.", "exUz": "Ayiq jigarrang.", "pic": "🟫"},
         {"w": "grey", "ipa": "ɡreɪ", "pos": "adj", "uz": "kulrang", "ex": "The mouse is *grey*.", "exUz": "Sichqon kulrang.", "pic": "🩶"},
@@ -24,7 +28,11 @@
         {"w": "good", "ipa": "ɡʊd", "pos": "adj", "uz": "yaxshi", "ex": "This is a *good* film.", "exUz": "Bu yaxshi film.", "pic": "👍"},
         {"w": "bad", "ipa": "bæd", "pos": "adj", "uz": "yomon", "ex": "This apple is *bad*.", "exUz": "Bu olma yomon.", "pic": "👎"}
       ],
-      "story": [] },
+      "story": [
+        ["“White is a bad color,” says the cat.", "“Oq — yomon rang”, — deydi mushuk."],
+        ["It jumps in a pink box. Then in a purple box!", "U pushti qutiga sakraydi. Keyin binafsharang qutiga!"],
+        ["Now it is a very funny cat.", "Endi u juda kulgili mushuk."]
+      ] },
     { "words": [
         {"w": "big", "ipa": "bɪɡ", "pos": "adj", "uz": "katta", "ex": "The elephant is very *big*.", "exUz": "Fil juda katta.", "pic": "🐘", "near": ["large"]},
         {"w": "small", "ipa": "smɔːl", "pos": "adj", "uz": "kichkina", "ex": "The mouse is *small*.", "exUz": "Sichqon kichkina.", "pic": "🐜"},
@@ -33,7 +41,11 @@
         {"w": "short", "ipa": "ʃɔːt", "pos": "adj", "uz": "qisqa, past bo‘yli", "ex": "This pen is *short*.", "exUz": "Bu ruchka qisqa.", "near": ["low"]},
         {"w": "tall", "ipa": "tɔːl", "pos": "adj", "uz": "baland bo‘yli", "ex": "My father is *tall*.", "exUz": "Otam baland bo‘yli.", "near": ["high"]}
       ],
-      "story": [] },
+      "story": [
+        ["A big dog sees the small pink cat.", "Katta it kichkina pushti mushukni ko‘radi."],
+        ["“Are you a new flower?” it asks.", "“Sen yangi gulmisan?” — so‘raydi u."],
+        ["The cat looks at its long pink legs.", "Mushuk uzun pushti oyoqlariga qaraydi."]
+      ] },
     { "words": [
         {"w": "hot", "ipa": "hɒt", "pos": "adj", "uz": "issiq", "ex": "The tea is very *hot*.", "exUz": "Choy juda issiq.", "pic": "🔥"},
         {"w": "cold", "ipa": "kəʊld", "pos": "adj", "uz": "sovuq", "ex": "The water is *cold*.", "exUz": "Suv sovuq.", "pic": "🥶"},
@@ -42,7 +54,11 @@
         {"w": "easy", "ipa": "ˈiːzi", "pos": "adj", "uz": "oson", "ex": "This game is *easy*.", "exUz": "Bu o‘yin oson."},
         {"w": "hard", "ipa": "hɑːd", "pos": "adj", "uz": "qiyin, qattiq", "ex": "This lesson is *hard*.", "exUz": "Bu dars qiyin.", "pic": "🪨", "near": ["difficult"]}
       ],
-      "story": [] },
+      "story": [
+        ["It is a hot day. The cat is sad.", "Issiq kun. Mushuk xafa."],
+        ["“It is hard to be pink,” it says.", "“Pushti bo‘lish qiyin”, — deydi u."],
+        ["“It is easy to help you,” says the dog.", "“Senga yordam berish oson”, — deydi it."]
+      ] },
     { "words": [
         {"w": "fast", "ipa": "fɑːst", "pos": "adj", "uz": "tez", "ex": "This car is very *fast*.", "exUz": "Bu mashina juda tez.", "pic": "🐆", "near": ["quickly"]},
         {"w": "slow", "ipa": "sləʊ", "pos": "adj", "uz": "sekin", "ex": "The old bus is *slow*.", "exUz": "Eski avtobus sekin.", "pic": "🐢", "near": ["slowly"]},
@@ -51,7 +67,11 @@
         {"w": "left", "ipa": "left", "pos": "adj", "uz": "chap", "ex": "This is my *left* hand.", "exUz": "Bu mening chap qo‘lim.", "pic": "⬅️"},
         {"w": "wrong", "ipa": "rɒŋ", "pos": "adj", "uz": "noto‘g‘ri", "ex": "This answer is *wrong*.", "exUz": "Bu javob noto‘g‘ri.", "pic": "❌"}
       ],
-      "story": [] },
+      "story": [
+        ["They run fast to the river. Splash!", "Ular daryoga tez yugurishadi. Shalop!"],
+        ["The cat is white and beautiful again.", "Mushuk yana oq va chiroyli."],
+        ["“White is the right color for me!” it says.", "“Oq — menga eng mos rang!” — deydi u."]
+      ] },
     { "words": [
         {"w": "very", "ipa": "ˈveri", "pos": "adv", "uz": "juda", "ex": "This book is *very* good.", "exUz": "Bu kitob juda yaxshi."},
         {"w": "here", "ipa": "hɪə", "pos": "adv", "uz": "bu yerda", "ex": "Come *here*, please.", "exUz": "Iltimos, bu yerga kel.", "pic": "📍"},

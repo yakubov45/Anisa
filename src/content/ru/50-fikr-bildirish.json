@@ -1,0 +1,87 @@
+{
+  "id": "fikr-bildirish",
+  "level": "B1",
+  "order": 50,
+  "title": "Fikr bildirish",
+  "pic": "💬",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "мне́ние", "ipa": "ˈmnʲenʲɪje", "pos": "n", "uz": "fikr", "ex": "У ка́ждого своё *мне́ние*.", "exUz": "Har kimning o‘z fikri bor.", "pic": "💭", "g": "n", "pl": "мне́ния"},
+        {"w": "то́чка зре́ния", "ipa": "ˈtotɕkə ˈzrʲenʲɪjə", "pos": "phr", "uz": "nuqtayi nazar", "ex": "У неё друга́я *то́чка зре́ния*.", "exUz": "Uning nuqtayi nazari boshqacha.", "pic": "👁️", "g": "f"},
+        {"w": "спор", "ipa": "spor", "pos": "n", "uz": "bahs, tortishuv", "ex": "*Спор* зако́нчился сме́хом.", "exUz": "Bahs kulgi bilan tugadi.", "pic": "🗯️", "g": "m", "pl": "спо́ры"},
+        {"w": "аргуме́нт", "ipa": "ɐrɡʊˈmʲent", "pos": "n", "uz": "dalil, asos", "ex": "Э́то си́льный *аргуме́нт*!", "exUz": "Bu kuchli dalil!", "pic": "☝️", "g": "m", "pl": "аргуме́нты"},
+        {"w": "причи́на", "ipa": "prʲɪˈtɕinə", "pos": "n", "uz": "sabab", "ex": "Кака́я *причи́на* твое́й гру́сти?", "exUz": "Xafaligingning sababi nima?", "pic": "❔", "g": "f", "pl": "причи́ны"},
+        {"w": "вы́вод", "ipa": "ˈvɨvət", "pos": "n", "uz": "xulosa", "ex": "Мы сде́лали ва́жный *вы́вод*.", "exUz": "Biz muhim xulosa chiqardik.", "pic": "🎓", "g": "m", "pl": "вы́воды"}
+      ],
+      "story": [["Ста́рый Мо́мик наконе́ц говори́т.", "Keksa Momiq nihoyat gapirdi."], ["«Ста́нцию хотя́т закры́ть. Ну́жен спор!»", "“Stansiyani yopishmoqchi. Bahs kerak!”"], ["За́втра сове́т плане́т реши́т всё.", "Ertaga sayyoralar kengashi hal qiladi."]] },
+    { "words": [
+        {"w": "соглаша́ться", "ipa": "səɡɫɐˈʂatsːə", "pos": "v", "uz": "rozi bo‘lmoq", "ex": "Легко́ *соглаша́ться* с дру́гом.", "exUz": "Do‘st fikriga qo‘shilish oson.", "pic": "🤝", "pair": "согласи́ться"},
+        {"w": "возража́ть", "ipa": "vəzrɐˈʐatʲ", "pos": "v", "uz": "e’tiroz bildirmoq", "ex": "Мо́жно ве́жливо *возража́ть*.", "exUz": "Odob bilan e’tiroz bildirsa bo‘ladi.", "pic": "✋", "pair": "возрази́ть"},
+        {"w": "спо́рить", "ipa": "ˈsporʲɪtʲ", "pos": "v", "uz": "bahslashmoq", "ex": "Не на́до *спо́рить* гро́мко.", "exUz": "Baland ovozda bahslashish kerak emas.", "pic": "🗣️", "pair": "поспо́рить"},
+        {"w": "убежда́ть", "ipa": "ʊbʲɪʐˈdatʲ", "pos": "v", "uz": "ishontirmoq, ko‘ndirmoq", "ex": "Тру́дно *убежда́ть* моего́ бра́та.", "exUz": "Akamni ko‘ndirish qiyin.", "pic": "🧲", "pair": "убеди́ть"},
+        {"w": "обсужда́ть", "ipa": "ɐpsʊʐˈdatʲ", "pos": "v", "uz": "muhokama qilmoq", "ex": "Мы лю́бим *обсужда́ть* фи́льмы.", "exUz": "Biz filmlarni muhokama qilishni yaxshi ko‘ramiz.", "pic": "👥", "pair": "обсуди́ть"}
+      ],
+      "story": [["В за́ле сто плане́т, и все спо́рят.", "Zalda yuzta sayyora, hammasi bahslashyapti."], ["«Ста́нция ста́рая!» — «Но она́ на́ша!»", "“Stansiya eski!” — “Lekin u bizniki!”"], ["Судья́ — больша́я сова́ в очка́х.", "Hakam — ko‘zoynakli katta boyqush."]] },
+    { "words": [
+        {"w": "коне́чно", "ipa": "kɐˈnʲeʂnə", "pos": "adv", "uz": "albatta", "ex": "*Коне́чно*, я помогу́ тебе́!", "exUz": "Albatta, senga yordam beraman!", "pic": "👍"},
+        {"w": "наве́рное", "ipa": "nɐˈvʲernəje", "pos": "adv", "uz": "balki, ehtimol", "ex": "*Наве́рное*, за́втра бу́дет дождь.", "exUz": "Balki ertaga yomg‘ir yog‘ar.", "pic": "🌧️"},
+        {"w": "мо́жет быть", "ipa": "ˈmoʐɨt bɨtʲ", "pos": "phr", "uz": "balki, bo‘lishi mumkin", "ex": "*Мо́жет быть*, он уже́ до́ма.", "exUz": "Balki u allaqachon uydadir.", "pic": "🤷"},
+        {"w": "ка́жется", "ipa": "ˈkaʐɨtsːə", "pos": "phr", "uz": "chamasi, nazarimda", "ex": "*Ка́жется*, я зна́ю отве́т.", "exUz": "Nazarimda, javobni bilaman.", "pic": "🤔"},
+        {"w": "по-мо́ему", "ipa": "po-ˈmojɪmʊ", "pos": "adv", "uz": "menimcha", "ex": "*По-мо́ему*, э́то краси́вый цвет.", "exUz": "Menimcha, bu chiroyli rang.", "pic": "🙋"},
+        {"w": "действи́тельно", "ipa": "dʲɪjstˈvʲitʲɪlʲnə", "pos": "adv", "uz": "haqiqatan ham", "ex": "Э́тот торт *действи́тельно* вку́сный.", "exUz": "Bu tort haqiqatan ham mazali.", "pic": "💯"}
+      ],
+      "story": [["«По-мо́ему, э́то про́сто желе́зо», — говори́т Марс.", "“Menimcha, bu shunchaki temir”, — deydi Mars."], ["«Мо́жет быть. Но там живёт хлеб для ёжиков!»", "“Balki. Lekin u yerda tipratikanlar noni bor!”"], ["Сова́ пи́шет, пи́шет и молчи́т.", "Boyqush yozyapti, yozyapti va jim."]] },
+    { "words": [
+        {"w": "за и про́тив", "ipa": "za i ˈprotʲɪf", "pos": "phr", "uz": "yoqlab va qarshi", "ex": "Дава́йте напи́шем все *за и про́тив*.", "exUz": "Keling, yoqlab va qarshi fikrlarni yozamiz.", "pic": "⚖️"},
+        {"w": "согла́сный", "ipa": "sɐˈɡɫasnɨj", "pos": "adj", "uz": "rozi", "ex": "Па́па *согла́сный*, мы е́дем!", "exUz": "Dadam rozi, ketyapmiz!", "pic": "😊"},
+        {"w": "уве́ренность", "ipa": "ʊˈvʲerʲɪnːəstʲ", "pos": "n", "uz": "ishonch", "ex": "В его́ слова́х есть *уве́ренность*.", "exUz": "Uning so‘zlarida ishonch bor.", "pic": "💪", "g": "f"},
+        {"w": "сомне́ние", "ipa": "sɐmˈnʲenʲɪje", "pos": "n", "uz": "shubha", "ex": "У меня́ есть ма́ленькое *сомне́ние*.", "exUz": "Menda kichkina shubha bor.", "pic": "😕", "g": "n", "pl": "сомне́ния"},
+        {"w": "дове́рие", "ipa": "dɐˈvʲerʲɪje", "pos": "n", "uz": "ishonch (kimgadir)", "ex": "*Дове́рие* о́чень легко́ потеря́ть.", "exUz": "Ishonchni yo‘qotish juda oson.", "pic": "🫶", "g": "n"}
+      ],
+      "story": [["Мо́мик пи́шет на доске́: за и про́тив.", "Momiq doskaga yozdi: yoqlab va qarshi."], ["Про́тив — де́сять причи́н.", "Qarshi — o‘nta sabab."], ["За — то́лько одна́: «Э́то дом».", "Yoqlab — faqat bitta: “Bu uy”."]] },
+    { "words": [
+        {"w": "во-пе́рвых", "ipa": "vo-ˈpʲervɨx", "pos": "adv", "uz": "birinchidan", "ex": "*Во-пе́рвых*, э́то о́чень до́рого.", "exUz": "Birinchidan, bu juda qimmat.", "pic": "1️⃣"},
+        {"w": "во-вторы́х", "ipa": "vo-ftɐˈrɨx", "pos": "adv", "uz": "ikkinchidan", "ex": "*Во-вторы́х*, э́то сли́шком далеко́.", "exUz": "Ikkinchidan, bu juda uzoq.", "pic": "2️⃣"},
+        {"w": "наприме́р", "ipa": "nəprʲɪˈmʲer", "pos": "adv", "uz": "masalan", "ex": "Я люблю́ фру́кты, *наприме́р* ды́ню.", "exUz": "Men mevalarni, masalan, qovunni yaxshi ko‘raman.", "pic": "🍈"},
+        {"w": "кро́ме того́", "ipa": "ˈkromʲe tɐˈɡo", "pos": "phr", "uz": "bundan tashqari", "ex": "*Кро́ме того́*, он хорошо́ поёт.", "exUz": "Bundan tashqari, u yaxshi kuylaydi.", "pic": "➕"},
+        {"w": "с одно́й стороны́", "ipa": "s ɐdˈnoj stərɐˈnɨ", "pos": "phr", "uz": "bir tomondan", "ex": "*С одно́й стороны́*, мне хо́чется спать.", "exUz": "Bir tomondan, uxlagim kelyapti.", "pic": "🫲"},
+        {"w": "с друго́й стороны́", "ipa": "s drʊˈɡoj stərɐˈnɨ", "pos": "phr", "uz": "boshqa tomondan", "ex": "*С друго́й стороны́*, фильм ещё не зако́нчился.", "exUz": "Boshqa tomondan, film hali tugamadi.", "pic": "🫱"}
+      ],
+      "story": [["«Во-пе́рвых, там друзья́», — начина́ет Мо́мик.", "“Birinchidan, u yerda do‘stlar bor”, — deb boshladi Momiq."], ["«Во-вторы́х, там пе́сни всех наро́дов».", "“Ikkinchidan, u yerda hamma xalqlar qo‘shiqlari bor”."], ["«Кро́ме того́, кот там о́чень хорошо́ спит».", "“Bundan tashqari, mushuk u yerda juda yaxshi uxlaydi”."]] },
+    { "words": [
+        {"w": "пра́вильный", "ipa": "ˈpravʲɪlʲnɨj", "pos": "adj", "uz": "to‘g‘ri", "ex": "Э́то *пра́вильный* отве́т!", "exUz": "Bu to‘g‘ri javob!", "pic": "✔️"},
+        {"w": "ло́жный", "ipa": "ˈɫoʐnɨj", "pos": "adj", "uz": "yolg‘on, noto‘g‘ri", "ex": "Э́то *ло́жный* след.", "exUz": "Bu yolg‘on iz.", "pic": "🎭"},
+        {"w": "спо́рный", "ipa": "ˈspornɨj", "pos": "adj", "uz": "bahsli", "ex": "Э́то *спо́рный* вопро́с.", "exUz": "Bu bahsli masala.", "pic": "❓"},
+        {"w": "убеди́тельный", "ipa": "ʊbʲɪˈdʲitʲɪlʲnɨj", "pos": "adj", "uz": "ishonarli", "ex": "У тебя́ *убеди́тельный* отве́т.", "exUz": "Javobing ishonarli.", "pic": "🧾"},
+        {"w": "объекти́вный", "ipa": "ɐbjɪkˈtʲivnɨj", "pos": "adj", "uz": "xolis", "ex": "Судья́ до́лжен быть *объекти́вный*.", "exUz": "Hakam xolis bo‘lishi kerak.", "pic": "⚖️"}
+      ],
+      "story": [["Вдруг кто́-то кричи́т: «Э́то ло́жный Мо́мик!»", "Birdan kimdir qichqirdi: “Bu soxta Momiq!”"], ["В зал вхо́дит... ещё оди́н Мо́мик.", "Zalga yana bitta... Momiq kirib keldi."], ["Како́й из них пра́вильный?", "Ularning qaysi biri haqiqiy?"]] },
+    { "words": [
+        {"w": "пози́ция", "ipa": "pɐˈzʲitsɨjə", "pos": "n", "uz": "pozitsiya, tutgan o‘rin", "ex": "Моя́ *пози́ция* о́чень проста́я.", "exUz": "Mening pozitsiyam juda oddiy.", "pic": "📍", "g": "f", "pl": "пози́ции"},
+        {"w": "замеча́ние", "ipa": "zəmʲɪˈtɕanʲɪje", "pos": "n", "uz": "izoh, tanbeh", "ex": "Учи́тель сде́лал ему́ *замеча́ние*.", "exUz": "O‘qituvchi unga tanbeh berdi.", "pic": "☝️", "g": "n", "pl": "замеча́ния"},
+        {"w": "кри́тика", "ipa": "ˈkrʲitʲɪkə", "pos": "n", "uz": "tanqid", "ex": "До́брая *кри́тика* поле́зна.", "exUz": "Yaxshi niyatli tanqid foydali.", "pic": "📝", "g": "f"},
+        {"w": "компроми́сс", "ipa": "kəmprɐˈmʲisː", "pos": "n", "uz": "murosa, kelishuv", "ex": "Мы нашли́ хоро́ший *компроми́сс*.", "exUz": "Biz yaxshi murosaga keldik.", "pic": "🤝", "g": "m", "pl": "компроми́ссы"},
+        {"w": "диску́ссия", "ipa": "dʲɪsˈkusʲːɪjə", "pos": "n", "uz": "munozara, bahs", "ex": "В кла́ссе идёт *диску́ссия* о шко́льной фо́рме.", "exUz": "Sinfda maktab formasi haqida munozara ketyapti.", "pic": "🗨️", "g": "f", "pl": "диску́ссии"},
+        {"w": "отноше́ние", "ipa": "ɐtnɐˈʂɛnʲɪje", "pos": "n", "uz": "munosabat", "ex": "У неё до́брое *отноше́ние* к живо́тным.", "exUz": "Uning hayvonlarga munosabati mehribon.", "pic": "💞", "g": "n", "pl": "отноше́ния"}
+      ],
+      "story": [["Сова́ спра́шивает: «Что у кота́ в сапоге́?»", "Boyqush so‘radi: “Mushukning etigida nima bor?”"], ["Оди́н молчи́т, друго́й смеётся: «Сыр!»", "Biri jim, ikkinchisi kulib: “Pishloq!”"], ["Кот обнима́ет второ́го. Вот он, наш!", "Mushuk ikkinchisini quchoqladi. Mana u, bizniki!"]] },
+    { "words": [
+        {"w": "выража́ть", "ipa": "vɨrɐˈʐatʲ", "pos": "v", "uz": "ifodalamoq", "ex": "Му́зыка помога́ет *выража́ть* чу́вства.", "exUz": "Musiqa his-tuyg‘uni ifodalashga yordam beradi.", "pic": "🎶", "pair": "вы́разить"},
+        {"w": "утвержда́ть", "ipa": "ʊtvʲɪrʐˈdatʲ", "pos": "v", "uz": "ta’kidlamoq, tasdiqlamoq", "ex": "Не на́до *утвержда́ть* то, чего́ не зна́ешь.", "exUz": "Bilmagan narsangni ta’kidlama.", "pic": "📣", "pair": "утверди́ть"},
+        {"w": "критикова́ть", "ipa": "krʲɪtʲɪkɐˈvatʲ", "pos": "v", "uz": "tanqid qilmoq", "ex": "Легко́ *критикова́ть*, тру́дно сде́лать самому́.", "exUz": "Tanqid qilish oson, o‘zing bajarish qiyin.", "pic": "👎", "pair": "раскритикова́ть", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "одобря́ть", "ipa": "ɐdɐˈbrʲatʲ", "pos": "v", "uz": "ma’qullamoq", "ex": "Роди́тели мо́гут *одобря́ть* наш план.", "exUz": "Ota-onam rejamizni ma’qullashi mumkin.", "pic": "👌", "pair": "одо́брить"},
+        {"w": "сомнева́ться", "ipa": "səmnʲɪˈvatsːə", "pos": "v", "uz": "shubhalanmoq, ikkilanmoq", "ex": "Не на́до *сомнева́ться* в себе́.", "exUz": "O‘zingga shubha qilma.", "pic": "🫤", "pair": "засомнева́ться", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "подчёркивать", "ipa": "pɐˈtɕɵrkʲɪvətʲ", "pos": "v", "uz": "tagiga chizmoq, alohida ta’kidlamoq", "ex": "На́до *подчёркивать* гла́вное сло́во.", "exUz": "Asosiy so‘zning tagiga chizish kerak.", "pic": "〰️", "pair": "подчеркну́ть"}
+      ],
+      "story": [["Плане́ты начина́ют сомнева́ться.", "Sayyoralar ikkilana boshladi."], ["«Мо́жет быть, ста́нция нужна́?»", "“Balki stansiya kerakdir?”"], ["Да́же Марс одобря́ет: «Хлеб — э́то ва́жно».", "Hatto Mars ham ma’qulladi: “Non — muhim narsa”."]] },
+    { "words": [
+        {"w": "кста́ти", "ipa": "ˈkstatʲɪ", "pos": "adv", "uz": "aytgancha", "ex": "*Кста́ти*, где мой зонт?", "exUz": "Aytgancha, soyabonim qani?", "pic": "☂️"},
+        {"w": "вообще́", "ipa": "vɐɐpˈɕːe", "pos": "adv", "uz": "umuman", "ex": "Я *вообще́* не люблю́ спо́рить.", "exUz": "Umuman bahslashishni yoqtirmayman.", "pic": "🙅"},
+        {"w": "осо́бенно", "ipa": "ɐˈsobʲɪnːə", "pos": "adv", "uz": "ayniqsa", "ex": "Я люблю́ спорт, *осо́бенно* пла́вание.", "exUz": "Sportni, ayniqsa suzishni yaxshi ko‘raman.", "pic": "🏊"},
+        {"w": "в о́бщем", "ipa": "f ˈopɕːɪm", "pos": "phr", "uz": "xullas", "ex": "*В о́бщем*, всё зако́нчилось хорошо́.", "exUz": "Xullas, hammasi yaxshi tugadi.", "pic": "📦"},
+        {"w": "к сожале́нию", "ipa": "k səʐɐˈlʲenʲɪjʊ", "pos": "phr", "uz": "afsuski", "ex": "*К сожале́нию*, биле́тов уже́ нет.", "exUz": "Afsuski, chiptalar qolmabdi.", "pic": "😔"}
+      ],
+      "story": [["Сова́ встаёт: «Ста́нция бу́дет жить!»", "Boyqush o‘rnidan turdi: “Stansiya yashaydi!”"], ["В о́бщем, пра́здник на сто плане́т.", "Xullas, yuzta sayyoraga bayram."], ["Но кто был э́тот ло́жный Мо́мик?", "Lekin o‘sha soxta Momiq kim edi?"]] }
+  ]
+}

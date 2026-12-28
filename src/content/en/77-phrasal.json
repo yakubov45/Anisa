@@ -1,0 +1,90 @@
+{
+  "id": "phrasal",
+  "level": "B1",
+  "order": 27.16,
+  "title": "Phrasal verbs",
+  "pic": "🧩",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Rejalar",
+      "words": [
+        {"w": "look forward to", "ipa": "ˌlʊk ˈfɔːwəd tə", "pos": "v", "uz": "intiqib kutmoq", "near": ["wait", "look for"], "ex": "I *look forward to* the summer holidays.", "exUz": "Yozgi ta’tilni intiqib kutyapman.", "pic": "🤗"},
+        {"w": "put off", "ipa": "ˌpʊt ˈɒf", "pos": "v", "uz": "keyinga surmoq", "near": ["take off", "put on"], "ex": "Don’t *put off* your homework.", "exUz": "Uy vazifangni keyinga surma.", "pic": "📅"},
+        {"w": "carry on", "ipa": "ˌkæri ˈɒn", "pos": "v", "uz": "davom ettirmoq", "syn": ["continue", "go on"], "ex": "*Carry on*, you are doing well!", "exUz": "Davom et, yaxshi ketyapsan!", "pic": "⏩"},
+        {"w": "work out", "ipa": "ˌwɜːk ˈaʊt", "pos": "v", "uz": "yechimini topmoq; shug‘ullanmoq", "near": ["solve", "find out"], "ex": "I can’t *work out* this puzzle.", "exUz": "Bu jumboqning yechimini topolmayapman."},
+        {"w": "go out", "ipa": "ˌɡəʊ ˈaʊt", "pos": "v", "uz": "ko‘chaga (sayrga) chiqmoq", "ex": "We *go out* every Friday evening.", "exUz": "Har juma oqshomi sayrga chiqamiz.", "pic": "🌆"},
+        {"w": "point out", "ipa": "ˌpɔɪnt ˈaʊt", "pos": "v", "uz": "ko‘rsatib o‘tmoq", "near": ["show", "mention"], "ex": "Can you *point out* my mistakes?", "exUz": "Xatolarimni ko‘rsatib bera olasanmi?", "pic": "👉"}
+      ],
+      "story": [
+        ["Little words have a party: up, down, on, off, out.", "Kichkina so‘zlar bazm qilyapti: up, down, on, off, out."],
+        ["“Without me nobody can go out!” says Out.", "“Mensiz hech kim “go out” qila olmaydi!” — deydi Out."],
+        ["“And without me nobody can put on a hat!” says On.", "“Mensiz esa hech kim shlyapa kiya olmaydi!” — deydi On."]
+      ]
+    },
+    {
+      "title": "Hayot sinovlari",
+      "words": [
+        {"w": "come across", "ipa": "ˌkʌm əˈkrɒs", "pos": "v", "uz": "tasodifan uchratmoq", "near": ["find", "meet"], "ex": "I *come across* new words every day.", "exUz": "Har kuni yangi so‘zlarga duch kelaman.", "pic": "🍀"},
+        {"w": "get over", "ipa": "ˌɡet ˈəʊvə", "pos": "v", "uz": "o‘ziga kelmoq, unutib ketmoq", "near": ["recover", "overcome"], "ex": "It takes time to *get over* the flu.", "exUz": "Grippdan keyin o‘zingga kelishga vaqt kerak.", "pic": "🌤️"},
+        {"w": "get rid of", "ipa": "ˌɡet ˈrɪd əv", "pos": "v", "uz": "qutulmoq", "near": ["throw away"], "ex": "We must *get rid of* these old boxes.", "exUz": "Bu eski qutilardan qutulishimiz kerak.", "pic": "🗑️"},
+        {"w": "take up", "ipa": "ˌteɪk ˈʌp", "pos": "v", "uz": "shug‘ullana boshlamoq", "near": ["start", "begin"], "ex": "I want to *take up* karate.", "exUz": "Karate bilan shug‘ullana boshlamoqchiman.", "pic": "🥋"},
+        {"w": "turn down", "ipa": "ˌtɜːn ˈdaʊn", "pos": "v", "uz": "rad etmoq; pasaytirmoq (ovozni)", "near": ["refuse", "turn off", "turn up"], "ex": "*Turn down* the music, please.", "exUz": "Iltimos, musiqani pasaytir.", "pic": "🔉"},
+        {"w": "turn up", "ipa": "ˌtɜːn ˈʌp", "pos": "v", "uz": "kutilmaganda kelib qolmoq", "near": ["arrive", "turn down"], "ex": "He may *turn up* at any time.", "exUz": "U istagan paytda kelib qolishi mumkin.", "pic": "🚪"}
+      ],
+      "story": [
+        ["Suddenly the big word Get turns up. He is angry.", "Birdan katta Get so‘zi kelib qoladi. Jahli chiqqan."],
+        ["“Turn down the music! You are nothing without me!”", "“Musiqani pasaytiringlar! Mensiz hech narsa emassizlar!”"],
+        ["“Get out!” shouts Out. And Get... gets out.", "“Get out!” — deb baqiradi Out. Get esa... chiqib ketadi."]
+      ]
+    },
+    {
+      "title": "Kayfiyat",
+      "words": [
+        {"w": "calm down", "ipa": "ˌkɑːm ˈdaʊn", "pos": "v", "uz": "tinchlanmoq", "near": ["relax", "stay calm"], "ex": "*Calm down* and tell me everything.", "exUz": "Tinchlan va hammasini aytib ber.", "pic": "😮‍💨", "act": "Sekin nafas olib, qo‘lingni tushir"},
+        {"w": "cheer up", "ipa": "ˌtʃɪər ˈʌp", "pos": "v", "uz": "kayfiyatini ko‘tarmoq", "ex": "*Cheer up*, tomorrow is a holiday!", "exUz": "Xafa bo‘lma, ertaga bayram!", "pic": "😊"},
+        {"w": "hurry up", "ipa": "ˌhʌri ˈʌp", "pos": "v", "uz": "tezroq bo‘lmoq", "syn": ["hurry"], "ex": "*Hurry up*, the film is starting!", "exUz": "Tezroq bo‘l, film boshlanyapti!", "pic": "🏃"},
+        {"w": "hold on", "ipa": "ˌhəʊld ˈɒn", "pos": "v", "uz": "kutib turmoq", "near": ["wait"], "ex": "*Hold on*, I need one minute.", "exUz": "Kutib tur, menga bir daqiqa kerak.", "pic": "✋"},
+        {"w": "show off", "ipa": "ˌʃəʊ ˈɒf", "pos": "v", "uz": "o‘zini ko‘z-ko‘z qilmoq", "near": ["boast"], "ex": "He likes to *show off* his car.", "exUz": "U mashinasini ko‘z-ko‘z qilishni yaxshi ko‘radi.", "pic": "😎"},
+        {"w": "shut down", "ipa": "ˌʃʌt ˈdaʊn", "pos": "v", "uz": "o‘chirmoq (kompyuterni), yopilmoq", "near": ["turn off", "close"], "ex": "*Shut down* the computer at night.", "exUz": "Kechasi kompyuterni o‘chir.", "pic": "💻"}
+      ],
+      "story": [
+        ["Now nobody can get up in the morning. No Get!", "Endi ertalab hech kim “get up” qila olmaydi. Get yo‘q!"],
+        ["Children sleep. Buses wait. Schools shut down.", "Bolalar uxlayapti. Avtobuslar kutyapti. Maktablar yopilyapti."],
+        ["“Calm down,” says Up. “We must bring him back.”", "“Tinchlaninglar, — deydi Up. — Uni qaytarishimiz kerak”."]
+      ]
+    },
+    {
+      "title": "Kundalik ishlar",
+      "words": [
+        {"w": "pick up", "ipa": "ˌpɪk ˈʌp", "pos": "v", "uz": "olib ketmoq; yerdan olmoq", "ex": "Dad will *pick up* my sister from school.", "exUz": "Dadam singlimni maktabdan olib ketadi.", "pic": "🚙"},
+        {"w": "put away", "ipa": "ˌpʊt əˈweɪ", "pos": "v", "uz": "joyiga yig‘ishtirib qo‘ymoq", "near": ["throw away", "tidy"], "ex": "*Put away* your toys, please.", "exUz": "Iltimos, o‘yinchoqlaringni joyiga qo‘y.", "pic": "🧸"},
+        {"w": "fill in", "ipa": "ˌfɪl ˈɪn", "pos": "v", "uz": "to‘ldirmoq (anketani)", "ex": "*Fill in* your name and age.", "exUz": "Ismingni va yoshingni yozib to‘ldir.", "pic": "📝"},
+        {"w": "go off", "ipa": "ˌɡəʊ ˈɒf", "pos": "v", "uz": "jiringlamoq (budilnik)", "ex": "My alarm clock will *go off* at six.", "exUz": "Budilnigim oltida jiringlaydi.", "pic": "⏰"},
+        {"w": "end up", "ipa": "ˌend ˈʌp", "pos": "v", "uz": "oxir-oqibat ... bo‘lib qolmoq", "ex": "We always *end up* in the kitchen.", "exUz": "Oxir-oqibat doim oshxonaga borib qolamiz."},
+        {"w": "bring back", "ipa": "ˌbrɪŋ ˈbæk", "pos": "v", "uz": "qaytarib olib kelmoq", "near": ["give back", "return"], "ex": "*Bring back* my book tomorrow.", "exUz": "Kitobimni ertaga qaytarib olib kel.", "pic": "📚"}
+      ],
+      "story": [
+        ["They look for Get everywhere: in films, in songs, in books.", "Ular Getni hamma yerdan qidiradi: film, qo‘shiq, kitoblardan."],
+        ["They end up in a small notebook. A child is writing.", "Oxiri kichkina daftarga kelib qolishadi. Bola yozyapti."],
+        ["“I want to get... get...” The word is hiding behind a dot!", "“I want to get... get...” So‘z nuqta ortiga berkinib olgan!"]
+      ]
+    },
+    {
+      "title": "Fikr va fe’l",
+      "words": [
+        {"w": "think over", "ipa": "ˌθɪŋk ˈəʊvə", "pos": "v", "uz": "yaxshilab o‘ylab ko‘rmoq", "near": ["consider", "think"], "ex": "*Think over* my offer, please.", "exUz": "Iltimos, taklifimni o‘ylab ko‘r.", "pic": "🤔"},
+        {"w": "deal with", "ipa": "ˈdiːl wɪð", "pos": "v", "uz": "hal qilmoq, shug‘ullanmoq", "near": ["deal", "solve"], "ex": "I will *deal with* this problem.", "exUz": "Bu muammo bilan o‘zim shug‘ullanaman.", "pic": "🛠️"},
+        {"w": "come up with", "ipa": "ˌkʌm ˈʌp wɪð", "pos": "v", "uz": "o‘ylab topmoq", "near": ["invent"], "ex": "She can *come up with* a good plan.", "exUz": "U yaxshi reja o‘ylab topa oladi.", "pic": "💡"},
+        {"w": "see off", "ipa": "ˌsiː ˈɒf", "pos": "v", "uz": "kuzatib qo‘ymoq", "ex": "We *see off* our guests at the station.", "exUz": "Mehmonlarni bekatda kuzatib qo‘yamiz.", "pic": "👋"},
+        {"w": "stay up", "ipa": "ˌsteɪ ˈʌp", "pos": "v", "uz": "kech uxlamoq", "near": ["wake up"], "ex": "Don’t *stay up* late before a test.", "exUz": "Testdan oldin kech uxlama.", "pic": "🌙"},
+        {"w": "give back", "ipa": "ˌɡɪv ˈbæk", "pos": "v", "uz": "qaytarib bermoq", "near": ["bring back", "return"], "ex": "*Give back* my pen, please.", "exUz": "Iltimos, ruchkamni qaytarib ber.", "pic": "↩️"}
+      ],
+      "story": [
+        ["“I am sorry,” says Out. “We need each other.”", "“Kechir, — deydi Out. — Biz bir-birimizga kerakmiz”."],
+        ["Get smiles. “OK. Let us get along!”", "Get jilmayadi. “Mayli. Kelinglar, inoq bo‘laylik!”"],
+        ["In the morning the whole world gets up. Good morning!", "Ertalab butun dunyo uyg‘onadi. Xayrli tong!"]
+      ]
+    }
+  ]
+}

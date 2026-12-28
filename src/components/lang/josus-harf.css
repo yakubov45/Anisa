@@ -1,0 +1,179 @@
+/* Josus ovi. O‘lchamlar: dizayn/html/JosusHarf.html (390×844) */
+
+.josus-sahna {
+  justify-content: flex-start;
+  gap: 16px;
+  padding-top: 24px;
+}
+
+/* ---------- Ko‘cha yozuvi ---------- */
+
+.josus-yozuv {
+  --oraliq: min(8px, calc(40px / var(--soni)));
+  flex: none;
+  display: flex;
+  justify-content: center;
+  gap: var(--oraliq);
+  padding: 20px 12px 22px;
+  border-radius: 28px;
+  background: var(--lojuvard);
+  box-shadow: 0 6px 0 var(--lojuvard-lab);
+  container-type: inline-size;
+}
+/* Uzun yozuvda (РЕСТОРАН) kataklar torayadi, bir qatordan chiqmaydi */
+.josus-yozuv span {
+  --eni: min(58px, calc((100cqw - var(--oraliq) * (var(--soni) - 1)) / var(--soni)));
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--eni);
+  height: 76px;
+  border-radius: min(16px, calc(var(--eni) * 0.3));
+  background: var(--karta);
+  font-size: min(46px, calc(var(--eni) * 0.8));
+  font-weight: 900;
+  line-height: 1;
+}
+.josus-yozuv span[data-harf-josus] {
+  position: relative;
+  background: var(--ogoh);
+  box-shadow: 0 0 0 min(5px, calc(var(--oraliq) - 1px)) var(--tilla);
+}
+
+/* ---------- Qoplonvoy va pufak ---------- */
+
+.josus-gap {
+  flex: 0 1 182px;
+  min-height: 96px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  margin-left: -10px;
+}
+.josus-gap img {
+  flex: none;
+  display: block;
+  width: auto;
+  height: 100%;
+  max-height: 182px;
+  aspect-ratio: 160 / 182;
+}
+.josus-gap p {
+  flex: 1;
+  min-width: 0;
+  align-self: center;
+  padding: 16px 18px;
+  border-radius: 26px 26px 26px 8px;
+  background: var(--karta);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.josus-gap b {
+  font-weight: 900;
+}
+
+/* ---------- Pastdagi varaq ---------- */
+
+.josus-varaq {
+  min-height: 326px;
+  gap: 16px;
+}
+.josus-varaq h1 {
+  font-size: 25px;
+  font-weight: 900;
+  line-height: 1.2;
+  text-align: center;
+}
+.josus-javoblar {
+  display: flex;
+  gap: 12px;
+}
+.josus-javoblar button {
+  flex: 1;
+  min-width: 0;
+  height: 84px;
+  padding: 0 0 6px;
+  border-radius: 24px;
+  background: #edf3fd;
+  box-shadow: 0 5px 0 #c3d8f5;
+  color: var(--siyoh);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1;
+}
+.josus-javoblar button[data-holat="bosildi"] {
+  background: var(--ogoh);
+  box-shadow: 0 0 0 4px var(--tilla);
+}
+.josus-javoblar button[data-holat="togri"] {
+  background: var(--togri-fon);
+  box-shadow: 0 0 0 4px var(--yaproq);
+  color: var(--yaproq);
+}
+.josus-izoh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 56px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+@media (max-height: 759px) and (max-width: 1023px) {
+  .josus-sahna {
+    gap: 12px;
+    padding-top: 14px;
+  }
+  .josus-yozuv {
+    padding-block: 14px 16px;
+  }
+  .josus-yozuv span {
+    height: 62px;
+  }
+  .josus-varaq {
+    min-height: 0;
+    gap: 10px;
+  }
+  .josus-javoblar button {
+    height: 66px;
+    font-size: 36px;
+  }
+  .josus-gap p {
+    padding: 12px 14px;
+    font-size: 17px;
+  }
+}
+@media (min-width: 1024px) {
+  .josus-sahna {
+    justify-content: center;
+    gap: 28px;
+  }
+  .josus-varaq {
+    min-height: 340px;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .josus-javoblar button {
+    transition: transform 200ms ease;
+  }
+  .josus-javoblar button:hover:not(:disabled) {
+    transform: translateY(-4px);
+  }
+  .josus-javoblar button:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .josus-javoblar button,
+  .josus-javoblar button:hover:not(:disabled),
+  .josus-javoblar button:active:not(:disabled) {
+    transform: none;
+    transition: none;
+  }
+}

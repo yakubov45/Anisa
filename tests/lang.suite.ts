@@ -1,7 +1,7 @@
 /** Har til uchun bitta to‘plam: lang-en va lang-ru testlari parallel yuradi. */
 import { describe, expect, test } from "vitest";
 import { langs } from "@/lang";
-import { clash, lessonWords, topicWords, type Lang } from "@/lang/pack";
+import { clash, isThing, lessonWords, phrase, topicWords, type Lang } from "@/lang/pack";
 import { ruleTopic, sentenceProblem } from "@/lang/rules";
 import * as R from "@/lang/run";
 import { kindsFor } from "@/lang/tasks";
@@ -48,6 +48,31 @@ function playOut(lp: LangProgress, topic: string, c: R.LangCtx, right: () => boo
 }
 
 function checkTask(lang: Lang, t: Task) {
+  if (t.game === "detektiv") {
+    // Hamma ishoraga faqat bitta odam to‘g‘ri keladi va u aynan javob
+    const clue = (s: string) => t.suspects!.filter((p) => p.has.some((id) => phrase(lang, lang.info.detective![p.she ? "she" : "he"], lang.word(id)) === s)).map((p) => p.id);
+    expect(t.suspects!.map((p) => p.id).filter((id) => t.say!.every((s) => clue(s).includes(id)))).toEqual([t.words[0]]);
+    expect(new Set(t.suspects!.map((p) => p.pic)).size).toBe(t.suspects!.length);
+    return;
+  }
+  if (t.game === "krossvord") {
+    const cells = new Map<string, string>();
+    for (const w of t.cross!)
+      [...w.text].forEach((l, i) => {
+        const key = w.down ? `${w.x},${w.y + i}` : `${w.x + i},${w.y}`;
+        expect(cells.get(key) ?? l, key).toBe(l);
+        cells.set(key, l);
+        for (const n of key.split(",").map(Number)) expect(n >= 0 && n < 8, key).toBe(true);
+      });
+    expect(cells.size).toBeLessThan(t.cross!.reduce((n, w) => n + w.text.length, 0));
+    return;
+  }
+  if (t.game === "bozor") {
+    expect(t.options!.every((id) => isThing(lang, lang.word(id)))).toBe(true);
+    expect(t.count).toBeGreaterThan(0);
+    expect(t.count).toBeLessThan(8);
+  }
+  if (t.game === "balon") expect(t.options!.length).toBeLessThanOrEqual(4);
   if (t.kind === "josus") {
     expect(t.options!.filter((o) => o === t.sign!.read)).toHaveLength(1);
     expect(new Set(t.options).size).toBe(t.options!.length);
@@ -229,8 +254,15 @@ export const langSuite = (code: string) =>
     expect(asked).toBe(10);
     expect(run(lp, prev.id)).toMatchObject({ right: 10, total: 10 });
     expect(R.topicOpen(lp, lang, t.id)).toBe(true);
+    // Dastlabki 6 savolning birinchi javobi xato; tuzatish qadamlari to‘g‘ri
     let k = 0;
-    lp = playOut(R.startRun(emptyLang(), prev.id, "sinov", 0, c), prev.id, c, () => k++ > 5);
+    let yangi = false;
+    const olti = () => {
+      const xato = yangi && k <= 6;
+      yangi = false;
+      return !xato;
+    };
+    lp = playOut(R.startRun(emptyLang(), prev.id, "sinov", 0, c), prev.id, c, olti, () => ((yangi = true), k++));
     expect(R.topicOpen(lp, lang, t.id)).toBe(false);
   });
 

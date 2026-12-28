@@ -14,7 +14,11 @@
         {"w": "it", "ipa": "ɪt", "pos": "pron", "uz": "u (narsa/hayvon)", "ex": "*It* is a big box.", "exUz": "Bu katta quti.", "pic": "📦"},
         {"w": "we", "ipa": "wiː", "pos": "pron", "uz": "biz", "ex": "*We* are good friends.", "exUz": "Biz yaxshi do‘stlarmiz.", "pic": "🧑‍🤝‍🧑"}
       ],
-      "story": [] },
+      "story": [
+        ["Tom sees a cat on the bed.", "Tom karavotda mushukni ko‘radi."],
+        ["“You are in my bed!” says Tom.", "“Sen mening karavotimdasan!” — deydi Tom."],
+        ["“No,” says the cat. “We are in our bed.”", "“Yo‘q, — deydi mushuk. — Biz o‘zimizning karavotdamiz”."]
+      ] },
     { "words": [
         {"w": "they", "ipa": "ðeɪ", "pos": "pron", "uz": "ular", "ex": "*They* are at school.", "exUz": "Ular maktabda.", "pic": "👥"},
         {"w": "me", "ipa": "miː", "pos": "pron", "uz": "meni, menga", "ex": "Please help *me* now.", "exUz": "Iltimos, menga hozir yordam ber."},
@@ -23,7 +27,11 @@
         {"w": "us", "ipa": "ʌs", "pos": "pron", "uz": "bizni, bizga", "ex": "Come with *us* to the park.", "exUz": "Biz bilan parkka yur."},
         {"w": "them", "ipa": "ðem", "pos": "pron", "uz": "ularni, ularga", "ex": "I see *them* every day.", "exUz": "Men ularni har kuni ko‘raman."}
       ],
-      "story": [] },
+      "story": [
+        ["The cat has two friends. They are mice!", "Mushukning ikki do‘sti bor. Ular sichqonlar!"],
+        ["Tom looks at them. They look at him.", "Tom ularga qaraydi. Ular Tomga qaraydi."],
+        ["“Give us cheese, please!” they say.", "“Bizga pishloq bering, iltimos!” — deyishadi ular."]
+      ] },
     { "words": [
         {"w": "my", "ipa": "maɪ", "pos": "det", "uz": "mening", "ex": "This is *my* room.", "exUz": "Bu mening xonam."},
         {"w": "your", "ipa": "jɔː", "pos": "det", "uz": "sening, sizning", "ex": "Is this *your* book?", "exUz": "Bu sening kitobingmi?"},
@@ -32,7 +40,11 @@
         {"w": "their", "ipa": "ðeə", "pos": "det", "uz": "ularning", "ex": "This is *their* car.", "exUz": "Bu ularning mashinasi."},
         {"w": "this", "ipa": "ðɪs", "pos": "det", "uz": "bu", "ex": "*This* is my mother.", "exUz": "Bu mening onam.", "pic": "👇"}
       ],
-      "story": [] },
+      "story": [
+        ["“This is my cheese,” says Tom.", "“Bu mening pishlog‘im”, — deydi Tom."],
+        ["“It is our cheese now,” say the mice.", "“Endi bu bizning pishlog‘imiz”, — deydi sichqonlar."],
+        ["They eat and eat!", "Ular yeb to‘ymayapti!"]
+      ] },
     { "words": [
         {"w": "that", "ipa": "ðæt", "pos": "det", "uz": "u, o‘sha", "ex": "*That* is a big tree.", "exUz": "U katta daraxt.", "pic": "👉"},
         {"w": "these", "ipa": "ðiːz", "pos": "det", "uz": "bular", "ex": "*These* are my friends.", "exUz": "Bular mening do‘stlarim."},
@@ -41,7 +53,11 @@
         {"w": "some", "ipa": "sʌm", "pos": "det", "uz": "ba’zi, bir oz", "ex": "I want *some* water, please.", "exUz": "Menga biroz suv bering, iltimos."},
         {"w": "any", "ipa": "ˈeni", "pos": "det", "uz": "har qanday, biror", "ex": "Do you have *any* milk?", "exUz": "Senda biror sut bormi?"}
       ],
-      "story": [] },
+      "story": [
+        ["“I want some bread too,” says the cat.", "“Menga ham ozgina non kerak”, — deydi mushuk."],
+        ["“This bread or that bread?” asks Tom.", "“Bu nonmi yoki anavi nonmi?” — so‘raydi Tom."],
+        ["“All of it!” says the cat.", "“Hammasi!” — deydi mushuk."]
+      ] },
     { "words": [
         {"w": "many", "ipa": "ˈmeni", "pos": "det", "uz": "ko‘p (sanaladigan)", "ex": "She has *many* books.", "exUz": "Uning ko‘p kitobi bor."},
         {"w": "much", "ipa": "mʌtʃ", "pos": "det", "uz": "ko‘p (sanalmaydigan)", "ex": "I do not have *much* time.", "exUz": "Mening ko‘p vaqtim yo‘q."},
@@ -50,7 +66,11 @@
         {"w": "when", "ipa": "wen", "pos": "adv", "uz": "qachon", "ex": "*When* is your lesson?", "exUz": "Darsing qachon?", "pic": "⏰"},
         {"w": "why", "ipa": "waɪ", "pos": "adv", "uz": "nega, nima uchun", "ex": "*Why* are you sad?", "exUz": "Nega xafasan?", "pic": "❓"}
       ],
-      "story": [] },
+      "story": [
+        ["“How many mice are in my house?” asks Tom.", "“Uyimda nechta sichqon bor?” — so‘raydi Tom."],
+        ["“Not many,” says the cat. “Only fifty.”", "“Ko‘p emas, — deydi mushuk. — Atigi ellikta”."],
+        ["“Fifty? Why?” “You have good cheese!”", "“Ellikta? Nega?” “Pishlog‘ing yaxshi-da!”"]
+      ] },
     { "words": [
         {"w": "which", "ipa": "wɪtʃ", "pos": "det", "uz": "qaysi", "ex": "*Which* bag is yours?", "exUz": "Qaysi sumka seniki?"},
         {"w": "whose", "ipa": "huːz", "pos": "det", "uz": "kimning", "ex": "*Whose* book is this?", "exUz": "Bu kimning kitobi?"},
@@ -59,7 +79,11 @@
         {"w": "at", "ipa": "æt", "pos": "prep", "uz": "-da (joy/vaqt)", "ex": "My mother is *at* work.", "exUz": "Onam ishda."},
         {"w": "to", "ipa": "tuː", "pos": "prep", "uz": "-ga", "ex": "We go *to* school.", "exUz": "Biz maktabga boramiz.", "pic": "➡️"}
       ],
-      "story": [] },
+      "story": [
+        ["The mice live in a box under the table.", "Sichqonlar stol tagidagi qutida yashaydi."],
+        ["“Whose box is it?” asks Tom.", "“Bu kimning qutisi?” — so‘raydi Tom."],
+        ["It is the box with his birthday cake!", "Bu uning tug‘ilgan kun torti solingan quti!"]
+      ] },
     { "words": [
         {"w": "with", "ipa": "wɪð", "pos": "prep", "uz": "bilan", "ex": "I play *with* my brother.", "exUz": "Men ukam bilan o‘ynayman."},
         {"w": "without", "ipa": "wɪˈðaʊt", "pos": "prep", "uz": "-siz", "ex": "I drink tea *without* sugar.", "exUz": "Men choyni shakarsiz ichaman."},
@@ -68,7 +92,11 @@
         {"w": "under", "ipa": "ˈʌndə", "pos": "prep", "uz": "ostida", "ex": "The ball is *under* the bed.", "exUz": "Koptok karavot ostida."},
         {"w": "near", "ipa": "nɪə", "pos": "prep", "uz": "yaqinida", "ex": "The shop is *near* my house.", "exUz": "Do‘kon uyim yaqinida.", "near": ["next to"]}
       ],
-      "story": [] },
+      "story": [
+        ["Tom opens the box. It is without cake now.", "Tom qutini ochadi. Endi unda tort yo‘q."],
+        ["But there is a letter for him.", "Lekin unda Tomga xat bor."],
+        ["“Look under the bed!” it says.", "“Karavot tagiga qara!” — deyilgan unda."]
+      ] },
     { "words": [
         {"w": "and", "ipa": "ænd", "pos": "conj", "uz": "va", "ex": "My mother *and* father are here.", "exUz": "Onam va otam shu yerda.", "pic": "➕"},
         {"w": "but", "ipa": "bʌt", "pos": "conj", "uz": "lekin, ammo", "ex": "It is old *but* good.", "exUz": "U eski, lekin yaxshi.", "near": ["however", "nevertheless", "nonetheless"]},
@@ -76,7 +104,11 @@
         {"w": "because", "ipa": "bɪˈkɒz", "pos": "conj", "uz": "chunki", "ex": "I am happy *because* you are here.", "exUz": "Baxtliman, chunki sen shu yerdasan."},
         {"w": "so", "ipa": "səʊ", "pos": "conj", "uz": "shuning uchun", "ex": "I am late, *so* I run.", "exUz": "Kechikdim, shuning uchun yuguraman.", "near": ["accordingly", "as a result", "consequently", "therefore"]}
       ],
-      "story": [] },
+      "story": [
+        ["Tom looks, but it is dark.", "Tom qaraydi, lekin u yer qorong‘i."],
+        ["Then he hears a song, because fifty mice sing!", "Keyin qo‘shiq eshitadi, chunki ellikta sichqon kuylayapti!"],
+        ["There is a new cake, and it is very big.", "U yerda yangi tort bor, u juda katta."]
+      ] },
     { "words": [
         {"w": "hi", "ipa": "haɪ", "pos": "int", "uz": "salom (norasmiy)", "ex": "*Hi*, my name is Tom!", "exUz": "Salom, mening ismim Tom!", "pic": "👋", "near": ["hello"]},
         {"w": "bye", "ipa": "baɪ", "pos": "int", "uz": "xayr (norasmiy)", "ex": "*Bye*, my dear friend!", "exUz": "Xayr, aziz do‘stim!", "near": ["goodbye"]},
@@ -84,7 +116,11 @@
         {"w": "see you later", "ipa": "siː juː ˈleɪtə", "pos": "phr", "uz": "keyinroq ko‘rishamiz", "ex": "*See you later*, my friend!", "exUz": "Keyinroq ko‘rishamiz, do‘stim!"},
         {"w": "how are you", "ipa": "haʊ ɑː juː", "pos": "phr", "uz": "qalaysiz, ahvolingiz qanday", "ex": "Hello, *how are you*, Anna?", "exUz": "Salom, ahvoling qanday, Anna?"}
       ],
-      "story": [] },
+      "story": [
+        ["“Hi, Tom! How are you?” say the mice.", "“Salom, Tom! Qalaysan?” — deyishadi sichqonlar."],
+        ["They eat, dance and play all evening.", "Ular butun oqshom yeb-ichib, raqsga tushib o‘ynashadi."],
+        ["“Bye! See you later!” Tom loves his new friends.", "“Xayr! Ko‘rishguncha!” Tom yangi do‘stlarini yaxshi ko‘radi."]
+      ] },
     { "words": [
         {"w": "nice to meet you", "ipa": "naɪs tə miːt juː", "pos": "phr", "uz": "tanishganimdan xursandman", "ex": "Hello, *nice to meet you*!", "exUz": "Salom, tanishganimdan xursandman!", "pic": "🤝"},
         {"w": "thanks", "ipa": "θæŋks", "pos": "n", "uz": "rahmat (qisqa)", "ex": "*Thanks* for your help!", "exUz": "Yordaming uchun rahmat!", "pic": "🙏", "near": ["thank you"]},

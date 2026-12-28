@@ -14,7 +14,11 @@
         {"w": "glue", "ipa": "ɡluː", "pos": "n", "uz": "yelim", "ex": "I need *glue* and paper.", "exUz": "Menga yelim va qog‘oz kerak.", "pic": "🧴"},
         {"w": "backpack", "ipa": "ˈbækpæk", "pos": "n", "uz": "ryukzak", "ex": "My *backpack* is very big.", "exUz": "Ryukzagim juda katta.", "pic": "🎒"}
       ],
-      "story": [] },
+      "story": [
+        ["There is a yellow pencil in Tom’s backpack.", "Tomning ryukzagida sariq qalam bor."],
+        ["It can draw without a hand!", "U qo‘lsiz chiza oladi!"],
+        ["It draws a cat in his notebook.", "U daftariga mushuk chizadi."]
+      ] },
     { "words": [
         {"w": "board", "ipa": "bɔːd", "pos": "n", "uz": "doska", "ex": "The teacher writes on the *board*.", "exUz": "O‘qituvchi doskaga yozadi."},
         {"w": "desk", "ipa": "desk", "pos": "n", "uz": "parta", "ex": "The book is on my *desk*.", "exUz": "Kitob partam ustida."},
@@ -23,7 +27,11 @@
         {"w": "word", "ipa": "wɜːd", "pos": "n", "uz": "so‘z", "ex": "This is a new *word*.", "exUz": "Bu yangi so‘z.", "pic": "🔤"},
         {"w": "page", "ipa": "peɪdʒ", "pos": "n", "uz": "sahifa", "ex": "Open the book at *page* ten.", "exUz": "Kitobning o‘ninchi sahifasini och.", "pic": "📄"}
       ],
-      "story": [] },
+      "story": [
+        ["The cat walks from page to page.", "Mushuk sahifadan sahifaga yuradi."],
+        ["It sits on a word and sleeps.", "U so‘z ustiga o‘tirib uxlaydi."],
+        ["“Where is my word?” asks the teacher.", "“So‘zim qani?” — so‘raydi o‘qituvchi."]
+      ] },
     { "words": [
         {"w": "toy", "ipa": "tɔɪ", "pos": "n", "uz": "o‘yinchoq", "ex": "This *toy* is for my brother.", "exUz": "Bu o‘yinchoq ukam uchun.", "pic": "🧸🚂"},
         {"w": "ball", "ipa": "bɔːl", "pos": "n", "uz": "koptok", "ex": "The *ball* is under the table.", "exUz": "Koptok stol ostida.", "pic": "⚽"},
@@ -32,7 +40,11 @@
         {"w": "kite", "ipa": "kaɪt", "pos": "n", "uz": "varrak", "ex": "The *kite* is in the sky.", "exUz": "Varrak osmonda.", "pic": "🪁"},
         {"w": "balloon", "ipa": "bəˈluːn", "pos": "n", "uz": "havo shari", "ex": "I have a red *balloon*.", "exUz": "Menda qizil shar bor.", "pic": "🎈"}
       ],
-      "story": [] },
+      "story": [
+        ["The pencil draws a ball for the cat.", "Qalam mushukka koptok chizadi."],
+        ["Then it draws a kite and a balloon.", "Keyin varrak va shar chizadi."],
+        ["The cat takes the balloon and flies away!", "Mushuk sharni oladi-da, uchib ketadi!"]
+      ] },
     { "words": [
         {"w": "puzzle", "ipa": "ˈpʌzl", "pos": "n", "uz": "pazl, boshqotirma", "ex": "This *puzzle* is not easy.", "exUz": "Bu pazl oson emas.", "pic": "🧩"},
         {"w": "drum", "ipa": "drʌm", "pos": "n", "uz": "baraban", "ex": "My brother plays the *drum*.", "exUz": "Ukam baraban chaladi.", "pic": "🥁"},
@@ -41,7 +53,11 @@
         {"w": "prize", "ipa": "praɪz", "pos": "n", "uz": "sovrin", "ex": "The *prize* is for you!", "exUz": "Sovrin senga!", "pic": "🏆"},
         {"w": "flag", "ipa": "flæɡ", "pos": "n", "uz": "bayroq", "ex": "Our *flag* is beautiful.", "exUz": "Bayrog‘imiz chiroyli.", "pic": "🏁"}
       ],
-      "story": [] },
+      "story": [
+        ["“Come back!” says Tom.", "“Qaytib kel!” — deydi Tom."],
+        ["The pencil draws a big snowman with a drum.", "Qalam nog‘orali katta qorbobo chizadi."],
+        ["Boom! The cat comes back to see it.", "Bum! Mushuk uni ko‘rgani qaytib keladi."]
+      ] },
     { "words": [
         {"w": "break", "ipa": "breɪk", "pos": "n", "uz": "tanaffus, sindirmoq", "ex": "We play at the *break*.", "exUz": "Biz tanaffusda o‘ynaymiz."},
         {"w": "circle", "ipa": "ˈsɜːkl", "pos": "n", "uz": "doira", "ex": "Draw a big *circle*.", "exUz": "Katta doira chiz.", "pic": "⭕", "near": ["round"]},

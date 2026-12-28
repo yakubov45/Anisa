@@ -14,7 +14,11 @@
         {"w": "interview", "ipa": "ˈɪntəvjuː", "pos": "n", "uz": "suhbat (intervyu)", "ex": "My *interview* is on Monday.", "exUz": "Suhbatim dushanba kuni.", "pic": "🎙️"},
         {"w": "application", "ipa": "ˌæplɪˈkeɪʃn", "pos": "n", "uz": "ariza, ilova", "ex": "Send your *application* by email.", "exUz": "Arizangni elektron pochta orqali yubor."}
       ],
-      "story": [] },
+      "story": [
+        ["Momo the monkey is looking for a career.", "Maymun Momo o‘ziga kasb qidiryapti."],
+        ["She writes an application to a bank.", "U bankka ariza yozadi."],
+        ["Skills: climbing, dancing, eating bananas.", "Ko‘nikmalar: tirmashish, raqs, banan yeyish."]
+      ] },
     { "words": [
         {"w": "employer", "ipa": "ɪmˈplɔɪə", "pos": "n", "uz": "ish beruvchi", "ex": "My *employer* is very kind.", "exUz": "Ish beruvchim juda mehribon."},
         {"w": "employee", "ipa": "ɪmˈplɔɪiː", "pos": "n", "uz": "xodim", "ex": "Every *employee* has a card.", "exUz": "Har bir xodimda karta bor.", "near": ["workforce"]},
@@ -23,7 +27,11 @@
         {"w": "project", "ipa": "ˈprɒdʒekt", "pos": "n", "uz": "loyiha", "ex": "Our school *project* is ready.", "exUz": "Maktab loyihamiz tayyor."},
         {"w": "deadline", "ipa": "ˈdedlaɪn", "pos": "n", "uz": "oxirgi muddat", "ex": "The *deadline* is tomorrow.", "exUz": "Oxirgi muddat — ertaga.", "pic": "⌛"}
       ],
-      "story": [] },
+      "story": [
+        ["The manager reads it twice.", "Menejer uni ikki marta o‘qiydi."],
+        ["“Our department has never had a monkey,” he says.", "“Bo‘limimizda hech maymun bo‘lmagan”, — deydi u."],
+        ["“Then I will be the best one!” says Momo.", "“Unda eng zo‘ri men bo‘laman!” — deydi Momo."]
+      ] },
     { "words": [
         {"w": "promotion", "ipa": "prəˈməʊʃn", "pos": "n", "uz": "lavozim ko‘tarilishi, targ‘ibot", "ex": "He is happy about his *promotion*.", "exUz": "U lavozimi ko‘tarilganidan xursand."},
         {"w": "qualification", "ipa": "ˌkwɒlɪfɪˈkeɪʃn", "pos": "n", "uz": "malaka", "ex": "This job needs a *qualification*.", "exUz": "Bu ish uchun malaka kerak."},
@@ -32,7 +40,11 @@
         {"w": "education", "ipa": "ˌedʒuˈkeɪʃn", "pos": "n", "uz": "ta’lim", "ex": "Good *education* is important.", "exUz": "Yaxshi ta’lim muhim.", "pic": "🎓"},
         {"w": "degree", "ipa": "dɪˈɡriː", "pos": "n", "uz": "diplom, daraja", "ex": "She has a *degree* in music.", "exUz": "Uning musiqa bo‘yicha diplomi bor."}
       ],
-      "story": [] },
+      "story": [
+        ["On the first day she eats the project.", "Birinchi kuni u loyihani yeb qo‘yadi."],
+        ["“It looked like a banana!” she explains.", "“U bananga o‘xshardi!” — deb tushuntiradi."],
+        ["She needs more knowledge.", "Unga ko‘proq bilim kerak."]
+      ] },
     { "words": [
         {"w": "certificate", "ipa": "səˈtɪfɪkət", "pos": "n", "uz": "sertifikat", "ex": "I have a *certificate* for swimming.", "exUz": "Menda suzish sertifikati bor.", "pic": "📜"},
         {"w": "course", "ipa": "kɔːs", "pos": "n", "uz": "kurs", "ex": "This English *course* is short.", "exUz": "Bu ingliz tili kursi qisqa."},
@@ -41,7 +53,11 @@
         {"w": "assignment", "ipa": "əˈsaɪnmənt", "pos": "n", "uz": "topshiriq", "ex": "This *assignment* is for Friday.", "exUz": "Bu topshiriq juma uchun."},
         {"w": "goal", "ipa": "ɡəʊl", "pos": "n", "uz": "maqsad", "ex": "My *goal* is to learn English.", "exUz": "Maqsadim — ingliz tilini o‘rganish.", "pic": "🥅", "near": ["target"]}
       ],
-      "story": [] },
+      "story": [
+        ["Momo takes a course about banks.", "Momo banklar haqida kursga boradi."],
+        ["After every lecture she asks ten questions.", "Har ma’ruzadan keyin o‘nta savol beradi."],
+        ["Her goal is a real certificate.", "Maqsadi — haqiqiy sertifikat."]
+      ] },
     { "words": [
         {"w": "target", "ipa": "ˈtɑːɡɪt", "pos": "n", "uz": "nishon, ko‘zlangan maqsad", "ex": "Our *target* is ten words a day.", "exUz": "Ko‘zlagan maqsadimiz — kuniga o‘nta so‘z.", "pic": "🎯🏹", "near": ["goal"]},
         {"w": "success", "ipa": "səkˈses", "pos": "n", "uz": "muvaffaqiyat", "ex": "Hard work brings *success*.", "exUz": "Mehnat muvaffaqiyat keltiradi.", "pic": "🏆"},
@@ -50,7 +66,11 @@
         {"w": "progress", "ipa": "ˈprəʊɡres", "pos": "n", "uz": "taraqqiyot, siljish", "ex": "You are making good *progress*.", "exUz": "Sen yaxshi siljiyapsan.", "pic": "📊"},
         {"w": "result", "ipa": "rɪˈzʌlt", "pos": "n", "uz": "natija", "ex": "The *result* of the test is good.", "exUz": "Test natijasi yaxshi.", "near": ["consequence", "effect", "impact", "outcome"]}
       ],
-      "story": [] },
+      "story": [
+        ["One night a thief climbs into the bank.", "Bir kecha bankka o‘g‘ri tushadi."],
+        ["Nobody can catch him on the roof.", "Tomda uni hech kim tuta olmaydi."],
+        ["Nobody? Momo makes one effort and one big jump!", "Hech kimmi? Momo bir harakat qilib, katta sakraydi!"]
+      ] },
     { "words": [
         {"w": "reason", "ipa": "ˈriːzn", "pos": "n", "uz": "sabab", "ex": "What is the *reason* for this?", "exUz": "Buning sababi nima?", "near": ["cause", "factor"]},
         {"w": "cause", "ipa": "kɔːz", "pos": "n", "uz": "sababchi, omil", "ex": "The *cause* of the fire is simple.", "exUz": "Yong‘inning sababchisi oddiy.", "near": ["factor", "reason"]},
@@ -58,7 +78,11 @@
         {"w": "solution", "ipa": "səˈluːʃn", "pos": "n", "uz": "yechim", "ex": "We need a *solution* quickly.", "exUz": "Bizga tez yechim kerak.", "pic": "🗝️"},
         {"w": "decision", "ipa": "dɪˈsɪʒn", "pos": "n", "uz": "qaror", "ex": "It was a difficult *decision*.", "exUz": "Bu qiyin qaror edi."}
       ],
-      "story": [] },
+      "story": [
+        ["The thief throws the money away. The effect is wonderful!", "O‘g‘ri pulni tashlab yuboradi. Natija ajoyib!"],
+        ["It is raining money in the street.", "Ko‘chada puldan “yomg‘ir” yog‘yapti."],
+        ["People bring back every dollar.", "Odamlar har bir dollarni qaytarib olib kelishadi."]
+      ] },
     { "words": [
         {"w": "choice", "ipa": "tʃɔɪs", "pos": "n", "uz": "tanlov", "ex": "You have a *choice*: tea or milk.", "exUz": "Tanlov bor: choy yoki sut.", "near": ["alternative"]},
         {"w": "opinion", "ipa": "əˈpɪnjən", "pos": "n", "uz": "fikr", "ex": "What is your *opinion*?", "exUz": "Sening fikring qanday?", "pic": "💭", "near": ["approach", "attitude", "perspective"]},
@@ -66,7 +90,11 @@
         {"w": "suggestion", "ipa": "səˈdʒestʃən", "pos": "n", "uz": "taklif", "ex": "That is a very good *suggestion*.", "exUz": "Bu juda yaxshi taklif."},
         {"w": "argument", "ipa": "ˈɑːɡjumənt", "pos": "n", "uz": "bahs, dalil", "ex": "They had an *argument* about money.", "exUz": "Ular pul haqida bahslashishdi."}
       ],
-      "story": [] },
+      "story": [
+        ["“In my opinion, you are a hero,” says the manager.", "“Menimcha, sen qahramonsan”, — deydi menejer."],
+        ["“You have a choice: money or bananas?”", "“Tanlov senda: pulmi, bananmi?”"],
+        ["There was no argument about it!", "Bu haqda bahs ham bo‘lmadi!"]
+      ] },
     { "words": [
         {"w": "discussion", "ipa": "dɪˈskʌʃn", "pos": "n", "uz": "muhokama", "ex": "Our *discussion* was interesting.", "exUz": "Muhokamamiz qiziqarli bo‘ldi.", "pic": "🗨️"},
         {"w": "agreement", "ipa": "əˈɡriːmənt", "pos": "n", "uz": "kelishuv", "ex": "We have an *agreement* now.", "exUz": "Endi bizda kelishuv bor.", "pic": "🤝"},

@@ -1,0 +1,87 @@
+{
+  "id": "tarix",
+  "level": "B1",
+  "order": 58,
+  "title": "Tarix",
+  "pic": "🏛️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "век", "ipa": "vʲek", "pos": "n", "uz": "asr", "ex": "Два́дцать пе́рвый *век* — вре́мя ро́ботов.", "exUz": "Yigirma birinchi asr — robotlar davri.", "pic": "🕰️", "g": "m", "pl": "века́"},
+        {"w": "эпо́ха", "ipa": "ɪˈpoxə", "pos": "n", "uz": "davr", "ex": "Э́то была́ вели́кая *эпо́ха*.", "exUz": "Bu buyuk davr edi.", "pic": "⌛", "g": "f", "pl": "эпо́хи"},
+        {"w": "про́шлое", "ipa": "ˈproʂɫəje", "pos": "n", "uz": "o‘tmish", "ex": "Ба́бушка по́мнит *про́шлое*.", "exUz": "Buvim o‘tmishni eslaydi.", "pic": "📷", "g": "n"},
+        {"w": "собы́тие", "ipa": "sɐˈbɨtʲɪje", "pos": "n", "uz": "voqea", "ex": "Э́то ва́жное *собы́тие* для го́рода.", "exUz": "Bu shahar uchun muhim voqea.", "pic": "📰", "g": "n", "pl": "собы́тия"},
+        {"w": "да́та", "ipa": "ˈdatə", "pos": "n", "uz": "sana", "ex": "Кака́я сего́дня *да́та*?", "exUz": "Bugun qaysi sana?", "pic": "📅", "g": "f", "pl": "да́ты"},
+        {"w": "дре́вность", "ipa": "ˈdrʲevnəstʲ", "pos": "n", "uz": "qadimiyat", "ex": "Э́та ча́шка — настоя́щая *дре́вность*.", "exUz": "Bu piyola — haqiqiy qadimiy buyum.", "pic": "🏺", "g": "f", "pl": "дре́вности"}
+      ],
+      "story": [["На ры́нке шум: ковры́, шёлк, верблю́ды.", "Bozor gavjum: gilamlar, ipak, tuyalar."], ["«Како́й сейча́с век?» — «Са́мый лу́чший!»", "“Hozir qaysi asr?” — “Eng zo‘ri!”"], ["На ба́шне сиди́т астроно́м с дли́нной бородо́й.", "Minorada uzun soqolli astronom o‘tiribdi."]] },
+    { "words": [
+        {"w": "царь", "ipa": "tsarʲ", "pos": "n", "uz": "podsho", "ex": "Ру́сский *царь* жил во дворце́.", "exUz": "Rus podshosi saroyda yashagan.", "pic": "👑", "g": "m", "pl": "цари́"},
+        {"w": "импера́тор", "ipa": "ɪmpʲɪˈratər", "pos": "n", "uz": "imperator", "ex": "*Импера́тор* постро́ил дли́нную сте́ну.", "exUz": "Imperator uzun devor qurdirgan.", "pic": "🏯", "g": "m", "pl": "импера́торы"},
+        {"w": "прави́тель", "ipa": "prɐˈvʲitʲɪlʲ", "pos": "n", "uz": "hukmdor", "ex": "Улугбе́к — *прави́тель* и учёный.", "exUz": "Ulug‘bek — hukmdor va olim.", "pic": "🔭", "g": "m", "pl": "прави́тели"},
+        {"w": "полково́дец", "ipa": "pəɫkɐˈvodʲɪts", "pos": "n", "uz": "sarkarda", "ex": "Ами́р Тему́р — вели́кий *полково́дец*.", "exUz": "Amir Temur — buyuk sarkarda.", "pic": "🐎", "g": "m", "pl": "полково́дцы"},
+        {"w": "цари́ца", "ipa": "tsɐˈrʲitsə", "pos": "n", "uz": "malika, podsho ayol", "ex": "*Цари́ца* но́сит тяжёлую коро́ну.", "exUz": "Malika og‘ir toj taqadi.", "pic": "👸", "g": "f", "pl": "цари́цы"},
+        {"w": "пре́док", "ipa": "ˈprʲedək", "pos": "n", "uz": "ajdod", "ex": "Мой *пре́док* был пе́карем.", "exUz": "Ajdodim novvoy bo‘lgan.", "pic": "👴", "g": "m", "pl": "пре́дки"}
+      ],
+      "story": [["Э́то прави́тель Улугбе́к! Он счита́ет звёзды.", "Bu hukmdor Ulug‘bek! U yulduzlarni sanayapti."], ["«Ты́сяча восемна́дцать... А э́то что?»", "“Ming o‘n sakkiz... Bu nimasi?”"], ["Он ви́дит в не́бе на́шу ста́нцию!", "U osmonda bizning stansiyani ko‘rdi!"]] },
+    { "words": [
+        {"w": "импе́рия", "ipa": "ɪmˈpʲerʲɪjə", "pos": "n", "uz": "imperiya", "ex": "Э́то была́ огро́мная *импе́рия*.", "exUz": "Bu ulkan imperiya edi.", "pic": "🗺️", "g": "f", "pl": "импе́рии"},
+        {"w": "госуда́рство", "ipa": "ɡəsʊˈdarstvə", "pos": "n", "uz": "davlat", "ex": "Узбекиста́н — незави́симое *госуда́рство*.", "exUz": "O‘zbekiston — mustaqil davlat.", "pic": "🏛️", "g": "n", "pl": "госуда́рства"},
+        {"w": "незави́симость", "ipa": "nʲɪzɐˈvʲisʲɪməstʲ", "pos": "n", "uz": "mustaqillik", "ex": "Пе́рвого сентября́ мы пра́зднуем *незави́симость*.", "exUz": "Birinchi sentabrda mustaqillikni bayram qilamiz.", "pic": "🎆", "g": "f"},
+        {"w": "респу́блика", "ipa": "rʲɪsˈpublʲɪkə", "pos": "n", "uz": "respublika", "ex": "На́ша страна́ — *респу́блика*.", "exUz": "Mamlakatimiz — respublika.", "pic": "🇺🇿", "g": "f", "pl": "респу́блики"},
+        {"w": "президе́нт", "ipa": "prʲɪzʲɪˈdʲent", "pos": "n", "uz": "prezident", "ex": "*Президе́нт* поздра́вил всех дете́й.", "exUz": "Prezident hamma bolalarni tabrikladi.", "pic": "🎙️", "g": "m", "pl": "президе́нты"},
+        {"w": "парла́мент", "ipa": "pɐrˈɫamʲɪnt", "pos": "n", "uz": "parlament", "ex": "*Парла́мент* обсужда́ет но́вый зако́н.", "exUz": "Parlament yangi qonunni muhokama qilyapti.", "pic": "🏛️", "g": "m", "pl": "парла́менты"}
+      ],
+      "story": [["«Э́то не звезда́, э́то наш дом», — говори́т Мо́мик.", "“Bu yulduz emas, bizning uyimiz”, — deydi Momiq."], ["Астроно́м не смеётся. Он ду́мает.", "Astronom kulmadi. U o‘ylab qoldi."], ["«Дом на не́бе... Покажи́те мне его́!»", "“Osmondagi uy... Menga uni ko‘rsating!”"]] },
+    { "words": [
+        {"w": "война́", "ipa": "vɐjˈna", "pos": "n", "uz": "urush", "ex": "*Война́* зако́нчилась, пришёл мир.", "exUz": "Urush tugadi, tinchlik keldi.", "pic": "🕊️", "g": "f", "pl": "во́йны"},
+        {"w": "а́рмия", "ipa": "ˈarmʲɪjə", "pos": "n", "uz": "armiya", "ex": "У царя́ была́ больша́я *а́рмия*.", "exUz": "Podshoning katta armiyasi bor edi.", "pic": "🪖", "g": "f", "pl": "а́рмии"},
+        {"w": "солда́т", "ipa": "sɐɫˈdat", "pos": "n", "uz": "askar", "ex": "*Солда́т* пи́шет письмо́ ма́ме.", "exUz": "Askar onasiga xat yozyapti.", "pic": "💂", "g": "m", "pl": "солда́ты"},
+        {"w": "би́тва", "ipa": "ˈbʲitvə", "pos": "n", "uz": "jang", "ex": "Больша́я *би́тва* была́ у реки́.", "exUz": "Katta jang daryo bo‘yida bo‘lgan.", "pic": "⚔️", "g": "f", "pl": "би́твы"},
+        {"w": "револю́ция", "ipa": "rʲɪvɐˈlʲʉtsɨjə", "pos": "n", "uz": "inqilob", "ex": "В стране́ начала́сь *револю́ция*.", "exUz": "Mamlakatda inqilob boshlandi.", "pic": "🚩", "g": "f", "pl": "револю́ции"}
+      ],
+      "story": [["Но у го́рода стои́т чужа́я а́рмия.", "Lekin shahar yonida begona armiya turibdi."], ["«За́втра бу́дет би́тва», — говори́т охра́нник.", "“Ertaga jang bo‘ladi”, — deydi soqchi."], ["Ёжик говори́т: «У меня́ есть план».", "Tipratikan: “Menda reja bor”."]] },
+    { "words": [
+        {"w": "архео́лог", "ipa": "ɐrxʲɪˈoɫək", "pos": "n", "uz": "arxeolog", "ex": "*Архео́лог* нашёл ста́рую ча́шку.", "exUz": "Arxeolog eski piyola topdi.", "pic": "🏺", "g": "m", "pl": "архео́логи"},
+        {"w": "раско́пки", "ipa": "rɐsˈkopkʲɪ", "pos": "n", "uz": "qazishmalar", "ex": "Ле́том иду́т *раско́пки* в пусты́не.", "exUz": "Yozda cho‘lda qazishmalar bo‘ladi.", "pic": "⛏️", "g": "pl"},
+        {"w": "клад", "ipa": "kɫat", "pos": "n", "uz": "xazina", "ex": "Под де́ревом лежи́т *клад*.", "exUz": "Daraxt tagida xazina yotibdi.", "pic": "💰", "g": "m", "pl": "кла́ды"},
+        {"w": "ру́ины", "ipa": "ˈruɪnɨ", "pos": "n", "uz": "xarobalar", "ex": "Э́то *ру́ины* дре́внего го́рода.", "exUz": "Bu qadimgi shahar xarobalari.", "pic": "🏚️", "g": "pl"},
+        {"w": "ру́копись", "ipa": "ˈrukəpʲɪsʲ", "pos": "n", "uz": "qo‘lyozma", "ex": "В музе́е лежи́т ста́рая *ру́копись*.", "exUz": "Muzeyda eski qo‘lyozma bor.", "pic": "📜", "g": "f", "pl": "ру́кописи"},
+        {"w": "архи́в", "ipa": "ɐrˈxʲif", "pos": "n", "uz": "arxiv", "ex": "В на́шем го́роде есть ста́рый *архи́в*.", "exUz": "Shahrimizda eski arxiv bor.", "pic": "🗃️", "g": "m", "pl": "архи́вы"}
+      ],
+      "story": [["Но́чью сто ёжиков иду́т к чужо́й а́рмии.", "Tunda yuzta tipratikan begona armiya tomon yurdi."], ["Они́ едя́т весь хлеб и всю ка́шу!", "Ular hamma non va bo‘tqani yeb qo‘yishdi!"], ["У́тром голо́дные солда́ты ухо́дят домо́й.", "Ertalab och askarlar uyiga ketdi."]] },
+    { "words": [
+        {"w": "крестья́нин", "ipa": "krʲɪsˈtʲjanʲɪn", "pos": "n", "uz": "dehqon", "ex": "*Крестья́нин* сажа́ет лук и морко́вь.", "exUz": "Dehqon piyoz va sabzi ekyapti.", "pic": "🌾", "g": "m", "pl": "крестья́не"},
+        {"w": "торго́вец", "ipa": "tɐrˈɡovʲɪts", "pos": "n", "uz": "savdogar", "ex": "*Торго́вец* везёт шёлк на верблю́дах.", "exUz": "Savdogar tuyalarda ipak olib ketyapti.", "pic": "🐪", "g": "m", "pl": "торго́вцы"},
+        {"w": "карава́н", "ipa": "kərɐˈvan", "pos": "n", "uz": "karvon", "ex": "Че́рез пусты́ню идёт *карава́н*.", "exUz": "Cho‘ldan karvon o‘tyapti.", "pic": "🐫", "g": "m", "pl": "карава́ны"},
+        {"w": "Вели́кий шёлковый путь", "ipa": "vʲɪˈlʲikʲɪj ˈʂoɫkəvɨj putʲ", "pos": "phr", "uz": "Buyuk ipak yo‘li", "ex": "*Вели́кий шёлковый путь* шёл че́рез Самарка́нд.", "exUz": "Buyuk ipak yo‘li Samarqanddan o‘tgan.", "pic": "🧭", "g": "m"},
+        {"w": "путеше́ственник", "ipa": "pʊtʲɪˈʂɛstvʲɪnʲːɪk", "pos": "n", "uz": "sayyoh", "ex": "*Путеше́ственник* написа́л кни́гу о Восто́ке.", "exUz": "Sayyoh Sharq haqida kitob yozgan.", "pic": "🗺️", "g": "m", "pl": "путеше́ственники", "near": ["тури́ст"]}
+      ],
+      "story": [["Го́род пра́зднует побе́ду без би́твы.", "Shahar jangsiz g‘alabani bayram qilyapti."], ["Торго́вец да́рит ёжикам коро́бку изю́ма.", "Savdogar tipratikanlarga bir quti mayiz berdi."], ["Об э́том пи́шут в ру́кописи. Э́то пра́вда!", "Bu haqda qo‘lyozmaga yozishdi. Rost, rost!"]] },
+    { "words": [
+        {"w": "осно́вывать", "ipa": "ɐsˈnovɨvətʲ", "pos": "v", "uz": "asos solmoq", "ex": "Царь реши́л *осно́вывать* но́вый го́род.", "exUz": "Podsho yangi shaharga asos solmoqchi bo‘ldi.", "pic": "🏗️", "pair": "основа́ть"},
+        {"w": "происходи́ть", "ipa": "prɐɪsxɐˈdʲitʲ", "pos": "v", "uz": "yuz bermoq", "ex": "Чудеса́ мо́гут *происходи́ть* ка́ждый день.", "exUz": "Mo‘jizalar har kuni yuz berishi mumkin.", "pic": "🎇", "pair": "произойти́", "near": ["случа́ться"]},
+        {"w": "сража́ться", "ipa": "srɐˈʐatsːə", "pos": "v", "uz": "jang qilmoq", "ex": "Ры́царь идёт *сража́ться* с драко́ном.", "exUz": "Ritsar ajdar bilan jang qilgani ketyapti.", "pic": "⚔️", "pair": "срази́ться"},
+        {"w": "освобожда́ть", "ipa": "ɐsvəbɐʐˈdatʲ", "pos": "v", "uz": "ozod qilmoq", "ex": "Геро́й пришёл *освобожда́ть* го́род.", "exUz": "Qahramon shaharni ozod qilgani keldi.", "pic": "🔓", "pair": "освободи́ть"},
+        {"w": "сохраня́ться", "ipa": "səxrɐˈnʲatsːə", "pos": "v", "uz": "saqlanib qolmoq", "ex": "Кни́га мо́жет *сохраня́ться* ты́сячу лет.", "exUz": "Kitob ming yil saqlanishi mumkin.", "pic": "📚", "pair": "сохрани́ться"}
+      ],
+      "story": [["Улугбе́к даёт Мо́мику трубу́: че́рез неё ви́дно далеко́.", "Ulug‘bek Momiqqa truba berdi: undan uzoq ko‘rinadi."], ["В трубе́ он ви́дит ста́нцию.", "Trubadan u stansiyani ko‘rdi."], ["Там темно́, и нико́го нет!", "U yer qorong‘i, hech kim yo‘q!"]] },
+    { "words": [
+        {"w": "истори́ческий", "ipa": "ɪstɐˈrʲitɕɪskʲɪj", "pos": "adj", "uz": "tarixiy", "ex": "Э́то *истори́ческий* музе́й.", "exUz": "Bu tarix muzeyi.", "pic": "🏛️"},
+        {"w": "вели́кий", "ipa": "vʲɪˈlʲikʲɪj", "pos": "adj", "uz": "buyuk", "ex": "Навои́ — *вели́кий* поэ́т.", "exUz": "Navoiy — buyuk shoir.", "pic": "🖋️"},
+        {"w": "ца́рский", "ipa": "ˈtsarskʲɪj", "pos": "adj", "uz": "podshoga oid", "ex": "Э́то *ца́рский* дворе́ц.", "exUz": "Bu podsho saroyi.", "pic": "🏰"},
+        {"w": "вое́нный", "ipa": "vɐˈjenːɨj", "pos": "adj", "uz": "harbiy", "ex": "У де́душки *вое́нный* биле́т.", "exUz": "Bobomda harbiy guvohnoma bor.", "pic": "🎖️"},
+        {"w": "незави́симый", "ipa": "nʲɪzɐˈvʲisʲɪmɨj", "pos": "adj", "uz": "mustaqil", "ex": "Кот — *незави́симый* зверь.", "exUz": "Mushuk — mustaqil hayvon.", "pic": "🐈"},
+        {"w": "средневеко́вый", "ipa": "srʲɪdnʲɪvʲɪˈkovɨj", "pos": "adj", "uz": "o‘rta asrlarga oid", "ex": "На холме́ *средневеко́вый* за́мок.", "exUz": "Tepalikda o‘rta asr qasri bor.", "pic": "🏰"}
+      ],
+      "story": [["«Мне пора́», — говори́т Мо́мик.", "“Ketishim kerak”, — deydi Momiq."], ["Вели́кий астроно́м ма́шет ему́ с ба́шни.", "Buyuk astronom unga minoradan qo‘l silkidi."], ["«Я бу́ду смотре́ть на ваш дом!»", "“Uyingizga qarab turaman!”"]] },
+    { "words": [
+        {"w": "монуме́нт", "ipa": "mənʊˈmʲent", "pos": "n", "uz": "monument", "ex": "В це́нтре го́рода высо́кий *монуме́нт*.", "exUz": "Shahar markazida baland monument bor.", "pic": "🗽", "g": "m", "pl": "монуме́нты", "near": ["па́мятник"]},
+        {"w": "гробни́ца", "ipa": "ɡrɐbˈnʲitsə", "pos": "n", "uz": "qabr, maqbara", "ex": "В пирами́де есть *гробни́ца*.", "exUz": "Piramidada maqbara bor.", "pic": "⚰️", "g": "f", "pl": "гробни́цы"},
+        {"w": "пирами́да", "ipa": "pʲɪrɐˈmʲidə", "pos": "n", "uz": "piramida", "ex": "*Пирами́да* стои́т в пусты́не.", "exUz": "Piramida cho‘lda turibdi.", "pic": "🔺", "g": "f", "pl": "пирами́ды"},
+        {"w": "ле́топись", "ipa": "ˈlʲetəpʲɪsʲ", "pos": "n", "uz": "solnoma", "ex": "Ста́рая *ле́топись* расска́зывает о войне́.", "exUz": "Eski solnoma urush haqida hikoya qiladi.", "pic": "📜", "g": "f", "pl": "ле́тописи"},
+        {"w": "щит", "ipa": "ɕːit", "pos": "n", "uz": "qalqon", "ex": "У ры́царя тяжёлый *щит*.", "exUz": "Ritsarning qalqoni og‘ir.", "pic": "🛡️", "g": "m", "pl": "щиты́"}
+      ],
+      "story": [["Че́рез сто двере́й друзья́ бегу́т домо́й.", "Do‘stlar yuzta eshikdan o‘tib uyga yugurishyapti."], ["Ле́топись говори́т: «Их жда́ли».", "Solnomada: “Ularni kutishgan” deb yozilgan."], ["Кто ждал? И чего́ он хо́чет?", "Kim kutgan? U nima istaydi?"]] }
+  ]
+}

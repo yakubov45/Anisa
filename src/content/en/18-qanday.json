@@ -15,7 +15,11 @@
         {"w": "useful", "ipa": "ˈjuːsfl", "pos": "adj", "uz": "foydali", "ex": "A map is very *useful*.", "exUz": "Xarita juda foydali.", "pic": "🧰", "near": ["beneficial"]},
         {"w": "comfortable", "ipa": "ˈkʌmftəbl", "pos": "adj", "uz": "qulay", "ex": "This chair is *comfortable*.", "exUz": "Bu stul qulay.", "pic": "🛋️"}
       ],
-      "story": [] },
+      "story": [
+        ["The king has an important question.", "Podshohning muhim savoli bor."],
+        ["“What is the most useful thing in the world?”", "“Dunyodagi eng foydali narsa nima?”"],
+        ["A boring man brings gold. A funny boy brings a potato.", "Zerikarli odam oltin olib keladi. Quvnoq bola esa kartoshka."]
+      ] },
     { "words": [
         {"w": "free", "ipa": "friː", "pos": "adj", "uz": "bepul, bo‘sh, erkin", "ex": "Are you *free* today?", "exUz": "Bugun bo‘shmisan?", "pic": "🆓"},
         {"w": "busy", "ipa": "ˈbɪzi", "pos": "adj", "uz": "band", "ex": "My mother is *busy* now.", "exUz": "Onam hozir band.", "pic": "📅"},
@@ -25,7 +29,11 @@
         {"w": "dirty", "ipa": "ˈdɜːti", "pos": "adj", "uz": "iflos, kir", "ex": "Your shoes are *dirty*.", "exUz": "Poyabzaling kir.", "pic": "💩"},
         {"w": "quiet", "ipa": "ˈkwaɪət", "pos": "adj", "uz": "tinch, jimjit", "ex": "The library is *quiet*.", "exUz": "Kutubxona jimjit.", "pic": "🤫", "near": ["calm"]}
       ],
-      "story": [] },
+      "story": [
+        ["The palace is quiet. The king looks at the dirty potato.", "Saroy jim. Podshoh kir kartoshkaga qaraydi."],
+        ["“Are you ready to explain?” he asks.", "“Tushuntirishga tayyormisan?” — so‘raydi u."],
+        ["“When your stomach is empty, can you eat gold?”", "“Qorningiz och bo‘lsa, oltinni yeya olasizmi?”"]
+      ] },
     { "words": [
         {"w": "loud", "ipa": "laʊd", "pos": "adj", "uz": "baland ovozli", "ex": "The music is very *loud*.", "exUz": "Musiqa juda baland.", "pic": "🔊"},
         {"w": "safe", "ipa": "seɪf", "pos": "adj", "uz": "xavfsiz", "ex": "You are *safe* at home.", "exUz": "Uyda xavfsizsan.", "pic": "🛡️"},
@@ -34,7 +42,11 @@
         {"w": "afraid", "ipa": "əˈfreɪd", "pos": "adj", "uz": "qo‘rqqan", "ex": "I am *afraid* of dogs.", "exUz": "Men itlardan qo‘rqaman.", "pic": "😨"},
         {"w": "excited", "ipa": "ɪkˈsaɪtɪd", "pos": "adj", "uz": "hayajonlangan", "ex": "The children are *excited* today.", "exUz": "Bugun bolalar hayajonda.", "pic": "🤩"}
       ],
-      "story": [] },
+      "story": [
+        ["The king is angry. Everyone is afraid.", "Podshoh jahldor. Hamma qo‘rqadi."],
+        ["Then something is very loud. It is his stomach!", "Keyin baland ovoz eshitiladi. Bu uning qorni!"],
+        ["“Cook it!” he says.", "“Pishiring!” — deydi u."]
+      ] },
     { "words": [
         {"w": "surprised", "ipa": "səˈpraɪzd", "pos": "adj", "uz": "hayron qolgan", "ex": "I am *surprised* to see you!", "exUz": "Seni ko‘rib hayronman!", "pic": "😲"},
         {"w": "polite", "ipa": "pəˈlaɪt", "pos": "adj", "uz": "xushmuomala", "ex": "Be *polite* to everyone.", "exUz": "Hammaga xushmuomala bo‘l.", "pic": "🎩"},
@@ -43,7 +55,11 @@
         {"w": "famous", "ipa": "ˈfeɪməs", "pos": "adj", "uz": "mashhur", "ex": "He is a *famous* singer.", "exUz": "U mashhur qo‘shiqchi.", "pic": "🌟", "near": ["notable", "prominent"]},
         {"w": "popular", "ipa": "ˈpɒpjələ", "pos": "adj", "uz": "ommabop", "ex": "This song is very *popular*.", "exUz": "Bu qo‘shiq juda ommabop."}
       ],
-      "story": [] },
+      "story": [
+        ["The cook is surprised, but polite.", "Oshpaz hayron, lekin odobli."],
+        ["He makes chips for the king.", "U podshohga qovurilgan kartoshka tayyorlaydi."],
+        ["“Who is this clever boy?” asks the king.", "“Bu aqlli bola kim?” — so‘raydi podshoh."]
+      ] },
     { "words": [
         {"w": "modern", "ipa": "ˈmɒdn", "pos": "adj", "uz": "zamonaviy", "ex": "Our school is *modern*.", "exUz": "Maktabimiz zamonaviy.", "pic": "🏙️"},
         {"w": "different", "ipa": "ˈdɪfrənt", "pos": "adj", "uz": "har xil, boshqacha", "ex": "We are *different*, but we are friends.", "exUz": "Biz har xilmiz, lekin do‘stmiz."},
@@ -52,7 +68,11 @@
         {"w": "fresh", "ipa": "freʃ", "pos": "adj", "uz": "yangi, barra", "ex": "I like *fresh* bread.", "exUz": "Menga yangi yopilgan non yoqadi.", "pic": "🥬"},
         {"w": "delicious", "ipa": "dɪˈlɪʃəs", "pos": "adj", "uz": "mazali", "ex": "This soup is *delicious*.", "exUz": "Bu sho‘rva mazali.", "pic": "😋🍲"}
       ],
-      "story": [] },
+      "story": [
+        ["The chips are fresh, hot and delicious!", "Kartoshka yangi, issiq va mazali!"],
+        ["“It is different from gold,” says the king.", "“Bu oltindan boshqacha”, — deydi podshoh."],
+        ["He wants the same food every day.", "U har kuni shu ovqatni xohlaydi."]
+      ] },
     { "words": [
         {"w": "sweet", "ipa": "swiːt", "pos": "adj", "uz": "shirin", "ex": "The watermelon is *sweet*.", "exUz": "Tarvuz shirin.", "pic": "🍬"},
         {"w": "heavy", "ipa": "ˈhevi", "pos": "adj", "uz": "og‘ir", "ex": "This box is very *heavy*.", "exUz": "Bu quti juda og‘ir.", "pic": "🏋️"},
@@ -61,7 +81,11 @@
         {"w": "low", "ipa": "ləʊ", "pos": "adj", "uz": "past", "ex": "The table is too *low*.", "exUz": "Stol juda past.", "near": ["short"]},
         {"w": "wet", "ipa": "wet", "pos": "adj", "uz": "ho‘l", "ex": "My shoes are *wet*.", "exUz": "Poyabzalim ho‘l.", "pic": "💦"}
       ],
-      "story": [] },
+      "story": [
+        ["Now a heavy gold box is in the garden.", "Endi og‘ir oltin quti bog‘da turibdi."],
+        ["There is wet ground in it.", "Ichida nam tuproq bor."],
+        ["And in the ground? Sweet little potatoes!", "Tuproqda-chi? Shirin kichkina kartoshkalar!"]
+      ] },
     { "words": [
         {"w": "dry", "ipa": "draɪ", "pos": "adj", "uz": "quruq", "ex": "My towel is *dry*.", "exUz": "Sochig‘im quruq.", "pic": "🏜️"},
         {"w": "sour", "ipa": "ˈsaʊə", "pos": "adj", "uz": "nordon", "ex": "This apple is *sour*.", "exUz": "Bu olma nordon.", "pic": "🍋"},

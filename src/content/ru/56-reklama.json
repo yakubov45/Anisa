@@ -1,0 +1,87 @@
+{
+  "id": "reklama",
+  "level": "B1",
+  "order": 56,
+  "title": "Reklama",
+  "pic": "📢",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "рекла́ма", "ipa": "rʲɪˈkɫamə", "pos": "n", "uz": "reklama", "ex": "По телеви́зору идёт смешна́я *рекла́ма*.", "exUz": "Televizorda kulgili reklama ketyapti.", "pic": "📺", "g": "f", "pl": "рекла́мы"},
+        {"w": "объявле́ние", "ipa": "ɐbjɪvˈlʲenʲɪje", "pos": "n", "uz": "e’lon", "ex": "На двери́ виси́т *объявле́ние*.", "exUz": "Eshikda e’lon osilgan.", "pic": "📋", "g": "n", "pl": "объявле́ния"},
+        {"w": "бренд", "ipa": "brʲent", "pos": "n", "uz": "brend", "ex": "Э́то изве́стный *бренд* о́буви.", "exUz": "Bu mashhur poyabzal brendi.", "pic": "👟", "g": "m", "pl": "бре́нды"},
+        {"w": "логоти́п", "ipa": "ɫəɡɐˈtʲip", "pos": "n", "uz": "logotip", "ex": "На су́мке краси́вый *логоти́п*.", "exUz": "Sumkada chiroyli logotip bor.", "pic": "🔵", "g": "m"},
+        {"w": "сло́ган", "ipa": "ˈsɫoɡən", "pos": "n", "uz": "shior", "ex": "Коро́ткий *сло́ган* легко́ запо́мнить.", "exUz": "Qisqa shiorni eslab qolish oson.", "pic": "💬", "g": "m", "pl": "сло́ганы"},
+        {"w": "плака́т", "ipa": "pɫɐˈkat", "pos": "n", "uz": "plakat", "ex": "На остано́вке но́вый *плака́т*.", "exUz": "Bekatda yangi plakat bor.", "pic": "🖼️", "g": "m", "pl": "плака́ты"}
+      ],
+      "story": [["Стару́шка смо́трит на свой плака́т.", "Kampir o‘z plakatiga qarab turibdi."], ["«Сто лет наза́д я продава́ла чай».", "“Yuz yil oldin choy sotardim”."], ["«Пото́м все забы́ли мой сло́ган».", "“Keyin hamma mening shiorimni unutdi”."]] },
+    { "words": [
+        {"w": "реклами́ровать", "ipa": "rʲɪkɫɐˈmʲirəvətʲ", "pos": "v", "uz": "reklama qilmoq", "ex": "Певе́ц бу́дет *реклами́ровать* сок.", "exUz": "Qo‘shiqchi sharbatni reklama qiladi.", "pic": "🎤", "pair": "прореклами́ровать", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "привлека́ть", "ipa": "prʲɪvlʲɪˈkatʲ", "pos": "v", "uz": "jalb qilmoq", "ex": "Я́ркий цвет уме́ет *привлека́ть* внима́ние.", "exUz": "Yorqin rang e’tiborni jalb qiladi.", "pic": "🧲", "pair": "привле́чь"},
+        {"w": "производи́ть", "ipa": "prɐɪzvɐˈdʲitʲ", "pos": "v", "uz": "ishlab chiqarmoq", "ex": "Заво́д на́чал *производи́ть* игру́шки.", "exUz": "Zavod o‘yinchoq ishlab chiqara boshladi.", "pic": "🏭", "pair": "произвести́"},
+        {"w": "выпуска́ть", "ipa": "vɨpʊsˈkatʲ", "pos": "v", "uz": "chiqarmoq (yangi mahsulot)", "ex": "Фа́брика хо́чет *выпуска́ть* но́вое моро́женое.", "exUz": "Fabrika yangi muzqaymoq chiqarmoqchi.", "pic": "🍦", "pair": "вы́пустить"},
+        {"w": "рекомендова́ть", "ipa": "rʲɪkəmʲɪndɐˈvatʲ", "pos": "v", "uz": "tavsiya qilmoq", "ex": "Я могу́ *рекомендова́ть* э́тот фильм.", "exUz": "Bu filmni tavsiya qila olaman.", "pic": "👍", "pair": "порекомендова́ть", "near": ["предлага́ть"]}
+      ],
+      "story": [["Мо́мик хо́чет помо́чь и приду́мывает рекла́му.", "Momiq yordam bermoqchi, reklama o‘ylab topyapti."], ["«Чай, кото́рый по́мнит доро́гу домо́й!»", "“Uyga yo‘lni eslaydigan choy!”"], ["Кот про́бует и ложи́тся спать на плака́т.", "Mushuk tatib ko‘rib, plakat ustida uxlab qoldi."]] },
+    { "words": [
+        {"w": "внима́ние", "ipa": "vnʲɪˈmanʲɪje", "pos": "n", "uz": "e’tibor, diqqat", "ex": "*Внима́ние*, по́езд отправля́ется!", "exUz": "Diqqat, poyezd jo‘naydi!", "pic": "❗", "g": "n"},
+        {"w": "потреби́тель", "ipa": "pətrʲɪˈbʲitʲɪlʲ", "pos": "n", "uz": "iste’molchi", "ex": "*Потреби́тель* хо́чет хоро́ший това́р.", "exUz": "Iste’molchi yaxshi mahsulot xohlaydi.", "pic": "🛒", "g": "m", "pl": "потреби́тели"},
+        {"w": "производи́тель", "ipa": "prɐɪzvɐˈdʲitʲɪlʲ", "pos": "n", "uz": "ishlab chiqaruvchi", "ex": "На паке́те есть *производи́тель* и а́дрес.", "exUz": "Paketda ishlab chiqaruvchi va manzil yozilgan.", "pic": "🏷️", "g": "m", "pl": "производи́тели"},
+        {"w": "гара́нтия", "ipa": "ɡɐˈrantʲɪjə", "pos": "n", "uz": "kafolat", "ex": "На телефо́н есть *гара́нтия*.", "exUz": "Telefonning kafolati bor.", "pic": "📜", "g": "f", "pl": "гара́нтии"},
+        {"w": "этике́тка", "ipa": "ɪtʲɪˈkʲetkə", "pos": "n", "uz": "yorliq", "ex": "На ба́нке я́ркая *этике́тка*.", "exUz": "Bankada yorqin yorliq bor.", "pic": "🏷️", "g": "f", "pl": "этике́тки"},
+        {"w": "упако́вка", "ipa": "ʊpɐˈkofkə", "pos": "n", "uz": "o‘ram, qadoq", "ex": "*Упако́вка* краси́вая, а внутри́ пу́сто.", "exUz": "O‘rami chiroyli, ichi esa bo‘sh.", "pic": "🎁", "g": "f", "pl": "упако́вки"}
+      ],
+      "story": [["У́тром прихо́дит бога́тый производи́тель.", "Ertalab boy ishlab chiqaruvchi keldi."], ["«Я куплю́ ваш чай! И ва́шу го́ру!»", "“Choyingizni sotib olaman! Tog‘ingizni ham!”"], ["На его́ этике́тке — то́же лицо́ стару́шки.", "Uning yorlig‘ida ham kampirning yuzi!"]] },
+    { "words": [
+        {"w": "че́стная рекла́ма", "ipa": "ˈtɕesnəjə rʲɪˈkɫamə", "pos": "phr", "uz": "halol reklama", "ex": "*Че́стная рекла́ма* не обеща́ет чуде́с.", "exUz": "Halol reklama mo‘jiza va’da qilmaydi.", "pic": "😇", "g": "f"},
+        {"w": "обма́н", "ipa": "ɐbˈman", "pos": "n", "uz": "aldov", "ex": "Э́то не ски́дка, э́то *обма́н*!", "exUz": "Bu chegirma emas, aldov!", "pic": "🎭", "g": "m"},
+        {"w": "ожида́ние", "ipa": "ɐʐɨˈdanʲɪje", "pos": "n", "uz": "kutish, kutilma", "ex": "У вокза́ла бы́ло до́лгое *ожида́ние*.", "exUz": "Vokzal yonida uzoq kutdik.", "pic": "⏳", "g": "n", "pl": "ожида́ния"},
+        {"w": "впечатле́ние", "ipa": "fpʲɪtɕɪˈtlʲenʲɪje", "pos": "n", "uz": "taassurot", "ex": "Фильм оста́вил хоро́шее *впечатле́ние*.", "exUz": "Film yaxshi taassurot qoldirdi.", "pic": "🤩", "g": "n", "pl": "впечатле́ния"},
+        {"w": "прима́нка", "ipa": "prʲɪˈmankə", "pos": "n", "uz": "xo‘rak (aldash uchun)", "ex": "Ни́зкая цена́ — э́то *прима́нка*.", "exUz": "Past narx — bu aldash uchun xo‘rak.", "pic": "🪝", "g": "f", "pl": "прима́нки"}
+      ],
+      "story": [["«Э́то обма́н! Чай приду́мала она́».", "“Bu aldov! Choyni u o‘ylab topgan”."], ["«Докажи́те!» — смеётся производи́тель.", "“Isbotlang!” — deb kuldi ishlab chiqaruvchi."], ["Стару́шка ти́хо поёт свой ста́рый сло́ган...", "Kampir eski shiorini sekin kuylay boshladi..."]] },
+    { "words": [
+        {"w": "ка́чественный", "ipa": "ˈkatɕɪstvʲɪnːɨj", "pos": "adj", "uz": "sifatli", "ex": "Э́то *ка́чественный* това́р.", "exUz": "Bu sifatli mahsulot.", "pic": "🏅"},
+        {"w": "эффекти́вный", "ipa": "ɪfʲːɪkˈtʲivnɨj", "pos": "adj", "uz": "samarali", "ex": "Э́то *эффекти́вный* спо́соб учи́ть слова́.", "exUz": "Bu so‘z yodlashning samarali usuli.", "pic": "📈"},
+        {"w": "фи́рменный", "ipa": "ˈfʲirmʲɪnːɨj", "pos": "adj", "uz": "firma, brendga oid", "ex": "У по́вара есть *фи́рменный* суп.", "exUz": "Oshpazning o‘ziga xos sho‘rvasi bor.", "pic": "👨‍🍳"},
+        {"w": "навя́зчивый", "ipa": "nɐˈvʲaɕːɪvɨj", "pos": "adj", "uz": "jonga tegadigan", "ex": "Како́й *навя́зчивый* звоно́к!", "exUz": "Qanday jonga tegadigan qo‘ng‘iroq!", "pic": "🪰"},
+        {"w": "привлека́тельный", "ipa": "prʲɪvlʲɪˈkatʲɪlʲnɨj", "pos": "adj", "uz": "jozibali", "ex": "У магази́на *привлека́тельный* вид.", "exUz": "Do‘konning ko‘rinishi jozibali.", "pic": "✨", "near": ["краси́вый"]},
+        {"w": "выдаю́щийся", "ipa": "vɨdɐˈjʉɕːɪjsʲə", "pos": "adj", "uz": "atoqli, ajoyib", "ex": "Э́то *выдаю́щийся* худо́жник.", "exUz": "Bu atoqli rassom.", "pic": "🏆", "near": ["знамени́тый"]}
+      ],
+      "story": [["И вдруг вся у́лица поёт вме́сте с ней!", "Birdan butun ko‘cha unga qo‘shilib kuylay boshladi!"], ["Лю́ди по́мнили сло́ган сто лет.", "Odamlar shiorni yuz yil eslab yurgan ekan."], ["Вот э́то доказа́тельство!", "Mana bu dalil!"]] },
+    { "words": [
+        {"w": "спрос", "ipa": "spros", "pos": "n", "uz": "talab", "ex": "Ле́том *спрос* на во́ду растёт.", "exUz": "Yozda suvga talab oshadi.", "pic": "📈", "g": "m"},
+        {"w": "конкуре́нт", "ipa": "kənkʊˈrʲent", "pos": "n", "uz": "raqib (savdoda)", "ex": "У на́шего магази́на есть *конкуре́нт*.", "exUz": "Do‘konimizning raqibi bor.", "pic": "🏪", "g": "m", "pl": "конкуре́нты"},
+        {"w": "образе́ц", "ipa": "ɐbrɐˈzʲets", "pos": "n", "uz": "namuna", "ex": "Возьми́те беспла́тный *образе́ц* ча́я.", "exUz": "Choyning tekin namunasini oling.", "pic": "🧴", "g": "m", "pl": "образцы́"},
+        {"w": "катало́г", "ipa": "kətɐˈɫok", "pos": "n", "uz": "katalog", "ex": "Ма́ма листа́ет *катало́г* оде́жды.", "exUz": "Oyim kiyim katalogini varaqlayapti.", "pic": "📖", "g": "m", "pl": "катало́ги"},
+        {"w": "доста́вка", "ipa": "dɐsˈtafkə", "pos": "n", "uz": "yetkazib berish", "ex": "*Доста́вка* пи́ццы — два́дцать мину́т.", "exUz": "Pitsa yetkazib berish — yigirma daqiqa.", "pic": "🛵", "g": "f", "pl": "доста́вки"}
+      ],
+      "story": [["Производи́тель извиня́ется и да́рит фа́брику.", "Ishlab chiqaruvchi uzr so‘rab, fabrikasini sovg‘a qildi."], ["Спрос огро́мный: чай пьёт вся плане́та.", "Talab juda katta: butun sayyora choy ichyapti."], ["Доста́вка на верблю́де, бы́страя и весёлая.", "Yetkazib berish — tuyada, tez va quvnoq."]] },
+    { "words": [
+        {"w": "опро́с", "ipa": "ɐˈpros", "pos": "n", "uz": "so‘rovnoma", "ex": "Мы де́лаем *опро́с* в кла́ссе.", "exUz": "Sinfda so‘rovnoma o‘tkazyapmiz.", "pic": "📊", "g": "m", "pl": "опро́сы"},
+        {"w": "о́тзыв", "ipa": "ˈodzɨf", "pos": "n", "uz": "fikr-mulohaza (mahsulot haqida)", "ex": "Под това́ром есть хоро́ший *о́тзыв*.", "exUz": "Mahsulot ostida yaxshi fikr yozilgan.", "pic": "⭐", "g": "m", "pl": "о́тзывы"},
+        {"w": "ре́йтинг", "ipa": "ˈrʲejtʲɪnk", "pos": "n", "uz": "reyting", "ex": "У э́той и́гры высо́кий *ре́йтинг*.", "exUz": "Bu o‘yinning reytingi baland.", "pic": "🏆", "g": "m", "pl": "ре́йтинги"},
+        {"w": "аудито́рия", "ipa": "ɐʊdʲɪˈtorʲɪjə", "pos": "n", "uz": "auditoriya, tomoshabinlar", "ex": "У бло́га больша́я *аудито́рия*.", "exUz": "Blogning auditoriyasi katta.", "pic": "👥", "g": "f", "pl": "аудито́рии"},
+        {"w": "спо́нсор", "ipa": "ˈsponsər", "pos": "n", "uz": "homiy", "ex": "У кома́нды но́вый *спо́нсор*.", "exUz": "Jamoaning yangi homiysi bor.", "pic": "🤝", "g": "m", "pl": "спо́нсоры"},
+        {"w": "популя́рность", "ipa": "pəpʊˈlʲarnəstʲ", "pos": "n", "uz": "mashhurlik", "ex": "*Популя́рность* не всегда́ прино́сит сча́стье.", "exUz": "Mashhurlik har doim ham baxt keltirmaydi.", "pic": "🌟", "g": "f"}
+      ],
+      "story": [["О́тзыв от Ма́рса: «Пил чай — вспо́мнил ма́му».", "Marsdan fikr: “Choy ichdim — onamni esladim”."], ["О́тзыв от кота́: «Сплю отли́чно».", "Mushukdan fikr: “A’lo uxlayapman”."], ["Мо́мик пи́шет на плака́те: «Пе́йте вме́сте».", "Momiq plakatga yozdi: “Birga iching”."]] },
+    { "words": [
+        {"w": "обраща́ть внима́ние", "ipa": "ɐbrɐˈɕːatʲ vnʲɪˈmanʲɪje", "pos": "phr", "uz": "e’tibor bermoq", "ex": "Ва́жно *обраща́ть внима́ние* на зна́ки.", "exUz": "Belgilarga e’tibor berish muhim.", "pic": "👀"},
+        {"w": "сравне́ние", "ipa": "srɐvˈnʲenʲɪje", "pos": "n", "uz": "taqqoslash", "ex": "*Сравне́ние* цен помога́ет эконо́мить.", "exUz": "Narxlarni taqqoslash tejashga yordam beradi.", "pic": "⚖️", "g": "n", "pl": "сравне́ния"},
+        {"w": "преиму́щество", "ipa": "prʲɪɪˈmuɕːɪstvə", "pos": "n", "uz": "afzallik", "ex": "Его́ *преиму́щество* — высо́кий рост.", "exUz": "Uning afzalligi — baland bo‘y.", "pic": "⬆️", "g": "n", "pl": "преиму́щества"},
+        {"w": "недоста́ток", "ipa": "nʲɪdɐsˈtatək", "pos": "n", "uz": "kamchilik", "ex": "У пла́на есть оди́н *недоста́ток*.", "exUz": "Rejaning bitta kamchiligi bor.", "pic": "⬇️", "g": "m", "pl": "недоста́тки"},
+        {"w": "рекла́мный", "ipa": "rʲɪˈkɫamnɨj", "pos": "adj", "uz": "reklamaga oid", "ex": "Э́то *рекла́мный* ро́лик о со́ке.", "exUz": "Bu sharbat haqidagi reklama roligi.", "pic": "📺"},
+        {"w": "ски́дочный купо́н", "ipa": "ˈskʲidətɕnɨj kʊˈpon", "pos": "phr", "uz": "chegirma kuponi", "ex": "У ма́мы есть *ски́дочный купо́н* на торт.", "exUz": "Oyimda tortga chegirma kuponi bor.", "pic": "🎟️", "g": "m"}
+      ],
+      "story": [["Стару́шка бо́льше не одна́: у неё по́лный дом.", "Kampir endi yolg‘iz emas: uyi gavjum."], ["Она́ налива́ет после́днюю ча́шку Мо́мику.", "U oxirgi piyolani Momiqqa quyib berdi."], ["На дне ча́шки — карти́на!", "Piyola tagida — rasm!"]] },
+    { "words": [
+        {"w": "телеведу́щий", "ipa": "tʲɪlʲɪvʲɪˈduɕːɪj", "pos": "n", "uz": "teleboshlovchi", "ex": "*Телеведу́щий* шу́тит с гостя́ми.", "exUz": "Teleboshlovchi mehmonlar bilan hazillashyapti.", "pic": "📺", "g": "m", "pl": "телеведу́щие", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "ро́лик", "ipa": "ˈrolʲɪk", "pos": "n", "uz": "rolik, qisqa video", "ex": "Мы сня́ли коро́ткий *ро́лик*.", "exUz": "Qisqa rolik oldik.", "pic": "🎬", "g": "m", "pl": "ро́лики"},
+        {"w": "ба́ннер", "ipa": "ˈbanʲːɪr", "pos": "n", "uz": "banner", "ex": "Над у́лицей виси́т большо́й *ба́ннер*.", "exUz": "Ko‘cha tepasida katta banner osilgan.", "pic": "🚩", "g": "m", "pl": "ба́ннеры", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "листо́вка", "ipa": "lʲɪsˈtofkə", "pos": "n", "uz": "varaqa", "ex": "На столе́ лежи́т я́ркая *листо́вка*.", "exUz": "Stolda yorqin varaqa yotibdi.", "pic": "📃", "g": "f", "pl": "листо́вки"},
+        {"w": "а́кция", "ipa": "ˈaktsɨjə", "pos": "n", "uz": "aksiya", "ex": "Сего́дня в магази́не *а́кция*: два со́ка вме́сте.", "exUz": "Bugun do‘konda aksiya: ikkita sharbat birga.", "pic": "🛍️", "g": "f", "pl": "а́кции"}
+      ],
+      "story": [["На карти́не на дне — мо́ре и ло́дка.", "Tagidagi rasmda — dengiz va qayiq."], ["Ло́дка... плывёт! Чай па́хнет со́лью.", "Qayiq... suzyapti! Choydan tuz hidi kelyapti."], ["Раз — и друзья́ уже́ внутри́ карти́ны!", "Bir zumda do‘stlar rasm ichiga tushib qolishdi!"]] }
+  ]
+}

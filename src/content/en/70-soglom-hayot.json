@@ -1,0 +1,74 @@
+{
+  "id": "soglom-hayot",
+  "level": "B1",
+  "order": 27.09,
+  "title": "Sog‘lom hayot",
+  "pic": "🥦",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "To‘g‘ri ovqat",
+      "words": [
+        {"w": "diet", "ipa": "ˈdaɪət", "pos": "n", "uz": "ovqatlanish tartibi, parhez", "ex": "A good *diet* has a lot of vegetables.", "exUz": "Yaxshi ovqatlanishda sabzavot ko‘p bo‘ladi.", "pic": "🥗"},
+        {"w": "vitamin", "ipa": "ˈvɪtəmɪn", "pos": "n", "uz": "vitamin", "ex": "Oranges have *vitamin* C.", "exUz": "Apelsinda C vitamini bor.", "pic": "🍊"},
+        {"w": "protein", "ipa": "ˈprəʊtiːn", "pos": "n", "uz": "oqsil", "ex": "Eggs and beans have *protein*.", "exUz": "Tuxum va loviyada oqsil bor.", "pic": "🥚"},
+        {"w": "calorie", "ipa": "ˈkæləri", "pos": "n", "uz": "kaloriya", "ex": "A walk burns more than one *calorie*.", "exUz": "Sayr bir kaloriyadan ko‘proq yoqadi.", "pic": "🔥"},
+        {"w": "nutrition", "ipa": "njuˈtrɪʃn", "pos": "n", "uz": "to‘g‘ri ovqatlanish (ozuqa)", "near": ["diet", "food"], "ex": "We learn about *nutrition* in biology.", "exUz": "Biologiyada ozuqa haqida o‘rganamiz."},
+        {"w": "junk food", "ipa": "ˈdʒʌŋk fuːd", "pos": "n", "uz": "foydasiz taom", "ex": "Too much *junk food* is bad for you.", "exUz": "Foydasiz taomning ko‘pi zarar.", "pic": "🍔"}
+      ],
+      "story": [
+        ["Bolt the robot wants to be healthy.", "Robot Bolt sog‘lom bo‘lmoqchi."],
+        ["“What is my diet? Oil and batteries,” he thinks.", "“Nima yeyman? Moy va batareya”, — deb o‘ylaydi u."],
+        ["Tom gives him a carrot. Bolt puts it in his ear.", "Tom unga sabzi beradi. Bolt uni qulog‘iga tiqadi."]
+      ]
+    },
+    {
+      "title": "Harakat qilamiz",
+      "words": [
+        {"w": "exercise", "ipa": "ˈeksəsaɪz", "pos": "n", "uz": "jismoniy mashq", "ex": "Do some *exercise* every morning.", "exUz": "Har kuni ertalab mashq qil.", "pic": "🤸"},
+        {"w": "workout", "ipa": "ˈwɜːkaʊt", "pos": "n", "uz": "mashg‘ulot (sportda)", "near": ["exercise"], "ex": "My *workout* is thirty minutes.", "exUz": "Mashg‘ulotim o‘ttiz daqiqa.", "pic": "🏋️"},
+        {"w": "jogging", "ipa": "ˈdʒɒɡɪŋ", "pos": "n", "uz": "sekin yugurish", "near": ["exercise"], "ex": "My parents go *jogging* in the park.", "exUz": "Ota-onam parkda sekin yuguradi.", "pic": "🏃‍♀️"},
+        {"w": "yoga", "ipa": "ˈjəʊɡə", "pos": "n", "uz": "yoga", "ex": "*Yoga* helps me to relax.", "exUz": "Yoga bo‘shashishimga yordam beradi.", "pic": "🧘‍♀️"},
+        {"w": "lose weight", "ipa": "ˌluːz ˈweɪt", "pos": "v", "uz": "ozmoq", "ex": "Our fat cat must *lose weight*.", "exUz": "Semiz mushugimiz ozishi kerak.", "pic": "⚖️"},
+        {"w": "keep fit", "ipa": "ˌkiːp ˈfɪt", "pos": "v", "uz": "sog‘lom holatda bo‘lmoq", "ex": "I swim to *keep fit*.", "exUz": "Sog‘lom bo‘lish uchun suzaman.", "pic": "💪"}
+      ],
+      "story": [
+        ["“You need exercise,” says Laylo. They go jogging.", "“Senga mashq kerak”, — deydi Laylo. Ular yugurishga chiqishadi."],
+        ["Bolt runs once, twice, a hundred times round the park!", "Bolt parkni bir, ikki, yuz marta aylanadi!"],
+        ["He can’t stop. His button is broken!", "U to‘xtay olmayapti. Tugmasi buzilgan!"]
+      ]
+    },
+    {
+      "title": "Kasal bo‘lsak",
+      "words": [
+        {"w": "allergy", "ipa": "ˈælədʒi", "pos": "n", "uz": "allergiya", "ex": "I have an *allergy* to nuts.", "exUz": "Menda yong‘oqqa allergiya bor.", "pic": "🤧"},
+        {"w": "infection", "ipa": "ɪnˈfekʃn", "pos": "n", "uz": "infeksiya", "ex": "Wash the cut, or you get an *infection*.", "exUz": "Kesilgan joyni yuv, infeksiya tushmasin.", "pic": "🦠"},
+        {"w": "flu", "ipa": "fluː", "pos": "n", "uz": "gripp", "ex": "Half the class has the *flu*.", "exUz": "Sinfning yarmi grippda.", "pic": "🤒"},
+        {"w": "injury", "ipa": "ˈɪndʒəri", "pos": "n", "uz": "jarohat", "near": ["pain"], "ex": "The player has a knee *injury*.", "exUz": "O‘yinchining tizzasi jarohatlangan.", "pic": "🤕"},
+        {"w": "prescription", "ipa": "prɪˈskrɪpʃn", "pos": "n", "uz": "retsept (dori uchun)", "near": ["recipe"], "ex": "The doctor wrote a *prescription*.", "exUz": "Shifokor retsept yozib berdi.", "pic": "📄"},
+        {"w": "sore throat", "ipa": "ˌsɔː ˈθrəʊt", "pos": "n", "uz": "tomoq og‘rig‘i", "near": ["cough"], "ex": "Drink warm tea for a *sore throat*.", "exUz": "Tomoq og‘risa, iliq choy ich.", "pic": "🧣"}
+      ],
+      "story": [
+        ["Tom runs after him and falls. A knee injury!", "Tom uning ortidan yugurib yiqiladi. Tizzasi jarohatlandi!"],
+        ["Laylo throws her scarf at Bolt’s eyes.", "Laylo Boltning ko‘ziga sharfini otadi."],
+        ["He sees nothing and sits down. At last!", "U hech narsani ko‘rmay, o‘tirib qoladi. Nihoyat!"]
+      ]
+    },
+    {
+      "title": "Sog‘lom odatlar",
+      "words": [
+        {"w": "balanced", "ipa": "ˈbælənst", "pos": "adj", "uz": "muvozanatli", "ex": "Eat a *balanced* breakfast before school.", "exUz": "Maktabdan oldin to‘yimli, muvozanatli nonushta qil."},
+        {"w": "harmful", "ipa": "ˈhɑːmfl", "pos": "adj", "uz": "zararli", "near": ["unhealthy", "dangerous"], "ex": "Too much sun is *harmful*.", "exUz": "Quyoshda ko‘p turish zararli.", "pic": "☣️"},
+        {"w": "unhealthy", "ipa": "ʌnˈhelθi", "pos": "adj", "uz": "sog‘liqqa zararli, nosog‘lom", "near": ["harmful"], "ex": "Chips every day is *unhealthy*.", "exUz": "Har kuni chips yeyish sog‘liqqa zarar.", "pic": "🍟"},
+        {"w": "mental", "ipa": "ˈmentl", "pos": "adj", "uz": "ruhiy", "near": ["physical"], "ex": "Good sleep is important for *mental* health.", "exUz": "Yaxshi uyqu ruhiy salomatlik uchun muhim.", "pic": "🧠"},
+        {"w": "physical", "ipa": "ˈfɪzɪkl", "pos": "adj", "uz": "jismoniy", "near": ["mental"], "ex": "Building houses is *physical* work.", "exUz": "Uy qurish — jismoniy mehnat.", "pic": "🦾"},
+        {"w": "hygiene", "ipa": "ˈhaɪdʒiːn", "pos": "n", "uz": "gigiyena", "ex": "Clean hands are the start of *hygiene*.", "exUz": "Toza qo‘l — gigiyenaning boshi.", "pic": "🧼"}
+      ],
+      "story": [
+        ["They fix Bolt’s button. Tom drinks hot tea.", "Ular Boltning tugmasini tuzatadi. Tom issiq choy ichadi."],
+        ["“A balanced life,” says Laylo. “Sport, food and rest.”", "“Muvozanatli hayot, — deydi Laylo. — Sport, ovqat va dam olish”."],
+        ["Bolt lies down. “Rest is my favorite sport!”", "Bolt yotadi. “Dam olish — eng sevimli sportim!”"]
+      ]
+    }
+  ]
+}

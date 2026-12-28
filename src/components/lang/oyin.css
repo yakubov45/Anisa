@@ -1,0 +1,800 @@
+/* Til o‘yinlari ekrani. O‘lchamlar: dizayn/html/BalonOyini.html (390×844) */
+
+.oyin {
+  --oyin-fon: var(--fon-pushti);
+  --karta-lab: var(--pushti-lab);
+  --ip: #efb3c3;
+  --ovoz: var(--anor);
+  --ovoz-lab: var(--anor-lab);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 560px;
+  height: 100dvh;
+  min-height: 540px;
+  margin-inline: auto;
+}
+.oyin[data-fon="yalpiz"] {
+  --oyin-fon: var(--fon-yalpiz);
+  --karta-lab: var(--yalpiz-lab);
+  --ip: var(--yalpiz-lab);
+  --ovoz: var(--lojuvard);
+  --ovoz-lab: var(--lojuvard-lab);
+}
+.oyin::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--oyin-fon);
+}
+/* Bulutlar namunadagi shakl va joyda. Chetidan chiqib turadi, shuning uchun fon rasmi qilingan */
+.oyin-osmon {
+  --bulut: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 56'%3E%3Cpath d='M22 54a19 19 0 0 1-2-37.8A26 26 0 0 1 69 12a19 19 0 0 1 27 11.5A15.5 15.5 0 0 1 98 54z' fill='%23fff'/%3E%3C/svg%3E");
+  position: absolute;
+  inset: 0;
+  background-image: var(--bulut), var(--bulut), var(--bulut), var(--bulut);
+  background-position: left -34px top 232px, right -30px top 112px, left 150px top 330px, right -36px top 540px;
+  background-size: 132px 62px, 120px 56px, 108px 50px, 108px 50px;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.oyin-tepa {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 12px;
+  padding: 16px 16px 0;
+}
+.oyin-tepa .munchoqlar {
+  flex: 0 0 100%;
+  padding-inline: 4px;
+}
+.oyin-tepa .munchoqlar::before {
+  background: var(--ip);
+}
+.oyin-tepa .munchoq[data-hozir] {
+  box-shadow: 0 0 0 3px var(--oyin-fon), 0 0 0 6px var(--lojuvard);
+}
+/* 12 ta munchoq 360 px ga ham sig‘adi */
+.oyin-tepa [data-kop] .munchoq {
+  width: 22px;
+  height: 22px;
+}
+
+/* ---------- Sahna ---------- */
+
+.oyin-sahna {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  /* Sig‘masa ham tepasi kesilmaydi */
+  justify-content: safe center;
+  gap: 12px;
+  padding: 16px 16px 12px;
+  overflow-y: auto;
+}
+
+/* ---------- Balonlar ---------- */
+
+.sharlar {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  container-type: size;
+}
+/* --u: namunadagi 1 px. Sahna torroq yoki pastroq bo‘lsa, hammasi birga kichrayadi */
+.sharlar-ichi {
+  --u: min(100cqw / 390, 100cqh / 506, 1.3px);
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: calc(390 * var(--u));
+  height: calc(506 * var(--u));
+  margin-left: calc(-195 * var(--u));
+}
+.shar {
+  position: absolute;
+  left: calc(var(--x) * var(--u));
+  top: calc(var(--y) * var(--u));
+  width: calc(148 * var(--u));
+  height: calc(200 * var(--u));
+  transition: transform var(--t-bosish) var(--ease-chiqish);
+}
+.shar:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.shar-ichi {
+  position: absolute;
+  inset: 0 auto auto 0;
+  transform-origin: 50% 30%;
+  transition: transform 180ms var(--ease-chiqish), opacity 180ms var(--ease-chiqish);
+}
+.shar-ichi > img {
+  display: block;
+  width: calc(148 * var(--u));
+  max-width: none;
+  height: calc(281 * var(--u));
+}
+.shar[data-holat="bosildi"] .shar-ichi {
+  opacity: 0.55;
+}
+.shar[data-holat="yorildi"] .shar-ichi {
+  transform: scale(1.12);
+  opacity: 0;
+}
+.shar-oyna {
+  position: absolute;
+  left: calc(24 * var(--u));
+  top: calc(26 * var(--u));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100 * var(--u));
+  height: calc(100 * var(--u));
+  border-radius: 50%;
+  background: var(--karta);
+}
+.shar-oyna .soz-rasm {
+  width: calc(72 * var(--u));
+  height: calc(72 * var(--u));
+}
+/* Yozuv yumaloq oynaga sig‘maydi: balon bilan teng cho‘zinchoq oyna */
+.shar[data-yozuv] .shar-oyna {
+  left: calc(-7 * var(--u));
+  top: calc(34 * var(--u));
+  width: calc(162 * var(--u));
+  height: calc(88 * var(--u));
+  padding: 4px;
+  border-radius: calc(30 * var(--u));
+  font-size: max(14px, calc(var(--harf, 20) * var(--u)));
+  font-weight: 800;
+  line-height: 1.12;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.shar-javob {
+  position: absolute;
+  left: calc(var(--x) * var(--u) - 12px);
+  top: calc((var(--y) + 14) * var(--u));
+  width: calc(148 * var(--u) + 24px);
+  text-align: center;
+  pointer-events: none;
+}
+.shar-javob .soz-rasm {
+  width: calc(100 * var(--u));
+  height: calc(100 * var(--u));
+  margin-inline: auto;
+}
+.shar-javob b {
+  display: block;
+  font-size: max(22px, calc(34 * var(--u)));
+  font-weight: 900;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.shar-javob b[data-uzun] {
+  font-size: max(18px, calc(24 * var(--u)));
+}
+.shar-javob span {
+  display: block;
+  color: var(--siyoh-och);
+  font-size: max(15px, calc(18 * var(--u)));
+  line-height: 1.2;
+}
+.soz-rasm {
+  display: block;
+  object-fit: contain;
+}
+
+/* ---------- Pastdagi varaq ---------- */
+
+.oyin-varaq {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-height: 226px;
+  padding: 24px 20px 26px;
+  border-radius: var(--r-varaq) var(--r-varaq) 0 0;
+  background: var(--karta);
+}
+.oyin-varaq > .tugma,
+.oyin-varaq > .oyin-tugmalar {
+  margin-top: auto;
+}
+.oyin-tugmalar {
+  display: flex;
+  gap: 10px;
+}
+.oyin-tugmalar > .tugma {
+  flex: 1;
+  min-width: 0;
+}
+.oyin-gap {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.oyin-gap > div {
+  flex: 1;
+  min-width: 0;
+}
+.oyin-gap h1 {
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.oyin-gap h1[data-uzun] {
+  font-size: 20px;
+}
+/* O‘qiladigan so‘zning o‘zi */
+.oyin-gap h1[lang]:not([data-uzun]) {
+  font-size: 28px;
+}
+.oyin-gap p {
+  margin-top: 5px;
+  color: var(--siyoh-och);
+  font-size: 17px;
+  line-height: 1.35;
+}
+.oyin-gap > .soz-rasm {
+  flex: none;
+  width: 84px;
+  height: 84px;
+}
+.oyin-ovoz {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 30px;
+  background: var(--ovoz);
+  box-shadow: 0 6px 0 var(--ovoz-lab);
+  color: #fff;
+}
+.oyin-ovoz[data-kichik] {
+  width: 56px;
+  height: 56px;
+  border-radius: 20px;
+  box-shadow: 0 4px 0 var(--ovoz-lab);
+}
+.oyin-ovoz svg {
+  width: 55%;
+  height: 55%;
+}
+.oyin-ovoz[data-yozyapti] {
+  background: var(--yaproq);
+  box-shadow: 0 6px 0 var(--yaproq-lab);
+}
+/* ---------- Kartalar: Bozor, Buyruq, Detektiv, Juftini top ---------- */
+
+.oyin-kartalar {
+  display: grid;
+  grid-template-columns: repeat(var(--ustun, 2), minmax(0, 1fr));
+  gap: 12px;
+}
+.oyin-karta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 92px;
+  padding: 8px;
+  border-radius: var(--r-karta);
+  background: var(--karta);
+  box-shadow: 0 5px 0 var(--karta-lab);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+  overflow-wrap: anywhere;
+  transition: transform var(--t-bosish) var(--ease-chiqish), opacity 180ms var(--ease-chiqish);
+}
+.oyin-karta:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.oyin-karta .soz-rasm {
+  width: 62px;
+  height: 62px;
+}
+.oyin-karta[data-holat="bosildi"] {
+  opacity: 0.55;
+}
+.oyin-karta[data-holat="tanlandi"] {
+  background: var(--ogoh);
+  box-shadow: 0 5px 0 var(--tilla-lab);
+}
+.oyin-karta[data-holat="togri"] {
+  background: var(--togri-fon);
+  box-shadow: 0 5px 0 var(--yaproq);
+  color: var(--yaproq-lab);
+}
+.oyin-karta[data-juft] {
+  min-height: 72px;
+}
+
+/* Bozor: savat */
+.oyin-savat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 84px;
+  padding: 10px 14px;
+  border: 3px dashed var(--ip);
+  border-radius: var(--r-karta);
+  background: color-mix(in srgb, var(--karta) 60%, transparent);
+}
+.oyin-savat > img {
+  flex: none;
+  width: 64px;
+  height: auto;
+}
+.oyin-savat > div {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.oyin-savat button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+}
+.oyin-savat .soz-rasm {
+  width: 38px;
+  height: 38px;
+}
+
+/* Buyruq: qahramon */
+.oyin-qahramon {
+  flex: 0 1 150px;
+  min-height: 84px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+}
+.oyin-qahramon img {
+  height: 100%;
+  max-height: 150px;
+  width: auto;
+  object-fit: contain;
+}
+.oyin-qahramon .soz-rasm {
+  width: 72px;
+  height: 72px;
+  align-self: center;
+}
+
+/* Detektiv: gumonlanuvchi */
+.gumon {
+  gap: 6px;
+  padding: 10px 6px;
+}
+.gumon > .soz-rasm {
+  width: 64px;
+  height: 64px;
+}
+.gumon > span {
+  display: flex;
+  gap: 8px;
+}
+.gumon > span .soz-rasm {
+  width: 38px;
+  height: 38px;
+}
+.ishoralar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+/* Hikoya */
+.hikoya-matn {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  border-radius: var(--r-karta);
+  background: var(--karta);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+.hikoya-matn small {
+  display: block;
+  color: var(--siyoh-och);
+  font-size: 16px;
+  font-weight: 700;
+}
+.hikoya-rasm {
+  width: 96px;
+  height: 96px;
+  margin-inline: auto;
+}
+
+/* Krossvord */
+.kross {
+  --katak: min(42px, (100cqw - 4px) / var(--eni), (100cqh - 4px) / var(--boyi));
+  display: grid;
+  grid-template: repeat(var(--boyi), var(--katak)) / repeat(var(--eni), var(--katak));
+  place-content: center;
+  height: 100%;
+}
+.kross-joy {
+  flex: 1;
+  min-height: 150px;
+  container-type: size;
+}
+.kross button {
+  position: relative;
+  margin: 1.5px;
+  border: 2px solid var(--katak-chegara);
+  border-radius: 9px;
+  background: var(--karta);
+  font-size: calc(var(--katak) * 0.55);
+  font-weight: 900;
+  line-height: 1;
+}
+.kross button[data-hozir] {
+  border-color: var(--tilla);
+  background: var(--ogoh);
+}
+.kross button[data-togri] {
+  border-color: var(--yaproq);
+  background: var(--togri-fon);
+}
+.kross button small {
+  position: absolute;
+  left: 3px;
+  top: 1px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.kross-savollar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.kross-savollar .oyin-karta {
+  flex-direction: row;
+  gap: 6px;
+  min-height: 48px;
+  gap: 5px;
+  padding: 4px 3px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+/* To‘liq ma’nosi pastda, sarlavhada turadi */
+.kross-savollar .oyin-karta > span:not(.soz-rasm) {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.kross-savollar .soz-rasm {
+  width: 34px;
+  height: 34px;
+}
+.harflar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.harflar .tugma {
+  min-width: 46px;
+  min-height: 48px;
+  padding: 0 8px;
+  border-radius: 16px;
+  font-size: 24px;
+}
+
+/* Klaviatura */
+.oyin-klaviatura {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+.oyin-klaviatura .tugma {
+  min-width: 0;
+  min-height: 46px;
+  padding: 0;
+  border-radius: 14px;
+  font-size: 22px;
+}
+
+/* Poyga */
+.poyga {
+  order: 1;
+  flex: 0 0 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.poyga-yol {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 8px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--karta) 55%, transparent);
+  font-size: 14px;
+  opacity: 0.6;
+}
+.poyga-yol[data-navbat] {
+  background: var(--karta);
+  box-shadow: 0 0 0 3px var(--tilla);
+  opacity: 1;
+}
+.poyga-yol > b {
+  flex: none;
+  width: 78px;
+  font-weight: 800;
+}
+.poyga-yol > span {
+  position: relative;
+  flex: 1;
+  height: 34px;
+  margin-right: 34px;
+  border-bottom: 3px dashed var(--ip);
+}
+.poyga-yol > span > span {
+  position: absolute;
+  inset: 0;
+  transition: transform 500ms var(--ease-kochish);
+}
+.poyga-yol .soz-rasm {
+  width: 34px;
+  height: 34px;
+}
+
+/* ---------- Orol sahifasidagi qo‘shimchalar: xat, kun va hafta ---------- */
+
+.qoshimcha {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.qoshimcha-bosh {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.qoshimcha-bosh > img,
+.qoshimcha-bosh > .soz-rasm {
+  flex: none;
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+.qoshimcha-bosh > div {
+  flex: 1;
+  min-width: 0;
+}
+.qoshimcha h2 {
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+.qoshimcha p {
+  font-size: 17px;
+  line-height: 1.4;
+}
+.qoshimcha p[data-izoh] {
+  color: var(--siyoh-och);
+  font-size: 16px;
+}
+.xat-yol {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--ochiq-emas);
+}
+.xat-yol span {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+  background: var(--lojuvard);
+  transform-origin: 0 50%;
+}
+.xat-matn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 340px;
+  overflow-y: auto;
+}
+.xat-matn li {
+  padding: 10px 14px;
+  border-radius: 18px;
+  background: var(--fon-tinch);
+  font-size: 17px;
+  line-height: 1.35;
+}
+.xat-matn small {
+  display: block;
+  color: var(--siyoh-och);
+  font-size: 15px;
+}
+.hafta-bezak {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 6px;
+}
+.hafta-bezak .soz-rasm {
+  width: 34px;
+  height: 34px;
+}
+/* Kattalarga bolalarcha bezak kamroq */
+[data-katta] .hafta-bezak {
+  display: none;
+}
+
+/* ---------- Past telefon ---------- */
+
+@media (max-height: 759px) and (max-width: 1023px) {
+  .oyin-tepa {
+    row-gap: 12px;
+    padding-top: 10px;
+  }
+  .oyin-varaq {
+    gap: 12px;
+    min-height: 190px;
+    padding: 16px 16px 16px;
+  }
+  .oyin-varaq .tugma {
+    min-height: 52px;
+  }
+  .harflar .tugma,
+  .oyin-klaviatura .tugma {
+    min-height: 44px;
+  }
+  .oyin-ovoz:not([data-kichik]),
+  .oyin-gap > .soz-rasm {
+    width: 68px;
+    height: 68px;
+    border-radius: 24px;
+  }
+  .oyin-gap {
+    gap: 14px;
+  }
+  .oyin-gap h1 {
+    font-size: 21px;
+  }
+  .oyin-gap h1[data-uzun] {
+    font-size: 18px;
+  }
+  .oyin-gap p {
+    font-size: 16px;
+  }
+  .oyin-sahna {
+    gap: 8px;
+    padding-block: 10px 8px;
+  }
+  .oyin-karta {
+    min-height: 76px;
+  }
+  .oyin-karta .soz-rasm {
+    width: 50px;
+    height: 50px;
+  }
+  .gumon > span .soz-rasm {
+    width: 32px;
+    height: 32px;
+  }
+  .hikoya-rasm {
+    width: 56px;
+    height: 56px;
+  }
+  .hikoya-matn {
+    gap: 8px;
+    padding: 12px 14px;
+    font-size: 18px;
+  }
+  [data-vidjet="gap"] > :first-child {
+    padding: 10px 12px;
+  }
+  [data-vidjet="gap"] > :first-child p:first-child {
+    font-size: 22px;
+  }
+  [data-vidjet="gap"] .tugma {
+    min-height: 46px;
+    font-size: 18px;
+  }
+}
+
+/* ---------- Kompyuter: chapda sahna, o‘ngda savol ---------- */
+
+@media (min-width: 1024px) {
+  .oyin {
+    display: grid;
+    grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) 420px;
+    gap: 0 28px;
+    max-width: 1180px;
+    padding: 0 24px 32px;
+  }
+  .oyin-tepa {
+    grid-column: 1 / -1;
+    flex-wrap: nowrap;
+    padding: 20px 0 16px;
+  }
+  .oyin-tepa .munchoqlar,
+  .oyin-tepa .poyga {
+    flex: 0 1 460px;
+  }
+  .oyin-nom {
+    text-align: left;
+  }
+  /* Pastda iplarni yopib turadigan varaq yo‘q */
+  .sharlar {
+    overflow: hidden;
+  }
+  .oyin-varaq {
+    align-self: center;
+    min-height: 300px;
+    border-radius: var(--r-varaq);
+  }
+  .oyin-karta {
+    min-height: 130px;
+  }
+  .oyin-karta .soz-rasm {
+    width: 84px;
+    height: 84px;
+  }
+  .kross-savollar .oyin-karta {
+    min-height: 52px;
+  }
+  .kross-savollar .soz-rasm {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .shar,
+  .oyin-karta {
+    transition: transform 200ms ease, opacity 180ms var(--ease-chiqish);
+  }
+  .shar:hover:not(:disabled),
+  .oyin-karta:hover:not(:disabled) {
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shar,
+  .shar-ichi,
+  .oyin-karta,
+  .poyga-yol > span > span {
+    transition: opacity 200ms ease;
+  }
+  .shar:hover:not(:disabled),
+  .shar:active:not(:disabled),
+  .oyin-karta:hover:not(:disabled),
+  .oyin-karta:active:not(:disabled),
+  .shar[data-holat="yorildi"] .shar-ichi {
+    transform: none;
+  }
+}

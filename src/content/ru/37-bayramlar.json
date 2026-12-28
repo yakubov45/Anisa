@@ -1,0 +1,58 @@
+{
+  "id": "bayramlar",
+  "level": "A2",
+  "order": 37,
+  "title": "Bayramlar",
+  "pic": "🎉",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "Но́вый год", "ipa": "ˈnovɨj ɡot", "pos": "phr", "uz": "Yangi yil", "ex": "Зимо́й мы ждём *Но́вый год*.", "exUz": "Qishda Yangi yilni kutamiz.", "pic": "🎄", "g": "m"},
+        {"w": "Навру́з", "ipa": "nɐvˈrus", "pos": "n", "uz": "Navro‘z", "ex": "*Навру́з* — э́то пра́здник весны́.", "exUz": "Navro‘z — bahor bayrami.", "pic": "🌷", "g": "m", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "день рожде́ния", "ipa": "dʲenʲ rɐʐˈdʲenʲɪjə", "pos": "phr", "uz": "tug‘ilgan kun", "ex": "Сего́дня мой *день рожде́ния*!", "exUz": "Bugun mening tug‘ilgan kunim!", "pic": "🎂", "g": "m"},
+        {"w": "сва́дьба", "ipa": "ˈsvadʲbə", "pos": "n", "uz": "to‘y (nikoh)", "ex": "Ле́том у сестры́ *сва́дьба*.", "exUz": "Yozda opamning to‘yi bo‘ladi.", "pic": "💒", "g": "f", "pl": "сва́дьбы"},
+        {"w": "карнава́л", "ipa": "kərnɐˈvaɫ", "pos": "n", "uz": "karnaval", "ex": "На пло́щади весёлый *карнава́л*.", "exUz": "Maydonda quvnoq karnaval bo‘lyapti.", "pic": "🎭", "g": "m", "pl": "карнава́лы"}
+      ],
+      "story": [["На Луне́ пра́здник! Но како́й?", "Oyda bayram! Lekin qanaqa bayram?"], ["Там снег, как на Но́вый год.", "U yerda Yangi yildagidek qor bor."], ["И цветы́, как на Навру́з.", "Navro‘zdagidek gullar ham bor."]] },
+    { "words": [
+        {"w": "ёлка", "ipa": "ˈjɵɫkə", "pos": "n", "uz": "archa", "ex": "В ко́мнате стои́т зелёная *ёлка*.", "exUz": "Xonada yashil archa turibdi.", "pic": "🎄", "g": "f", "pl": "ёлки"},
+        {"w": "гирля́нда", "ipa": "ɡʲɪrˈlʲandə", "pos": "n", "uz": "girlyanda", "ex": "На ёлке я́ркая *гирля́нда*.", "exUz": "Archada yorqin girlyanda bor.", "pic": "✨", "g": "f", "pl": "гирля́нды"},
+        {"w": "свеча́", "ipa": "svʲɪˈtɕa", "pos": "n", "uz": "sham", "ex": "На то́рте одна́ *свеча́*.", "exUz": "Tortda bitta sham bor.", "pic": "🕯️", "g": "f", "pl": "све́чи"},
+        {"w": "фейерве́рк", "ipa": "fʲɪjɪrˈvʲerk", "pos": "n", "uz": "mushakbozlik", "ex": "В не́бе большо́й *фейерве́рк*!", "exUz": "Osmonda katta mushakbozlik!", "pic": "🎆", "g": "m", "pl": "фейерве́рки"},
+        {"w": "украше́ние", "ipa": "ʊkrɐˈʂɛnʲɪje", "pos": "n", "uz": "bezak", "ex": "Э́то *украше́ние* для ёлки.", "exUz": "Bu archa uchun bezak.", "pic": "🎀", "g": "n", "pl": "украше́ния"}
+      ],
+      "story": [["На ёлке вме́сто шаро́в — звёзды!", "Archada sharlar o‘rniga yulduzlar bor!"], ["Одна́ свеча́ не гори́т.", "Bitta sham yonmayapti."], ["Во́зле неё сиди́т ба́бушка с гита́рой.", "Uning yonida buvi gitara bilan o‘tiribdi."]] },
+    { "words": [
+        {"w": "поздравля́ть", "ipa": "pəzdrɐvˈlʲatʲ", "pos": "v", "uz": "tabriklamoq", "ex": "Я хочу́ *поздравля́ть* ма́му.", "exUz": "Oyimni tabriklamoqchiman.", "pic": "💐", "pair": "поздра́вить"},
+        {"w": "дари́ть", "ipa": "dɐˈrʲitʲ", "pos": "v", "uz": "sovg‘a qilmoq", "ex": "Прия́тно *дари́ть* пода́рки.", "exUz": "Sovg‘a berish yoqimli.", "pic": "🎁", "pair": "подари́ть", "near": ["дава́ть"]},
+        {"w": "приглаша́ть", "ipa": "prʲɪɡɫɐˈʂatʲ", "pos": "v", "uz": "taklif qilmoq", "ex": "Мо́жно *приглаша́ть* друзе́й домо́й?", "exUz": "Do‘stlarni uyga taklif qilsam bo‘ladimi?", "pic": "💌", "pair": "пригласи́ть"},
+        {"w": "пра́здновать", "ipa": "ˈpraznəvətʲ", "pos": "v", "uz": "bayram qilmoq", "ex": "Мы лю́бим *пра́здновать* вме́сте.", "exUz": "Biz birga bayram qilishni yaxshi ko‘ramiz.", "pic": "🥳", "pair": "отпра́здновать"},
+        {"w": "украша́ть", "ipa": "ʊkrɐˈʂatʲ", "pos": "v", "uz": "bezatmoq", "ex": "Де́ти лю́бят *украша́ть* ёлку.", "exUz": "Bolalar archani bezatishni yaxshi ko‘radi.", "pic": "🎄", "pair": "укра́сить"}
+      ],
+      "story": [["«Ба́бушка! Что ты тут пра́зднуешь?»", "“Buvi! Bu yerda nimani bayram qilyapsiz?”"], ["«Твой день рожде́ния, Мо́мик!»", "“Tug‘ilgan kuningni, Momiq!”"], ["Мо́мик забы́л про него́!", "Momiq uni unutib qo‘ygan ekan!"]] },
+    { "words": [
+        {"w": "буке́т", "ipa": "bʊˈkʲet", "pos": "n", "uz": "guldasta", "ex": "У ма́мы в рука́х *буке́т*.", "exUz": "Oyimning qo‘lida guldasta bor.", "pic": "💐", "g": "m", "pl": "буке́ты"},
+        {"w": "конве́рт", "ipa": "kɐnˈvʲert", "pos": "n", "uz": "konvert", "ex": "В я́щике лежи́т бе́лый *конве́рт*.", "exUz": "Yashikda oq konvert yotibdi.", "pic": "✉️", "g": "m", "pl": "конве́рты"},
+        {"w": "бант", "ipa": "bant", "pos": "n", "uz": "bant, bog‘ich", "ex": "На пода́рке кра́сный *бант*.", "exUz": "Sovg‘ada qizil bant bor.", "pic": "🎀", "g": "m", "pl": "ба́нты"},
+        {"w": "ма́ска", "ipa": "ˈmaskə", "pos": "n", "uz": "niqob", "ex": "На карнава́ле нужна́ *ма́ска*.", "exUz": "Karnavalda niqob kerak.", "pic": "🎭", "g": "f", "pl": "ма́ски"},
+        {"w": "угоще́ние", "ipa": "ʊɡɐˈɕːenʲɪje", "pos": "n", "uz": "mehmonga qo‘yiladigan taom, ziyofat", "ex": "Для госте́й гото́во *угоще́ние*.", "exUz": "Mehmonlar uchun ziyofat tayyor.", "pic": "🍰", "g": "n", "pl": "угоще́ния"}
+      ],
+      "story": [["Ба́бушка даёт конве́рт с банто́м.", "Buvi bantli konvert berdi."], ["В нём ста́рая фотогра́фия и ключ.", "Ichida eski surat va kalit bor."], ["«Э́то ключ от се́рдца ста́нции».", "“Bu stansiya yuragining kaliti”."]] },
+    { "words": [
+        {"w": "поздравле́ние", "ipa": "pəzdrɐvˈlʲenʲɪje", "pos": "n", "uz": "tabrik", "ex": "Спаси́бо за *поздравле́ние*!", "exUz": "Tabrik uchun rahmat!", "pic": "🎊", "g": "n", "pl": "поздравле́ния"},
+        {"w": "пожела́ние", "ipa": "pəʐɨˈɫanʲɪje", "pos": "n", "uz": "tilak", "ex": "Моё *пожела́ние* — здоро́вье и сча́стье.", "exUz": "Tilagim — sog‘liq va baxt.", "pic": "🌠", "g": "n", "pl": "пожела́ния"},
+        {"w": "приглаше́ние", "ipa": "prʲɪɡɫɐˈʂɛnʲɪje", "pos": "n", "uz": "taklifnoma", "ex": "Вот *приглаше́ние* на сва́дьбу.", "exUz": "Mana to‘yga taklifnoma.", "pic": "💌", "g": "n", "pl": "приглаше́ния"},
+        {"w": "пра́здничный", "ipa": "ˈpraznʲɪtɕnɨj", "pos": "adj", "uz": "bayramona", "ex": "У нас сего́дня *пра́здничный* у́жин.", "exUz": "Bugun bizda bayramona kechki ovqat.", "pic": "🎉"},
+        {"w": "торже́ственный", "ipa": "tɐrˈʐɛstvʲɪnːɨj", "pos": "adj", "uz": "tantanali", "ex": "Пе́рвого сентября́ был *торже́ственный* конце́рт.", "exUz": "Birinchi sentabrda tantanali konsert bo‘ldi.", "pic": "🎖️"}
+      ],
+      "story": [["Все ро́боты чита́ют поздравле́ния.", "Hamma robotlar tabrik o‘qiyapti."], ["«На́ше пожела́ние: лета́й высоко́!»", "“Tilagimiz: baland uch!”"], ["Кот чита́ет приглаше́ние: «За́втра, на Ма́рсе».", "Mushuk taklifnomani o‘qiyapti: “Ertaga, Marsda”."]] },
+    { "words": [
+        {"w": "хозя́ин", "ipa": "xɐˈzʲaɪn", "pos": "n", "uz": "uy egasi, xo‘jayin", "ex": "*Хозя́ин* открыва́ет дверь гостя́м.", "exUz": "Uy egasi mehmonlarga eshik ochyapti.", "pic": "🤵", "g": "m", "pl": "хозя́ева"},
+        {"w": "хозя́йка", "ipa": "xɐˈzʲajkə", "pos": "n", "uz": "uy bekasi", "ex": "*Хозя́йка* гото́вит угоще́ние.", "exUz": "Uy bekasi ziyofat tayyorlayapti.", "pic": "👩‍🍳", "g": "f", "pl": "хозя́йки"},
+        {"w": "фо́кус", "ipa": "ˈfokʊs", "pos": "n", "uz": "fokus, sehrli o‘yin", "ex": "Па́па показа́л нам *фо́кус*.", "exUz": "Dadam bizga fokus ko‘rsatdi.", "pic": "🪄", "g": "m", "pl": "фо́кусы"},
+        {"w": "фо́кусник", "ipa": "ˈfokʊsnʲɪk", "pos": "n", "uz": "sehrgar (sirkda)", "ex": "В ци́рке рабо́тает *фо́кусник*.", "exUz": "Sirkda sehrgar ishlaydi.", "pic": "🎩", "g": "m", "pl": "фо́кусники"},
+        {"w": "ко́нкурс", "ipa": "ˈkonkʊrs", "pos": "n", "uz": "tanlov, konkurs", "ex": "На пра́зднике бу́дет *ко́нкурс* пе́сни.", "exUz": "Bayramda qo‘shiq tanlovi bo‘ladi.", "pic": "🏆", "g": "m", "pl": "ко́нкурсы"}
+      ],
+      "story": [["На пра́зднике фо́кусник. Он в чёрной ма́ске.", "Bayramda sehrgar bor. U qora niqobda."], ["Раз, два, три! Ключа́ нет!", "Bir, ikki, uch! Kalit yo‘qoldi!"], ["И фо́кусника то́же нет...", "Sehrgar ham yo‘qoldi..."]] }
+  ]
+}

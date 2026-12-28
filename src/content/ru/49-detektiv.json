@@ -1,0 +1,87 @@
+{
+  "id": "detektiv",
+  "level": "B1",
+  "order": 49,
+  "title": "Detektiv",
+  "pic": "🕵️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "детекти́в", "ipa": "dʲɪtʲɪkˈtʲif", "pos": "n", "uz": "detektiv, izquvar", "ex": "*Детекти́в* смо́трит на следы́.", "exUz": "Detektiv izlarga qarayapti.", "pic": "🕵️", "g": "m", "pl": "детекти́вы"},
+        {"w": "след", "ipa": "slʲet", "pos": "n", "uz": "iz", "ex": "На снегу́ че́й-то *след*.", "exUz": "Qorda kimningdir izi bor.", "pic": "👣", "g": "m", "pl": "следы́"},
+        {"w": "ули́ка", "ipa": "ʊˈlʲikə", "pos": "n", "uz": "ashyoviy dalil", "ex": "Э́та пу́говица — ва́жная *ули́ка*.", "exUz": "Bu tugma — muhim ashyoviy dalil.", "pic": "🔍", "g": "f", "pl": "ули́ки"},
+        {"w": "свиде́тель", "ipa": "svʲɪˈdʲetʲɪlʲ", "pos": "n", "uz": "guvoh", "ex": "*Свиде́тель* ви́дел во́ра но́чью.", "exUz": "Guvoh tunda o‘g‘rini ko‘rgan.", "pic": "👀", "g": "m", "pl": "свиде́тели"},
+        {"w": "преступле́ние", "ipa": "prʲɪstʊˈplʲenʲɪje", "pos": "n", "uz": "jinoyat", "ex": "Ворова́ть — э́то *преступле́ние*.", "exUz": "O‘g‘irlik qilish — jinoyat.", "pic": "🚨", "g": "n", "pl": "преступле́ния"},
+        {"w": "престу́пник", "ipa": "prʲɪsˈtupnʲɪk", "pos": "n", "uz": "jinoyatchi", "ex": "*Престу́пник* оста́вил следы́.", "exUz": "Jinoyatchi iz qoldirgan.", "pic": "🦹", "g": "m", "pl": "престу́пники"}
+      ],
+      "story": [["Детекти́в Мо́мик начина́ет де́ло но́мер оди́н.", "Detektiv Momiq birinchi ishni boshladi."], ["Пропа́ла страни́ца из волше́бной кни́ги.", "Sehrli kitobdan sahifa yo‘qolgan."], ["Пе́рвая ули́ка: кро́шки пече́нья.", "Birinchi dalil: pechenye ushoqlari."]] },
+    { "words": [
+        {"w": "вор", "ipa": "vor", "pos": "n", "uz": "o‘g‘ri", "ex": "*Вор* забы́л свою́ перча́тку.", "exUz": "O‘g‘ri qo‘lqopini unutib qoldiribdi.", "pic": "🧤", "g": "m", "pl": "во́ры"},
+        {"w": "кра́жа", "ipa": "ˈkraʐə", "pos": "n", "uz": "o‘g‘irlik", "ex": "В музе́е случи́лась *кра́жа*.", "exUz": "Muzeyda o‘g‘irlik sodir bo‘ldi.", "pic": "🖼️", "g": "f", "pl": "кра́жи"},
+        {"w": "рассле́дование", "ipa": "rɐsːˈlʲedəvənʲɪje", "pos": "n", "uz": "tergov, surishtiruv", "ex": "*Рассле́дование* идёт уже́ неде́лю.", "exUz": "Tergov bir haftadan beri davom etyapti.", "pic": "🗂️", "g": "n", "pl": "рассле́дования"},
+        {"w": "подозрева́емый", "ipa": "pədəzrʲɪˈvajɪmɨj", "pos": "n", "uz": "gumonlanuvchi", "ex": "Пе́рвый *подозрева́емый* — наш сосе́д.", "exUz": "Birinchi gumonlanuvchi — qo‘shnimiz.", "pic": "🤨", "g": "m", "pl": "подозрева́емые"},
+        {"w": "бегле́ц", "ipa": "bʲɪˈɡlʲets", "pos": "n", "uz": "qochoq", "ex": "*Бегле́ц* пря́чется в лесу́.", "exUz": "Qochoq o‘rmonda yashirinyapti.", "pic": "🏃", "g": "m", "pl": "беглецы́"},
+        {"w": "отпеча́ток", "ipa": "ɐtpʲɪˈtɕatək", "pos": "n", "uz": "iz, tamg‘a", "ex": "На стака́не *отпеча́ток* па́льца.", "exUz": "Stakanda barmoq izi bor.", "pic": "👆", "g": "m", "pl": "отпеча́тки"}
+      ],
+      "story": [["Подозрева́емый — ёжик: он лю́бит пече́нье.", "Gumonlanuvchi — tipratikan: u pechenyeni yaxshi ko‘radi."], ["«Я спал! У меня́ есть свиде́тель».", "“Men uxlayotgandim! Guvohim bor”."], ["Свиде́тель — его́ поду́шка.", "Guvohi — uning yostig‘i."]] },
+    { "words": [
+        {"w": "подозрева́ть", "ipa": "pədəzrʲɪˈvatʲ", "pos": "v", "uz": "gumon qilmoq", "ex": "Нельзя́ *подозрева́ть* всех подря́д.", "exUz": "Hammadan ketma-ket gumon qilib bo‘lmaydi.", "pic": "🧐", "pair": "заподо́зрить"},
+        {"w": "следи́ть", "ipa": "slʲɪˈdʲitʲ", "pos": "v", "uz": "kuzatmoq, ko‘z-quloq bo‘lmoq", "ex": "На́до *следи́ть* за э́тим до́мом.", "exUz": "Bu uyni kuzatish kerak.", "pic": "🔭", "pair": "проследи́ть", "near": ["наблюда́ть"]},
+        {"w": "ворова́ть", "ipa": "vərɐˈvatʲ", "pos": "v", "uz": "o‘g‘irlamoq", "ex": "Нельзя́ *ворова́ть* чужо́е.", "exUz": "Birovning narsasini o‘g‘irlash mumkin emas.", "pic": "🚫", "pair": "укра́сть", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "допра́шивать", "ipa": "dɐˈpraʂɨvətʲ", "pos": "v", "uz": "so‘roq qilmoq", "ex": "Детекти́в начина́ет *допра́шивать* кота́.", "exUz": "Detektiv mushukni so‘roq qila boshladi.", "pic": "🗣️", "pair": "допроси́ть"},
+        {"w": "раскрыва́ть", "ipa": "rəskrɨˈvatʲ", "pos": "v", "uz": "ochmoq, fosh qilmoq", "ex": "Он уме́ет *раскрыва́ть* любу́ю та́йну.", "exUz": "U har qanday sirni ocha oladi.", "pic": "🔓", "pair": "раскры́ть"},
+        {"w": "аресто́вывать", "ipa": "ɐrʲɪsˈtovɨvətʲ", "pos": "v", "uz": "hibsga olmoq", "ex": "Поли́ция мо́жет *аресто́вывать* во́ра.", "exUz": "Politsiya o‘g‘rini hibsga olishi mumkin.", "pic": "👮", "pair": "арестова́ть"}
+      ],
+      "story": [["«Где ты был но́чью?» — «На ку́хне».", "“Tunda qayerda eding?” — “Oshxonada”."], ["«Оди́н?» — «Нет, с колбасо́й».", "“Yolg‘izmiding?” — “Yo‘q, kolbasa bilan”."], ["Кот говори́т пра́вду. Де́ло тру́дное.", "Mushuk rostini aytyapti. Ish qiyin."]] },
+    { "words": [
+        {"w": "та́йна", "ipa": "ˈtajnə", "pos": "n", "uz": "sir", "ex": "У ста́рого до́ма есть *та́йна*.", "exUz": "Eski uyning siri bor.", "pic": "🗝️", "g": "f", "pl": "та́йны", "near": ["секре́т"]},
+        {"w": "а́либи", "ipa": "ˈalʲɪbʲɪ", "pos": "n", "uz": "alibi", "ex": "У по́вара хоро́шее *а́либи*.", "exUz": "Oshpazning alibisi yaxshi.", "pic": "⏰", "g": "n"},
+        {"w": "лу́па", "ipa": "ˈɫupə", "pos": "n", "uz": "lupa", "ex": "Детекти́ву нужна́ *лу́па*.", "exUz": "Detektivga lupa kerak.", "pic": "🔎", "g": "f", "pl": "лу́пы"},
+        {"w": "ве́рсия", "ipa": "ˈvʲersʲɪjə", "pos": "n", "uz": "taxmin, versiya", "ex": "У меня́ есть друга́я *ве́рсия*.", "exUz": "Menda boshqa taxmin bor.", "pic": "💭", "g": "f", "pl": "ве́рсии"},
+        {"w": "ло́гика", "ipa": "ˈɫoɡʲɪkə", "pos": "n", "uz": "mantiq", "ex": "Детекти́ву помога́ет *ло́гика*.", "exUz": "Detektivga mantiq yordam beradi.", "pic": "🧩", "g": "f"}
+      ],
+      "story": [["Под лу́пой кро́шки све́тятся!", "Lupa ostida ushoqlar nur sochyapti!"], ["Э́то не пече́нье. Э́то звёздная пыль.", "Bu pechenye emas. Bu yulduz changi."], ["Но́вая ве́рсия: вор прилете́л из ко́смоса.", "Yangi taxmin: o‘g‘ri koinotdan uchib kelgan."]] },
+    { "words": [
+        {"w": "подозри́тельный", "ipa": "pədɐzˈrʲitʲɪlʲnɨj", "pos": "adj", "uz": "shubhali", "ex": "Там стои́т *подозри́тельный* челове́к.", "exUz": "U yerda shubhali odam turibdi.", "pic": "🕶️"},
+        {"w": "таи́нственный", "ipa": "tɐˈinstvʲɪnːɨj", "pos": "adj", "uz": "sirli", "ex": "Нам звони́л *таи́нственный* го́лос.", "exUz": "Bizga sirli ovoz qo‘ng‘iroq qildi.", "pic": "👻", "near": ["зага́дочный"]},
+        {"w": "невино́вный", "ipa": "nʲɪvʲɪˈnovnɨj", "pos": "adj", "uz": "aybsiz", "ex": "Он *невино́вный*, отпусти́те его́!", "exUz": "U aybsiz, qo‘yib yuboring!", "pic": "😇"},
+        {"w": "винова́тый", "ipa": "vʲɪnɐˈvatɨj", "pos": "adj", "uz": "aybdor", "ex": "У соба́ки *винова́тый* вид.", "exUz": "Itning ko‘rinishi aybdorona.", "pic": "🐶"},
+        {"w": "очеви́дный", "ipa": "ɐtɕɪˈvʲidnɨj", "pos": "adj", "uz": "ravshan, ochiq-oydin", "ex": "Э́то *очеви́дный* отве́т.", "exUz": "Bu ravshan javob.", "pic": "☝️"},
+        {"w": "внима́тельный", "ipa": "vnʲɪˈmatʲɪlʲnɨj", "pos": "adj", "uz": "diqqatli, e’tiborli", "ex": "Хоро́ший детекти́в всегда́ *внима́тельный*.", "exUz": "Yaxshi detektiv doim diqqatli.", "pic": "🧐"}
+      ],
+      "story": [["Следы́ веду́т в тёмный коридо́р.", "Izlar qorong‘i yo‘lakka olib boryapti."], ["Там стои́т подозри́тельный шкаф.", "U yerda shubhali shkaf turibdi."], ["Шкаф чиха́ет! Шкафы́ не чиха́ют...", "Shkaf aksirdi! Shkaflar aksirmaydi-ku..."]] },
+    { "words": [
+        {"w": "наказа́ние", "ipa": "nəkɐˈzanʲɪje", "pos": "n", "uz": "jazo", "ex": "За кра́жу есть *наказа́ние*.", "exUz": "O‘g‘irlik uchun jazo bor.", "pic": "⚖️", "g": "n", "pl": "наказа́ния"},
+        {"w": "тюрьма́", "ipa": "tʲʊrʲˈma", "pos": "n", "uz": "qamoqxona", "ex": "Ста́рая *тюрьма́* тепе́рь музе́й.", "exUz": "Eski qamoqxona endi muzey.", "pic": "🏚️", "g": "f", "pl": "тю́рьмы"},
+        {"w": "суд", "ipa": "sut", "pos": "n", "uz": "sud", "ex": "За́втра бу́дет *суд*.", "exUz": "Ertaga sud bo‘ladi.", "pic": "🏛️", "g": "m", "pl": "суды́"},
+        {"w": "зако́н", "ipa": "zɐˈkon", "pos": "n", "uz": "qonun", "ex": "*Зако́н* оди́н для всех.", "exUz": "Qonun hamma uchun bir.", "pic": "📜", "g": "m", "pl": "зако́ны"},
+        {"w": "справедли́вость", "ipa": "sprəvʲɪˈdlʲivəstʲ", "pos": "n", "uz": "adolat", "ex": "Детекти́в ве́рит в *справедли́вость*.", "exUz": "Detektiv adolatga ishonadi.", "pic": "⚖️", "g": "f"}
+      ],
+      "story": [["В шкафу́ сиди́т ма́ленькая звезда́.", "Shkafda mitti yulduz o‘tiribdi."], ["«Я не ворова́ла! Я то́лько чита́ла».", "“Men o‘g‘irlamadim! Faqat o‘qidim”."], ["«Там напи́сано про мой дом».", "“Unda mening uyim haqida yozilgan”."]] },
+    { "words": [
+        {"w": "прослу́шивать", "ipa": "prɐsˈɫuʂɨvətʲ", "pos": "v", "uz": "tinglab chiqmoq", "ex": "На́до *прослу́шивать* за́пись ещё раз.", "exUz": "Yozuvni yana bir marta tinglash kerak.", "pic": "🎧", "pair": "прослу́шать"},
+        {"w": "обы́скивать", "ipa": "ɐˈbɨskʲɪvətʲ", "pos": "v", "uz": "tintuv qilmoq", "ex": "Поли́ция начина́ет *обы́скивать* дом.", "exUz": "Politsiya uyni tintuv qila boshladi.", "pic": "🏠", "pair": "обыска́ть"},
+        {"w": "убега́ть", "ipa": "ʊbʲɪˈɡatʲ", "pos": "v", "uz": "qochib ketmoq", "ex": "Вор хо́чет *убега́ть* че́рез окно́.", "exUz": "O‘g‘ri derazadan qochib ketmoqchi.", "pic": "🏃", "pair": "убежа́ть"},
+        {"w": "скрыва́ть", "ipa": "skrɨˈvatʲ", "pos": "v", "uz": "yashirmoq (sirni)", "ex": "Не на́до *скрыва́ть* пра́вду.", "exUz": "Haqiqatni yashirmaslik kerak.", "pic": "🤫", "pair": "скрыть", "near": ["пря́тать"]},
+        {"w": "дога́дываться", "ipa": "dɐˈɡadɨvətsːə", "pos": "v", "uz": "payqamoq, fahmlamoq", "ex": "Я начина́ю *дога́дываться*, кто э́то.", "exUz": "Bu kimligini fahmlay boshladim.", "pic": "💡", "pair": "догада́ться"}
+      ],
+      "story": [["Звезда́ скрыва́ет ещё что́-то.", "Yulduz yana nimanidir yashiryapti."], ["Мо́мик дога́дывается: «Ты бои́шься темноты́?»", "Momiq fahmladi: “Qorong‘idan qo‘rqasanmi?”"], ["«Да», — говори́т звезда́. Вот почему́ она́ убежа́ла!", "“Ha”, — deydi yulduz. Shuning uchun qochgan ekan!"]] },
+    { "words": [
+        {"w": "за́пись", "ipa": "ˈzapʲɪsʲ", "pos": "n", "uz": "yozuv", "ex": "На ка́мере есть *за́пись*.", "exUz": "Kamerada yozuv bor.", "pic": "📼", "g": "f", "pl": "за́писи"},
+        {"w": "взгляд", "ipa": "vzɡlʲat", "pos": "n", "uz": "qarash, nigoh", "ex": "У него́ до́брый *взгляд*.", "exUz": "Uning qarashi mehribon.", "pic": "👁️", "g": "m", "pl": "взгля́ды"},
+        {"w": "коридо́р", "ipa": "kərʲɪˈdor", "pos": "n", "uz": "yo‘lak, koridor", "ex": "В шко́ле дли́нный *коридо́р*.", "exUz": "Maktabda uzun yo‘lak bor.", "pic": "🚪", "g": "m", "pl": "коридо́ры"},
+        {"w": "подва́л", "ipa": "pɐdˈvaɫ", "pos": "n", "uz": "yerto‘la", "ex": "В до́ме тёмный *подва́л*.", "exUz": "Uyda qorong‘i yerto‘la bor.", "pic": "🏚️", "g": "m", "pl": "подва́лы"},
+        {"w": "черда́к", "ipa": "tɕɪrˈdak", "pos": "n", "uz": "chordoq", "ex": "Сова́ лю́бит наш ста́рый *черда́к*.", "exUz": "Boyqush eski chordog‘imizni yaxshi ko‘radi.", "pic": "🦉", "g": "m", "pl": "чердаки́"},
+        {"w": "шаг", "ipa": "ʂak", "pos": "n", "uz": "qadam", "ex": "Ещё оди́н *шаг*, и мы до́ма.", "exUz": "Yana bir qadam, keyin uydamiz.", "pic": "👣", "g": "m", "pl": "шаги́"}
+      ],
+      "story": [["«Не бо́йся. Возьми́ мой фона́рик».", "“Qo‘rqma. Mening fonarimni ol”."], ["Звезда́ возвраща́ет страни́цу.", "Yulduz sahifani qaytardi."], ["На ней и́мя го́стя: «Мо́мик, сто лет».", "Unda mehmonning ismi bor: “Momiq, 100 yosh”."]] },
+    { "words": [
+        {"w": "лову́шка", "ipa": "ɫɐˈvuʂkə", "pos": "n", "uz": "tuzoq", "ex": "Сыр на полу́ — э́то *лову́шка*!", "exUz": "Poldagi pishloq — bu tuzoq!", "pic": "🪤", "g": "f", "pl": "лову́шки"},
+        {"w": "код", "ipa": "kot", "pos": "n", "uz": "kod", "ex": "Како́й *код* у э́той двери́?", "exUz": "Bu eshikning kodi qanday?", "pic": "🔢", "g": "m", "pl": "ко́ды"},
+        {"w": "сейф", "ipa": "sʲejf", "pos": "n", "uz": "seyf", "ex": "В ба́нке стои́т большо́й *сейф*.", "exUz": "Bankda katta seyf turibdi.", "pic": "🔐", "g": "m", "pl": "се́йфы"},
+        {"w": "награ́да", "ipa": "nɐˈɡradə", "pos": "n", "uz": "mukofot", "ex": "За по́мощь бу́дет *награ́да*.", "exUz": "Yordam uchun mukofot bo‘ladi.", "pic": "🏅", "g": "f", "pl": "награ́ды"},
+        {"w": "разга́дка", "ipa": "rɐzˈɡatkə", "pos": "n", "uz": "yechim (sirning)", "ex": "*Разга́дка* была́ о́чень проста́я.", "exUz": "Yechimi juda oddiy ekan.", "pic": "🧩", "g": "f", "pl": "разга́дки"}
+      ],
+      "story": [["Зага́дочный гость — сам Мо́мик, но ста́рый!", "Sirli mehmon — Momiqning o‘zi, faqat keksa!"], ["Он прилете́л из бу́дущего помо́чь себе́.", "U o‘ziga yordam berish uchun kelajakdan uchib kelgan."], ["«Но почему́ он молчи́т и пря́чется?»", "“Lekin nega jim yuribdi va yashirinyapti?”"]] }
+  ]
+}

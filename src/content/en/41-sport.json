@@ -1,0 +1,106 @@
+{
+  "id": "sport",
+  "level": "A1",
+  "order": 11.5,
+  "title": "Sport",
+  "pic": "🏅",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Sport turlari",
+      "words": [
+        {"w": "hockey", "ipa": "ˈhɒki", "pos": "n", "uz": "xokkey", "ex": "They play *hockey* in winter.", "exUz": "Ular qishda xokkey o‘ynashadi.", "pic": "🏒"},
+        {"w": "judo", "ipa": "ˈdʒuːdəʊ", "pos": "n", "uz": "dzyudo", "near": ["karate"], "ex": "My brother likes *judo*.", "exUz": "Akam dzyudoni yaxshi ko‘radi.", "pic": "🥋"},
+        {"w": "chess", "ipa": "tʃes", "pos": "n", "uz": "shaxmat", "ex": "My grandfather plays *chess* every day.", "exUz": "Bobom har kuni shaxmat o‘ynaydi.", "pic": "♟️", "hook": "“Ches” — “chek!” degan so‘zga o‘xshaydi."},
+        {"w": "boxing", "ipa": "ˈbɒksɪŋ", "pos": "n", "uz": "boks", "ex": "My uncle watches *boxing* at night.", "exUz": "Amakim kechasi boks tomosha qiladi.", "pic": "🥊"},
+        {"w": "karate", "ipa": "kəˈrɑːti", "pos": "n", "uz": "karate", "near": ["judo"], "ex": "She learns *karate* at school.", "exUz": "U maktabda karate o‘rganadi.", "scene": "Oq kiyim, belda rangli belbog‘, “Kiya!” degan qichqiriq. Bu nima?"},
+        {"w": "gymnastics", "ipa": "dʒɪmˈnæstɪks", "pos": "n", "uz": "gimnastika", "ex": "*Gymnastics* is beautiful but not easy.", "exUz": "Gimnastika chiroyli, lekin oson emas.", "pic": "🤸"}
+      ],
+      "story": [
+        ["Today is a big sports day at school.", "Bugun maktabda katta sport kuni."],
+        ["Laylo plays chess. Tom plays hockey.", "Laylo shaxmat o‘ynaydi. Tom xokkey o‘ynaydi."],
+        ["Momiq wants to play too. But where is the ball?", "Momiq ham o‘ynamoqchi. Lekin koptok qani?"]
+      ]
+    },
+    {
+      "title": "Sport anjomlari",
+      "words": [
+        {"w": "racket", "ipa": "ˈrækɪt", "pos": "n", "uz": "raketka", "ex": "I have a new tennis *racket*.", "exUz": "Menda yangi tennis raketkasi bor.", "pic": "🎾", "hook": "Raketka — racket. Ikkisi deyarli bir xil!"},
+        {"w": "skateboard", "ipa": "ˈskeɪtbɔːd", "pos": "n", "uz": "skeytbord", "ex": "He rides his *skateboard* in the park.", "exUz": "U parkda skeytbord uchadi.", "pic": "🛹"},
+        {"w": "skates", "ipa": "skeɪts", "pos": "n", "uz": "konki", "ex": "My *skates* are white and new.", "exUz": "Konkilarim oq va yangi.", "pic": "⛸️"},
+        {"w": "trophy", "ipa": "ˈtrəʊfi", "pos": "n", "uz": "kubok", "ex": "Our school has a gold *trophy*.", "exUz": "Maktabimizning oltin kubogi bor.", "pic": "🏆"},
+        {"w": "medal", "ipa": "ˈmedl", "pos": "n", "uz": "medal", "ex": "This *medal* is for you!", "exUz": "Bu medal senga!", "pic": "🥇"},
+        {"w": "whistle", "ipa": "ˈwɪsl", "pos": "n", "uz": "hushtak", "ex": "Listen! That is his *whistle*.", "exUz": "Eshit! Bu uning hushtagi.", "scene": "Hakam uni puflaydi va o‘yin to‘xtaydi. Bu nima?", "hook": "“Visl”: t harfi o‘qilmaydi."}
+      ],
+      "story": [
+        ["Momiq looks under the table. He sees a skateboard.", "Momiq stol tagiga qaraydi. U skeytbordni ko‘radi."],
+        ["He looks in a box. He sees an old whistle.", "U qutiga qaraydi. Eski hushtakni ko‘radi."],
+        ["He takes the whistle. All the dogs run to him!", "U hushtakni oladi. Hamma itlar unga qarab yuguradi!"]
+      ]
+    },
+    {
+      "title": "Maydondagi odamlar",
+      "words": [
+        {"w": "player", "ipa": "ˈpleɪə", "pos": "n", "uz": "o‘yinchi", "ex": "She is the best *player* here.", "exUz": "U shu yerdagi eng yaxshi o‘yinchi.", "pic": "🎮", "hook": "Play — o‘ynamoq, player — o‘yinchi."},
+        {"w": "coach", "ipa": "kəʊtʃ", "pos": "n", "uz": "murabbiy", "ex": "Our *coach* is kind but strong.", "exUz": "Murabbiyimiz mehribon, lekin kuchli.", "scene": "U o‘yinchilarni o‘rgatadi va maydon chetida turadi. Bu kim?"},
+        {"w": "referee", "ipa": "ˌrefəˈriː", "pos": "n", "uz": "hakam", "ex": "The *referee* says “Stop!”", "exUz": "Hakam “To‘xtang!” deydi.", "scene": "Uning qo‘lida sariq va qizil kartochka bor. Bu kim?"},
+        {"w": "champion", "ipa": "ˈtʃæmpiən", "pos": "n", "uz": "chempion", "ex": "He is the *champion* of our city.", "exUz": "U shahrimiz chempioni.", "pic": "👑"},
+        {"w": "runner", "ipa": "ˈrʌnə", "pos": "n", "uz": "yuguruvchi", "ex": "This *runner* is very fast.", "exUz": "Bu yuguruvchi juda tez.", "pic": "🏃", "hook": "Run — yugurmoq, runner — yuguruvchi."},
+        {"w": "swimmer", "ipa": "ˈswɪmə", "pos": "n", "uz": "suzuvchi", "ex": "The *swimmer* is in the water.", "exUz": "Suzuvchi suvda.", "pic": "🏊"}
+      ],
+      "story": [
+        ["The coach looks at ten dogs. “Who are they?”", "Murabbiy o‘nta itga qaraydi. “Bular kim?”"],
+        ["“They are my players!” says Momiq.", "“Ular mening o‘yinchilarim!” — deydi Momiq."],
+        ["The referee opens his book. Can dogs play football?", "Hakam kitobini ochadi. Itlar futbol o‘ynay oladimi?"]
+      ]
+    },
+    {
+      "title": "Sport harakatlari",
+      "words": [
+        {"w": "hit", "ipa": "hɪt", "pos": "v", "uz": "urmoq (koptokni)", "ex": "*Hit* the ball with your hand!", "exUz": "Koptokni qo‘ling bilan ur!", "scene": "Tennischi raketka bilan koptokni nima qiladi?", "act": "Qo‘ling bilan havodagi koptokni ur"},
+        {"w": "skate", "ipa": "skeɪt", "pos": "v", "uz": "konkida uchmoq", "ex": "We *skate* on the lake in winter.", "exUz": "Qishda ko‘lda konki uchamiz.", "scene": "Muz ustida sirpanib yuryapsan. Nima qilyapsan?", "act": "Joyingda konki uchgandek sirpan"},
+        {"w": "ski", "ipa": "skiː", "pos": "v", "uz": "chang‘ida uchmoq", "ex": "I can *ski* very well.", "exUz": "Men chang‘ida juda yaxshi ucha olaman.", "pic": "⛷️", "act": "Tizzangni bukib, chang‘ida uch"},
+        {"w": "race", "ipa": "reɪs", "pos": "v", "uz": "poyga qilmoq", "ex": "Tom and I *race* to the door.", "exUz": "Tom ikkimiz eshikkacha poyga qilamiz.", "pic": "🏁", "act": "Joyingda tez-tez yugur"},
+        {"w": "score", "ipa": "skɔː", "pos": "v", "uz": "gol urmoq, ochko olmoq", "ex": "Laylo can *score* again today.", "exUz": "Laylo bugun yana gol urishi mumkin.", "pic": "🥅", "act": "Oyog‘ing bilan gol ur va qo‘lingni ko‘tar"},
+        {"w": "cheer", "ipa": "tʃɪə", "pos": "v", "uz": "qo‘llab-quvvatlab baqirmoq", "near": ["shout"], "ex": "We *cheer* for our friends.", "exUz": "Biz do‘stlarimizni qo‘llab baqiramiz.", "pic": "📣", "act": "“Hooray!” deb qo‘lingni silkit"}
+      ],
+      "story": [
+        ["“Yes, dogs can play!” says the referee.", "“Ha, itlar o‘ynashi mumkin!” — deydi hakam."],
+        ["A small dog runs with the ball. The people cheer!", "Kichkina it koptok bilan yuguradi. Odamlar qichqiradi!"],
+        ["It can score now! But it sits and eats the ball.", "U hozir gol urishi mumkin! Lekin u o‘tirib, koptokni yeydi."]
+      ]
+    },
+    {
+      "title": "Sport joylari",
+      "words": [
+        {"w": "gym", "ipa": "dʒɪm", "pos": "n", "uz": "sport zali", "ex": "The *gym* is next to our school.", "exUz": "Sport zali maktabimiz yonida.", "pic": "🏋️", "hook": "Gimnastika — gym. Boshi bir xil!"},
+        {"w": "pool", "ipa": "puːl", "pos": "n", "uz": "basseyn", "ex": "The *pool* is not very big.", "exUz": "Basseyn unchalik katta emas.", "scene": "Ichi suv to‘la, lekin ko‘l emas. Unda suzamiz. Bu nima?"},
+        {"w": "track", "ipa": "træk", "pos": "n", "uz": "yugurish yo‘lagi", "ex": "Five boys run on the *track*.", "exUz": "Beshta bola yo‘lakda yuguradi.", "scene": "Stadion atrofidagi qizil yo‘l. Unda yugurishadi."},
+        {"w": "net", "ipa": "net", "pos": "n", "uz": "to‘r", "ex": "The ball is in the *net*!", "exUz": "Koptok to‘rda!", "scene": "Volleybolda koptok uning ustidan o‘tadi. Bu nima?"},
+        {"w": "goalkeeper", "ipa": "ˈɡəʊlkiːpə", "pos": "n", "uz": "darvozabon", "ex": "The *goalkeeper* is tall and fast.", "exUz": "Darvozabon baland bo‘yli va chaqqon.", "pic": "🧤", "hook": "Goal — darvoza, keeper — qo‘riqchi."},
+        {"w": "fan", "ipa": "fæn", "pos": "n", "uz": "muxlis", "near": ["champion"], "ex": "I am a football *fan*.", "exUz": "Men futbol muxlisiman.", "scene": "U jamoasining sharfini taqib, tribunada baqiradi. Bu kim?"}
+      ],
+      "story": [
+        ["There is no ball now. What can we do?", "Endi koptok yo‘q. Nima qilamiz?"],
+        ["The goalkeeper looks near the net.", "Darvozabon to‘r yoniga qaraydi."],
+        ["There is a big orange pumpkin!", "U yerda katta to‘q sariq qovoq turibdi!"]
+      ]
+    },
+    {
+      "title": "Katta o‘yin",
+      "words": [
+        {"w": "match", "ipa": "mætʃ", "pos": "n", "uz": "o‘yin (musobaqa)", "ex": "The *match* starts at five.", "exUz": "O‘yin soat beshda boshlanadi.", "pic": "⚽", "hook": "Match — ikki jamoa uchrashgan o‘yin."},
+        {"w": "final", "ipa": "ˈfaɪnl", "pos": "n", "uz": "final", "ex": "The *final* is on Sunday.", "exUz": "Final yakshanba kuni.", "scene": "Eng oxirgi va eng muhim o‘yin. Undan keyin kubok beriladi."},
+        {"w": "record", "ipa": "ˈrekɔːd", "pos": "n", "uz": "rekord", "ex": "This is a new world *record*!", "exUz": "Bu yangi jahon rekordi!", "pic": "⏱️"},
+        {"w": "warm up", "ipa": "ˌwɔːm ˈʌp", "pos": "v", "uz": "badan qizdirmoq", "ex": "We *warm up* and then we run.", "exUz": "Avval badan qizdiramiz, keyin yuguramiz.", "scene": "Yugurishdan oldin mushaklaring isib olsin. Nima qilasan?", "act": "Qo‘l va oyoqlaringni aylantir"},
+        {"w": "sweat", "ipa": "swet", "pos": "v", "uz": "terlamoq", "ex": "I *sweat* a lot in the gym.", "exUz": "Sport zalida ko‘p terlayman.", "pic": "💦"},
+        {"w": "energetic", "ipa": "ˌenəˈdʒetɪk", "pos": "adj", "uz": "g‘ayratli", "ex": "The kitten is small but *energetic*.", "exUz": "Mushukcha kichkina, lekin g‘ayratli.", "pic": "⚡"}
+      ],
+      "story": [
+        ["The final starts. The pumpkin is very big!", "Final boshlanadi. Qovoq juda katta!"],
+        ["The dogs push it. The boys push it.", "Itlar uni itaradi. Bolalar uni itaradi."],
+        ["Goal! It is in the net. Now we have pumpkin soup!", "Gol! U to‘rda. Endi qovoq sho‘rvamiz bor!"]
+      ]
+    }
+  ]
+}

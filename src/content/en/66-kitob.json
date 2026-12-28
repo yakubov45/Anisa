@@ -1,0 +1,74 @@
+{
+  "id": "kitob",
+  "level": "B1",
+  "order": 27.05,
+  "title": "Kitob va hikoya",
+  "pic": "📚",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Kim yozadi?",
+      "words": [
+        {"w": "novel", "ipa": "ˈnɒvl", "pos": "n", "uz": "roman", "near": ["story", "book"], "ex": "This *novel* has six hundred pages.", "exUz": "Bu roman olti yuz bet.", "pic": "📗"},
+        {"w": "poem", "ipa": "ˈpəʊɪm", "pos": "n", "uz": "she’r", "near": ["song"], "ex": "She reads a *poem* about spring.", "exUz": "U bahor haqida she’r o‘qiyapti.", "pic": "📜"},
+        {"w": "poet", "ipa": "ˈpəʊɪt", "pos": "n", "uz": "shoir", "near": ["author", "writer"], "ex": "My grandfather was a great *poet*.", "exUz": "Bobom buyuk shoir bo‘lgan.", "pic": "🪶"},
+        {"w": "author", "ipa": "ˈɔːθə", "pos": "n", "uz": "muallif", "syn": ["writer"], "near": ["poet", "publisher"], "ex": "Who is the *author* of this book?", "exUz": "Bu kitobning muallifi kim?", "pic": "✍️"},
+        {"w": "publisher", "ipa": "ˈpʌblɪʃə", "pos": "n", "uz": "nashriyot", "ex": "The *publisher* printed a thousand books.", "exUz": "Nashriyot mingta kitob chop etdi.", "pic": "🏢"},
+        {"w": "chapter", "ipa": "ˈtʃæptə", "pos": "n", "uz": "bob (kitobda)", "near": ["page", "part"], "ex": "The first *chapter* is the shortest.", "exUz": "Birinchi bob — eng qisqasi.", "pic": "🔖"}
+      ],
+      "story": [
+        ["In the old library Tom opens a novel.", "Eski kutubxonada Tom bitta romanni ochadi."],
+        ["The first chapter is about a boy in a library...", "Birinchi bob kutubxonadagi bola haqida..."],
+        ["“His name is Tom,” says the book!", "“Uning ismi Tom”, — deb yozilgan kitobda!"]
+      ]
+    },
+    {
+      "title": "Hikoya qanday tuziladi?",
+      "words": [
+        {"w": "plot", "ipa": "plɒt", "pos": "n", "uz": "syujet", "ex": "The *plot* is full of surprises.", "exUz": "Syujet kutilmagan voqealarga to‘la.", "pic": "🧩"},
+        {"w": "setting", "ipa": "ˈsetɪŋ", "pos": "n", "uz": "voqea joyi va vaqti", "ex": "The *setting* is a dark castle.", "exUz": "Voqea qorong‘i qal’ada bo‘ladi.", "pic": "🏰"},
+        {"w": "beginning", "ipa": "bɪˈɡɪnɪŋ", "pos": "n", "uz": "boshlanishi", "ex": "The *beginning* of the film is slow.", "exUz": "Filmning boshlanishi sust.", "pic": "▶️"},
+        {"w": "ending", "ipa": "ˈendɪŋ", "pos": "n", "uz": "oxiri, yakuni", "ex": "I love stories with a happy *ending*.", "exUz": "Baxtli tugaydigan hikoyalarni yaxshi ko‘raman.", "pic": "🏁"},
+        {"w": "title", "ipa": "ˈtaɪtl", "pos": "n", "uz": "nom (kitob, film nomi)", "near": ["name", "headline"], "ex": "The *title* of the book is “Night Train”.", "exUz": "Kitobning nomi — “Tungi poyezd”.", "pic": "🏷️"},
+        {"w": "cover", "ipa": "ˈkʌvə", "pos": "n", "uz": "muqova", "ex": "There is a lion on the *cover*.", "exUz": "Muqovada sher bor.", "pic": "📕"}
+      ],
+      "story": [
+        ["Tom turns the page. “Tom hears a noise behind him.”", "Tom varaqlaydi. “Tom orqasida ovoz eshitdi.”"],
+        ["Knock, knock. There is a real noise!", "Taq, taq. Rostdan ham ovoz chiqdi!"],
+        ["He is afraid to read the ending.", "U yakunini o‘qishga qo‘rqadi."]
+      ]
+    },
+    {
+      "title": "Janrlar",
+      "words": [
+        {"w": "fairy tale", "ipa": "ˈfeəri teɪl", "pos": "n", "uz": "ertak", "near": ["legend", "myth", "story"], "ex": "Grandmother tells us a *fairy tale*.", "exUz": "Buvim bizga ertak aytib beradi.", "pic": "🧚"},
+        {"w": "science fiction", "ipa": "ˌsaɪəns ˈfɪkʃn", "pos": "n", "uz": "ilmiy fantastika", "near": ["fantasy"], "ex": "He likes *science fiction* about robots.", "exUz": "U robotlar haqidagi ilmiy fantastikani yoqtiradi.", "pic": "🤖"},
+        {"w": "legend", "ipa": "ˈledʒənd", "pos": "n", "uz": "afsona, rivoyat", "near": ["myth", "fairy tale"], "ex": "There is an old *legend* about this lake.", "exUz": "Bu ko‘l haqida qadimiy afsona bor.", "pic": "🐉"},
+        {"w": "myth", "ipa": "mɪθ", "pos": "n", "uz": "mif, asotir", "near": ["legend", "fairy tale"], "ex": "In this *myth* the sun can speak.", "exUz": "Bu mifda quyosh gapira oladi.", "pic": "🌞"},
+        {"w": "biography", "ipa": "baɪˈɒɡrəfi", "pos": "n", "uz": "tarjimai hol", "ex": "I read a *biography* of a pilot.", "exUz": "Uchuvchining tarjimai holini o‘qidim.", "pic": "👤"},
+        {"w": "fantasy", "ipa": "ˈfæntəsi", "pos": "n", "uz": "fentezi", "near": ["science fiction"], "ex": "This *fantasy* has magic and talking trees.", "exUz": "Bu fentezida sehr va gapiradigan daraxtlar bor.", "pic": "🪄"}
+      ],
+      "story": [
+        ["“Is this a fairy tale or a horror story?” he whispers.", "“Bu ertakmi yoki qo‘rqinchli hikoyami?” — deb shivirlaydi u."],
+        ["“That depends on you,” says a small voice.", "“Bu senga bog‘liq”, — deydi mayin ovoz."],
+        ["A mouse in glasses is standing on the shelf.", "Tokchada ko‘zoynakli sichqon turibdi."]
+      ]
+    },
+    {
+      "title": "Yaxshi o‘quvchi",
+      "words": [
+        {"w": "narrator", "ipa": "nəˈreɪtə", "pos": "n", "uz": "hikoya qiluvchi, roviy", "near": ["author"], "ex": "The *narrator* is a wise old horse.", "exUz": "Hikoyani dono qari ot so‘zlaydi.", "pic": "🎙️"},
+        {"w": "main character", "ipa": "ˌmeɪn ˈkærəktə", "pos": "n", "uz": "bosh qahramon", "near": ["hero"], "ex": "The *main character* is a girl from Samarkand.", "exUz": "Bosh qahramon — samarqandlik qiz.", "pic": "🦸"},
+        {"w": "moral", "ipa": "ˈmɒrəl", "pos": "n", "uz": "qissadan hissa", "ex": "The *moral* of the story is simple.", "exUz": "Qissadan hissa oddiy.", "pic": "🧠"},
+        {"w": "gripping", "ipa": "ˈɡrɪpɪŋ", "pos": "adj", "uz": "o‘ziga tortadigan, qiziqarli", "near": ["interesting"], "ex": "The book was so *gripping*!", "exUz": "Kitob o‘ziga tortib ketdi!", "pic": "🤩"},
+        {"w": "imaginary", "ipa": "ɪˈmædʒɪnəri", "pos": "adj", "uz": "xayoliy", "ex": "He has an *imaginary* friend.", "exUz": "Uning xayoliy do‘sti bor.", "pic": "🦄"},
+        {"w": "bookmark", "ipa": "ˈbʊkmɑːk", "pos": "n", "uz": "xatcho‘p", "ex": "I put a *bookmark* on page twenty.", "exUz": "Yigirmanchi betga xatcho‘p qo‘ydim.", "pic": "🔖"}
+      ],
+      "story": [
+        ["“I am the narrator,” it says. “The last page is empty.”", "“Men roviyman, — deydi u. — Oxirgi bet bo‘sh”."],
+        ["“The main character must write it. Here is a pen.”", "“Uni bosh qahramon yozishi kerak. Mana ruchka.”"],
+        ["Tom smiles and writes: “They became best friends.”", "Tom jilmayib yozadi: “Ular eng yaqin do‘st bo‘lishdi”."]
+      ]
+    }
+  ]
+}

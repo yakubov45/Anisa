@@ -1,0 +1,126 @@
+{
+  "id": "tana-yuz",
+  "level": "A1",
+  "order": 11.2,
+  "title": "Tana va yuz",
+  "pic": "💪",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Bosh, yelka, tizza",
+      "words": [
+        {"w": "shoulder", "ipa": "ˈʃəʊldə", "pos": "n", "uz": "yelka", "ex": "The bird sits on my *shoulder*.", "exUz": "Qush yelkamda o‘tiribdi.", "scene": "To‘tiqush odamning bo‘yni yonida, qo‘li ustida o‘tiribdi. U qayerda?", "hook": "“Shoulda”: sumka shu yerda osilib turadi."},
+        {"w": "elbow", "ipa": "ˈelbəʊ", "pos": "n", "uz": "tirsak", "ex": "My *elbow* is on the table.", "exUz": "Tirsagim stol ustida.", "scene": "Qo‘lingni buk. O‘rtasidagi uchli joy nima?", "hook": "El + bow: kamon (bow) kabi egiladi."},
+        {"w": "toe", "ipa": "təʊ", "pos": "n", "uz": "oyoq barmog‘i", "ex": "My big *toe* is cold.", "exUz": "Katta oyoq barmog‘im sovqotdi.", "scene": "Paypog‘ing yirtildi. Teshikdan nima chiqib turibdi?", "hook": "“Tou”: toshga urilsa, “tou-u!” deysan."},
+        {"w": "thumb", "ipa": "θʌm", "pos": "n", "uz": "bosh barmoq", "near": ["finger"], "ex": "My *thumb* is short.", "exUz": "Bosh barmog‘im kalta.", "pic": "👍", "hook": "Oxirgi b o‘qilmaydi: “tham”."},
+        {"w": "skin", "ipa": "skɪn", "pos": "n", "uz": "teri", "ex": "The baby has warm *skin*.", "exUz": "Chaqaloqning terisi iliq.", "scene": "Quyoshda qorayadi, sovuqda qizaradi. Butun tanangni qoplagan bu narsa nima?"},
+        {"w": "belly", "ipa": "ˈbeli", "pos": "n", "uz": "qorin", "near": ["stomach"], "ex": "The bear has a big *belly*.", "exUz": "Ayiqning qorni katta.", "scene": "Ko‘p palov yeding. Qayering dumaloq bo‘ldi?", "hook": "“Beli” emas, belidan oldinda — qorni!"}
+      ],
+      "story": [
+        ["Here is a new robot. His name is Bolt.", "Mana yangi robot. Uning ismi Bolt."],
+        ["He has two arms, but he has no elbow!", "Uning ikki qo‘li bor, lekin tirsagi yo‘q!"],
+        ["He cannot eat a banana. He cannot touch his shoulder.", "U banan yeya olmaydi. Yelkasiga qo‘l tekkiza olmaydi."],
+        ["“Please help me!” says Bolt.", "“Iltimos, menga yordam bering!” — deydi Bolt."]
+      ]
+    },
+    {
+      "title": "Yuz",
+      "words": [
+        {"w": "cheek", "ipa": "tʃiːk", "pos": "n", "uz": "yonoq", "ex": "My *cheek* is red and cold.", "exUz": "Yonog‘im qizil va sovuq.", "scene": "Uyalganda yuzingning ikki yoni qizaradi. Bu joy nima?", "hook": "“Chiik”: buvi aynan shu yerdan chimchilaydi."},
+        {"w": "chin", "ipa": "tʃɪn", "pos": "n", "uz": "iyak", "ex": "Milk is on your *chin*!", "exUz": "Iyagingda sut bor!", "scene": "Og‘zingning tagidagi joy. Bobolarda u yerda soqol o‘sadi. Bu nima?"},
+        {"w": "lip", "ipa": "lɪp", "pos": "n", "uz": "lab", "ex": "My *lip* is red.", "exUz": "Labim qizil.", "pic": "👄"},
+        {"w": "tongue", "ipa": "tʌŋ", "pos": "n", "uz": "til", "ex": "The dog has a long *tongue*.", "exUz": "Itning tili uzun.", "pic": "👅", "hook": "“Tang”: til tishga tegib “tang” etadi."},
+        {"w": "forehead", "ipa": "ˈfɔːhed", "pos": "n", "uz": "peshona", "ex": "His hand is on his *forehead*.", "exUz": "Uning qo‘li peshonasida.", "scene": "Isitmang bormi? Oying qo‘lini yuzingning tepasiga qo‘ydi. Bu qayer?", "hook": "Fore — old, head — bosh: boshning old tomoni."},
+        {"w": "eyebrow", "ipa": "ˈaɪbraʊ", "pos": "n", "uz": "qosh", "ex": "She has a black *eyebrow*.", "exUz": "Uning qoshi qora.", "scene": "Ko‘zingning ustida turadi, hayron bo‘lsang, ko‘tariladi. Bu nima?", "hook": "Eye — ko‘z, brow — uning ustidagi “soyabon”."}
+      ],
+      "story": [
+        ["The teacher draws a face for Bolt.", "O‘qituvchi Boltga yuz chizadi."],
+        ["She draws a chin, a lip and two cheeks.", "U iyak, lab va ikki yonoq chizadi."],
+        ["“One eyebrow is up and one is down!” Bolt laughs.", "“Bitta qosh tepada, bittasi pastda!” — deb kuladi Bolt."],
+        ["But where is his tongue?", "Lekin uning tili qani?"]
+      ]
+    },
+    {
+      "title": "Harakatlar",
+      "words": [
+        {"w": "blink", "ipa": "blɪŋk", "pos": "v", "uz": "ko‘zni pirpiratmoq", "ex": "Do not *blink*, look at me!", "exUz": "Ko‘zingni pirpiratma, menga qara!", "scene": "Ko‘zingga chang tushdi. Ko‘zing tez-tez nima qiladi?", "act": "Ko‘zingni uch marta pirpirat"},
+        {"w": "nod", "ipa": "nɒd", "pos": "v", "uz": "bosh irg‘amoq", "ex": "*Nod* your head and say yes.", "exUz": "Boshingni irg‘ab, “ha” de.", "scene": "Gapirmasdan “ha” demoqchisan. Boshing bilan nima qilasan?", "act": "Boshingni irg‘ab “ha” de"},
+        {"w": "wave", "ipa": "weɪv", "pos": "v", "uz": "qo‘l silkitmoq", "ex": "They *wave* to the train.", "exUz": "Ular poyezdga qo‘l silkitadi.", "pic": "👋", "act": "Do‘stingga qo‘l silkit"},
+        {"w": "clap", "ipa": "klæp", "pos": "v", "uz": "qarsak chalmoq", "ex": "We sing and *clap*.", "exUz": "Biz kuylaymiz va qarsak chalamiz.", "pic": "👏", "act": "Uch marta qarsak chal"},
+        {"w": "point", "ipa": "pɔɪnt", "pos": "v", "uz": "barmoq bilan ko‘rsatmoq", "near": ["show"], "ex": "*Point* to the door, please.", "exUz": "Barmog‘ing bilan eshikni ko‘rsat.", "pic": "👉", "act": "Barmog‘ing bilan eshikni ko‘rsat"},
+        {"w": "shake", "ipa": "ʃeɪk", "pos": "v", "uz": "silkitmoq, qaltiramoq", "ex": "*Shake* the bottle of juice.", "exUz": "Sharbat shishasini silkit.", "scene": "Sharbatning quyuq joyi tagida qolibdi. Shishani nima qilasan?", "act": "Shisha ushlab silkitgandek qil"}
+      ],
+      "story": [
+        ["Bolt has a face now. The children clap.", "Endi Boltning yuzi bor. Bolalar qarsak chaladi."],
+        ["“Wave, Bolt!” He waves.", "“Qo‘l silkit, Bolt!” U qo‘l silkitadi."],
+        ["“Nod, Bolt!” Oh no! He nods and nods and cannot stop!", "“Bosh irg‘a, Bolt!” Voy! U bosh irg‘ayveradi, to‘xtay olmaydi!"]
+      ]
+    },
+    {
+      "title": "Ichkarida nima bor?",
+      "words": [
+        {"w": "bone", "ipa": "bəʊn", "pos": "n", "uz": "suyak", "ex": "The dog wants a *bone*.", "exUz": "It suyak xohlaydi.", "pic": "🦴", "hook": "“Boun”: it uni ko‘rsa, dumi bilan “bo‘ldi, meniki!” deydi."},
+        {"w": "muscle", "ipa": "ˈmʌsl", "pos": "n", "uz": "mushak", "ex": "This *muscle* is strong.", "exUz": "Bu mushak kuchli.", "pic": "💪", "hook": "“Masl”: c harfi o‘qilmaydi."},
+        {"w": "chest", "ipa": "tʃest", "pos": "n", "uz": "ko‘krak", "ex": "My heart is in my *chest*.", "exUz": "Yuragim ko‘kragimda.", "scene": "Yuraging qayerda uradi? Qo‘lingni o‘sha yerga qo‘y."},
+        {"w": "wrist", "ipa": "rɪst", "pos": "n", "uz": "bilak bo‘g‘imi", "ex": "The watch is on my *wrist*.", "exUz": "Soat bilagimda.", "scene": "Qo‘l soatini qayeringga taqasan?", "hook": "W o‘qilmaydi: “rist”."},
+        {"w": "ankle", "ipa": "ˈæŋkl", "pos": "n", "uz": "to‘piq", "ex": "My *ankle* is under the sock.", "exUz": "To‘pig‘im paypoq tagida.", "scene": "Oyoq kafting bilan boldiring orasidagi bo‘g‘im. Bu nima?", "hook": "Uncle — amaki, ankle — to‘piq. Amaki to‘pig‘ini ushlab turibdi!"},
+        {"w": "heel", "ipa": "hiːl", "pos": "n", "uz": "tovon", "ex": "My *heel* is in the shoe.", "exUz": "Tovonim tuflining ichida.", "scene": "Oyog‘ingning orqa tomoni, yangi tufli shu yerni ishqalaydi. Bu nima?"}
+      ],
+      "story": [
+        ["Doctor Anna looks at Bolt.", "Doktor Anna Boltni ko‘radi."],
+        ["“He has no bone and no muscle,” she says.", "“Unda suyak ham, mushak ham yo‘q”, — deydi u."],
+        ["“But look at his chest! There is a small light.”", "“Lekin ko‘kragiga qarang! U yerda kichkina chiroq bor”."],
+        ["The light is red. Is it his heart?", "Chiroq qizil. Bu uning yuragimi?"]
+      ]
+    },
+    {
+      "title": "Badantarbiya",
+      "words": [
+        {"w": "stretch", "ipa": "stretʃ", "pos": "v", "uz": "kerishmoq, cho‘zilmoq", "ex": "I wake up and *stretch*.", "exUz": "Men uyg‘onib, kerishaman.", "scene": "Mushuk uyg‘ondi, oyoqlarini uzoqqa cho‘zdi. U nima qildi?", "act": "Qo‘llaringni tepaga cho‘z"},
+        {"w": "bend", "ipa": "bend", "pos": "v", "uz": "egmoq, bukmoq", "ex": "*Bend* your knees and jump!", "exUz": "Tizzangni bukib, sakra!", "scene": "Yerdan qalamni olmoqchisan. Tizzangni nima qilasan?", "act": "Tizzangni ikki marta buk"},
+        {"w": "breathe", "ipa": "briːð", "pos": "v", "uz": "nafas olmoq", "ex": "Fish *breathe* in water.", "exUz": "Baliqlar suvda nafas oladi.", "scene": "Shosh-shosh yugurding. Endi to‘xtab, burningdan havo olyapsan. Nima qilyapsan?", "act": "Chuqur nafas ol"},
+        {"w": "sneeze", "ipa": "sniːz", "pos": "v", "uz": "aksirmoq", "ex": "Cats *sneeze* too.", "exUz": "Mushuklar ham aksiradi.", "pic": "🤧", "hook": "“Sniiz”: apchxu!", "act": "Aksirgandek qil"},
+        {"w": "yawn", "ipa": "jɔːn", "pos": "v", "uz": "esnamoq", "ex": "I *yawn* because it is late.", "exUz": "Men esnayman, chunki kech bo‘ldi.", "pic": "🥱", "act": "Og‘zingni katta ochib esna"},
+        {"w": "brush", "ipa": "brʌʃ", "pos": "v", "uz": "cho‘tkalamoq, taramoq", "ex": "I *brush* my teeth every evening.", "exUz": "Men har kuni kechqurun tishimni tozalayman.", "pic": "🪥", "act": "Tish tozalagandek qil"}
+      ],
+      "story": [
+        ["“Bolt, breathe!” says the doctor.", "“Bolt, nafas ol!” — deydi doktor."],
+        ["He breathes in. He sneezes: “Achoo!”", "U nafas oladi. Keyin aksiradi: “Apchxu!”"],
+        ["A small nut flies out. Now his head stops!", "Kichkina murvat uchib chiqadi. Endi boshi to‘xtaydi!"],
+        ["But the nut is in the cat’s milk...", "Lekin murvat mushukning sutiga tushdi..."]
+      ]
+    },
+    {
+      "title": "Soch va yuz",
+      "words": [
+        {"w": "curly", "ipa": "ˈkɜːli", "pos": "adj", "uz": "jingalak", "ex": "The sheep is white and *curly*.", "exUz": "Qo‘y oq va jingalak.", "pic": "👩‍🦱", "hook": "“Kyoli”: soch burilib-burilib ketgan."},
+        {"w": "straight", "ipa": "streɪt", "pos": "adj", "uz": "to‘g‘ri, tekis", "near": ["right"], "ex": "Her hair is long and *straight*.", "exUz": "Uning sochi uzun va tekis.", "scene": "Sochi jingalak emas, chizg‘ichdek tekis. U qanday?", "hook": "gh o‘qilmaydi: “streyt”."},
+        {"w": "beard", "ipa": "bɪəd", "pos": "n", "uz": "soqol", "ex": "Grandfather has a white *beard*.", "exUz": "Bobomning soqoli oq.", "pic": "🧔"},
+        {"w": "moustache", "ipa": "məˈstɑːʃ", "pos": "n", "uz": "mo‘ylov", "syn": ["mustache"], "ex": "My uncle has a black *moustache*.", "exUz": "Amakimning mo‘ylovi qora.", "pic": "🥸"},
+        {"w": "nail", "ipa": "neɪl", "pos": "n", "uz": "tirnoq", "ex": "This *nail* is long.", "exUz": "Bu tirnoq uzun.", "pic": "💅", "hook": "Mushuk tirnog‘i bilan “neyl” deb yozadi."},
+        {"w": "voice", "ipa": "vɔɪs", "pos": "n", "uz": "ovoz", "ex": "She has a beautiful *voice*.", "exUz": "Uning ovozi chiroyli.", "scene": "Do‘sting telefonda gapirdi. Yuzini ko‘rmasdan, uni nimasidan tanib olding?"}
+      ],
+      "story": [
+        ["The cat drinks the milk. Oh! She has a robot voice!", "Mushuk sutni ichadi. Voy! Uning ovozi robotniki bo‘lib qoldi!"],
+        ["“Hello. I am a cat,” she says.", "“Salom. Men mushukman”, — deydi u."],
+        ["She has a curly moustache now.", "Endi uning mo‘ylovi jingalak."],
+        ["Bolt laughs. But he has no voice!", "Bolt kuladi. Lekin uning ovozi yo‘q!"]
+      ]
+    },
+    {
+      "title": "Hazil va o‘yin",
+      "words": [
+        {"w": "wink", "ipa": "wɪŋk", "pos": "v", "uz": "ko‘z qismoq", "near": ["blink"], "ex": "I *wink* and she laughs.", "exUz": "Men ko‘z qisaman, u kuladi.", "pic": "😉", "act": "Bir ko‘zingni qis"},
+        {"w": "tickle", "ipa": "ˈtɪkl", "pos": "v", "uz": "qitiqlamoq", "ex": "Do not *tickle* my foot!", "exUz": "Oyog‘imni qitiqlama!", "scene": "Ukangning oyog‘iga pat tekkizding, u qotib kuldi. Sen nima qilding?", "act": "O‘z kaftingni qitiqla"},
+        {"w": "freckle", "ipa": "ˈfrekl", "pos": "n", "uz": "sepkil", "ex": "He has a *freckle* on his nose.", "exUz": "Uning burnida sepkil bor.", "scene": "Quyosh burningga mayda jigarrang nuqta qo‘ydi. Bu nima?"},
+        {"w": "palm", "ipa": "pɑːm", "pos": "n", "uz": "kaft", "near": ["hand"], "ex": "The seed is in my *palm*.", "exUz": "Urug‘ kaftimda.", "pic": "🫴", "hook": "L harfi o‘qilmaydi: “paam”."}
+      ],
+      "story": [
+        ["“I can help,” says the baby. She tickles the cat.", "“Men yordam beraman”, — deydi chaqaloq. U mushukni qitiqlaydi."],
+        ["The cat laughs, and the nut is on her tongue!", "Mushuk kuladi, murvat tilida ko‘rinadi!"],
+        ["Bolt takes it. “Thank you!” he says. His voice is back!", "Bolt uni oladi. “Rahmat!” — deydi u. Ovozi qaytdi!"],
+        ["He winks. “Now I want a freckle too!”", "U ko‘z qisadi. “Endi menga sepkil ham kerak!”"]
+      ]
+    }
+  ]
+}

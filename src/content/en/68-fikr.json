@@ -1,0 +1,74 @@
+{
+  "id": "fikr",
+  "level": "B1",
+  "order": 27.07,
+  "title": "Fikr bildirish",
+  "pic": "💭",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Fikring qanday?",
+      "words": [
+        {"w": "point of view", "ipa": "ˌpɔɪnt əv ˈvjuː", "pos": "n", "uz": "nuqtai nazar", "near": ["opinion"], "ex": "From my *point of view*, it is fair.", "exUz": "Mening nuqtai nazarimcha, bu adolatli.", "pic": "👓"},
+        {"w": "disagree", "ipa": "ˌdɪsəˈɡriː", "pos": "v", "uz": "rozi bo‘lmaslik", "ex": "I *disagree* with you, sorry.", "exUz": "Kechir, fikringga qo‘shilmayman.", "pic": "🙅"},
+        {"w": "debate", "ipa": "dɪˈbeɪt", "pos": "n", "uz": "bahs, munozara", "near": ["discussion", "argument"], "ex": "Our class has a *debate* on Friday.", "exUz": "Juma kuni sinfimizda munozara bor.", "pic": "🗣️"},
+        {"w": "statement", "ipa": "ˈsteɪtmənt", "pos": "n", "uz": "bayonot, fikr", "ex": "Read the *statement*: is it true?", "exUz": "Fikrni o‘qi: u to‘g‘rimi?", "pic": "📃"},
+        {"w": "fact", "ipa": "fækt", "pos": "n", "uz": "dalil, fakt", "near": ["opinion", "truth"], "ex": "It is a *fact*: water is wet.", "exUz": "Bu fakt: suv ho‘l.", "pic": "✅"},
+        {"w": "conversation", "ipa": "ˌkɒnvəˈseɪʃn", "pos": "n", "uz": "suhbat", "near": ["discussion", "interview"], "ex": "We had a long *conversation*.", "exUz": "Uzoq suhbatlashdik.", "pic": "💬"}
+      ],
+      "story": [
+        ["Class seven has a debate: cats or dogs?", "Yettinchi sinfda munozara: mushukmi yoki itmi?"],
+        ["“Dogs are better. It is a fact!” says Tom.", "“It yaxshiroq. Bu fakt!” — deydi Tom."],
+        ["“I disagree,” says a voice from the window.", "“Qo‘shilmayman”, — deydi derazadan bir ovoz."]
+      ]
+    },
+    {
+      "title": "Gapni boshlaymiz",
+      "words": [
+        {"w": "personally", "ipa": "ˈpɜːsənəli", "pos": "adv", "uz": "shaxsan men", "near": ["to be honest"], "ex": "*Personally*, I prefer tea.", "exUz": "Shaxsan men choyni afzal ko‘raman."},
+        {"w": "to be honest", "ipa": "tə bi ˈɒnɪst", "pos": "phr", "uz": "rostini aytsam", "near": ["personally"], "ex": "*To be honest*, the film was boring.", "exUz": "Rostini aytsam, film zerikarli edi."},
+        {"w": "as far as I know", "ipa": "əz ˌfɑːr əz aɪ ˈnəʊ", "pos": "phr", "uz": "bilishimcha", "ex": "*As far as I know*, he left.", "exUz": "Bilishimcha, u ketdi."},
+        {"w": "obviously", "ipa": "ˈɒbviəsli", "pos": "adv", "uz": "ko‘rinib turibdi, shubhasiz", "near": ["certainly", "definitely", "probably"], "ex": "He is *obviously* tired.", "exUz": "Uning charchagani ko‘rinib turibdi."},
+        {"w": "certainly", "ipa": "ˈsɜːtnli", "pos": "adv", "uz": "albatta", "near": ["definitely", "obviously"], "ex": "I will *certainly* help you.", "exUz": "Senga albatta yordam beraman."},
+        {"w": "on the whole", "ipa": "ɒn ðə ˈhəʊl", "pos": "phr", "uz": "umuman olganda", "ex": "*On the whole*, the trip was good.", "exUz": "Umuman olganda, sayohat yaxshi o‘tdi."}
+      ],
+      "story": [
+        ["A grey cat walks in and sits on the table.", "Kulrang mushuk kirib, stolga o‘tiradi."],
+        ["“To be honest, dogs are too loud,” she says.", "“Rostini aytsam, itlar juda shovqinli”, — deydi u."],
+        ["Obviously, nobody can speak now. A talking cat!", "Tabiiyki, hamma jim. Gapiradigan mushuk!"]
+      ]
+    },
+    {
+      "title": "Bahslashish odobi",
+      "words": [
+        {"w": "in favour of", "ipa": "ɪn ˈfeɪvər ɒv", "pos": "phr", "uz": "yoqlab, tarafdor", "ex": "I am *in favour of* longer holidays.", "exUz": "Men uzunroq ta’til tarafdoriman.", "pic": "👍"},
+        {"w": "change your mind", "ipa": "ˌtʃeɪndʒ jə ˈmaɪnd", "pos": "v", "uz": "fikridan qaytmoq", "near": ["decide"], "ex": "You can always *change your mind*.", "exUz": "Fikringni doim o‘zgartirishing mumkin.", "pic": "🔄"},
+        {"w": "make sense", "ipa": "ˌmeɪk ˈsens", "pos": "v", "uz": "mantiqli bo‘lmoq", "ex": "Your words *make sense*.", "exUz": "Gaping mantiqli.", "pic": "🧩"},
+        {"w": "take turns", "ipa": "ˌteɪk ˈtɜːnz", "pos": "v", "uz": "navbatlashmoq", "ex": "Let us *take turns* and listen.", "exUz": "Navbat bilan gapirib, tinglaylik.", "pic": "🔁"},
+        {"w": "interrupt", "ipa": "ˌɪntəˈrʌpt", "pos": "v", "uz": "gapini bo‘lmoq", "ex": "Please don’t *interrupt* me.", "exUz": "Iltimos, gapimni bo‘lma.", "pic": "✋"},
+        {"w": "have a point", "ipa": "ˌhæv ə ˈpɔɪnt", "pos": "v", "uz": "gapida jon bo‘lmoq (haq)", "ex": "You *have a point*, it is late.", "exUz": "Gaping to‘g‘ri, kech bo‘ldi.", "pic": "👉", "check": "“Gapida jon bor” iborasi mosmi"}
+      ],
+      "story": [
+        ["“Take turns, please,” says the teacher quietly.", "“Navbat bilan, iltimos”, — deydi o‘qituvchi sekin."],
+        ["A big dog comes in. “May I interrupt?”", "Katta it kiradi. “Gapingizni bo‘lsam maylimi?”"],
+        ["“She has a point. We are loud. But we are loyal!”", "“Uning gapi to‘g‘ri. Shovqinlimiz. Lekin sadoqatlimiz!”"]
+      ]
+    },
+    {
+      "title": "Gap qanday bo‘ldi?",
+      "words": [
+        {"w": "ridiculous", "ipa": "rɪˈdɪkjələs", "pos": "adj", "uz": "kulgili darajada bema’ni", "near": ["silly", "funny"], "ex": "A hat for a fish? That is *ridiculous*!", "exUz": "Baliqqa shlyapa? Bu bema’nilik-ku!", "pic": "🤡"},
+        {"w": "convincing", "ipa": "kənˈvɪnsɪŋ", "pos": "adj", "uz": "ishonarli", "ex": "His story was not *convincing*.", "exUz": "Uning gapi ishonarli emas edi.", "pic": "🎯"},
+        {"w": "logical", "ipa": "ˈlɒdʒɪkl", "pos": "adj", "uz": "mantiqiy", "near": ["reasonable"], "ex": "Think again: is it *logical*?", "exUz": "Yana o‘yla: bu mantiqiymi?", "pic": "🧠"},
+        {"w": "unfair", "ipa": "ˌʌnˈfeə", "pos": "adj", "uz": "adolatsiz", "near": ["fair"], "ex": "Two cakes for him? It is *unfair*!", "exUz": "Unga ikkita tortmi? Bu adolatsizlik!", "pic": "⚖️"},
+        {"w": "pointless", "ipa": "ˈpɔɪntləs", "pos": "adj", "uz": "foydasi yo‘q, befoyda", "near": ["useless"], "ex": "It is *pointless* to argue now.", "exUz": "Hozir bahslashishdan foyda yo‘q."},
+        {"w": "open-minded", "ipa": "ˌəʊpən ˈmaɪndɪd", "pos": "adj", "uz": "yangi fikrga ochiq", "ex": "Be *open-minded* and try new food.", "exUz": "Yangilikka ochiq bo‘l, yangi taomni tatib ko‘r.", "pic": "💡"}
+      ],
+      "story": [
+        ["“This is not logical,” says Tom. “Animals can’t speak!”", "“Bu mantiqsiz, — deydi Tom. — Hayvonlar gapira olmaydi!”"],
+        ["The cat smiles. “Is he always so loud?” “Yes,” says the dog.", "Mushuk jilmayadi. “U doim shunaqa shovqinlimi?” “Ha”, — deydi it."],
+        ["On the whole, the class is now in favour of both.", "Umuman olganda, endi sinf ikkalasining ham tarafdori."]
+      ]
+    }
+  ]
+}

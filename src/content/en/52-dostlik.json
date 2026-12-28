@@ -1,0 +1,90 @@
+{
+  "id": "dostlik",
+  "level": "A2",
+  "order": 19.07,
+  "title": "Do‘stlik",
+  "pic": "🤝",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Kim bilan do‘stmiz?",
+      "words": [
+        {"w": "best friend", "ipa": "ˌbest ˈfrend", "pos": "n", "uz": "eng yaqin do‘st", "near": ["friend"], "ex": "My *best friend* lives next door.", "exUz": "Eng yaqin do‘stim qo‘shni uyda yashaydi.", "pic": "👫"},
+        {"w": "pen friend", "ipa": "ˈpen frend", "pos": "n", "uz": "xat orqali do‘st", "near": ["friend"], "ex": "My *pen friend* lives in London.", "exUz": "Xat orqali do‘stim Londonda yashaydi.", "pic": "✉️"},
+        {"w": "teammate", "ipa": "ˈtiːmmeɪt", "pos": "n", "uz": "jamoadosh", "near": ["classmate"], "ex": "My *teammate* gives me the ball.", "exUz": "Jamoadoshim menga koptok oshiradi.", "pic": "🏐"},
+        {"w": "stranger", "ipa": "ˈstreɪndʒə", "pos": "n", "uz": "notanish odam", "ex": "Don’t open the door to a *stranger*.", "exUz": "Notanish odamga eshikni ochma.", "scene": "Uni birinchi marta ko‘ryapsan, ismini ham bilmaysan. U kim?"},
+        {"w": "nickname", "ipa": "ˈnɪkneɪm", "pos": "n", "uz": "laqab", "ex": "My *nickname* is “Tiger”.", "exUz": "Mening laqabim — “Yo‘lbars”.", "pic": "🏷️"},
+        {"w": "secret", "ipa": "ˈsiːkrət", "pos": "n", "uz": "sir", "ex": "Can you keep a *secret*?", "exUz": "Sir saqlay olasanmi?", "pic": "🤫"}
+      ],
+      "story": [
+        ["Anna finds a letter in her backpack.", "Anna ryukzagidan xat topadi."],
+        ["“I want to be your friend. This is a secret.”", "“Sen bilan do‘stlashmoqchiman. Bu sir.”"],
+        ["There is no name. Only a green star.", "Ism yo‘q. Faqat yashil yulduz."]
+      ]
+    },
+    {
+      "title": "Do‘stlashamiz",
+      "words": [
+        {"w": "make friends", "ipa": "ˌmeɪk ˈfrendz", "pos": "v", "uz": "do‘stlashmoq", "ex": "It is easy to *make friends* here.", "exUz": "Bu yerda do‘stlashish oson.", "pic": "🧒👦"},
+        {"w": "get on with", "ipa": "ˌɡet ˈɒn wɪð", "pos": "v", "uz": "chiqishmoq (inoq bo‘lmoq)", "ex": "I *get on with* my classmates.", "exUz": "Sinfdoshlarim bilan inoqman.", "scene": "Ikkalasi hech urishmaydi, doim birga o‘ynaydi. Ular bir-biri bilan qanday?"},
+        {"w": "fall out", "ipa": "ˌfɔːl ˈaʊt", "pos": "v", "uz": "arazlashib qolmoq", "near": ["quarrel"], "ex": "Friends *fall out* sometimes.", "exUz": "Do‘stlar ba’zan arazlashib qoladi.", "pic": "💔"},
+        {"w": "make up", "ipa": "ˌmeɪk ˈʌp", "pos": "v", "uz": "yarashmoq", "ex": "Say sorry and *make up*.", "exUz": "Kechirim so‘ra va yarash.", "scene": "Kecha urishishdi, bugun qo‘l berib ko‘rishdi. Ular nima qildi?"},
+        {"w": "quarrel", "ipa": "ˈkwɒrəl", "pos": "v", "uz": "janjallashmoq", "near": ["fall out", "argue"], "ex": "My brothers *quarrel* about the ball.", "exUz": "Akalarim koptok uchun janjallashadi.", "pic": "😤"},
+        {"w": "handshake", "ipa": "ˈhændʃeɪk", "pos": "n", "uz": "qo‘l berib ko‘rishish", "ex": "They have a secret *handshake*.", "exUz": "Ularning maxfiy qo‘l berishi bor.", "pic": "🤝"}
+      ],
+      "story": [
+        ["“Is it you, Tom?” “No!” “Is it you, Laylo?” “No!”", "“Senmi, Tom?” “Yo‘q!” “Senmi, Laylo?” “Yo‘q!”"],
+        ["Anna and Laylo quarrel. “You are laughing at me!”", "Anna va Laylo janjallashadi. “Mendan kulyapsan!”"],
+        ["In the morning there is a new letter: “Please make up!”", "Ertalab yangi xat: “Iltimos, yarashinglar!”"]
+      ]
+    },
+    {
+      "title": "Yaxshi do‘st qanday bo‘ladi?",
+      "words": [
+        {"w": "loyal", "ipa": "ˈlɔɪəl", "pos": "adj", "uz": "sadoqatli", "ex": "A dog is a *loyal* friend.", "exUz": "It — sadoqatli do‘st.", "pic": "🐶"},
+        {"w": "helpful", "ipa": "ˈhelpfl", "pos": "adj", "uz": "yordamga tayyor", "ex": "Our neighbour is very *helpful*.", "exUz": "Qo‘shnimiz doim yordamga tayyor.", "pic": "🙌", "hook": "Help + ful: yordamga to‘la."},
+        {"w": "caring", "ipa": "ˈkeərɪŋ", "pos": "adj", "uz": "g‘amxo‘r", "near": ["kind", "gentle", "thoughtful"], "ex": "My grandmother is a *caring* person.", "exUz": "Buvim g‘amxo‘r inson.", "pic": "🤲"},
+        {"w": "gentle", "ipa": "ˈdʒentl", "pos": "adj", "uz": "muloyim", "near": ["kind", "caring"], "ex": "Be *gentle* with the kitten.", "exUz": "Mushukchaga muloyim bo‘l.", "pic": "🕊️"},
+        {"w": "unfriendly", "ipa": "ʌnˈfrendli", "pos": "adj", "uz": "sovuq muomalali", "ex": "The new boy looks *unfriendly*.", "exUz": "Yangi bola sovuqqonga o‘xshaydi.", "pic": "🧊"},
+        {"w": "thoughtful", "ipa": "ˈθɔːtfl", "pos": "adj", "uz": "e’tiborli, mehribon", "near": ["kind", "caring"], "ex": "What a *thoughtful* present!", "exUz": "Qanday e’tibor bilan tanlangan sovg‘a!", "scene": "Sen nima yoqtirishingni eslab qolib, aynan shuni olib keldi. U qanday?"}
+      ],
+      "story": [
+        ["Anna and Laylo hug. Who is this caring friend?", "Anna va Laylo quchoqlashadi. Bu g‘amxo‘r do‘st kim?"],
+        ["There is a new boy in class. He looks unfriendly.", "Sinfda yangi bola bor. U sovuqqonga o‘xshaydi."],
+        ["He never speaks. But he has a green pen!", "U hech gapirmaydi. Lekin uning yashil ruchkasi bor!"]
+      ]
+    },
+    {
+      "title": "Do‘stlar orasida",
+      "words": [
+        {"w": "favour", "ipa": "ˈfeɪvə", "pos": "n", "uz": "iltimos, yaxshilik", "syn": ["favor"], "ex": "Can you do me a *favour*?", "exUz": "Menga bir yaxshilik qila olasanmi?", "pic": "🙏"},
+        {"w": "compliment", "ipa": "ˈkɒmplɪmənt", "pos": "n", "uz": "maqtov (xushomad)", "ex": "“Nice hair!” is a *compliment*.", "exUz": "“Soching chiroyli!” — bu maqtov.", "pic": "🌹"},
+        {"w": "gossip", "ipa": "ˈɡɒsɪp", "pos": "n", "uz": "g‘iybat", "ex": "I don’t like *gossip*.", "exUz": "Men g‘iybatni yoqtirmayman.", "pic": "🗣️"},
+        {"w": "tease", "ipa": "tiːz", "pos": "v", "uz": "jig‘iga tegmoq", "ex": "Don’t *tease* your little sister.", "exUz": "Singlingning jig‘iga tegma.", "pic": "😜"},
+        {"w": "ignore", "ipa": "ɪɡˈnɔː", "pos": "v", "uz": "e’tibor bermaslik", "ex": "I *ignore* bad words.", "exUz": "Yomon gaplarga e’tibor bermayman.", "scene": "Bola seni chaqiryapti, sen esa eshitmagandek o‘tib ketding. Nima qilding?"},
+        {"w": "miss", "ipa": "mɪs", "pos": "v", "uz": "sog‘inmoq", "ex": "I *miss* my old school.", "exUz": "Eski maktabimni sog‘inaman.", "pic": "🥹"}
+      ],
+      "story": [
+        ["“Hi! Is this your star?” asks Anna.", "“Salom! Bu sening yulduzingmi?” — so‘raydi Anna."],
+        ["His face goes red. “I am Ali,” he says.", "Uning yuzi qizaradi. “Men Aliman”, — deydi u."],
+        ["“I miss my old friends. I was afraid to ask you.”", "“Eski do‘stlarimni sog‘indim. Senga aytishga qo‘rqdim.”"]
+      ]
+    },
+    {
+      "title": "Birga qiziq",
+      "words": [
+        {"w": "invitation", "ipa": "ˌɪnvɪˈteɪʃn", "pos": "n", "uz": "taklifnoma", "ex": "Here is your party *invitation*.", "exUz": "Mana, bazmga taklifnomang.", "pic": "💌"},
+        {"w": "sleepover", "ipa": "ˈsliːpəʊvə", "pos": "n", "uz": "do‘stnikida tunash", "ex": "We have a *sleepover* on Saturday.", "exUz": "Shanba kuni do‘stimnikida tunaymiz.", "scene": "Yostig‘ingni olib do‘stingnikiga borasan va ertalab qaytasan."},
+        {"w": "picnic", "ipa": "ˈpɪknɪk", "pos": "n", "uz": "piknik", "ex": "We have a *picnic* by the lake.", "exUz": "Ko‘l bo‘yida piknik qilamiz.", "pic": "🧺"},
+        {"w": "adventure", "ipa": "ədˈventʃə", "pos": "n", "uz": "sarguzasht", "ex": "Every day is an *adventure*!", "exUz": "Har bir kun — sarguzasht!", "pic": "🏕️"},
+        {"w": "each other", "ipa": "ˌiːtʃ ˈʌðə", "pos": "pron", "uz": "bir-birini", "ex": "Friends help *each other*.", "exUz": "Do‘stlar bir-biriga yordam beradi.", "scene": "Sen menga, men senga yordam beraman."},
+        {"w": "keep in touch", "ipa": "ˌkiːp ɪn ˈtʌtʃ", "pos": "v", "uz": "aloqada bo‘lib turmoq", "ex": "Let us *keep in touch*!", "exUz": "Aloqada bo‘lib turaylik!", "pic": "📞"}
+      ],
+      "story": [
+        ["On Sunday they have a big picnic. Ali brings the invitations.", "Yakshanba kuni katta piknik. Taklifnomalarni Ali olib keladi."],
+        ["They all have a new nickname: “The Green Stars”.", "Endi hammasining laqabi bitta: “Yashil yulduzlar”."],
+        ["At home Anna finds one more letter... with a red moon!", "Uyda Anna yana bitta xat topadi... qizil oy tasviri bilan!"]
+      ]
+    }
+  ]
+}

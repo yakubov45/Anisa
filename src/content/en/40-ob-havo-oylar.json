@@ -1,0 +1,127 @@
+{
+  "id": "ob-havo-oylar",
+  "level": "A1",
+  "order": 11.4,
+  "title": "Ob-havo va oylar",
+  "pic": "🗓️",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Yilning birinchi yarmi",
+      "words": [
+        {"w": "January", "ipa": "ˈdʒænjuəri", "pos": "n", "uz": "yanvar", "near": ["February", "March", "April", "May", "June"], "ex": "*January* is a cold month.", "exUz": "Yanvar — sovuq oy.", "scene": "Yangi yil endi boshlandi. Yilning birinchi oyi qaysi?", "hook": "Yangi yil — January. Ikkalasi ham “yan”!"},
+        {"w": "February", "ipa": "ˈfebruəri", "pos": "n", "uz": "fevral", "near": ["January"], "ex": "*February* is a short month.", "exUz": "Fevral — qisqa oy.", "scene": "Eng qisqa oy. Unda 28 yoki 29 kun bor. Bu qaysi oy?"},
+        {"w": "March", "ipa": "mɑːtʃ", "pos": "n", "uz": "mart", "ex": "Spring starts in *March*.", "exUz": "Bahor martda boshlanadi.", "scene": "Navro‘z shu oyda bo‘ladi. Bu qaysi oy?", "hook": "Mart — March. Oxirida “ch”: bahor chiqdi!"},
+        {"w": "April", "ipa": "ˈeɪprəl", "pos": "n", "uz": "aprel", "ex": "My birthday is in *April*.", "exUz": "Tug‘ilgan kunim aprelda.", "scene": "Martdan keyin keladigan oy. Bu qaysi oy?"},
+        {"w": "May", "ipa": "meɪ", "pos": "n", "uz": "may", "ex": "The school year ends in *May*.", "exUz": "O‘quv yili mayda tugaydi.", "scene": "Oxirgi qo‘ng‘iroq shu oyda chalinadi. Bu qaysi oy?"},
+        {"w": "June", "ipa": "dʒuːn", "pos": "n", "uz": "iyun", "near": ["July"], "ex": "*June* is hot and sunny.", "exUz": "Iyun issiq va quyoshli.", "scene": "Yozning birinchi oyi. Bu qaysi oy?", "hook": "June’da n bor — iyun’da ham n bor. July’da l — iyul’da ham l."}
+      ],
+      "story": [
+        ["Laylo finds an old calendar in her grandfather’s room.", "Laylo bobosining xonasida eski kalendar topadi."],
+        ["It is small and round. January is white.", "U kichkina va dumaloq. Yanvar oq rangda."],
+        ["She touches “June”. Oh! It is hot in the room!", "U “June” so‘ziga tegadi. Voy! Xona isib ketdi!"],
+        ["Laylo looks at the window. It is summer!", "Laylo derazaga qaraydi. Yoz kelibdi!"]
+      ]
+    },
+    {
+      "title": "Yilning ikkinchi yarmi",
+      "words": [
+        {"w": "July", "ipa": "dʒuˈlaɪ", "pos": "n", "uz": "iyul", "near": ["June"], "ex": "We swim a lot in *July*.", "exUz": "Iyulda ko‘p cho‘milamiz.", "scene": "Yozning o‘rtanchi oyi, chilla shu paytda. Bu qaysi oy?"},
+        {"w": "August", "ipa": "ˈɔːɡəst", "pos": "n", "uz": "avgust", "ex": "Melons are sweet in *August*.", "exUz": "Avgustda qovunlar shirin bo‘ladi.", "scene": "Yozning oxirgi oyi. Bu qaysi oy?"},
+        {"w": "September", "ipa": "sepˈtembə", "pos": "n", "uz": "sentabr", "ex": "School starts in *September*.", "exUz": "Maktab sentabrda boshlanadi.", "scene": "Birinchi qo‘ng‘iroq shu oyda chalinadi. Bu qaysi oy?"},
+        {"w": "October", "ipa": "ɒkˈtəʊbə", "pos": "n", "uz": "oktabr", "ex": "In *October* the park is yellow.", "exUz": "Oktabrda park sarg‘ayadi.", "scene": "Kuzning o‘rtanchi oyi. Bu qaysi oy?"},
+        {"w": "November", "ipa": "nəʊˈvembə", "pos": "n", "uz": "noyabr", "ex": "*November* is grey and rainy.", "exUz": "Noyabr bulutli va yomg‘irli.", "scene": "Kuzning oxirgi oyi. Bu qaysi oy?"},
+        {"w": "December", "ipa": "dɪˈsembə", "pos": "n", "uz": "dekabr", "ex": "*December* is the last month.", "exUz": "Dekabr — oxirgi oy.", "scene": "Yilning oxirgi oyi, archa bezaymiz. Bu qaysi oy?"}
+      ],
+      "story": [
+        ["“Grandfather, what is this calendar?”", "“Bobo, bu qanaqa kalendar?”"],
+        ["“It is a magic calendar. Do not touch December!”", "“Bu sehrli kalendar. “December”ga tegma!”"],
+        ["But her little brother is here. He touches it.", "Lekin ukasi shu yerda edi. U tegib qo‘ydi."],
+        ["Now there is snow on the bed!", "Endi karavot ustida qor bor!"]
+      ]
+    },
+    {
+      "title": "Bugun havo qanday?",
+      "words": [
+        {"w": "sunny", "ipa": "ˈsʌni", "pos": "adj", "uz": "quyoshli", "ex": "It is *sunny* today.", "exUz": "Bugun havo quyoshli.", "pic": "☀️", "hook": "Sun — quyosh, sunny — quyoshli."},
+        {"w": "cloudy", "ipa": "ˈklaʊdi", "pos": "adj", "uz": "bulutli", "ex": "It is *cloudy* and cold.", "exUz": "Havo bulutli va sovuq.", "pic": "☁️", "hook": "Cloud — bulut, oxiriga y qo‘shsang — bulutli."},
+        {"w": "rainy", "ipa": "ˈreɪni", "pos": "adj", "uz": "yomg‘irli", "ex": "I read books on a *rainy* day.", "exUz": "Yomg‘irli kunda kitob o‘qiyman.", "pic": "🌧️", "hook": "Rain — yomg‘ir, rainy — yomg‘irli."},
+        {"w": "snowy", "ipa": "ˈsnəʊi", "pos": "adj", "uz": "qorli", "ex": "I love *snowy* days.", "exUz": "Men qorli kunlarni yaxshi ko‘raman.", "pic": "🌨️"},
+        {"w": "windy", "ipa": "ˈwɪndi", "pos": "adj", "uz": "shamolli", "ex": "It is *windy*, take your cap!", "exUz": "Havo shamolli, kepkangni ol!", "pic": "🌬️"},
+        {"w": "foggy", "ipa": "ˈfɒɡi", "pos": "adj", "uz": "tumanli", "near": ["fog"], "ex": "It is *foggy*. I can’t see!", "exUz": "Havo tumanli. Hech narsa ko‘rmayapman!", "pic": "🌫️"}
+      ],
+      "story": [
+        ["The bed is snowy, the kitchen is foggy.", "Karavot qorli, oshxona tumanli."],
+        ["In the bathroom it is windy. The towels fly!", "Hammomda shamol esyapti. Sochiqlar uchyapti!"],
+        ["Only the cat is happy. Her chair is sunny.", "Faqat mushuk xursand. Uning stuli quyoshli."],
+        ["“How can we stop this?” says Laylo.", "“Buni qanday to‘xtatamiz?” — deydi Laylo."]
+      ]
+    },
+    {
+      "title": "Sana va dam olish",
+      "words": [
+        {"w": "season", "ipa": "ˈsiːzn", "pos": "n", "uz": "fasl", "ex": "Spring is a beautiful *season*.", "exUz": "Bahor — go‘zal fasl.", "scene": "Yilda to‘rtta: bahor, yoz, kuz, qish. Ular nima?", "hook": "“Siizn”: qishki mavsum, yozgi mavsum — sezon."},
+        {"w": "weekend", "ipa": "ˌwiːkˈend", "pos": "n", "uz": "dam olish kunlari", "ex": "We go to the zoo this *weekend*.", "exUz": "Shu dam olish kunlari hayvonot bog‘iga boramiz.", "scene": "Shanba va yakshanba, maktab yo‘q. Bu qanday kunlar?", "hook": "Week — hafta, end — oxiri."},
+        {"w": "weekday", "ipa": "ˈwiːkdeɪ", "pos": "n", "uz": "ish kuni", "ex": "Monday is a *weekday*.", "exUz": "Dushanba — ish kuni.", "scene": "Dushanbadan jumagacha maktabga borasan. Bu qanday kunlar?"},
+        {"w": "calendar", "ipa": "ˈkælɪndə", "pos": "n", "uz": "kalendar, taqvim", "ex": "The *calendar* is on the wall.", "exUz": "Taqvim devorda osilgan.", "pic": "📅"},
+        {"w": "date", "ipa": "deɪt", "pos": "n", "uz": "sana", "ex": "What is the *date* today?", "exUz": "Bugun qaysi sana?", "scene": "Daftaringga “5-sentabr” deb yozding. Bu nima?", "hook": "Data — sana!"}
+      ],
+      "story": [
+        ["Grandfather looks at the date on the calendar.", "Bobo kalendardagi sanaga qaraydi."],
+        ["“It stops only on the weekend,” he says.", "“U faqat dam olish kuni to‘xtaydi”, — deydi u."],
+        ["“But today is Monday!” says Laylo.", "“Axir bugun dushanba-ku!” — deydi Laylo."],
+        ["“Then we need the snow song...”", "“Unda bizga qor qo‘shig‘i kerak...”"]
+      ]
+    },
+    {
+      "title": "Quyosh va sovuq",
+      "words": [
+        {"w": "shine", "ipa": "ʃaɪn", "pos": "v", "uz": "porlamoq", "ex": "The stars *shine* at night.", "exUz": "Yulduzlar kechasi porlaydi.", "pic": "✨", "hook": "“Shayn”: shoyi kabi yaltiraydi.", "act": "Barmoqlaringni yulduzdek yoz"},
+        {"w": "blow", "ipa": "bləʊ", "pos": "v", "uz": "puflamoq, esmoq", "ex": "*Blow* on the hot soup.", "exUz": "Issiq sho‘rvani pufla.", "pic": "🌬️", "act": "Kaftingga pufla"},
+        {"w": "melt", "ipa": "melt", "pos": "v", "uz": "erimoq", "ex": "The ice cream can *melt*!", "exUz": "Muzqaymoq erib ketadi!", "scene": "Muzqaymoqni quyoshda qoldirding. U nima qiladi?", "act": "Eriyotgan qordek sekin o‘tir"},
+        {"w": "freeze", "ipa": "friːz", "pos": "v", "uz": "muzlamoq", "ex": "The river can *freeze* in winter.", "exUz": "Daryo qishda muzlashi mumkin.", "pic": "🥶", "hook": "Frizer — muzxona: freezer!", "act": "Muzlagandek qotib tur"},
+        {"w": "snowball", "ipa": "ˈsnəʊbɔːl", "pos": "n", "uz": "qorbo‘ron to‘pi", "ex": "I throw a *snowball* at Tom.", "exUz": "Men Tomga qor otaman.", "scene": "Qorni qo‘lingda dumaloq qilib, do‘stingga otding. Bu nima?", "hook": "Snow + ball: qor to‘pi.", "check": "“Qorbo‘ron to‘pi” yoki “qor koptogi”? Bolalar qaysi birini ishlatadi?"}
+      ],
+      "story": [
+        ["“Shine, sun, shine! Melt, snow, melt!” they sing.", "“Porla, quyosh! Eri, qor!” — deb kuylashadi."],
+        ["The snow on the bed melts.", "Karavotdagi qor eriydi."],
+        ["But the water does not stop. It is in the street!", "Lekin suv to‘xtamaydi. U ko‘chaga chiqdi!"],
+        ["A penguin swims by. “Good morning!” he says.", "Yonidan pingvin suzib o‘tadi. “Xayrli tong!” — deydi u."]
+      ]
+    },
+    {
+      "title": "Osmonda nima bo‘lyapti?",
+      "words": [
+        {"w": "thunder", "ipa": "ˈθʌndə", "pos": "n", "uz": "momaqaldiroq", "near": ["lightning", "storm"], "ex": "My dog does not like *thunder*.", "exUz": "Itim momaqaldiroqni yoqtirmaydi.", "scene": "Osmon “gumbur!” dedi, it qo‘rqib berkindi. Bu nima edi?"},
+        {"w": "lightning", "ipa": "ˈlaɪtnɪŋ", "pos": "n", "uz": "chaqmoq", "near": ["thunder"], "ex": "I can see *lightning* in the sky.", "exUz": "Men osmonda chaqmoqni ko‘ryapman.", "pic": "⚡", "hook": "Light — yorug‘lik: osmondagi tez yorug‘lik."},
+        {"w": "fog", "ipa": "fɒɡ", "pos": "n", "uz": "tuman", "near": ["foggy", "cloud"], "ex": "There is *fog* on the river.", "exUz": "Daryo ustida tuman bor.", "pic": "🌫️"},
+        {"w": "hail", "ipa": "heɪl", "pos": "n", "uz": "do‘l", "ex": "The *hail* is big and hard.", "exUz": "Do‘l katta va qattiq.", "scene": "Osmondan muz donachalari yog‘di va tomni taqillatdi. Bu nima?"},
+        {"w": "puddle", "ipa": "ˈpʌdl", "pos": "n", "uz": "ko‘lmak", "ex": "Do not jump in the *puddle*!", "exUz": "Ko‘lmakka sakrama!", "scene": "Yomg‘irdan keyin yo‘lda kichkina “ko‘l” qoldi. Bu nima?", "hook": "“Padl”: oyog‘ing tegsa “padl-shalp!”"},
+        {"w": "snowflake", "ipa": "ˈsnəʊfleɪk", "pos": "n", "uz": "qor parchasi", "ex": "One *snowflake* is on my nose.", "exUz": "Burnimda bitta qor parchasi turibdi.", "pic": "❄️"}
+      ],
+      "story": [
+        ["The penguin has a big bag. “I need the ice,” he says.", "Pingvinda katta sumka bor. “Menga muz kerak”, — deydi u."],
+        ["Then lightning comes, and thunder, and hail.", "Keyin chaqmoq chaqadi, momaqaldiroq guldiraydi, do‘l yog‘adi."],
+        ["The penguin is happy. “Hail is ice!”", "Pingvin xursand: “Do‘l — bu muz!”"],
+        ["He takes the ice and gives Laylo a small key.", "U muzni oladi va Layloga kichkina kalit beradi."]
+      ]
+    },
+    {
+      "title": "Kunning go‘zal payti",
+      "words": [
+        {"w": "sunrise", "ipa": "ˈsʌnraɪz", "pos": "n", "uz": "quyosh chiqishi", "near": ["sunset"], "ex": "We watch the *sunrise* together.", "exUz": "Quyosh chiqishini birga tomosha qilamiz.", "pic": "🌅"},
+        {"w": "sunset", "ipa": "ˈsʌnset", "pos": "n", "uz": "quyosh botishi", "near": ["sunrise"], "ex": "The *sunset* is red and pink.", "exUz": "Quyosh botishi qizil va pushti.", "pic": "🌇"},
+        {"w": "sunshine", "ipa": "ˈsʌnʃaɪn", "pos": "n", "uz": "quyosh nuri", "ex": "The cat sleeps in the *sunshine*.", "exUz": "Mushuk quyosh nurida uxlaydi.", "scene": "Derazadan iliq yorug‘lik tushdi, mushuk o‘sha yerga yotdi. Bu nima?"},
+        {"w": "raincoat", "ipa": "ˈreɪnkəʊt", "pos": "n", "uz": "plash", "ex": "My *raincoat* is yellow.", "exUz": "Mening plashim sariq.", "scene": "Yomg‘irda paltoning o‘rniga nima kiyasan?", "hook": "Rain — yomg‘ir, coat — palto."},
+        {"w": "sunglasses", "ipa": "ˈsʌnɡlɑːsɪz", "pos": "n", "uz": "quyosh ko‘zoynagi", "ex": "The tiger has black *sunglasses*.", "exUz": "Yo‘lbarsning qora ko‘zoynagi bor.", "pic": "🕶️"},
+        {"w": "cool", "ipa": "kuːl", "pos": "adj", "uz": "salqin", "near": ["cold"], "ex": "The evening is *cool*.", "exUz": "Oqshom salqin.", "scene": "Yozda issiq kun tugadi. Kechqurun yengil shamol esdi, yoqimli. Havo qanday?", "hook": "Cool — salqin, og‘zaki nutqda “zo‘r!” degani ham."}
+      ],
+      "story": [
+        ["The key opens the calendar. The water stops.", "Kalit kalendarni ochadi. Suv to‘xtaydi."],
+        ["“Look, a beautiful sunset!” says Laylo.", "“Qaranglar, qanday chiroyli quyosh botishi!” — deydi Laylo."],
+        ["The penguin has sunglasses now. “Bye! See you in January!”", "Pingvin endi quyosh ko‘zoynagida. “Xayr! Yanvarda ko‘rishguncha!”"],
+        ["Grandfather laughs. “And now, who makes dinner?”", "Bobo kuladi: “Xo‘sh, endi kechki ovqatni kim qiladi?”"]
+      ]
+    }
+  ]
+}

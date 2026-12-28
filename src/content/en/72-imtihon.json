@@ -1,0 +1,74 @@
+{
+  "id": "imtihon",
+  "level": "B1",
+  "order": 27.11,
+  "title": "O‘qish va imtihon",
+  "pic": "📝",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Imtihon kuni",
+      "words": [
+        {"w": "pass", "ipa": "pɑːs", "pos": "v", "uz": "o‘tmoq (imtihondan)", "near": ["fail"], "ex": "I hope you *pass* the exam.", "exUz": "Imtihondan o‘tasan degan umiddaman.", "pic": "✅"},
+        {"w": "grade", "ipa": "ɡreɪd", "pos": "n", "uz": "baho; sinf", "near": ["mark"], "ex": "What *grade* did you get?", "exUz": "Qanday baho olding?", "pic": "🅰️"},
+        {"w": "take an exam", "ipa": "ˌteɪk ən ɪɡˈzæm", "pos": "v", "uz": "imtihon topshirmoq", "ex": "We *take an exam* in June.", "exUz": "Iyunda imtihon topshiramiz.", "pic": "📝"},
+        {"w": "cheat", "ipa": "tʃiːt", "pos": "v", "uz": "ko‘chirmoq, aldamoq", "ex": "It is wrong to *cheat* in a test.", "exUz": "Testda ko‘chirish — noto‘g‘ri ish.", "pic": "🙈"},
+        {"w": "revision", "ipa": "rɪˈvɪʒn", "pos": "n", "uz": "takrorlash (imtihon oldidan)", "ex": "I do *revision* with my friends.", "exUz": "Do‘stlarim bilan takrorlayman.", "pic": "🔁"},
+        {"w": "oral", "ipa": "ˈɔːrəl", "pos": "adj", "uz": "og‘zaki", "ex": "The *oral* test is on Tuesday.", "exUz": "Og‘zaki imtihon seshanba kuni.", "pic": "🗣️"}
+      ],
+      "story": [
+        ["Tomorrow Tom must take an exam in history.", "Ertaga Tom tarixdan imtihon topshiradi."],
+        ["He opens the book. The pages are empty!", "U kitobni ochadi. Betlari bo‘m-bo‘sh!"],
+        ["“We are tired,” says a small letter A. “We left.”", "“Charchadik, — deydi kichkina A harfi. — Ketib qoldik”."]
+      ]
+    },
+    {
+      "title": "Yozma ish",
+      "words": [
+        {"w": "multiple-choice", "ipa": "ˌmʌltɪpl ˈtʃɔɪs", "pos": "adj", "uz": "variantli (test)", "ex": "The *multiple-choice* test has thirty questions.", "exUz": "Variantli testda o‘ttizta savol bor.", "pic": "🔘"},
+        {"w": "essay", "ipa": "ˈeseɪ", "pos": "n", "uz": "insho", "near": ["story", "text"], "ex": "Write an *essay* about your family.", "exUz": "Oilang haqida insho yoz.", "pic": "✍️"},
+        {"w": "paragraph", "ipa": "ˈpærəɡrɑːf", "pos": "n", "uz": "xatboshi, abzas", "near": ["chapter", "text"], "ex": "The second *paragraph* is too long.", "exUz": "Ikkinchi xatboshi juda uzun.", "pic": "📄"},
+        {"w": "summary", "ipa": "ˈsʌməri", "pos": "n", "uz": "qisqacha mazmun", "ex": "Write a short *summary* of the story.", "exUz": "Hikoyaning qisqacha mazmunini yoz.", "pic": "📋"},
+        {"w": "draft", "ipa": "drɑːft", "pos": "n", "uz": "qoralama", "ex": "This is only the first *draft*.", "exUz": "Bu faqat birinchi qoralama.", "pic": "🗒️"},
+        {"w": "topic", "ipa": "ˈtɒpɪk", "pos": "n", "uz": "mavzu", "near": ["subject", "title"], "ex": "Choose a *topic* for your essay.", "exUz": "Inshoing uchun mavzu tanla.", "pic": "🏷️"}
+      ],
+      "story": [
+        ["The letters sit on the lamp, the clock and the cat.", "Harflar chiroq, soat va mushuk ustida o‘tiribdi."],
+        ["“You never read us!” they shout. “You only look at pictures!”", "“Bizni hech o‘qimaysan! — deb baqirishadi. — Faqat rasmga qaraysan!”"],
+        ["“I am sorry,” says Tom. “Tell me about history.”", "“Kechiringlar, — deydi Tom. — Menga tarixni aytib beringlar”."]
+      ]
+    },
+    {
+      "title": "Qayerda o‘qiymiz?",
+      "words": [
+        {"w": "scholarship", "ipa": "ˈskɒləʃɪp", "pos": "n", "uz": "stipendiya, grant", "ex": "She won a *scholarship* to a big university.", "exUz": "U katta universitetga grant yutdi.", "pic": "🏅"},
+        {"w": "graduate", "ipa": "ˈɡrædʒueɪt", "pos": "v", "uz": "bitirmoq (o‘qishni)", "ex": "My brother will *graduate* next year.", "exUz": "Akam kelasi yil universitetni bitiradi.", "pic": "🎓"},
+        {"w": "tutor", "ipa": "ˈtjuːtə", "pos": "n", "uz": "repetitor, ustoz", "near": ["teacher"], "ex": "My maths *tutor* is very patient.", "exUz": "Matematika ustozim juda sabrli.", "pic": "👩‍🏫"},
+        {"w": "semester", "ipa": "sɪˈmestə", "pos": "n", "uz": "semestr", "near": ["term"], "ex": "The *semester* ends in January.", "exUz": "Semestr yanvarda tugaydi.", "pic": "📅"},
+        {"w": "secondary school", "ipa": "ˈsekəndri skuːl", "pos": "n", "uz": "o‘rta maktab (yuqori sinflar)", "near": ["primary school", "school"], "ex": "I go to *secondary school* now.", "exUz": "Endi yuqori sinfda o‘qiyman.", "pic": "🏫"},
+        {"w": "primary school", "ipa": "ˈpraɪməri skuːl", "pos": "n", "uz": "boshlang‘ich maktab", "near": ["secondary school", "school"], "ex": "My sister is in *primary school*.", "exUz": "Singlim boshlang‘ich sinfda o‘qiydi.", "pic": "🎒"}
+      ],
+      "story": [
+        ["The letters jump down. They make a long line.", "Harflar sakrab tushadi. Uzun qator bo‘lishadi."],
+        ["They show him a king, a battle, a lost city.", "Unga podshoh, jang va yo‘qolgan shaharni ko‘rsatishadi."],
+        ["“This is better than a film!” whispers Tom.", "“Bu kinodan zo‘r-ku!” — deb shivirlaydi Tom."]
+      ]
+    },
+    {
+      "title": "O‘qish sirlari",
+      "words": [
+        {"w": "by heart", "ipa": "baɪ ˈhɑːt", "pos": "adv", "uz": "yoddan", "ex": "I know this poem *by heart*.", "exUz": "Bu she’rni yoddan bilaman.", "pic": "❤️"},
+        {"w": "take notes", "ipa": "ˌteɪk ˈnəʊts", "pos": "v", "uz": "yozib bormoq", "ex": "*Take notes* during the lecture.", "exUz": "Ma’ruza paytida yozib bor.", "pic": "🗒️"},
+        {"w": "hand in", "ipa": "ˌhænd ˈɪn", "pos": "v", "uz": "topshirmoq (ishni)", "ex": "*Hand in* your homework on Monday.", "exUz": "Uy vazifangni dushanba kuni topshir.", "pic": "📤"},
+        {"w": "catch up", "ipa": "ˌkætʃ ˈʌp", "pos": "v", "uz": "yetib olmoq", "near": ["fall behind"], "ex": "I was sick, now I must *catch up*.", "exUz": "Kasal edim, endi yetib olishim kerak.", "pic": "🏃"},
+        {"w": "fall behind", "ipa": "ˌfɔːl bɪˈhaɪnd", "pos": "v", "uz": "orqada qolmoq", "near": ["catch up"], "ex": "Don’t *fall behind* in maths.", "exUz": "Matematikadan orqada qolma.", "pic": "🐌"},
+        {"w": "look up", "ipa": "ˌlʊk ˈʌp", "pos": "v", "uz": "qidirib topmoq (lug‘atdan)", "near": ["look for"], "ex": "*Look up* the word in a dictionary.", "exUz": "So‘zni lug‘atdan qidir.", "pic": "🔍"}
+      ],
+      "story": [
+        ["In the morning the letters are back in the book.", "Ertalab harflar yana kitobda."],
+        ["Tom does not cheat. He knows everything by heart.", "Tom ko‘chirmaydi. Hammasini yoddan biladi."],
+        ["His grade is the best. And one small A winks at him.", "Bahosi eng yaxshi. Kichkina A harfi unga ko‘z qisadi."]
+      ]
+    }
+  ]
+}

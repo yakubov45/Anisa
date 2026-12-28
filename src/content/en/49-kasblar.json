@@ -1,0 +1,90 @@
+{
+  "id": "kasblar",
+  "level": "A2",
+  "order": 19.04,
+  "title": "Kasblar",
+  "pic": "👷",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Quramiz va tuzatamiz",
+      "words": [
+        {"w": "engineer", "ipa": "ˌendʒɪˈnɪə", "pos": "n", "uz": "muhandis", "ex": "The *engineer* plans a new bridge.", "exUz": "Muhandis yangi ko‘prik loyihasini tuzadi.", "pic": "👷‍♀️"},
+        {"w": "builder", "ipa": "ˈbɪldə", "pos": "n", "uz": "quruvchi", "ex": "The *builder* makes a strong wall.", "exUz": "Quruvchi mustahkam devor quradi.", "pic": "👷"},
+        {"w": "electrician", "ipa": "ɪˌlekˈtrɪʃn", "pos": "n", "uz": "elektrik", "ex": "The *electrician* fixes our lamp.", "exUz": "Elektrik chirog‘imizni tuzatadi.", "pic": "💡"},
+        {"w": "plumber", "ipa": "ˈplʌmə", "pos": "n", "uz": "santexnik", "ex": "There is water here! Call a *plumber*!", "exUz": "Bu yerda suv oqyapti! Santexnik chaqir!", "pic": "🔧", "hook": "“Plama”: b harfi quvurga tushib ketgan."},
+        {"w": "mechanic", "ipa": "məˈkænɪk", "pos": "n", "uz": "mexanik", "near": ["engineer"], "ex": "The *mechanic* looks at our car engine.", "exUz": "Mexanik mashinamiz motorini ko‘ryapti.", "pic": "👨‍🔧"},
+        {"w": "carpenter", "ipa": "ˈkɑːpəntə", "pos": "n", "uz": "duradgor", "ex": "The *carpenter* makes tables and chairs.", "exUz": "Duradgor stol va stul yasaydi.", "pic": "🪚"}
+      ],
+      "story": [
+        ["Laylo wants a job for the summer. But which one?", "Laylo yozda ishlamoqchi. Lekin qaysi ishda?"],
+        ["On Monday she helps a plumber. Now she is very wet.", "Dushanba kuni santexnikka yordam beradi. Endi u shalabbo."],
+        ["On Tuesday she helps a builder. The wall falls!", "Seshanba kuni quruvchiga yordam beradi. Devor quladi!"]
+      ]
+    },
+    {
+      "title": "Xizmat qilamiz",
+      "words": [
+        {"w": "hairdresser", "ipa": "ˈheədresə", "pos": "n", "uz": "sartarosh", "ex": "The *hairdresser* cuts my hair.", "exUz": "Sartarosh sochimni oladi.", "pic": "💇"},
+        {"w": "tailor", "ipa": "ˈteɪlə", "pos": "n", "uz": "tikuvchi", "ex": "The *tailor* makes a new suit.", "exUz": "Tikuvchi yangi kostyum tikyapti.", "pic": "🧵"},
+        {"w": "shop assistant", "ipa": "ˈʃɒp əsɪstənt", "pos": "n", "uz": "sotuvchi", "near": ["cashier"], "ex": "The *shop assistant* shows me a dress.", "exUz": "Sotuvchi menga ko‘ylak ko‘rsatadi.", "pic": "🛍️"},
+        {"w": "cashier", "ipa": "kæˈʃɪə", "pos": "n", "uz": "kassir", "ex": "Pay the *cashier*, please.", "exUz": "Iltimos, kassirga to‘lang.", "pic": "💵", "hook": "Cash — naqd pul. Kassir — cashier."},
+        {"w": "cleaner", "ipa": "ˈkliːnə", "pos": "n", "uz": "farrosh", "ex": "The *cleaner* comes at six.", "exUz": "Farrosh soat oltida keladi.", "pic": "🧹"},
+        {"w": "baker", "ipa": "ˈbeɪkə", "pos": "n", "uz": "novvoy", "near": ["cook", "chef"], "ex": "The *baker* starts work at night.", "exUz": "Novvoy ishini kechasi boshlaydi.", "pic": "🥖"}
+      ],
+      "story": [
+        ["On Wednesday Laylo is a hairdresser.", "Chorshanba kuni Laylo sartarosh."],
+        ["“Make it short,” says a man with a long beard.", "“Qisqa qiling”, — deydi uzun soqolli odam."],
+        ["Snip, snip... Oops! His hat is short now.", "Qirt, qirt... Voy! Endi uning shlyapasi qisqa."]
+      ]
+    },
+    {
+      "title": "Bilim bilan",
+      "words": [
+        {"w": "lawyer", "ipa": "ˈlɔːjə", "pos": "n", "uz": "advokat, yurist", "ex": "My aunt is a good *lawyer*.", "exUz": "Ammam yaxshi advokat.", "pic": "⚖️"},
+        {"w": "secretary", "ipa": "ˈsekrətri", "pos": "n", "uz": "kotib(a)", "ex": "The *secretary* answers the phone.", "exUz": "Kotiba telefonga javob beradi.", "pic": "👩‍💼"},
+        {"w": "architect", "ipa": "ˈɑːkɪtekt", "pos": "n", "uz": "me’mor, arxitektor", "near": ["engineer", "builder"], "ex": "The *architect* draws a new school.", "exUz": "Me’mor yangi maktabni chizadi.", "pic": "📐"},
+        {"w": "designer", "ipa": "dɪˈzaɪnə", "pos": "n", "uz": "dizayner", "near": ["tailor"], "ex": "My aunt is a clothes *designer*.", "exUz": "Xolam kiyim dizayneri.", "pic": "🎨"},
+        {"w": "programmer", "ipa": "ˈprəʊɡræmə", "pos": "n", "uz": "dasturchi", "ex": "The *programmer* makes a new game.", "exUz": "Dasturchi yangi o‘yin yaratyapti.", "pic": "👨‍💻"},
+        {"w": "photographer", "ipa": "fəˈtɒɡrəfə", "pos": "n", "uz": "fotograf", "ex": "The *photographer* says “Cheese!”", "exUz": "Fotograf “Pishloq!” deydi.", "pic": "📸"}
+      ],
+      "story": [
+        ["On Thursday a photographer needs help.", "Payshanba kuni fotografga yordam kerak."],
+        ["Laylo holds the big camera. Smile, everyone!", "Laylo katta kamerani ushlaydi. Hamma jilmaysin!"],
+        ["In the picture there are only feet.", "Rasmda faqat oyoqlar chiqibdi."]
+      ]
+    },
+    {
+      "title": "Jasur kasblar",
+      "words": [
+        {"w": "vet", "ipa": "vet", "pos": "n", "uz": "veterinar", "near": ["doctor"], "ex": "The *vet* helps sick animals.", "exUz": "Veterinar kasal hayvonlarga yordam beradi.", "pic": "🐾"},
+        {"w": "astronaut", "ipa": "ˈæstrənɔːt", "pos": "n", "uz": "kosmonavt", "ex": "The *astronaut* sees our blue Earth.", "exUz": "Kosmonavt ko‘k Yerimizni ko‘ryapti.", "pic": "👩‍🚀"},
+        {"w": "sailor", "ipa": "ˈseɪlə", "pos": "n", "uz": "dengizchi", "ex": "The *sailor* loves the sea.", "exUz": "Dengizchi dengizni yaxshi ko‘radi.", "pic": "⚓"},
+        {"w": "soldier", "ipa": "ˈsəʊldʒə", "pos": "n", "uz": "askar", "ex": "The *soldier* stands at the gate.", "exUz": "Askar darvoza oldida turibdi.", "pic": "🪖"},
+        {"w": "lifeguard", "ipa": "ˈlaɪfɡɑːd", "pos": "n", "uz": "qutqaruvchi (suvda)", "ex": "The *lifeguard* watches the swimmers.", "exUz": "Qutqaruvchi suzuvchilarni kuzatib turadi.", "pic": "🛟"},
+        {"w": "postman", "ipa": "ˈpəʊstmən", "pos": "n", "uz": "pochtachi", "ex": "The *postman* brings a letter.", "exUz": "Pochtachi xat olib keldi.", "pic": "📮"}
+      ],
+      "story": [
+        ["On Friday Laylo sits at home. She is sad.", "Juma kuni Laylo uyda o‘tiribdi. U xafa."],
+        ["A sick bird is at her window.", "Derazasi oldida kasal qush o‘tiribdi."],
+        ["She gives it water. The bird opens its eyes!", "U qushga suv beradi. Qush ko‘zini ochadi!"]
+      ]
+    },
+    {
+      "title": "Ish so‘zlari",
+      "words": [
+        {"w": "staff", "ipa": "stɑːf", "pos": "n", "uz": "xodimlar", "ex": "The hotel *staff* are friendly.", "exUz": "Mehmonxona xodimlari xushmuomala.", "pic": "👥"},
+        {"w": "hire", "ipa": "ˈhaɪə", "pos": "v", "uz": "ishga olmoq", "ex": "They want to *hire* a cook.", "exUz": "Ular oshpaz yollamoqchi.", "pic": "🤝", "check": "“Ishga olmoq” yoki “yollamoq”"},
+        {"w": "retire", "ipa": "rɪˈtaɪə", "pos": "v", "uz": "nafaqaga chiqmoq", "ex": "My grandfather will *retire* this year.", "exUz": "Bobom shu yil nafaqaga chiqadi.", "scene": "Bobom qirq yil ishladi. Endi uyda dam oladi. U nima qildi?"},
+        {"w": "part-time", "ipa": "ˌpɑːt ˈtaɪm", "pos": "adj", "uz": "yarim kunlik", "ex": "She has a *part-time* job.", "exUz": "Uning yarim kunlik ishi bor.", "scene": "U faqat tushgacha ishlaydi. Ishi qanday?"},
+        {"w": "tool", "ipa": "tuːl", "pos": "n", "uz": "asbob", "ex": "This *tool* is for the car.", "exUz": "Bu asbob mashina uchun.", "pic": "🛠️"},
+        {"w": "workshop", "ipa": "ˈwɜːkʃɒp", "pos": "n", "uz": "ustaxona", "ex": "The *workshop* is behind the house.", "exUz": "Ustaxona uy orqasida.", "pic": "🧰"}
+      ],
+      "story": [
+        ["The vet sees the bird. “Who helped it?”", "Veterinar qushni ko‘radi. “Unga kim yordam berdi?”"],
+        ["“I did,” says Laylo. “But I am bad at every job.”", "“Men, — deydi Laylo. — Lekin hech bir ish qo‘limdan kelmaydi”."],
+        ["“Not this one! Come on Monday,” says the vet.", "“Bu ish keladi-ku! Dushanba kuni kel”, — deydi veterinar."]
+      ]
+    }
+  ]
+}

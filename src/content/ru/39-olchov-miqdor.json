@@ -1,0 +1,58 @@
+{
+  "id": "olchov-miqdor",
+  "level": "A2",
+  "order": 39,
+  "title": "O‘lchov va miqdor",
+  "pic": "📏",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "метр", "ipa": "mʲetr", "pos": "n", "uz": "metr", "ex": "От стола́ до двери́ оди́н *метр*.", "exUz": "Stoldan eshikkacha bir metr.", "pic": "📏", "g": "m", "pl": "ме́тры"},
+        {"w": "киломе́тр", "ipa": "kʲɪɫɐˈmʲetr", "pos": "n", "uz": "kilometr", "ex": "До шко́лы то́лько оди́н *киломе́тр*.", "exUz": "Maktabgacha atigi bir kilometr.", "pic": "🛣️", "g": "m", "pl": "киломе́тры"},
+        {"w": "сантиме́тр", "ipa": "səntʲɪˈmʲetr", "pos": "n", "uz": "santimetr", "ex": "Ру́чка длинне́е на оди́н *сантиме́тр*.", "exUz": "Ruchka bir santimetr uzunroq.", "g": "m", "pl": "сантиме́тры"},
+        {"w": "грамм", "ipa": "ɡramː", "pos": "n", "uz": "gramm", "ex": "В э́той конфе́те оди́н *грамм* са́хара.", "exUz": "Bu konfetda bir gramm shakar bor.", "g": "m", "pl": "гра́ммы"},
+        {"w": "килогра́мм", "ipa": "kʲɪɫɐˈɡramː", "pos": "n", "uz": "kilogramm", "ex": "Да́йте, пожа́луйста, *килогра́мм* я́блок.", "exUz": "Iltimos, bir kilogramm olma bering.", "pic": "🍎", "g": "m", "pl": "килогра́ммы"}
+      ],
+      "story": [["До Ма́рса сто ты́сяч киломе́тров... И ещё сто!", "Marsgacha yuz ming kilometr... Yana yuztasi ham bor!"], ["Мо́мик счита́ет во́ду, хлеб и конфе́ты.", "Momiq suv, non va konfetlarni sanayapti."], ["Почему́ хле́ба ме́ньше, чем вчера́?", "Nega non kechagidan kamaygan?"]] },
+    { "words": [
+        {"w": "литр", "ipa": "lʲitr", "pos": "n", "uz": "litr", "ex": "Купи́ *литр* молока́.", "exUz": "Bir litr sut sotib ol.", "pic": "🥛", "g": "m", "pl": "ли́тры"},
+        {"w": "длина́", "ipa": "dlʲɪˈna", "pos": "n", "uz": "uzunlik", "ex": "Кака́я *длина́* у э́той реки́?", "exUz": "Bu daryoning uzunligi qancha?", "pic": "📏", "g": "f"},
+        {"w": "ширина́", "ipa": "ʂɨrʲɪˈna", "pos": "n", "uz": "kenglik", "ex": "Кака́я *ширина́* у стола́?", "exUz": "Stolning kengligi qancha?", "pic": "↔️", "g": "f"},
+        {"w": "высота́", "ipa": "vɨsɐˈta", "pos": "n", "uz": "balandlik", "ex": "Кака́я *высота́* у э́той горы́?", "exUz": "Bu tog‘ning balandligi qancha?", "pic": "⛰️", "g": "f"},
+        {"w": "глубина́", "ipa": "ɡɫʊbʲɪˈna", "pos": "n", "uz": "chuqurlik", "ex": "Здесь опа́сная *глубина́*.", "exUz": "Bu yerda xavfli chuqurlik bor.", "pic": "🌊", "g": "f"}
+      ],
+      "story": [["Кто́-то съел хлеб и вы́пил литр воды́.", "Kimdir nonni yeb, bir litr suvni ichib qo‘yibdi."], ["На полу́ следы́. Их длина́ — два сантиме́тра.", "Polda izlar bor. Uzunligi — ikki santimetr."], ["Э́то не мы́шка. У мы́шки ме́ньше!", "Bu sichqoncha emas. Unikisi kichikroq!"]] },
+    { "words": [
+        {"w": "весы́", "ipa": "vʲɪˈsɨ", "pos": "n", "uz": "tarozi", "ex": "Продаве́ц ста́вит я́блоки на *весы́*.", "exUz": "Sotuvchi olmalarni taroziga qo‘ydi.", "pic": "⚖️", "g": "pl"},
+        {"w": "лине́йка", "ipa": "lʲɪˈnʲejkə", "pos": "n", "uz": "chizg‘ich", "ex": "На па́рте лежи́т дли́нная *лине́йка*.", "exUz": "Partada uzun chizg‘ich yotibdi.", "pic": "📏", "g": "f", "pl": "лине́йки"},
+        {"w": "кусо́к", "ipa": "kʊˈsok", "pos": "n", "uz": "bo‘lak, parcha", "ex": "Дай мне *кусо́к* то́рта.", "exUz": "Menga bir bo‘lak tort ber.", "pic": "🍰", "g": "m", "pl": "куски́"},
+        {"w": "ка́пля", "ipa": "ˈkaplʲə", "pos": "n", "uz": "tomchi", "ex": "На листе́ ма́ленькая *ка́пля* воды́.", "exUz": "Bargda bir tomchi suv bor.", "pic": "💧", "g": "f", "pl": "ка́пли"},
+        {"w": "гру́ппа", "ipa": "ˈɡrupːə", "pos": "n", "uz": "guruh", "ex": "В па́рке больша́я *гру́ппа* дете́й.", "exUz": "Parkda katta bolalar guruhi bor.", "pic": "👥", "g": "f", "pl": "гру́ппы"}
+      ],
+      "story": [["Мо́мик кладёт на весы́ кусо́к сы́ра.", "Momiq taroziga bir bo‘lak pishloq qo‘ydi."], ["Но́чью весы́ говоря́т: «Пип!»", "Tunda tarozi “Pip!” dedi."], ["На веса́х кто́-то кру́глый и о́стрый!", "Tarozida kimdir bor: dumaloq va o‘tkir tikanli!"]] },
+    { "words": [
+        {"w": "не́сколько", "ipa": "ˈnʲeskəlʲkə", "pos": "adv", "uz": "bir nechta", "ex": "У меня́ есть *не́сколько* вопро́сов.", "exUz": "Bir nechta savolim bor."},
+        {"w": "немно́го", "ipa": "nʲɪmˈnoɡə", "pos": "adv", "uz": "ozgina, biroz", "ex": "Я *немно́го* говорю́ по-ру́сски.", "exUz": "Men ozgina ruscha gapiraman.", "pic": "🤏", "near": ["ма́ло"]},
+        {"w": "доста́точно", "ipa": "dɐsˈtatətɕnə", "pos": "adv", "uz": "yetarli", "ex": "Спаси́бо, мне *доста́точно*.", "exUz": "Rahmat, menga yetarli.", "pic": "👌"},
+        {"w": "сли́шком", "ipa": "ˈslʲiʂkəm", "pos": "adv", "uz": "haddan tashqari", "ex": "Э́тот суп *сли́шком* горя́чий.", "exUz": "Bu sho‘rva haddan tashqari issiq.", "pic": "🥵"},
+        {"w": "почти́", "ipa": "pɐtɕˈtʲi", "pos": "adv", "uz": "deyarli", "ex": "Я уже́ *почти́* гото́в.", "exUz": "Men deyarli tayyorman."}
+      ],
+      "story": [["Э́то ёжик из са́да! «Я сли́шком голо́дный».", "Bu bog‘dagi tipratikan! “Qornim juda och”."], ["«Почему́ ты не сказа́л? Еды́ доста́точно!»", "“Nega aytmading? Ovqat yetarli-ku!”"], ["«Нас не́сколько...» — говори́т ёжик.", "“Biz bir nechtamiz...” — deydi tipratikan."]] },
+    { "words": [
+        {"w": "бо́льше", "ipa": "ˈbolʲʂɨ", "pos": "adv", "uz": "ko‘proq", "ex": "Ле́том фру́ктов *бо́льше*, чем зимо́й.", "exUz": "Yozda meva qishdagidan ko‘proq.", "pic": "➕"},
+        {"w": "ме́ньше", "ipa": "ˈmʲenʲʂɨ", "pos": "adv", "uz": "kamroq", "ex": "Ешь *ме́ньше* конфе́т!", "exUz": "Konfetni kamroq ye!", "pic": "➖"},
+        {"w": "о́ба", "ipa": "ˈobə", "pos": "num", "uz": "ikkovi, ikkalasi", "ex": "*О́ба* бра́та лю́бят футбо́л.", "exUz": "Ikkala aka-uka futbolni yaxshi ko‘radi.", "pic": "👬"},
+        {"w": "це́лый", "ipa": "ˈtsɛɫɨj", "pos": "adj", "uz": "butun", "ex": "Кот съел *це́лый* пиро́г!", "exUz": "Mushuk butun pirogni yeb qo‘yibdi!", "pic": "🥧"},
+        {"w": "че́тверть", "ipa": "ˈtɕetvʲɪrtʲ", "pos": "n", "uz": "chorak", "ex": "Вот одна́ *че́тверть* пи́ццы.", "exUz": "Mana pitsaning choragi.", "pic": "🍕", "g": "f", "pl": "че́тверти"}
+      ],
+      "story": [["Две́ри открыва́ются. Там це́лый лес ёжиков!", "Eshiklar ochildi. U yerda tipratikanlar to‘lib yotibdi!"], ["Их бо́льше, чем звёзд в окне́.", "Ular derazadagi yulduzlardan ham ko‘p."], ["Но хле́ба ма́ло! Что де́лать?", "Lekin non oz! Nima qilish kerak?"]] },
+    { "words": [
+        {"w": "измеря́ть", "ipa": "ɪzmʲɪˈrʲatʲ", "pos": "v", "uz": "o‘lchamoq", "ex": "Врач бу́дет *измеря́ть* температу́ру.", "exUz": "Shifokor haroratni o‘lchaydi.", "pic": "🌡️", "pair": "изме́рить"},
+        {"w": "увели́чивать", "ipa": "ʊvʲɪˈlʲitɕɪvətʲ", "pos": "v", "uz": "kattalashtirmoq, ko‘paytirmoq", "ex": "Мо́жно *увели́чивать* э́то фо́то?", "exUz": "Bu suratni kattalashtirsa bo‘ladimi?", "pic": "🔍", "pair": "увели́чить"},
+        {"w": "уменьша́ть", "ipa": "ʊmʲɪnʲˈʂatʲ", "pos": "v", "uz": "kichraytirmoq, kamaytirmoq", "ex": "На́до *уменьша́ть* ско́рость.", "exUz": "Tezlikni kamaytirish kerak.", "pic": "📉", "pair": "уме́ньшить"},
+        {"w": "дели́ть", "ipa": "dʲɪˈlʲitʲ", "pos": "v", "uz": "bo‘lmoq", "ex": "Дава́йте *дели́ть* пи́ццу!", "exUz": "Keling, pitsani bo‘lamiz!", "pic": "➗", "pair": "раздели́ть"},
+        {"w": "умножа́ть", "ipa": "ʊmnɐˈʐatʲ", "pos": "v", "uz": "ko‘paytirmoq (matematikada)", "ex": "В шко́ле мы у́чимся *умножа́ть*.", "exUz": "Maktabda ko‘paytirishni o‘rganyapmiz.", "pic": "✖️", "pair": "умно́жить"}
+      ],
+      "story": [["Пау́к говори́т: «Я уме́ю умножа́ть!»", "O‘rgimchak: “Men ko‘paytirishni bilaman!” deydi."], ["Раз, два, три: оди́н хлеб — э́то сто хле́бов!", "Bir, ikki, uch: bitta non — yuzta non bo‘ldi!"], ["Все сы́ты. А вот и кра́сный Марс...", "Hamma to‘ydi. Mana, qizil Mars ham ko‘rindi..."]] }
+  ]
+}

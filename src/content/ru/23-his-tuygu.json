@@ -1,0 +1,69 @@
+{
+  "id": "his-tuygu",
+  "level": "A1",
+  "order": 23,
+  "title": "His-tuyg‘ular",
+  "pic": "😊",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "ра́дость", "ipa": "ˈradəstʲ", "pos": "n", "uz": "quvonch, shodlik", "ex": "Кака́я *ра́дость*! Мы е́дем домо́й!", "exUz": "Qanday quvonch! Uyga ketyapmiz!", "pic": "😄", "g": "f"},
+        {"w": "страх", "ipa": "strax", "pos": "n", "uz": "qo‘rquv", "ex": "У меня́ есть оди́н *страх*: темнота́.", "exUz": "Bitta qo‘rquvim bor: qorong‘ilik.", "pic": "😨", "g": "m"},
+        {"w": "грусть", "ipa": "ɡrustʲ", "pos": "n", "uz": "g‘amginlik", "ex": "В его́ глаза́х *грусть*.", "exUz": "Uning ko‘zlarida g‘amginlik bor.", "pic": "😢", "g": "f"},
+        {"w": "любо́вь", "ipa": "lʲʊˈbofʲ", "pos": "n", "uz": "sevgi, mehr", "ex": "Семья́ — э́то *любо́вь*.", "exUz": "Oila — bu mehr.", "pic": "❤️", "g": "f"},
+        {"w": "смех", "ipa": "smʲex", "pos": "n", "uz": "kulgi", "ex": "В кла́ссе весёлый *смех*.", "exUz": "Sinfda quvnoq kulgi.", "pic": "😂", "g": "m"},
+        {"w": "улы́бка", "ipa": "ʊˈɫɨpkə", "pos": "n", "uz": "tabassum", "ex": "У ма́мы краси́вая *улы́бка*.", "exUz": "Oyimning tabassumi chiroyli.", "pic": "😊", "g": "f", "pl": "улы́бки"}
+      ],
+      "story": [["На ста́нции но́вый ро́бот.", "Stansiyada yangi robot bor."], ["«Что тако́е улы́бка?» — говори́т он.", "“Tabassum nima?” — deydi u."], ["Мо́мик ду́мает. Как э́то объясни́ть?", "Momiq o‘ylanib qoldi. Buni qanday tushuntirsa bo‘ladi?"]] },
+    { "words": [
+        {"w": "счастли́вый", "ipa": "ɕːɪsˈlʲivɨj", "pos": "adj", "uz": "baxtli", "ex": "Сего́дня я са́мый *счастли́вый*!", "exUz": "Bugun men eng baxtliman!", "pic": "🥳"},
+        {"w": "злой", "ipa": "zɫoj", "pos": "adj", "uz": "jahldor, yovuz", "ex": "Э́тот волк совсе́м не *злой*.", "exUz": "Bu bo‘ri umuman yovuz emas.", "pic": "😠"},
+        {"w": "споко́йный", "ipa": "spɐˈkojnɨj", "pos": "adj", "uz": "xotirjam, tinch", "ex": "Де́душка всегда́ *споко́йный*.", "exUz": "Bobom doim xotirjam.", "pic": "😌"},
+        {"w": "уста́лый", "ipa": "ʊsˈtaɫɨj", "pos": "adj", "uz": "charchagan", "ex": "Ве́чером па́па о́чень *уста́лый*.", "exUz": "Dadam kechqurun juda charchagan bo‘ladi.", "pic": "😩"},
+        {"w": "дово́льный", "ipa": "dɐˈvolʲnɨj", "pos": "adj", "uz": "mamnun", "ex": "Кот ест ры́бу. Он *дово́льный*.", "exUz": "Mushuk baliq yeyapti. U mamnun.", "pic": "😺"},
+        {"w": "одино́кий", "ipa": "ɐdʲɪˈnokʲɪj", "pos": "adj", "uz": "yolg‘iz", "ex": "В мо́ре *одино́кий* кора́бль.", "exUz": "Dengizda yolg‘iz kema bor.", "pic": "🚢"}
+      ],
+      "story": [["Мо́мик пока́зывает фо́то.", "Momiq suratlarni ko‘rsatdi."], ["«Э́тот ма́льчик счастли́вый, а э́тот злой».", "“Bu bola baxtli, bunisi esa jahldor”."], ["«А я? — говори́т ро́бот. — Я дово́льный?»", "“Men-chi? — deydi robot. — Men mamnunmanmi?”"]] },
+    { "words": [
+        {"w": "ску́чно", "ipa": "ˈskuʂnə", "pos": "adv", "uz": "zerikarli", "ex": "Мне одному́ *ску́чно*.", "exUz": "Yolg‘iz o‘zim zerikaman.", "pic": "🥱"},
+        {"w": "ве́село", "ipa": "ˈvʲesʲɪɫə", "pos": "adv", "uz": "quvnoq, maza", "ex": "С друзья́ми всегда́ *ве́село*.", "exUz": "Do‘stlar bilan doim maza.", "pic": "🎉"},
+        {"w": "гру́стно", "ipa": "ˈɡrusnə", "pos": "adv", "uz": "xafa, g‘amgin", "ex": "Почему́ тебе́ *гру́стно*?", "exUz": "Nega xafasan?", "pic": "😔"},
+        {"w": "стра́шно", "ipa": "ˈstraʂnə", "pos": "adv", "uz": "qo‘rqinchli", "ex": "Но́чью в лесу́ *стра́шно*.", "exUz": "Tunda o‘rmonda qo‘rqinchli.", "pic": "👻"},
+        {"w": "сты́дно", "ipa": "ˈstɨdnə", "pos": "adv", "uz": "uyat", "ex": "Мне *сты́дно*: я забы́л про твой пра́здник.", "exUz": "Uyaldim: bayramingni unutibman.", "pic": "😳"},
+        {"w": "прия́тно", "ipa": "prʲɪˈjatnə", "pos": "adv", "uz": "yoqimli", "ex": "О́чень *прия́тно*, я Лайло́!", "exUz": "Tanishganimdan xursandman, men Laylo!", "pic": "🤝"}
+      ],
+      "story": [["«Тебе́ ску́чно? Тебе́ стра́шно?»", "“Zerikyapsanmi? Qo‘rqyapsanmi?”"], ["«Не зна́ю. У меня́ нет се́рдца».", "“Bilmayman. Yuragim yo‘q-da”."], ["«Есть! Слу́шай: тук, тук, тук».", "“Bor! Eshit: tuq, tuq, tuq”."]] },
+    { "words": [
+        {"w": "улыба́ться", "ipa": "ʊɫɨˈbatsːə", "pos": "v", "uz": "jilmaymoq", "ex": "Малы́ш лю́бит *улыба́ться* ма́ме.", "exUz": "Kichkintoy oyisiga jilmayishni yaxshi ko‘radi.", "pic": "🙂", "pair": "улыбну́ться", "act": "Jilmayib qo‘y", "cmd": "Улыбни́сь!"},
+        {"w": "боя́ться", "ipa": "bɐˈjatsːə", "pos": "v", "uz": "qo‘rqmoq", "ex": "Не на́до *боя́ться* темноты́.", "exUz": "Qorong‘idan qo‘rqish kerak emas.", "pic": "😱", "pair": "испуга́ться", "act": "Qo‘rqqandek yuzingni yashir", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "ра́доваться", "ipa": "ˈradəvətsːə", "pos": "v", "uz": "quvonmoq", "ex": "Дава́й *ра́доваться* вме́сте!", "exUz": "Kel, birga quvonamiz!", "pic": "😁", "pair": "обра́доваться", "act": "Qo‘llaringni ko‘tarib sakra"},
+        {"w": "скуча́ть", "ipa": "skʊˈtɕatʲ", "pos": "v", "uz": "sog‘inmoq, zerikmoq", "ex": "Я бу́ду *скуча́ть* по тебе́.", "exUz": "Men seni sog‘inaman.", "pair": "соску́читься", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "серди́ться", "ipa": "sʲɪrˈdʲitsːə", "pos": "v", "uz": "jahli chiqmoq", "ex": "Не на́до *серди́ться* на бра́та.", "exUz": "Ukangdan jahling chiqmasin.", "pic": "😡", "pair": "рассерди́ться", "act": "Qoshingni chimir"}
+      ],
+      "story": [["Ро́бот у́чится улыба́ться.", "Robot jilmayishni o‘rganyapti."], ["Одна́ ла́мпа, втора́я ла́мпа... Ура́!", "Bitta chiroq, ikkinchi chiroq... Ura!"], ["Но кот уви́дел ро́бота и испуга́лся.", "Lekin mushuk robotni ko‘rib qo‘rqib ketdi."]] },
+    { "words": [
+        {"w": "удивля́ться", "ipa": "ʊdʲɪvˈlʲatsːə", "pos": "v", "uz": "hayron bo‘lmoq", "ex": "Де́душка лю́бит *удивля́ться* но́вым фи́льмам.", "exUz": "Bobom yangi filmlardan hayratlanishni yaxshi ko‘radi.", "pic": "😲", "pair": "удиви́ться", "act": "Hayron bo‘lib ko‘zingni katta och"},
+        {"w": "волнова́ться", "ipa": "vəɫnɐˈvatsːə", "pos": "v", "uz": "hayajonlanmoq, xavotirlanmoq", "ex": "Не на́до *волнова́ться* пе́ред уро́ком.", "exUz": "Dars oldidan xavotirlanma.", "pic": "😰", "pair": "заволнова́ться"},
+        {"w": "обижа́ться", "ipa": "ɐbʲɪˈʐatsːə", "pos": "v", "uz": "xafa bo‘lmoq (birovdan)", "ex": "На дру́га нельзя́ *обижа́ться*.", "exUz": "Do‘stdan xafa bo‘lish yaxshi emas.", "pic": "😤", "pair": "оби́деться"},
+        {"w": "крича́ть", "ipa": "krʲɪˈtɕatʲ", "pos": "v", "uz": "baqirmoq", "ex": "В библиоте́ке нельзя́ *крича́ть*.", "exUz": "Kutubxonada baqirish mumkin emas.", "pic": "📢", "pair": "кри́кнуть"},
+        {"w": "шути́ть", "ipa": "ʂʊˈtʲitʲ", "pos": "v", "uz": "hazillashmoq", "ex": "Мой дя́дя лю́бит *шути́ть*.", "exUz": "Amakim hazillashishni yaxshi ko‘radi.", "pic": "🤪", "pair": "пошути́ть"}
+      ],
+      "story": [["Кот кричи́т: «Мя́у!» и бежи́т.", "Mushuk “Miyov!” deb baqirib qochdi."], ["Ро́бот не обижа́ется. Он идёт за кото́м.", "Robot xafa bo‘lmadi. U mushuk ortidan bordi."], ["«Не бо́йся. Я учу́сь быть дру́гом».", "“Qo‘rqma. Men do‘st bo‘lishni o‘rganyapman”."]] },
+    { "words": [
+        {"w": "настрое́ние", "ipa": "nəstrɐˈjenʲɪje", "pos": "n", "uz": "kayfiyat", "ex": "Сего́дня у меня́ хоро́шее *настрое́ние*.", "exUz": "Bugun kayfiyatim yaxshi.", "pic": "🌞", "g": "n"},
+        {"w": "шу́тка", "ipa": "ˈʂutkə", "pos": "n", "uz": "hazil", "ex": "Э́то была́ весёлая *шу́тка*.", "exUz": "Bu quvnoq hazil edi.", "pic": "🤡", "g": "f", "pl": "шу́тки"},
+        {"w": "сюрпри́з", "ipa": "sʲʊrˈprʲis", "pos": "n", "uz": "sovg‘a (kutilmagan), syurpriz", "ex": "Закро́й глаза́, э́то *сюрпри́з*!", "exUz": "Ko‘zingni yum, bu syurpriz!", "pic": "🎁", "g": "m", "pl": "сюрпри́зы"},
+        {"w": "слеза́", "ipa": "slʲɪˈza", "pos": "n", "uz": "ko‘z yoshi", "ex": "На щеке́ ма́ленькая *слеза́*.", "exUz": "Yuzida bir tomchi ko‘z yoshi.", "pic": "💧", "g": "f", "pl": "слёзы"},
+        {"w": "мечта́", "ipa": "mʲɪtɕˈta", "pos": "n", "uz": "orzu", "ex": "Моя́ *мечта́* — лете́ть на Луну́.", "exUz": "Orzuim — Oyga uchish.", "pic": "🌠", "g": "f", "pl": "мечты́"}
+      ],
+      "story": [["Кот ду́мает. Пото́м даёт ро́боту ры́бу.", "Mushuk o‘ylab ko‘rdi. Keyin robotga baliq berdi."], ["Ро́бот не ест ры́бу. Но настрое́ние хоро́шее!", "Robot baliq yemaydi. Lekin kayfiyati yaxshi!"], ["Что э́то на лице́ ро́бота? Слеза́?", "Robotning yuzidagi nima? Ko‘z yoshimi?"]] },
+    { "words": [
+        {"w": "нра́виться", "ipa": "ˈnravʲɪtsːə", "pos": "v", "uz": "yoqmoq", "ex": "Э́та игра́ должна́ *нра́виться* всем.", "exUz": "Bu o‘yin hammaga yoqishi kerak.", "pic": "👍", "pair": "понра́виться"},
+        {"w": "мечта́ть", "ipa": "mʲɪtɕˈtatʲ", "pos": "v", "uz": "orzu qilmoq", "ex": "Ве́чером я люблю́ *мечта́ть*.", "exUz": "Kechqurun orzu qilishni yaxshi ko‘raman.", "pic": "💭", "pair": "помечта́ть"},
+        {"w": "дружи́ть", "ipa": "drʊˈʐɨtʲ", "pos": "v", "uz": "do‘stlashmoq, do‘st bo‘lmoq", "ex": "Дава́й *дружи́ть* всегда́!", "exUz": "Kel, doim do‘st bo‘lamiz!", "pic": "🤝", "pair": "подружи́ться", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "наде́яться", "ipa": "nɐˈdʲejɪtsːə", "pos": "v", "uz": "umid qilmoq", "ex": "На́до *наде́яться* на хоро́шее.", "exUz": "Yaxshilikka umid qilish kerak.", "pic": "🤞", "pair": "понаде́яться"},
+        {"w": "жале́ть", "ipa": "ʐɐˈlʲetʲ", "pos": "v", "uz": "achinmoq, rahm qilmoq", "ex": "Ма́леньких на́до *жале́ть*.", "exUz": "Kichkinalarga rahm qilish kerak.", "pic": "🥺", "pair": "пожале́ть"}
+      ],
+      "story": [["«Э́то не слеза́. Э́то вода́ с ла́мпы», — говори́т ро́бот.", "“Bu ko‘z yoshi emas. Bu chiroqdan tomgan suv”, — deydi robot."], ["Но он улыба́ется. Ему́ нра́вится дружи́ть!", "Lekin u jilmayyapti. Unga do‘st bo‘lish yoqadi!"], ["На ла́мпе но́вые слова́: «Я чу́вствую».", "Chiroqda yangi yozuv: “Men his qilyapman”."]] }
+  ]
+}

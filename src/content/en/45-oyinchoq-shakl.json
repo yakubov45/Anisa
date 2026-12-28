@@ -1,0 +1,90 @@
+{
+  "id": "oyinchoq-shakl",
+  "level": "A1",
+  "order": 11.9,
+  "title": "O‘yinchoqlar va shakllar",
+  "pic": "🪀",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "O‘yinchoqlar",
+      "words": [
+        {"w": "yo-yo", "ipa": "ˈjəʊjəʊ", "pos": "n", "uz": "yo-yo", "ex": "My *yo-yo* goes up and down.", "exUz": "Yo-yoyim tepaga va pastga yuradi.", "pic": "🪀"},
+        {"w": "marbles", "ipa": "ˈmɑːblz", "pos": "n", "uz": "shisha sharchalar", "ex": "Tom has ten small *marbles*.", "exUz": "Tomda o‘nta kichkina shisha sharcha bor.", "pic": "🔮"},
+        {"w": "blocks", "ipa": "blɒks", "pos": "n", "uz": "kubiklar (o‘yinchoq)", "ex": "The baby plays with *blocks*.", "exUz": "Chaqaloq kubiklar bilan o‘ynaydi.", "pic": "🧱"},
+        {"w": "spinning top", "ipa": "ˈspɪnɪŋ tɒp", "pos": "n", "uz": "pildiroq", "ex": "The *spinning top* goes round and round.", "exUz": "Pildiroq aylanaveradi.", "scene": "Uni aylantirsang, uchida turib raqsga tushadi. Bu nima?", "check": "“Pildiroq” barcha hududlarda tushunarlimi"},
+        {"w": "slide", "ipa": "slaɪd", "pos": "n", "uz": "sirpanchiq", "ex": "The *slide* is long and fast.", "exUz": "Sirpanchiq uzun va tez.", "pic": "🛝"},
+        {"w": "seesaw", "ipa": "ˈsiːsɔː", "pos": "n", "uz": "arg‘imchoq-taxta", "ex": "Sit on the *seesaw* with me!", "exUz": "Men bilan arg‘imchoq-taxtaga o‘tir!", "scene": "Ikki kishi ikki uchida o‘tiradi: biri tepaga, biri pastga.", "check": "“Arg‘imchoq-taxta” to‘g‘ri nomimi"}
+      ],
+      "story": [
+        ["It is night. The toy shop is dark.", "Tun. O‘yinchoqlar do‘koni qorong‘i."],
+        ["A yo-yo opens one eye. “Hello! Who is here?”", "Yo-yo bitta ko‘zini ochadi. “Salom! Kim bor?”"],
+        ["The blocks jump. They make a big word: “HELP!”", "Kubiklar sakraydi. Ular katta so‘z yasaydi: “HELP!”"]
+      ]
+    },
+    {
+      "title": "Birga o‘ynaymiz",
+      "words": [
+        {"w": "board game", "ipa": "ˈbɔːd ɡeɪm", "pos": "n", "uz": "stol o‘yini", "ex": "This *board game* is for four people.", "exUz": "Bu stol o‘yini to‘rt kishi uchun.", "pic": "🎲"},
+        {"w": "dice", "ipa": "daɪs", "pos": "n", "uz": "o‘yin toshi", "near": ["cube"], "ex": "Throw the *dice*! It is six.", "exUz": "O‘yin toshini tashla! Olti tushdi.", "scene": "Olti tomoni bor, har birida nuqtalar. Uni tashlaymiz. Bu nima?"},
+        {"w": "trampoline", "ipa": "ˈtræmpəliːn", "pos": "n", "uz": "batut", "ex": "We jump on the *trampoline*.", "exUz": "Batutda sakraymiz.", "pic": "🦘"},
+        {"w": "sandpit", "ipa": "ˈsændpɪt", "pos": "n", "uz": "qumloq (o‘yin joyi)", "ex": "The children play in the *sandpit*.", "exUz": "Bolalar qumloqda o‘ynaydi.", "pic": "🏖️"},
+        {"w": "bubble", "ipa": "ˈbʌbl", "pos": "n", "uz": "pufak", "ex": "Look at this big *bubble*!", "exUz": "Bu katta pufakka qara!", "pic": "🫧"},
+        {"w": "puppet", "ipa": "ˈpʌpɪt", "pos": "n", "uz": "qo‘g‘irchoq (teatrniki)", "near": ["doll"], "ex": "The *puppet* has a red nose.", "exUz": "Qo‘g‘irchoqning burni qizil.", "pic": "🎭"}
+      ],
+      "story": [
+        ["A small puppet is in a box. She can’t get out.", "Kichkina qo‘g‘irchoq qutida. U chiqa olmaydi."],
+        ["“Jump on the trampoline!” says the dice.", "“Batutda sakra!” — deydi o‘yin toshi."],
+        ["She jumps high, high... Where is she now?", "U baland-baland sakraydi... Endi u qayerda?"]
+      ]
+    },
+    {
+      "title": "Shakllar",
+      "words": [
+        {"w": "oval", "ipa": "ˈəʊvl", "pos": "n", "uz": "oval", "ex": "An egg is an *oval*.", "exUz": "Tuxum — oval.", "pic": "🥚"},
+        {"w": "rectangle", "ipa": "ˈrektæŋɡl", "pos": "n", "uz": "to‘g‘ri to‘rtburchak", "ex": "The door is a tall *rectangle*.", "exUz": "Eshik — baland to‘g‘ri to‘rtburchak.", "pic": "🚪"},
+        {"w": "cube", "ipa": "kjuːb", "pos": "n", "uz": "kub", "ex": "Ice in my juice is a *cube*.", "exUz": "Sharbatimdagi muz — kub.", "pic": "🧊"},
+        {"w": "cone", "ipa": "kəʊn", "pos": "n", "uz": "konus", "ex": "Ice cream sits in a *cone*.", "exUz": "Muzqaymoq konusda turadi.", "pic": "🍦"},
+        {"w": "pyramid", "ipa": "ˈpɪrəmɪd", "pos": "n", "uz": "piramida", "ex": "This *pyramid* is big and old.", "exUz": "Bu piramida katta va qadimiy.", "pic": "🔺"},
+        {"w": "arrow", "ipa": "ˈærəʊ", "pos": "n", "uz": "strelka", "ex": "The *arrow* shows the exit.", "exUz": "Strelka chiqish joyini ko‘rsatadi.", "pic": "➡️"}
+      ],
+      "story": [
+        ["The puppet is on a high shelf. There is a cube here.", "Qo‘g‘irchoq baland tokchada. Bu yerda kub bor."],
+        ["On the cube there is an arrow. It shows a door.", "Kubda strelka bor. U eshikni ko‘rsatadi."],
+        ["The door is a small red pyramid!", "Eshik — kichkina qizil piramida!"]
+      ]
+    },
+    {
+      "title": "Chiziq va naqsh",
+      "words": [
+        {"w": "dot", "ipa": "dɒt", "pos": "n", "uz": "nuqta", "ex": "There is a *dot* on the i.", "exUz": "i harfining ustida nuqta bor.", "pic": "⚫"},
+        {"w": "stripe", "ipa": "straɪp", "pos": "n", "uz": "yo‘l-yo‘l chiziq", "near": ["line"], "ex": "The zebra has a white *stripe*.", "exUz": "Zebraning oq chizig‘i bor.", "pic": "🦓"},
+        {"w": "curve", "ipa": "kɜːv", "pos": "n", "uz": "egri chiziq", "ex": "Draw a *curve*, not a line.", "exUz": "To‘g‘ri chiziq emas, egri chiziq chiz.", "pic": "〰️"},
+        {"w": "edge", "ipa": "edʒ", "pos": "n", "uz": "chet, qirra", "ex": "The cup is on the *edge*!", "exUz": "Piyola chetda turibdi!", "scene": "Piyola stolning eng chekkasida, hozir tushib ketadi. U qayerda?"},
+        {"w": "pattern", "ipa": "ˈpætn", "pos": "n", "uz": "naqsh", "ex": "The carpet has a nice *pattern*.", "exUz": "Gilamning naqshi chiroyli.", "pic": "💠"},
+        {"w": "shape", "ipa": "ʃeɪp", "pos": "n", "uz": "shakl", "ex": "A ball has a round *shape*.", "exUz": "Koptokning shakli dumaloq.", "pic": "🔷"}
+      ],
+      "story": [
+        ["The puppet opens the pyramid. She sees a pattern.", "Qo‘g‘irchoq piramidani ochadi. U naqshni ko‘radi."],
+        ["“One dot, two dots, three dots...” It is a map!", "“Bitta nuqta, ikkita, uchta...” Bu xarita ekan!"],
+        ["The last dot is on her own hat.", "Oxirgi nuqta uning o‘z shlyapasida."]
+      ]
+    },
+    {
+      "title": "O‘yin harakatlari",
+      "words": [
+        {"w": "bounce", "ipa": "baʊns", "pos": "v", "uz": "sakrab qaytmoq", "near": ["jump", "hop"], "ex": "The ball can *bounce* very high.", "exUz": "Koptok juda baland sakraydi.", "scene": "Koptokni yerga urding, u yana tepaga chiqdi. U nima qildi?", "act": "Koptokdek joyingda sakra"},
+        {"w": "roll", "ipa": "rəʊl", "pos": "v", "uz": "dumalamoq", "near": ["spin"], "ex": "*Roll* the ball to me!", "exUz": "Koptokni menga dumalat!", "pic": "🎳", "act": "Qo‘llaringni g‘ildirakdek aylantir"},
+        {"w": "spin", "ipa": "spɪn", "pos": "v", "uz": "aylanmoq", "ex": "I *spin* like a spinning top.", "exUz": "Men pildiroqdek aylanaman.", "pic": "🌀", "act": "Joyingda bir marta aylan"},
+        {"w": "hop", "ipa": "hɒp", "pos": "v", "uz": "bir oyoqda sakramoq", "near": ["jump"], "ex": "Can you *hop* to the door?", "exUz": "Eshikkacha bir oyoqda sakray olasanmi?", "pic": "🐇", "act": "Bir oyoqda sakra"},
+        {"w": "crawl", "ipa": "krɔːl", "pos": "v", "uz": "emaklamoq", "ex": "Babies *crawl* on the carpet.", "exUz": "Chaqaloqlar gilamda emaklaydi.", "pic": "🐛", "act": "To‘rt oyoqlab emakla"},
+        {"w": "skip", "ipa": "skɪp", "pos": "v", "uz": "arqonda sakramoq", "near": ["hop", "jump"], "ex": "The girls *skip* in the playground.", "exUz": "Qizlar maydonchada arqonda sakraydi.", "scene": "Ikki qo‘lingda arqon, u oyog‘ing tagidan o‘tadi. Nima qilyapsan?", "act": "Arqonda sakragandek sakra"}
+      ],
+      "story": [
+        ["She takes off the hat. A gold key!", "U shlyapani yechadi. Oltin kalit!"],
+        ["The marbles roll. The balls bounce. The door is open!", "Sharchalar dumalaydi. Koptoklar sakraydi. Eshik ochiq!"],
+        ["In the morning the toys sleep. But the puppet winks!", "Ertalab o‘yinchoqlar uxlaydi. Lekin qo‘g‘irchoq ko‘z qisadi!"]
+      ]
+    }
+  ]
+}

@@ -14,7 +14,11 @@
         {"w": "fortunately", "ipa": "ˈfɔːtʃənətli", "pos": "adv", "uz": "baxtga ko‘ra", "ex": "*Fortunately*, nobody was hurt.", "exUz": "Baxtga ko‘ra, hech kim jarohatlanmadi.", "pic": "🍀"},
         {"w": "unfortunately", "ipa": "ʌnˈfɔːtʃənətli", "pos": "adv", "uz": "afsuski", "ex": "*Unfortunately*, the shop is closed.", "exUz": "Afsuski, do‘kon yopiq."}
       ],
-      "story": [] },
+      "story": [
+        ["Unfortunately, Bolt the robot fell in love with a fridge.", "Afsuski, robot Bolt muzlatkichni sevib qoldi."],
+        ["Actually, she never spoke to him.", "Aslida u Boltga hech gapirmagan."],
+        ["“She is especially beautiful when she is open,” he says.", "“Ochilganda, ayniqsa, chiroyli”, — deydi u."]
+      ] },
     { "words": [
         {"w": "immediately", "ipa": "ɪˈmiːdiətli", "pos": "adv", "uz": "darhol", "ex": "Come home *immediately*!", "exUz": "Darhol uyga kel!", "pic": "⚡"},
         {"w": "perhaps", "ipa": "pəˈhæps", "pos": "adv", "uz": "ehtimol, balki", "ex": "*Perhaps* he is at school.", "exUz": "Ehtimol u maktabdadir.", "near": ["maybe", "probably"]},
@@ -23,7 +27,11 @@
         {"w": "although", "ipa": "ɔːlˈðəʊ", "pos": "conj", "uz": "garchi, -ga qaramay", "ex": "*Although* it is cold, we swim.", "exUz": "Garchi sovuq bo‘lsa ham, biz suzamiz.", "near": ["despite", "in spite of"]},
         {"w": "besides", "ipa": "bɪˈsaɪdz", "pos": "adv", "uz": "bundan tashqari", "ex": "*Besides* English, I study Russian.", "exUz": "Ingliz tilidan tashqari rus tilini o‘rganaman.", "near": ["also", "furthermore", "in addition", "moreover", "too"]}
       ],
-      "story": [] },
+      "story": [
+        ["“Perhaps she is shy,” says Tom.", "“Balki uyalchandir”, — deydi Tom."],
+        ["Bolt immediately writes a poem.", "Bolt darhol she’r yozadi."],
+        ["“You are cold, although your light is warm.”", "“Sovuqsan, garchi chirog‘ing iliq bo‘lsa ham.”"]
+      ] },
     { "words": [
         {"w": "despite", "ipa": "dɪˈspaɪt", "pos": "prep", "uz": "-ga qaramasdan", "ex": "We play *despite* the rain.", "exUz": "Yomg‘irga qaramasdan o‘ynaymiz.", "near": ["although", "in spite of"]},
         {"w": "however", "ipa": "haʊˈevə", "pos": "adv", "uz": "biroq, ammo", "ex": "It is cheap; *however*, it is good.", "exUz": "U arzon, biroq yaxshi.", "near": ["but", "nevertheless", "nonetheless"]},
@@ -32,7 +40,11 @@
         {"w": "otherwise", "ipa": "ˈʌðəwaɪz", "pos": "adv", "uz": "aks holda", "ex": "Run, *otherwise* we will be late.", "exUz": "Yugur, aks holda kechikamiz."},
         {"w": "therefore", "ipa": "ˈðeəfɔː", "pos": "adv", "uz": "shuning uchun, demak", "ex": "It is late; *therefore*, we go home.", "exUz": "Kech bo‘ldi, shuning uchun uyga ketamiz.", "near": ["accordingly", "as a result", "consequently", "so"]}
       ],
-      "story": [] },
+      "story": [
+        ["However, the fridge says nothing.", "Biroq muzlatkich indamaydi."],
+        ["Bolt is sad; therefore, he stops working.", "Bolt xafa; shuning uchun ishlamay qo‘yadi."],
+        ["Meanwhile, Laylo has an idea.", "Ayni paytda Layloga bir fikr keladi."]
+      ] },
     { "words": [
         {"w": "unless", "ipa": "ənˈles", "pos": "conj", "uz": "agar ... bo‘lmasa", "ex": "We will go *unless* it rains.", "exUz": "Agar yomg‘ir yog‘masa, boramiz."},
         {"w": "whereas", "ipa": "ˌweərˈæz", "pos": "conj", "uz": "holbuki, esa", "ex": "I am tall, *whereas* he is short.", "exUz": "Men baland bo‘yliman, u esa past bo‘yli."},
@@ -41,7 +53,11 @@
         {"w": "grow up", "ipa": "ɡrəʊ ʌp", "pos": "v", "uz": "ulg‘aymoq", "ex": "Children *grow up* very fast.", "exUz": "Bolalar juda tez ulg‘ayadi."},
         {"w": "look after", "ipa": "lʊk ˈɑːftə", "pos": "v", "uz": "g‘amxo‘rlik qilmoq", "ex": "I *look after* my little brother.", "exUz": "Men ukamga qarayman.", "pic": "👩‍🍼"}
       ],
-      "story": [] },
+      "story": [
+        ["“Don’t give up!” she says and looks behind the fridge.", "“Taslim bo‘lma!” — deydi u va muzlatkich orqasiga qaraydi."],
+        ["They find out why she is quiet: her speaker is off!", "Ular nega jimligini bilib olishadi: karnayi o‘chiq ekan!"],
+        ["“Hello, Bolt,” says the fridge. “I loved the poem.”", "“Salom, Bolt, — deydi muzlatkich. — She’ring menga yoqdi”."]
+      ] },
     { "words": [
         {"w": "run out of", "ipa": "rʌn aʊt ɒv", "pos": "v", "uz": "tugab qolmoq", "ex": "We often *run out of* milk.", "exUz": "Bizda sut tez-tez tugab qoladi."},
         {"w": "set up", "ipa": "set ʌp", "pos": "v", "uz": "o‘rnatmoq", "ex": "We *set up* the tent here.", "exUz": "Chodirni shu yerga o‘rnatamiz.", "pic": "⛺"},

@@ -1,0 +1,59 @@
+{
+  "id": "salomatlik",
+  "level": "A2",
+  "order": 28,
+  "title": "Salomatlik",
+  "pic": "🩺",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "боле́знь", "ipa": "bɐˈlʲeznʲ", "pos": "n", "uz": "kasallik", "ex": "Э́то не опа́сная *боле́знь*.", "exUz": "Bu xavfli kasallik emas.", "pic": "🤒", "g": "f", "pl": "боле́зни"},
+        {"w": "ка́шель", "ipa": "ˈkaʂɨlʲ", "pos": "n", "uz": "yo‘tal", "ex": "У малыша́ си́льный *ка́шель*.", "exUz": "Kichkintoyning yo‘tali kuchli.", "g": "m"},
+        {"w": "на́сморк", "ipa": "ˈnasmərk", "pos": "n", "uz": "tumov", "ex": "У меня́ *на́сморк*, дай плато́к.", "exUz": "Tumov bo‘ldim, ro‘molcha ber.", "pic": "🤧", "g": "m"},
+        {"w": "грипп", "ipa": "ɡrʲipː", "pos": "n", "uz": "gripp", "ex": "Зимо́й ча́сто быва́ет *грипп*.", "exUz": "Qishda gripp ko‘p bo‘ladi.", "pic": "🦠", "g": "m"},
+        {"w": "боль", "ipa": "bolʲ", "pos": "n", "uz": "og‘riq", "ex": "У меня́ в ноге́ си́льная *боль*.", "exUz": "Oyog‘im qattiq og‘riyapti.", "pic": "😣", "g": "f", "pl": "бо́ли"}
+      ],
+      "story": [["Ра́дио чиха́ет: «Апчхи́!»", "Radio aksirdi: “Apchxi!”"], ["На ста́нции боле́знь: у всех на́сморк.", "Stansiyada kasallik tarqaldi: hammada tumov."], ["Кто помо́жет? До́ктора там нет.", "Kim yordam beradi? U yerda shifokor yo‘q."]] },
+    { "words": [
+        {"w": "табле́тка", "ipa": "tɐˈblʲetkə", "pos": "n", "uz": "tabletka", "ex": "Э́та *табле́тка* о́чень го́рькая.", "exUz": "Bu tabletka juda achchiq.", "pic": "💊", "g": "f", "pl": "табле́тки"},
+        {"w": "гра́дусник", "ipa": "ˈɡradʊsnʲɪk", "pos": "n", "uz": "termometr (tana uchun)", "ex": "Ма́ма и́щет *гра́дусник*.", "exUz": "Oyim termometrni qidiryapti.", "pic": "🌡️", "g": "m", "pl": "гра́дусники"},
+        {"w": "уко́л", "ipa": "ʊˈkoɫ", "pos": "n", "uz": "ukol", "ex": "Не бо́йся, э́то ма́ленький *уко́л*.", "exUz": "Qo‘rqma, bu kichkina ukol.", "pic": "💉", "g": "m", "pl": "уко́лы"},
+        {"w": "пла́стырь", "ipa": "ˈpɫastɨrʲ", "pos": "n", "uz": "plastir", "ex": "У меня́ на па́льце *пла́стырь*.", "exUz": "Barmog‘imda plastir bor.", "pic": "🩹", "g": "m", "pl": "пла́стыри"},
+        {"w": "витами́н", "ipa": "vʲɪtɐˈmʲin", "pos": "n", "uz": "vitamin", "ex": "В лимо́не есть поле́зный *витами́н*.", "exUz": "Limonda foydali vitamin bor.", "pic": "🍊", "g": "m", "pl": "витами́ны"}
+      ],
+      "story": [["Мо́мик берёт гра́дусник и витами́ны.", "Momiq termometr va vitaminlar oldi."], ["«Здра́вствуйте! Я ваш до́ктор».", "“Assalomu alaykum! Men sizning shifokoringizman”."], ["У пе́рвого ро́бота температу́ра сто!", "Birinchi robotning harorati yuz!"]] },
+    { "words": [
+        {"w": "медсестра́", "ipa": "mʲɪtsʲɪsˈtra", "pos": "n", "uz": "hamshira", "ex": "*Медсестра́* де́лает уко́л.", "exUz": "Hamshira ukol qilyapti.", "pic": "👩‍⚕️", "g": "f", "pl": "медсёстры"},
+        {"w": "пацие́нт", "ipa": "pətsɨˈjent", "pos": "n", "uz": "bemor", "ex": "Врача́ ждёт оди́н *пацие́нт*.", "exUz": "Shifokorni bitta bemor kutyapti.", "pic": "🛌", "g": "m", "pl": "пацие́нты"},
+        {"w": "кабине́т", "ipa": "kəbʲɪˈnʲet", "pos": "n", "uz": "kabinet, xona", "ex": "Где тут *кабине́т* врача́?", "exUz": "Shifokorning xonasi qayerda?", "g": "m", "pl": "кабине́ты"},
+        {"w": "сове́т", "ipa": "sɐˈvʲet", "pos": "n", "uz": "maslahat", "ex": "Э́то хоро́ший *сове́т*.", "exUz": "Bu yaxshi maslahat.", "pic": "💡", "g": "m", "pl": "сове́ты"},
+        {"w": "ана́лиз", "ipa": "ɐˈnalʲɪs", "pos": "n", "uz": "analiz, tahlil", "ex": "За́втра у меня́ *ана́лиз* кро́ви.", "exUz": "Ertaga qon tahlili topshiraman.", "pic": "🧪", "g": "m", "pl": "ана́лизы"}
+      ],
+      "story": [["Э́то не грипп. В ро́боте спит кот!", "Bu gripp emas. Robotning ichida mushuk uxlayapti!"], ["Коту́ там тепло́ и хорошо́.", "U yer mushukka issiq va yaxshi."], ["Сле́дующий пацие́нт! Кто там ка́шляет?", "Keyingi bemor! U yerda kim yo‘talyapti?"]] },
+    { "words": [
+        {"w": "лечи́ть", "ipa": "lʲɪˈtɕitʲ", "pos": "v", "uz": "davolamoq", "ex": "Врач уме́ет *лечи́ть* люде́й.", "exUz": "Shifokor odamlarni davolay oladi.", "pic": "⚕️", "pair": "вы́лечить", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "чиха́ть", "ipa": "tɕɪˈxatʲ", "pos": "v", "uz": "aksirmoq", "ex": "От пы́ли я начина́ю *чиха́ть*.", "exUz": "Changdan aksira boshlayman.", "pic": "🤧", "pair": "чихну́ть", "act": "Aksirgandek qil"},
+        {"w": "дыша́ть", "ipa": "dɨˈʂatʲ", "pos": "v", "uz": "nafas olmoq", "ex": "В гора́х легко́ *дыша́ть*.", "exUz": "Tog‘da nafas olish yengil.", "pic": "😮‍💨", "pair": "подыша́ть", "act": "3 marta chuqur nafas ol", "cmd": "Дыши́!"},
+        {"w": "глота́ть", "ipa": "ɡɫɐˈtatʲ", "pos": "v", "uz": "yutmoq (ovqatni)", "ex": "Мне бо́льно *глота́ть*.", "exUz": "Yutsam og‘riyapti.", "pair": "проглоти́ть", "near": ["побежда́ть"], "act": "Tupugingni yut"},
+        {"w": "выздора́вливать", "ipa": "vɨzdɐˈravlʲɪvətʲ", "pos": "v", "uz": "sog‘aymoq", "ex": "Ма́ма говори́т: пора́ *выздора́вливать*!", "exUz": "Oyim: sog‘ayadigan vaqt keldi, deydi!", "pic": "💪", "pair": "вы́здороветь"}
+      ],
+      "story": [["Второ́й пацие́нт — мы́шка. Она́ чиха́ет от пе́рца.", "Ikkinchi bemor — sichqoncha. U qalampirdan aksiryapti."], ["«Дыши́ ме́дленно», — говори́т Мо́мик.", "“Sekin nafas ol”, — deydi Momiq."], ["«Апчхи́!» И в ко́мнате открыва́ется окно́!", "“Apchxi!” Shu payt xonada deraza ochildi!"]] },
+    { "words": [
+        {"w": "больно́й", "ipa": "bɐlʲˈnoj", "pos": "adj", "uz": "kasal", "ex": "Кто тут *больно́й*?", "exUz": "Bu yerda kim kasal?", "pic": "🤒"},
+        {"w": "здоро́вый", "ipa": "zdɐˈrovɨj", "pos": "adj", "uz": "sog‘lom", "ex": "Мой де́душка си́льный и *здоро́вый*.", "exUz": "Bobom kuchli va sog‘lom.", "pic": "🏃"},
+        {"w": "сла́бый", "ipa": "ˈsɫabɨj", "pos": "adj", "uz": "kuchsiz", "ex": "По́сле боле́зни я ещё *сла́бый*.", "exUz": "Kasaldan keyin hali kuchsizman."},
+        {"w": "бле́дный", "ipa": "ˈblʲednɨj", "pos": "adj", "uz": "rangpar", "ex": "Почему́ ты тако́й *бле́дный*?", "exUz": "Nega ranging oqarib ketgan?"},
+        {"w": "опа́сный", "ipa": "ɐˈpasnɨj", "pos": "adj", "uz": "xavfli", "ex": "Э́то о́чень *опа́сный* спорт.", "exUz": "Bu juda xavfli sport.", "pic": "⚠️"}
+      ],
+      "story": [["За окно́м зелёный свет.", "Deraza ortida yashil nur."], ["Тре́тий пацие́нт бле́дный и сла́бый.", "Uchinchi bemor rangpar va kuchsiz."], ["Э́то сама́ ста́нция! Она́ больна́.", "Bu stansiyaning o‘zi! U kasal."]] },
+    { "words": [
+        {"w": "го́рло", "ipa": "ˈɡorɫə", "pos": "n", "uz": "tomoq", "ex": "У меня́ боли́т *го́рло*.", "exUz": "Tomog‘im og‘riyapti.", "pic": "😷", "g": "n", "pl": "го́рла"},
+        {"w": "желу́док", "ipa": "ʐɨˈɫudək", "pos": "n", "uz": "oshqozon", "ex": "У него́ сла́бый *желу́док*.", "exUz": "Uning oshqozoni nozik.", "g": "m", "pl": "желу́дки"},
+        {"w": "мозг", "ipa": "mosk", "pos": "n", "uz": "miya", "ex": "Наш *мозг* лю́бит зада́чи.", "exUz": "Miyamiz masalalarni yaxshi ko‘radi.", "pic": "🧠", "g": "m", "pl": "мозги́"},
+        {"w": "сон", "ipa": "son", "pos": "n", "uz": "uyqu, tush", "ex": "У́тром малы́ш по́мнит свой *сон*.", "exUz": "Ertalab kichkintoy tushini eslab turibdi.", "pic": "💤", "g": "m", "pl": "сны"},
+        {"w": "о́тдых", "ipa": "ˈodːɨx", "pos": "n", "uz": "dam olish", "ex": "По́сле рабо́ты ну́жен *о́тдых*.", "exUz": "Ishdan keyin dam olish kerak.", "pic": "🏖️", "g": "m"},
+        {"w": "осторо́жно", "ipa": "ɐstɐˈroʐnə", "pos": "adv", "uz": "ehtiyot bo‘l, ehtiyotkorlik bilan", "ex": "*Осторо́жно*, тут горя́чий чай!", "exUz": "Ehtiyot bo‘l, bu yerda issiq choy bor!", "pic": "⚠️"}
+      ],
+      "story": [["Ста́нции нужны́ о́тдых и сон.", "Stansiyaga dam olish va uyqu kerak."], ["Мо́мик выключа́ет весь свет и поёт.", "Momiq hamma chiroqni o‘chirib, qo‘shiq aytdi."], ["У́тром ста́нция говори́т: «Я здорова́!»", "Ertalab stansiya: “Men sog‘aydim!” dedi."]] }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "atrof-muhit",
+  "level": "B1",
+  "order": 27.02,
+  "title": "Atrof-muhit",
+  "pic": "🌱",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Iqlim",
+      "words": [
+        {"w": "global warming", "ipa": "ˌɡləʊbl ˈwɔːmɪŋ", "pos": "n", "uz": "global isish", "ex": "*Global warming* melts the ice.", "exUz": "Global isish muzni eritadi.", "pic": "🌡️"},
+        {"w": "atmosphere", "ipa": "ˈætməsfɪə", "pos": "n", "uz": "atmosfera", "ex": "The *atmosphere* protects our planet.", "exUz": "Atmosfera sayyoramizni himoya qiladi.", "pic": "🌫️"},
+        {"w": "drought", "ipa": "draʊt", "pos": "n", "uz": "qurg‘oqchilik", "ex": "After the *drought* the river was empty.", "exUz": "Qurg‘oqchilikdan keyin daryo qurib qoldi.", "pic": "🏜️"},
+        {"w": "greenhouse", "ipa": "ˈɡriːnhaʊs", "pos": "n", "uz": "issiqxona", "ex": "Tomatoes grow in the *greenhouse* in winter.", "exUz": "Qishda pomidor issiqxonada o‘sadi.", "pic": "🍅", "hook": "Green + house: yashil uy, ichida yoz!"},
+        {"w": "fuel", "ipa": "ˈfjuːəl", "pos": "n", "uz": "yoqilg‘i", "near": ["petrol", "oil", "gas"], "ex": "This car needs a lot of *fuel*.", "exUz": "Bu mashinaga ko‘p yoqilg‘i kerak.", "pic": "⛽"},
+        {"w": "oil", "ipa": "ɔɪl", "pos": "n", "uz": "neft, yog‘", "near": ["fuel", "petrol"], "ex": "*Oil* is dangerous for sea birds.", "exUz": "Neft dengiz qushlari uchun xavfli.", "pic": "🛢️"}
+      ],
+      "story": [
+        ["Laylo’s village has a problem. It is a drought.", "Layloning qishlog‘ida muammo bor. Qurg‘oqchilik."],
+        ["The old river is empty. The trees are dry.", "Eski daryo qurigan. Daraxtlar quriyapti."],
+        ["One night she hears water. But where is it?", "Bir kecha u suv ovozini eshitadi. Lekin suv qayerda?"]
+      ]
+    },
+    {
+      "title": "Kam chiqindi",
+      "words": [
+        {"w": "recycle", "ipa": "ˌriːˈsaɪkl", "pos": "v", "uz": "qayta ishlamoq", "near": ["recycling", "reuse"], "ex": "We *recycle* paper and glass.", "exUz": "Qog‘oz va shishani qayta ishlaymiz.", "pic": "♻️"},
+        {"w": "reuse", "ipa": "ˌriːˈjuːz", "pos": "v", "uz": "qayta ishlatmoq", "near": ["recycle"], "ex": "*Reuse* this bottle, don’t buy another.", "exUz": "Bu idishni qayta ishlat, boshqasini olma.", "pic": "🔁"},
+        {"w": "throw away", "ipa": "ˌθrəʊ əˈweɪ", "pos": "v", "uz": "tashlab yubormoq", "ex": "Don’t *throw away* old clothes.", "exUz": "Eski kiyimni tashlab yuborma.", "pic": "🗑️"},
+        {"w": "litter", "ipa": "ˈlɪtə", "pos": "n", "uz": "ko‘chadagi axlat", "near": ["rubbish", "waste"], "ex": "There is no *litter* in our park.", "exUz": "Parkimizda axlat yo‘q.", "pic": "🚯"},
+        {"w": "pollute", "ipa": "pəˈluːt", "pos": "v", "uz": "ifloslantirmoq", "ex": "Old cars *pollute* the air.", "exUz": "Eski mashinalar havoni ifloslantiradi.", "pic": "🏭"},
+        {"w": "harm", "ipa": "hɑːm", "pos": "v", "uz": "zarar yetkazmoq", "near": ["damage", "destroy", "hurt"], "ex": "Plastic bags *harm* sea animals.", "exUz": "Plastik paketlar dengiz jonivorlariga zarar yetkazadi."}
+      ],
+      "story": [
+        ["She follows the sound to the end of the village.", "U ovoz ortidan qishloq chetigacha boradi."],
+        ["There is a mountain of litter: bottles, bags, old tyres.", "U yerda axlat tog‘i: idishlar, paketlar, eski shinalar."],
+        ["The water is singing under it!", "Suv o‘shaning tagida shildirayapti!"]
+      ]
+    },
+    {
+      "title": "Energiya",
+      "words": [
+        {"w": "solar panel", "ipa": "ˌsəʊlə ˈpænl", "pos": "n", "uz": "quyosh paneli", "ex": "There is a *solar panel* on our roof.", "exUz": "Tomimizda quyosh paneli bor.", "pic": "☀️"},
+        {"w": "wind turbine", "ipa": "ˈwɪnd tɜːbaɪn", "pos": "n", "uz": "shamol turbinasi", "ex": "The *wind turbine* turns day and night.", "exUz": "Shamol turbinasi kechayu kunduz aylanadi.", "pic": "💨"},
+        {"w": "renewable", "ipa": "rɪˈnjuːəbl", "pos": "adj", "uz": "qayta tiklanadigan", "ex": "Wind is *renewable* energy.", "exUz": "Shamol — qayta tiklanadigan energiya.", "pic": "🔄"},
+        {"w": "coal", "ipa": "kəʊl", "pos": "n", "uz": "ko‘mir", "ex": "*Coal* is black and dirty.", "exUz": "Ko‘mir qora va kir qiladi.", "pic": "⚫"},
+        {"w": "gas", "ipa": "ɡæs", "pos": "n", "uz": "gaz", "near": ["fuel"], "ex": "We cook on *gas* at home.", "exUz": "Uyda gazda ovqat pishiramiz.", "pic": "🔥"},
+        {"w": "electricity", "ipa": "ɪˌlekˈtrɪsəti", "pos": "n", "uz": "elektr energiyasi", "ex": "There is no *electricity* tonight.", "exUz": "Bugun kechqurun chiroq yo‘q.", "pic": "⚡"}
+      ],
+      "story": [
+        ["Laylo calls her friends. “Let us clean it together!”", "Laylo do‘stlarini chaqiradi. “Kelinglar, birga tozalaymiz!”"],
+        ["They work until night. But it is dark, no electricity!", "Kechgacha ishlashadi. Lekin qorong‘i, elektr yo‘q!"],
+        ["Tom brings a small solar panel and a lamp.", "Tom kichkina quyosh paneli va chiroq olib keladi."]
+      ]
+    },
+    {
+      "title": "Tabiatni asraymiz",
+      "words": [
+        {"w": "endangered", "ipa": "ɪnˈdeɪndʒəd", "pos": "adj", "uz": "yo‘qolib ketish xavfidagi", "ex": "The snow leopard is *endangered*.", "exUz": "Qor qoploni yo‘qolib ketish xavfida.", "pic": "🐆"},
+        {"w": "species", "ipa": "ˈspiːʃiːz", "pos": "n", "uz": "tur (hayvon, o‘simlik turi)", "ex": "This *species* of bird is rare.", "exUz": "Qushning bu turi kam uchraydi.", "pic": "🐦"},
+        {"w": "extinct", "ipa": "ɪkˈstɪŋkt", "pos": "adj", "uz": "qirilib ketgan", "ex": "Dinosaurs are *extinct*.", "exUz": "Dinozavrlar qirilib ketgan.", "pic": "🦕"},
+        {"w": "habitat", "ipa": "ˈhæbɪtæt", "pos": "n", "uz": "yashash muhiti", "ex": "The forest is the *habitat* of bears.", "exUz": "O‘rmon — ayiqlarning yashash muhiti.", "pic": "🌲"},
+        {"w": "wildlife", "ipa": "ˈwaɪldlaɪf", "pos": "n", "uz": "yovvoyi tabiat", "ex": "The *wildlife* of Africa is amazing.", "exUz": "Afrikaning yovvoyi tabiati hayratlanarli.", "pic": "🦓"},
+        {"w": "rainforest", "ipa": "ˈreɪnfɒrɪst", "pos": "n", "uz": "tropik o‘rmon", "ex": "It rains every day in the *rainforest*.", "exUz": "Tropik o‘rmonda har kuni yomg‘ir yog‘adi.", "pic": "🌴"}
+      ],
+      "story": [
+        ["At last they move the last tyre.", "Nihoyat, oxirgi shinani olishadi."],
+        ["Water jumps out! A small blue bird flies down to it.", "Suv otilib chiqadi! Kichkina ko‘k qush uchib tushadi."],
+        ["“This species is endangered!” whispers Laylo.", "“Bu tur yo‘qolib ketish xavfida-ku!” — deb shivirlaydi Laylo."]
+      ]
+    },
+    {
+      "title": "Yashil hayot",
+      "words": [
+        {"w": "natural", "ipa": "ˈnætʃrəl", "pos": "adj", "uz": "tabiiy", "ex": "This soap is made from *natural* oil.", "exUz": "Bu sovun tabiiy yog‘dan qilingan.", "pic": "🍃"},
+        {"w": "polluted", "ipa": "pəˈluːtɪd", "pos": "adj", "uz": "ifloslangan", "near": ["dirty"], "ex": "Fish can’t live in a *polluted* river.", "exUz": "Ifloslangan daryoda baliq yashay olmaydi.", "pic": "🐟"},
+        {"w": "organic", "ipa": "ɔːˈɡænɪk", "pos": "adj", "uz": "organik, kimyosiz", "near": ["natural"], "ex": "*Organic* apples are small but tasty.", "exUz": "Organik olma kichkina, lekin mazali.", "pic": "🍏"},
+        {"w": "landfill", "ipa": "ˈlændfɪl", "pos": "n", "uz": "chiqindi maydoni", "ex": "The *landfill* is far from the city.", "exUz": "Chiqindi maydoni shahardan uzoqda.", "pic": "🚛", "check": "“Chiqindi maydoni” yoki “poligon”"},
+        {"w": "dam", "ipa": "dæm", "pos": "n", "uz": "to‘g‘on", "ex": "The *dam* holds a lot of water.", "exUz": "To‘g‘on ko‘p suvni ushlab turadi.", "pic": "🌊"},
+        {"w": "eco-friendly", "ipa": "ˌiːkəʊ ˈfrendli", "pos": "adj", "uz": "tabiatga zararsiz", "ex": "Bikes are cheap and *eco-friendly*.", "exUz": "Velosiped arzon va tabiatga zararsiz.", "pic": "🚲"}
+      ],
+      "story": [
+        ["Now there is a small lake in the village.", "Endi qishloqda kichkina ko‘l bor."],
+        ["People stop throwing litter. The blue birds stay.", "Odamlar axlat tashlamay qo‘ydi. Ko‘k qushlar qoldi."],
+        ["The lake has a name now: Laylo’s Lake.", "Endi ko‘lning ismi bor: Laylo ko‘li."]
+      ]
+    }
+  ]
+}

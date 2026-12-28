@@ -1,0 +1,87 @@
+{
+  "id": "boglovchi-sozlar",
+  "level": "B1",
+  "order": 60,
+  "title": "Bog‘lovchi so‘zlar",
+  "pic": "🔗",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "е́сли", "ipa": "ˈjeslʲɪ", "pos": "conj", "uz": "agar", "ex": "*Е́сли* хо́чешь, пойдём в парк.", "exUz": "Agar xohlasang, parkka boramiz.", "pic": "🌳"},
+        {"w": "что́бы", "ipa": "ˈʂtobɨ", "pos": "conj", "uz": "uchun (maqsad)", "ex": "Я учу́сь, *что́бы* стать врачо́м.", "exUz": "Shifokor bo‘lish uchun o‘qiyman.", "pic": "🩺"},
+        {"w": "хотя́", "ipa": "xɐˈtʲa", "pos": "conj", "uz": "garchi, ...sa ham", "ex": "*Хотя́* идёт дождь, мы гуля́ем.", "exUz": "Yomg‘ir yog‘ayotgan bo‘lsa ham, sayr qilyapmiz.", "pic": "🌧️"},
+        {"w": "зато́", "ipa": "zɐˈto", "pos": "conj", "uz": "lekin buning evaziga", "ex": "Суп просто́й, *зато́* вку́сный.", "exUz": "Sho‘rva oddiy, lekin mazali.", "pic": "🍲"},
+        {"w": "одна́ко", "ipa": "ɐdˈnakə", "pos": "conj", "uz": "biroq", "ex": "Он ма́ленький, *одна́ко* о́чень си́льный.", "exUz": "U kichkina, biroq juda kuchli.", "pic": "🐜", "near": ["но"]},
+        {"w": "ведь", "ipa": "vʲetʲ", "pos": "part", "uz": "axir, -ku", "ex": "Не бо́йся, *ведь* я ря́дом!", "exUz": "Qo‘rqma, axir men yoningdaman!", "pic": "🤗"}
+      ],
+      "story": [["Ма́ленький Мо́мик стои́т у двери́.", "Kichkina Momiq eshik oldida turibdi."], ["Хотя́ он оди́н, он не пла́чет.", "Yolg‘iz bo‘lsa ham, yig‘lamayapti."], ["Ведь у него́ есть больша́я кра́сная кно́пка.", "Axir uning katta qizil tugmasi bor."]] },
+    { "words": [
+        {"w": "так как", "ipa": "tak kak", "pos": "phr", "uz": "chunki, sababli", "ex": "Я до́ма, *так как* боле́ю.", "exUz": "Kasal bo‘lganim sababli uydaman.", "pic": "🤒", "near": ["потому́ что"]},
+        {"w": "и́з-за", "ipa": "is-za", "pos": "prep", "uz": "tufayli (yomon sabab)", "ex": "Мы опозда́ли *и́з-за* про́бки.", "exUz": "Tirbandlik tufayli kech qoldik.", "pic": "🚗", "check": "Urg‘u: bu old qo‘shimcha odatda urg‘usiz aytiladi, lug‘atlarda и’з-за"},
+        {"w": "благодаря́", "ipa": "bɫəɡədɐˈrʲa", "pos": "prep", "uz": "sharofati bilan, tufayli (yaxshi sabab)", "ex": "*Благодаря́* тебе́ мы победи́ли!", "exUz": "Sening sharofating bilan yutdik!", "pic": "🏆"},
+        {"w": "несмотря́ на", "ipa": "nʲɪsmɐˈtrʲa na", "pos": "phr", "uz": "qaramay", "ex": "Мы игра́ем, *несмотря́ на* хо́лод.", "exUz": "Sovuqqa qaramay o‘ynayapmiz.", "pic": "🥶"},
+        {"w": "поско́льку", "ipa": "pɐsˈkolʲkʊ", "pos": "conj", "uz": "modomiki, chunki", "ex": "*Поско́льку* по́здно, пора́ спать.", "exUz": "Kech bo‘lgani uchun, uxlash vaqti keldi.", "pic": "🌙", "near": ["потому́ что"]}
+      ],
+      "story": [["«Е́сли нажа́ть кно́пку, всё бу́дет снача́ла».", "“Tugma bosilsa, hammasi boshidan boshlanadi”."], ["«И́з-за неё я потеря́л ба́бушку!»", "“Shuni deb buvimni yo‘qotdim!”"], ["Мо́мик смо́трит на неё и вспомина́ет...", "Momiq unga qarab, esladi..."]] },
+    { "words": [
+        {"w": "ли́бо", "ipa": "ˈlʲibə", "pos": "conj", "uz": "yoki, yo", "ex": "Возьми́ *ли́бо* чай, ли́бо сок.", "exUz": "Yo choy ol, yo sharbat.", "pic": "🧃", "near": ["и́ли"]},
+        {"w": "ни", "ipa": "nʲi", "pos": "part", "uz": "na (inkor)", "ex": "У меня́ нет *ни* бра́та, ни сестры́.", "exUz": "Na akam, na opam bor.", "pic": "0️⃣"},
+        {"w": "та́кже", "ipa": "ˈtaɡʐɨ", "pos": "adv", "uz": "shuningdek", "ex": "Он поёт, а *та́кже* танцу́ет.", "exUz": "U kuylaydi, shuningdek raqsga tushadi.", "pic": "🎶", "near": ["то́же"]},
+        {"w": "то есть", "ipa": "to jestʲ", "pos": "phr", "uz": "ya’ni", "ex": "Че́рез день, *то есть* в среду́.", "exUz": "Bir kundan keyin, ya’ni chorshanbada.", "pic": "📅"},
+        {"w": "зна́чит", "ipa": "ˈznatɕɪt", "pos": "adv", "uz": "demak", "ex": "Свет гори́т, *зна́чит*, он до́ма.", "exUz": "Chiroq yoniq, demak, u uyda.", "pic": "💡"},
+        {"w": "ита́к", "ipa": "ɪˈtak", "pos": "adv", "uz": "xullas, shunday qilib", "ex": "*Ита́к*, начина́ем уро́к!", "exUz": "Shunday qilib, darsni boshlaymiz!", "pic": "🔔"}
+      ],
+      "story": [["Он сам нажа́л её, когда́ ему́ бы́ло пять лет!", "Uni besh yoshida o‘zi bosgan ekan!"], ["Зна́чит, э́тот малы́ш — он сам.", "Demak, bu bola — uning o‘zi."], ["Ита́к, что ему́ сказа́ть?", "Xo‘sh, unga nima deyish kerak?"]] },
+    { "words": [
+        {"w": "вме́сто", "ipa": "ˈvmʲestə", "pos": "prep", "uz": "o‘rniga", "ex": "*Вме́сто* са́хара я кладу́ мёд.", "exUz": "Shakar o‘rniga asal solaman.", "pic": "🍯"},
+        {"w": "кро́ме", "ipa": "ˈkromʲe", "pos": "prep", "uz": "dan tashqari", "ex": "Все пришли́, *кро́ме* кота́.", "exUz": "Mushukdan tashqari hamma keldi.", "pic": "🐈"},
+        {"w": "без", "ipa": "bʲes", "pos": "prep", "uz": "...siz", "ex": "Я пью чай *без* са́хара.", "exUz": "Choyni shakarsiz ichaman.", "pic": "🍵"},
+        {"w": "для", "ipa": "dlʲa", "pos": "prep", "uz": "uchun", "ex": "Э́то пода́рок *для* ма́мы.", "exUz": "Bu oyim uchun sovg‘a.", "pic": "🎁"},
+        {"w": "че́рез", "ipa": "ˈtɕerʲɪs", "pos": "prep", "uz": "orqali; ...dan keyin", "ex": "Мы идём *че́рез* мост.", "exUz": "Ko‘prik orqali o‘tyapmiz.", "pic": "🌉"}
+      ],
+      "story": [["«Для чего́ ты её нажа́л?» — ти́хо спра́шивает он.", "“Uni nima uchun bosding?” — deb sekin so‘radi u."], ["«Я иска́л друзе́й. Без них ску́чно».", "“Do‘st qidirgandim. Ularsiz zerikarli”."], ["Кот пры́гает малышу́ на ру́ки.", "Mushuk bolaning qo‘liga sakrab chiqdi."]] },
+    { "words": [
+        {"w": "среди́", "ipa": "srʲɪˈdʲi", "pos": "prep", "uz": "orasida", "ex": "*Среди́* госте́й был фо́кусник.", "exUz": "Mehmonlar orasida sehrgar bor edi.", "pic": "🎩", "near": ["ме́жду"]},
+        {"w": "про́тив", "ipa": "ˈprotʲɪf", "pos": "prep", "uz": "qarshi", "ex": "Мы игра́ем *про́тив* си́льной кома́нды.", "exUz": "Kuchli jamoaga qarshi o‘ynaymiz.", "pic": "⚽"},
+        {"w": "ра́ди", "ipa": "ˈradʲɪ", "pos": "prep", "uz": "haqi, deb", "ex": "*Ра́ди* дру́га я вста́ну ра́но.", "exUz": "Do‘stim deb erta turaman.", "pic": "🌅"},
+        {"w": "сквозь", "ipa": "skvosʲ", "pos": "prep", "uz": "orasidan, teshib", "ex": "Со́лнце све́тит *сквозь* облака́.", "exUz": "Quyosh bulutlar orasidan nur sochyapti.", "pic": "⛅", "near": ["че́рез"]},
+        {"w": "согла́сно", "ipa": "sɐˈɡɫasnə", "pos": "prep", "uz": "ga ko‘ra", "ex": "*Согла́сно* пла́ну, е́дем за́втра.", "exUz": "Rejaga ko‘ra, ertaga ketamiz.", "pic": "📋"},
+        {"w": "насчёт", "ipa": "nɐˈɕːɵt", "pos": "prep", "uz": "xususida, haqida", "ex": "Я звоню́ *насчёт* биле́та.", "exUz": "Chipta xususida qo‘ng‘iroq qilyapman.", "pic": "📞"}
+      ],
+      "story": [["«Среди́ нас ты не оди́н», — говори́т мы́шка.", "“Bizning oramizda yolg‘iz emassan”, — deydi sichqoncha."], ["Малы́ш улыба́ется сквозь слёзы.", "Bola ko‘z yoshi aralash jilmaydi."], ["Но кно́пка в его́ руке́ уже́ све́тится!", "Lekin qo‘lidagi tugma nur socha boshladi!"]] },
+    { "words": [
+        {"w": "зате́м", "ipa": "zɐˈtʲem", "pos": "adv", "uz": "so‘ng, keyin", "ex": "Мой ру́ки, *зате́м* сади́сь есть.", "exUz": "Qo‘lingni yuv, so‘ng ovqatga o‘tir.", "pic": "🍽️", "near": ["пото́м"]},
+        {"w": "вдруг", "ipa": "vdruk", "pos": "adv", "uz": "birdan, to‘satdan", "ex": "*Вдруг* пога́с свет.", "exUz": "Birdan chiroq o‘chib qoldi.", "pic": "🔦"},
+        {"w": "сно́ва", "ipa": "ˈsnovə", "pos": "adv", "uz": "yana, qaytadan", "ex": "Весно́й *сно́ва* прилетя́т пти́цы.", "exUz": "Bahorda qushlar yana uchib keladi.", "pic": "🔁"},
+        {"w": "всё равно́", "ipa": "fsʲɵ rɐvˈno", "pos": "phr", "uz": "baribir", "ex": "Идёт дождь, но мы *всё равно́* гуля́ем.", "exUz": "Yomg‘ir yog‘yapti, lekin biz baribir sayr qilyapmiz.", "pic": "💪"},
+        {"w": "ина́че", "ipa": "ɪˈnatɕe", "pos": "adv", "uz": "aks holda", "ex": "Наде́нь ша́пку, *ина́че* заболе́ешь.", "exUz": "Shapka kiy, aks holda kasal bo‘lasan.", "pic": "🧢"}
+      ],
+      "story": [["«Не отпуска́й её, ина́че всё исче́знет!»", "“Qo‘yib yuborma, aks holda hammasi yo‘qoladi!”"], ["Вдруг ра́дио ожива́ет: шум, го́лос...", "Birdan radio jonlandi: shovqin, ovoz..."], ["«Мо́мик! Э́то ба́бушка. Слу́шайте меня́!»", "“Momiq! Bu buving. Menga quloq soling!”"]] },
+    { "words": [
+        {"w": "да́же", "ipa": "ˈdaʐɨ", "pos": "part", "uz": "hatto", "ex": "*Да́же* слон бои́тся мы́шки.", "exUz": "Hatto fil ham sichqonchadan qo‘rqadi.", "pic": "🐘"},
+        {"w": "то́лько", "ipa": "ˈtolʲkə", "pos": "part", "uz": "faqat", "ex": "У меня́ *то́лько* оди́н вопро́с.", "exUz": "Menda faqat bitta savol bor.", "pic": "☝️"},
+        {"w": "и́менно", "ipa": "ˈimʲɪnːə", "pos": "part", "uz": "aynan", "ex": "*И́менно* э́ту кни́гу я иска́л!", "exUz": "Aynan shu kitobni qidirgandim!", "pic": "🎯"},
+        {"w": "лишь", "ipa": "lʲiʂ", "pos": "part", "uz": "faqat, atigi", "ex": "Оста́лась *лишь* одна́ мину́та.", "exUz": "Atigi bir daqiqa qoldi.", "pic": "⏱️", "near": ["то́лько"]},
+        {"w": "едва́", "ipa": "jɪdˈva", "pos": "adv", "uz": "zo‘rg‘a, arang", "ex": "Я *едва́* успе́л на по́езд.", "exUz": "Poyezdga zo‘rg‘a ulgurdim.", "pic": "🚉"},
+        {"w": "пусть", "ipa": "pustʲ", "pos": "part", "uz": "mayli, ...sin", "ex": "*Пусть* малы́ш поспи́т.", "exUz": "Mayli, kichkintoy uxlasin.", "pic": "😴"}
+      ],
+      "story": [["«Пусть малы́ш и большо́й де́ржат её вме́сте».", "“Mayli, kichigi va kattasi uni birga ushlasin”."], ["«И́менно вме́сте, лишь тогда́ я верну́сь».", "“Aynan birga, faqat shunda qaytaman”."], ["Две руки́ на одной́ кно́пке. Раз... два...", "Bitta tugmada ikki qo‘l. Bir... ikki..."]] },
+    { "words": [
+        {"w": "как бу́дто", "ipa": "kak ˈbutːə", "pos": "phr", "uz": "go‘yo, xuddi", "ex": "Он идёт, *как бу́дто* танцу́ет.", "exUz": "U go‘yo raqsga tushayotgandek yuryapti.", "pic": "🕺"},
+        {"w": "как то́лько", "ipa": "kak ˈtolʲkə", "pos": "phr", "uz": "...ishi bilan", "ex": "*Как то́лько* приду́, позвоню́ тебе́.", "exUz": "Kelishim bilan senga qo‘ng‘iroq qilaman.", "pic": "📱"},
+        {"w": "пре́жде чем", "ipa": "ˈprʲeʐdʲe tɕem", "pos": "phr", "uz": "...dan oldin", "ex": "Поду́май, *пре́жде чем* отвеча́ть.", "exUz": "Javob berishdan oldin o‘yla.", "pic": "🤔"},
+        {"w": "в результа́те", "ipa": "f rʲɪzʊlʲˈtatʲe", "pos": "phr", "uz": "natijada", "ex": "Он мно́го учи́лся и, *в результа́те*, победи́л.", "exUz": "U ko‘p o‘qidi va natijada yutdi.", "pic": "🥇"},
+        {"w": "таки́м о́бразом", "ipa": "tɐˈkʲim ˈobrəzəm", "pos": "phr", "uz": "shu tariqa", "ex": "*Таки́м о́бразом*, мы нашли́ клад.", "exUz": "Shu tariqa xazinani topdik.", "pic": "💰"}
+      ],
+      "story": [["Три! Как бу́дто ты́сяча солнц!", "Uch! Go‘yo mingta quyosh yondi!"], ["Как то́лько свет пога́с, ста́ло ти́хо.", "Nur o‘chishi bilan jimlik cho‘kdi."], ["В рука́х оста́лась то́лько ча́шка тёплого ча́я.", "Qo‘lda faqat iliq choyli piyola qoldi."]] },
+    { "words": [
+        {"w": "ко́е-что", "ipa": "ˈkoje-ʂto", "pos": "pron", "uz": "bir narsa, ba’zi narsalar", "ex": "У меня́ для тебя́ есть *ко́е-что*.", "exUz": "Sen uchun bir narsam bor.", "pic": "🎁"},
+        {"w": "что́-то", "ipa": "ʂto-to", "pos": "pron", "uz": "nimadir", "ex": "В коро́бке *что́-то* шуми́т.", "exUz": "Qutida nimadir shitirlayapti.", "pic": "📦"},
+        {"w": "кто́-то", "ipa": "kto-to", "pos": "pron", "uz": "kimdir", "ex": "*Кто́-то* звони́т в дверь.", "exUz": "Kimdir eshikni qo‘ng‘iroq qilyapti.", "pic": "🔔"},
+        {"w": "никто́", "ipa": "nʲɪkˈto", "pos": "pron", "uz": "hech kim", "ex": "*Никто́* не зна́ет его́ и́мени.", "exUz": "Uning ismini hech kim bilmaydi.", "pic": "🤐"},
+        {"w": "ничто́", "ipa": "nʲɪʂˈto", "pos": "pron", "uz": "hech narsa", "ex": "*Ничто́* не стра́шно ры́царю.", "exUz": "Ritsar uchun hech narsa qo‘rqinchli emas.", "pic": "🛡️"},
+        {"w": "где́-то", "ipa": "ɡdʲe-to", "pos": "adv", "uz": "qayerdadir", "ex": "*Где́-то* поёт пти́ца.", "exUz": "Qayerdadir qush sayrayapti.", "pic": "🐤"}
+      ],
+      "story": [["Кто́-то стучи́т в дверь. Никто́ не ды́шит.", "Kimdir eshik qoqyapti. Hech kim nafas olmayapti."], ["Дверь открыва́ется. Па́хнет пирого́м...", "Eshik ochildi. Pirog hidi keldi..."], ["Ба́бушка! Но в рука́х у неё письмо́.", "Buvi! Lekin qo‘lida xat bor."]] }
+  ]
+}

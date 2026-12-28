@@ -1,0 +1,87 @@
+{
+  "id": "sayohat-muammolari",
+  "level": "B1",
+  "order": 55,
+  "title": "Sayohatdagi muammolar",
+  "pic": "🧳",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "заде́ржка", "ipa": "zɐˈdʲerʂkə", "pos": "n", "uz": "kechikish", "ex": "У ре́йса *заде́ржка* на час.", "exUz": "Reys bir soatga kechikyapti.", "pic": "⏳", "g": "f", "pl": "заде́ржки"},
+        {"w": "отме́на", "ipa": "ɐtˈmʲenə", "pos": "n", "uz": "bekor qilish", "ex": "*Отме́на* ре́йса всех удиви́ла.", "exUz": "Reysning bekor qilinishi hammani hayron qoldirdi.", "pic": "❌", "g": "f", "pl": "отме́ны"},
+        {"w": "поте́ря", "ipa": "pɐˈtʲerʲə", "pos": "n", "uz": "yo‘qotish", "ex": "*Поте́ря* биле́та — э́то неприя́тно.", "exUz": "Chiptani yo‘qotish yoqimsiz.", "pic": "🎫", "g": "f", "pl": "поте́ри"},
+        {"w": "ка́мера хране́ния", "ipa": "ˈkamʲɪrə xrɐˈnʲenʲɪjə", "pos": "phr", "uz": "yuk saqlash xonasi", "ex": "На вокза́ле есть *ка́мера хране́ния*.", "exUz": "Vokzalda yuk saqlash xonasi bor.", "pic": "🧳", "g": "f"},
+        {"w": "переса́дка", "ipa": "pʲɪrʲɪˈsatkə", "pos": "n", "uz": "bir transportdan boshqasiga o‘tish", "ex": "В Москве́ у нас *переса́дка*.", "exUz": "Moskvada boshqa samolyotga o‘tamiz.", "pic": "🔁", "g": "f", "pl": "переса́дки"},
+        {"w": "тамо́жня", "ipa": "tɐˈmoʐnʲə", "pos": "n", "uz": "bojxona", "ex": "*Тамо́жня* проверя́ет бага́ж.", "exUz": "Bojxona yukni tekshiradi.", "pic": "🛃", "g": "f", "pl": "тамо́жни"}
+      ],
+      "story": [["Кора́бль не лети́т: слома́лась одна́ труба́.", "Kema uchmayapti: bitta quvur sinibdi."], ["До ма́стера на́до е́хать на по́езде.", "Ustagacha poyezdda borish kerak."], ["У по́езда заде́ржка... на три дня!", "Poyezd kechikyapti... uch kunga!"]] },
+    { "words": [
+        {"w": "поло́мка", "ipa": "pɐˈɫomkə", "pos": "n", "uz": "buzilish", "ex": "У авто́буса случи́лась *поло́мка*.", "exUz": "Avtobus buzilib qoldi.", "pic": "🔧", "g": "f", "pl": "поло́мки"},
+        {"w": "аре́нда", "ipa": "ɐˈrʲendə", "pos": "n", "uz": "ijara", "ex": "*Аре́нда* ло́дки сто́ит не о́чень до́рого.", "exUz": "Qayiq ijarasi arzon.", "pic": "🛶", "g": "f", "pl": "аре́нды"},
+        {"w": "страхо́вка", "ipa": "strɐˈxofkə", "pos": "n", "uz": "sug‘urta", "ex": "Для пое́здки нужна́ *страхо́вка*.", "exUz": "Safar uchun sug‘urta kerak.", "pic": "☂️", "g": "f", "pl": "страхо́вки"},
+        {"w": "жа́лоба", "ipa": "ˈʐaɫəbə", "pos": "n", "uz": "shikoyat", "ex": "У го́стя есть *жа́лоба* на шум.", "exUz": "Mehmonning shovqindan shikoyati bor.", "pic": "📝", "g": "f", "pl": "жа́лобы"},
+        {"w": "посо́льство", "ipa": "pɐˈsolʲstvə", "pos": "n", "uz": "elchixona", "ex": "На́ше *посо́льство* в це́нтре го́рода.", "exUz": "Elchixonamiz shahar markazida.", "pic": "🏛️", "g": "n", "pl": "посо́льства"}
+      ],
+      "story": [["Они́ беру́т в аре́нду верблю́да.", "Ular tuyani ijaraga olishdi."], ["Верблю́д идёт хорошо́, но то́лько наза́д!", "Tuya yaxshi yuryapti, lekin faqat orqaga!"], ["Зато́ ви́дно, отку́да прие́хали.", "Lekin qayerdan kelgani yaxshi ko‘rinyapti."]] },
+    { "words": [
+        {"w": "теря́ться", "ipa": "tʲɪˈrʲatsːə", "pos": "v", "uz": "adashib qolmoq, yo‘qolmoq", "ex": "В большо́м го́роде легко́ *теря́ться*.", "exUz": "Katta shaharda adashib qolish oson.", "pic": "🧭", "pair": "потеря́ться"},
+        {"w": "брони́ровать", "ipa": "brɐˈnʲirəvətʲ", "pos": "v", "uz": "band qilmoq", "ex": "Лу́чше *брони́ровать* но́мер зара́нее.", "exUz": "Xonani oldindan band qilgan yaxshi.", "pic": "🏨", "pair": "заброни́ровать", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "перевози́ть", "ipa": "pʲɪrʲɪvɐˈzʲitʲ", "pos": "v", "uz": "tashimoq, olib o‘tmoq", "ex": "Нельзя́ *перевози́ть* соба́ку без па́спорта.", "exUz": "Itni pasportsiz olib o‘tish mumkin emas.", "pic": "🐕", "pair": "перевезти́"},
+        {"w": "заде́рживаться", "ipa": "zɐˈdʲerʐɨvətsːə", "pos": "v", "uz": "ushlanib qolmoq, kechikmoq", "ex": "По́езд мо́жет *заде́рживаться*.", "exUz": "Poyezd kechikishi mumkin.", "pic": "🚆", "pair": "задержа́ться", "near": ["опа́здывать"]},
+        {"w": "жа́ловаться", "ipa": "ˈʐaɫəvətsːə", "pos": "v", "uz": "shikoyat qilmoq", "ex": "Не люблю́ *жа́ловаться* на пого́ду.", "exUz": "Ob-havodan shikoyat qilishni yoqtirmayman.", "pic": "😤", "pair": "пожа́ловаться"},
+        {"w": "ошиба́ться", "ipa": "ɐʂɨˈbatsːə", "pos": "v", "uz": "adashmoq, xato qilmoq", "ex": "Ка́ждый мо́жет *ошиба́ться*.", "exUz": "Har kim adashishi mumkin.", "pic": "🤷", "pair": "ошиби́ться"}
+      ],
+      "story": [["В пусты́не нет ни одного́ зна́ка.", "Cho‘lda bitta ham belgi yo‘q."], ["Ка́рта говори́т: «Вы здесь». А где здесь?", "Xarita: “Siz shu yerdasiz” deydi. Shu yer qayer?"], ["Верблю́д повора́чивает сам. Он что́-то по́мнит!", "Tuya o‘zi burildi. U nimanidir eslayapti!"]] },
+    { "words": [
+        {"w": "направле́ние", "ipa": "nəprɐvˈlʲenʲɪje", "pos": "n", "uz": "yo‘nalish", "ex": "Э́то пра́вильное *направле́ние*, е́дем пря́мо.", "exUz": "Bu to‘g‘ri yo‘nalish, to‘g‘riga ketamiz.", "pic": "🧭", "g": "n", "pl": "направле́ния"},
+        {"w": "указа́тель", "ipa": "ʊkɐˈzatʲɪlʲ", "pos": "n", "uz": "yo‘l ko‘rsatkich", "ex": "На доро́ге стои́т *указа́тель*.", "exUz": "Yo‘lda ko‘rsatkich turibdi.", "pic": "🪧", "g": "m", "pl": "указа́тели"},
+        {"w": "попу́тчик", "ipa": "pɐˈputɕɪk", "pos": "n", "uz": "yo‘ldosh, hamroh", "ex": "Мой *попу́тчик* рассказа́л смешну́ю исто́рию.", "exUz": "Hamrohim kulgili voqea aytib berdi.", "pic": "🧳", "g": "m", "pl": "попу́тчики"},
+        {"w": "тропа́", "ipa": "trɐˈpa", "pos": "n", "uz": "so‘qmoq", "ex": "К о́зеру ведёт у́зкая *тропа́*.", "exUz": "Ko‘lga tor so‘qmoq olib boradi.", "pic": "🥾", "g": "f", "pl": "тро́пы"},
+        {"w": "ночле́г", "ipa": "nɐtɕˈlʲek", "pos": "n", "uz": "tunash joyi", "ex": "Мы иска́ли *ночле́г* до ве́чера.", "exUz": "Kechgacha tunash joyi qidirdik.", "pic": "⛺", "g": "m"},
+        {"w": "спра́вочное бюро́", "ipa": "ˈspravətɕnəje bʲʊˈro", "pos": "phr", "uz": "ma’lumot bo‘limi", "ex": "На вокза́ле есть *спра́вочное бюро́*.", "exUz": "Vokzalda ma’lumot bo‘limi bor.", "pic": "ℹ️", "g": "n"}
+      ],
+      "story": [["Указа́тель: «Ночле́г для поте́рянных».", "Ko‘rsatkich: “Adashganlar uchun tunash joyi”."], ["В до́ме живёт стару́шка с самова́ром.", "Uyda samovarli kampir yashaydi."], ["«Я ждала́ вас ещё вчера́!» — говори́т она́.", "“Sizni kechadan beri kutyapman!” — dedi u."]] },
+    { "words": [
+        {"w": "сро́чный", "ipa": "ˈsrotɕnɨj", "pos": "adj", "uz": "shoshilinch", "ex": "Мне ну́жен *сро́чный* ремо́нт.", "exUz": "Menga shoshilinch ta’mir kerak.", "pic": "⏰"},
+        {"w": "поте́рянный", "ipa": "pɐˈtʲerʲɪnːɨj", "pos": "adj", "uz": "yo‘qolgan", "ex": "Поли́ция нашла́ *поте́рянный* чемода́н.", "exUz": "Politsiya yo‘qolgan chamadonni topdi.", "pic": "🧳"},
+        {"w": "иностра́нный", "ipa": "ɪnɐsˈtranːɨj", "pos": "adj", "uz": "chet el, xorijiy", "ex": "У тури́ста *иностра́нный* па́спорт.", "exUz": "Sayyohning pasporti xorijiy.", "pic": "🌐"},
+        {"w": "незнако́мый", "ipa": "nʲɪznɐˈkomɨj", "pos": "adj", "uz": "notanish", "ex": "Э́то *незнако́мый* райо́н.", "exUz": "Bu notanish tuman.", "pic": "🏙️"},
+        {"w": "ремо́нт", "ipa": "rʲɪˈmont", "pos": "n", "uz": "ta’mir", "ex": "*Ремо́нт* маши́ны займёт день.", "exUz": "Mashina ta’miri bir kun oladi.", "pic": "🛠️", "g": "m", "pl": "ремо́нты"},
+        {"w": "иностра́нец", "ipa": "ɪnɐsˈtranʲɪts", "pos": "n", "uz": "chet ellik", "ex": "*Иностра́нец* спра́шивает доро́гу.", "exUz": "Chet ellik yo‘l so‘rayapti.", "pic": "🧑‍🦱", "g": "m", "pl": "иностра́нцы"}
+      ],
+      "story": [["У стару́шки весь дом в поте́рянных веща́х.", "Kampirning uyi yo‘qolgan narsalarga to‘la."], ["Зонты́, ключи́, чемода́ны, оди́н слон...", "Soyabonlar, kalitlar, chamadonlar, bitta fil..."], ["«Возьми́те, что иска́ли!»", "“Qidirganingizni oling!”"]] },
+    { "words": [
+        {"w": "авиакомпа́ния", "ipa": "ɐvʲɪɐkɐmˈpanʲɪjə", "pos": "n", "uz": "aviakompaniya", "ex": "*Авиакомпа́ния* извини́лась за заде́ржку.", "exUz": "Aviakompaniya kechikish uchun uzr so‘radi.", "pic": "✈️", "g": "f", "pl": "авиакомпа́нии"},
+        {"w": "пассажи́рский", "ipa": "pəsːɐˈʐɨrskʲɪj", "pos": "adj", "uz": "yo‘lovchi (poyezdi)", "ex": "Э́то *пассажи́рский* по́езд.", "exUz": "Bu yo‘lovchi poyezdi.", "pic": "🚆"},
+        {"w": "биле́тная ка́сса", "ipa": "bʲɪˈlʲetnəjə ˈkasːə", "pos": "phr", "uz": "chiptaxona", "ex": "*Биле́тная ка́сса* откры́та до шести́.", "exUz": "Chiptaxona oltigacha ochiq.", "pic": "🎟️", "g": "f"},
+        {"w": "поса́дочный тало́н", "ipa": "pɐˈsadətɕnɨj tɐˈɫon", "pos": "phr", "uz": "samolyotga chiqish taloni", "ex": "Покажи́те ваш *поса́дочный тало́н*.", "exUz": "Samolyotga chiqish taloningizni ko‘rsating.", "pic": "🎫", "g": "m"},
+        {"w": "ручна́я кладь", "ipa": "rʊtɕˈnajə kɫatʲ", "pos": "phr", "uz": "qo‘l yuki", "ex": "Э́тот рюкза́к — моя́ *ручна́я кладь*.", "exUz": "Bu ryukzak — mening qo‘l yukim.", "pic": "🎒", "g": "f"}
+      ],
+      "story": [["Мо́мик нахо́дит трубу́ и... свой ста́рый мяч!", "Momiq quvurni va... o‘zining eski koptogini topdi!"], ["Он потеря́л его́, когда́ ему́ бы́ло пять лет.", "Uni besh yoshida yo‘qotgan edi."], ["«Ве́щи по́мнят хозя́ев», — улыба́ется стару́шка.", "“Narsalar egasini eslaydi”, — deb jilmaydi kampir."]] },
+    { "words": [
+        {"w": "отменя́ть", "ipa": "ɐtmʲɪˈnʲatʲ", "pos": "v", "uz": "bekor qilmoq", "ex": "И́з-за сне́га мо́гут *отменя́ть* рейс.", "exUz": "Qor tufayli reysni bekor qilishlari mumkin.", "pic": "🌨️", "pair": "отмени́ть"},
+        {"w": "застрева́ть", "ipa": "zəstrʲɪˈvatʲ", "pos": "v", "uz": "tiqilib qolmoq", "ex": "Неприя́тно *застрева́ть* в ли́фте.", "exUz": "Liftda tiqilib qolish yoqimsiz.", "pic": "🛗", "pair": "застря́ть"},
+        {"w": "обраща́ться", "ipa": "ɐbrɐˈɕːatsːə", "pos": "v", "uz": "murojaat qilmoq", "ex": "Мо́жно *обраща́ться* к полице́йскому.", "exUz": "Politsiyachiga murojaat qilsa bo‘ladi.", "pic": "👮", "pair": "обрати́ться"},
+        {"w": "догоня́ть", "ipa": "dəɡɐˈnʲatʲ", "pos": "v", "uz": "quvib yetmoq", "ex": "Тру́дно *догоня́ть* ско́рый по́езд.", "exUz": "Tezyurar poyezdni quvib yetish qiyin.", "pic": "🏃", "pair": "догна́ть"},
+        {"w": "провожа́ть", "ipa": "prəvɐˈʐatʲ", "pos": "v", "uz": "kuzatib qo‘ymoq", "ex": "Мы е́дем *провожа́ть* ба́бушку.", "exUz": "Buvimni kuzatgani ketyapmiz.", "pic": "👋", "pair": "проводи́ть"}
+      ],
+      "story": [["Стару́шка про́сит: «Возьми́те меня́ с собо́й!»", "Kampir so‘radi: “Meni ham olib keting!”"], ["«Я потеря́ла то́лько одно́ — доро́гу домо́й».", "“Men faqat bitta narsani yo‘qotganman — uyga yo‘lni”."], ["Верблю́д ра́достно танцу́ет.", "Tuya quvonib raqsga tushyapti."]] },
+    { "words": [
+        {"w": "пое́здка", "ipa": "pɐˈjestkə", "pos": "n", "uz": "safar, sayohat", "ex": "Ле́том нас ждёт *пое́здка* в го́ры.", "exUz": "Yozda bizni toqqa safar kutyapti.", "pic": "🚐", "g": "f", "pl": "пое́здки", "near": ["путеше́ствие"]},
+        {"w": "отъе́зд", "ipa": "ɐˈtjest", "pos": "n", "uz": "jo‘nab ketish", "ex": "Наш *отъе́зд* в шесть утра́.", "exUz": "Ertalab soat oltida jo‘naymiz.", "pic": "🚗", "g": "m"},
+        {"w": "прибы́тие", "ipa": "prʲɪˈbɨtʲɪje", "pos": "n", "uz": "yetib kelish", "ex": "*Прибы́тие* по́езда в по́лдень.", "exUz": "Poyezd tushda yetib keladi.", "pic": "🚉", "g": "n"},
+        {"w": "путеводи́тель", "ipa": "pʊtʲɪvɐˈdʲitʲɪlʲ", "pos": "n", "uz": "yo‘l ko‘rsatkich kitob", "ex": "Я купи́л *путеводи́тель* по Бухаре́.", "exUz": "Buxoro bo‘yicha yo‘l ko‘rsatkich kitob oldim.", "pic": "📖", "g": "m", "pl": "путеводи́тели"},
+        {"w": "проводни́к", "ipa": "prəvɐdˈnʲik", "pos": "n", "uz": "konduktor; yo‘l boshlovchi", "ex": "*Проводни́к* проверя́ет биле́ты в ваго́не.", "exUz": "Konduktor vagonda chiptalarni tekshiryapti.", "pic": "🎫", "g": "m", "pl": "проводники́"},
+        {"w": "навига́тор", "ipa": "nəvʲɪˈɡatər", "pos": "n", "uz": "navigator", "ex": "*Навига́тор* пока́зывает не ту доро́гу.", "exUz": "Navigator noto‘g‘ri yo‘lni ko‘rsatyapti.", "pic": "📱", "g": "m", "pl": "навига́торы"}
+      ],
+      "story": [["Навига́тор молчи́т, а стару́шка поёт доро́гу.", "Navigator jim, kampir esa yo‘lni kuylab beryapti."], ["«Нале́во у луны́, пря́мо к звезде́...»", "“Oy yonidan chapga, to‘g‘ri yulduz tomon...”"], ["И вот он, её дом: пусто́й и тёмный.", "Mana uning uyi: bo‘sh va qorong‘i."]] },
+    { "words": [
+        {"w": "неудо́бство", "ipa": "nʲɪʊˈdopstvə", "pos": "n", "uz": "noqulaylik", "ex": "Прости́те за э́то *неудо́бство*.", "exUz": "Bu noqulaylik uchun uzr.", "pic": "🙇", "g": "n", "pl": "неудо́бства"},
+        {"w": "неприя́тность", "ipa": "nʲɪprʲɪˈjatnəstʲ", "pos": "n", "uz": "noxushlik", "ex": "Э́то ма́ленькая *неприя́тность*, а не беда́.", "exUz": "Bu kichik noxushlik, falokat emas.", "pic": "🌧️", "g": "f", "pl": "неприя́тности"},
+        {"w": "слу́чай", "ipa": "ˈsɫutɕəj", "pos": "n", "uz": "voqea, hodisa", "ex": "В по́езде был смешно́й *слу́чай*.", "exUz": "Poyezdda kulgili voqea bo‘ldi.", "pic": "😄", "g": "m", "pl": "слу́чаи"},
+        {"w": "зара́нее", "ipa": "zɐˈranʲɪje", "pos": "adv", "uz": "oldindan", "ex": "Лу́чше купи́ть биле́т *зара́нее*.", "exUz": "Chiptani oldindan olgan yaxshi.", "pic": "📅"},
+        {"w": "наоборо́т", "ipa": "nɐɐbɐˈrot", "pos": "adv", "uz": "aksincha", "ex": "Сего́дня всё *наоборо́т*: кот гуля́ет, пёс спит.", "exUz": "Bugun hammasi aksincha: mushuk sayr qilyapti, it uxlayapti.", "pic": "🔃"}
+      ],
+      "story": [["Мо́мик включа́ет в до́ме свет.", "Momiq uyda chiroqni yoqdi."], ["На стене́ рекла́ма: «Лу́чший в ми́ре чай!»", "Devorda reklama: “Dunyodagi eng zo‘r choy!”"], ["А на рекла́ме — лицо́ стару́шки!", "Reklamada esa — kampirning yuzi!"]] }
+  ]
+}

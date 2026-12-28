@@ -169,6 +169,6 @@ test("yopiq daraja va mavzu bosilmaydi, yangi mavzu tepasidan ochiladi", async (
   await qator.scrollIntoViewIfNeeded();
   await qator.click();
   await page.waitForURL("**/til/en/oila");
-  await expect(page.locator(".mavzu-karta h2")).toHaveText("Oila va odamlar");
+  await expect(page.locator(".mavzu-karta h2").first()).toHaveText("Oila va odamlar");
   await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
 });

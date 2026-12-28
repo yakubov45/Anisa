@@ -1,0 +1,59 @@
+{
+  "id": "musiqa-kino",
+  "level": "A2",
+  "order": 34,
+  "title": "Musiqa va kino",
+  "pic": "🎬",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "му́зыка", "ipa": "ˈmuzɨkə", "pos": "n", "uz": "musiqa", "ex": "Мне нра́вится э́та *му́зыка*.", "exUz": "Menga bu musiqa yoqadi.", "pic": "🎶", "g": "f"},
+        {"w": "пе́сня", "ipa": "ˈpʲesnʲə", "pos": "n", "uz": "qo‘shiq", "ex": "Э́то весёлая *пе́сня* о ле́те.", "exUz": "Bu yoz haqidagi quvnoq qo‘shiq.", "pic": "🎤", "g": "f", "pl": "пе́сни"},
+        {"w": "мело́дия", "ipa": "mʲɪˈɫodʲɪjə", "pos": "n", "uz": "kuy, ohang", "ex": "Кака́я краси́вая *мело́дия*!", "exUz": "Qanday chiroyli kuy!", "pic": "🎼", "g": "f", "pl": "мело́дии", "near": ["му́зыка", "пе́сня"]},
+        {"w": "конце́рт", "ipa": "kɐnˈtsɛrt", "pos": "n", "uz": "konsert", "ex": "Сего́дня в шко́ле *конце́рт*.", "exUz": "Bugun maktabda konsert bor.", "pic": "🎫", "g": "m", "pl": "конце́рты"},
+        {"w": "го́лос", "ipa": "ˈɡoɫəs", "pos": "n", "uz": "ovoz", "ex": "У певца́ си́льный *го́лос*.", "exUz": "Qo‘shiqchining ovozi kuchli.", "pic": "🗣️", "g": "m", "pl": "голоса́"}
+      ],
+      "story": [["Э́то го́лос ма́ленькой ста́нции.", "Bu kichkina stansiyaning ovozi."], ["Она́ и́щет ма́му и поёт пе́сню.", "U onasini qidirib, qo‘shiq aytyapti."], ["Мело́дия знако́мая... Ба́бушка её поёт!", "Kuy tanish... Uni buvim kuylaydi-ku!"]] },
+    { "words": [
+        {"w": "пиани́но", "ipa": "pʲɪɐˈnʲinə", "pos": "n", "uz": "pianino", "ex": "В кла́ссе ста́рое *пиани́но*.", "exUz": "Sinfda eski pianino bor.", "pic": "🎹", "g": "n"},
+        {"w": "скри́пка", "ipa": "ˈskrʲipkə", "pos": "n", "uz": "skripka", "ex": "У меня́ ма́ленькая *скри́пка*.", "exUz": "Mening kichkina skripkam bor.", "pic": "🎻", "g": "f", "pl": "скри́пки"},
+        {"w": "фле́йта", "ipa": "ˈflʲejtə", "pos": "n", "uz": "fleyta", "ex": "*Фле́йта* поёт, как пти́ца.", "exUz": "Fleyta qushdek sayraydi.", "pic": "🪈", "g": "f", "pl": "фле́йты"},
+        {"w": "труба́", "ipa": "trʊˈba", "pos": "n", "uz": "truba (musiqa asbobi)", "ex": "Слы́шишь? Э́то игра́ет *труба́*.", "exUz": "Eshityapsanmi? Bu truba chalinyapti.", "pic": "🎺", "g": "f", "pl": "тру́бы"},
+        {"w": "орке́стр", "ipa": "ɐrˈkʲestr", "pos": "n", "uz": "orkestr", "ex": "На сце́не большо́й *орке́стр*.", "exUz": "Sahnada katta orkestr bor.", "g": "m", "pl": "орке́стры"}
+      ],
+      "story": [["Мо́мик зовёт друзе́й. Бу́дет орке́стр!", "Momiq do‘stlarini chaqirdi. Orkestr bo‘ladi!"], ["Кот игра́ет на скри́пке, мы́шка на фле́йте.", "Mushuk skripka, sichqoncha fleyta chalyapti."], ["А кто игра́ет на пиани́но? Там нико́го нет!", "Pianinoni kim chalyapti? U yerda hech kim yo‘q-ku!"]] },
+    { "words": [
+        {"w": "фильм", "ipa": "fʲilʲm", "pos": "n", "uz": "film", "ex": "Ве́чером мы смо́трим *фильм*.", "exUz": "Kechqurun film ko‘ramiz.", "pic": "🎬", "g": "m", "pl": "фи́льмы"},
+        {"w": "мультфи́льм", "ipa": "mʊlʲtˈfʲilʲm", "pos": "n", "uz": "multfilm", "ex": "Малы́ш смо́трит *мультфи́льм* про кота́.", "exUz": "Kichkintoy mushuk haqida multfilm ko‘ryapti.", "pic": "📺", "g": "m", "pl": "мультфи́льмы"},
+        {"w": "сериа́л", "ipa": "sʲɪrʲɪˈaɫ", "pos": "n", "uz": "serial", "ex": "Ба́бушка лю́бит э́тот *сериа́л*.", "exUz": "Buvim bu serialni yaxshi ko‘radi.", "g": "m", "pl": "сериа́лы"},
+        {"w": "коме́дия", "ipa": "kɐˈmʲedʲɪjə", "pos": "n", "uz": "komediya", "ex": "Э́то о́чень смешна́я *коме́дия*.", "exUz": "Bu juda kulgili komediya.", "pic": "😂", "g": "f", "pl": "коме́дии"},
+        {"w": "сце́на", "ipa": "ˈstsɛnə", "pos": "n", "uz": "sahna", "ex": "В теа́тре больша́я *сце́на*.", "exUz": "Teatrda katta sahna bor.", "pic": "🎭", "g": "f", "pl": "сце́ны"}
+      ],
+      "story": [["На экра́не ста́рый фильм о корабля́х.", "Ekranda kemalar haqidagi eski film."], ["В фи́льме ба́бушка! Молода́я и весёлая!", "Filmda buvi bor! Yosh va quvnoq!"], ["Она́ стои́т на сце́не в костю́ме капита́на.", "U sahnada kapitan kostyumida turibdi."]] },
+    { "words": [
+        {"w": "звук", "ipa": "zvuk", "pos": "n", "uz": "tovush", "ex": "Слы́шишь э́тот стра́нный *звук*?", "exUz": "Bu g‘alati tovushni eshityapsanmi?", "pic": "🔊", "g": "m", "pl": "зву́ки"},
+        {"w": "ритм", "ipa": "rʲitm", "pos": "n", "uz": "ritm", "ex": "У э́той пе́сни бы́стрый *ритм*.", "exUz": "Bu qo‘shiqning ritmi tez.", "pic": "🥁", "g": "m", "pl": "ри́тмы"},
+        {"w": "но́та", "ipa": "ˈnotə", "pos": "n", "uz": "nota", "ex": "Пе́рвая *но́та* — «до».", "exUz": "Birinchi nota — “do”.", "pic": "🎵", "g": "f", "pl": "но́ты"},
+        {"w": "хор", "ipa": "xor", "pos": "n", "uz": "xor", "ex": "В на́шей шко́ле есть *хор*.", "exUz": "Maktabimizda xor bor.", "pic": "👥", "g": "m", "pl": "хоры́"},
+        {"w": "та́нец", "ipa": "ˈtanʲɪts", "pos": "n", "uz": "raqs", "ex": "Э́то весёлый *та́нец* из Самарка́нда.", "exUz": "Bu Samarqandning quvnoq raqsi.", "pic": "💃", "g": "m", "pl": "та́нцы"}
+      ],
+      "story": [["«До, ре, ми...» — поёт хор ро́ботов.", "“Do, re, mi...” — deb kuylayapti robotlar xori."], ["Ка́ждая но́та открыва́ет одну́ дверь.", "Har bir nota bittadan eshikni ochyapti."], ["Вот после́дняя дверь. Кака́я но́та нужна́?", "Mana oxirgi eshik. Qaysi nota kerak?"]] },
+    { "words": [
+        {"w": "роль", "ipa": "rolʲ", "pos": "n", "uz": "rol", "ex": "У меня́ в теа́тре ма́ленькая *роль*.", "exUz": "Teatrda kichkina rolim bor.", "pic": "🎭", "g": "f", "pl": "ро́ли"},
+        {"w": "режиссёр", "ipa": "rʲɪʐɨsˈsʲɵr", "pos": "n", "uz": "rejissyor", "ex": "*Режиссёр* говори́т: «На́чали!»", "exUz": "Rejissyor: “Boshladik!” deydi.", "pic": "🎬", "g": "m", "pl": "режиссёры"},
+        {"w": "зри́тель", "ipa": "ˈzrʲitʲɪlʲ", "pos": "n", "uz": "tomoshabin", "ex": "В теа́тре то́лько оди́н *зри́тель*.", "exUz": "Teatrda bitta tomoshabin bor, xolos.", "pic": "🍿", "g": "m", "pl": "зри́тели"},
+        {"w": "геро́й", "ipa": "ɡʲɪˈroj", "pos": "n", "uz": "qahramon", "ex": "*Геро́й* фи́льма спаса́ет го́род.", "exUz": "Film qahramoni shaharni qutqaradi.", "pic": "🦸", "g": "m", "pl": "геро́и"},
+        {"w": "афи́ша", "ipa": "ɐˈfʲiʂə", "pos": "n", "uz": "afisha", "ex": "На у́лице но́вая *афи́ша* ци́рка.", "exUz": "Ko‘chada sirkning yangi afishasi bor.", "g": "f", "pl": "афи́ши"}
+      ],
+      "story": [["За две́рью теа́тр. На афи́ше: «Геро́й — ты».", "Eshik ortida teatr bor. Afishada: “Qahramon — sensan”."], ["Режиссёр даёт Мо́мику роль капита́на.", "Rejissyor Momiqqa kapitan rolini berdi."], ["В теа́тре оди́н зри́тель: ма́ленькая ста́нция.", "Teatrda bitta tomoshabin bor: kichkina stansiya."]] },
+    { "words": [
+        {"w": "хло́пать", "ipa": "ˈxɫopətʲ", "pos": "v", "uz": "qarsak chalmoq", "ex": "По́сле конце́рта на́до *хло́пать*.", "exUz": "Konsertdan keyin qarsak chalish kerak.", "pic": "👏", "pair": "похло́пать", "act": "3 marta qarsak chal", "cmd": "Похло́пай!"},
+        {"w": "свисте́ть", "ipa": "svʲɪsˈtʲetʲ", "pos": "v", "uz": "hushtak chalmoq", "ex": "Де́душка уме́ет гро́мко *свисте́ть*.", "exUz": "Bobom qattiq hushtak chala oladi.", "pic": "😗", "pair": "сви́стнуть", "act": "Hushtak chalib ko‘r", "cmd": "Сви́стни!"},
+        {"w": "репети́ровать", "ipa": "rʲɪpʲɪˈtʲirəvətʲ", "pos": "v", "uz": "mashq qilmoq (sahna uchun)", "ex": "Хор бу́дет *репети́ровать* ка́ждый день.", "exUz": "Xor har kuni mashq qiladi.", "pic": "🎼", "pair": "отрепети́ровать", "near": ["тренирова́ться"], "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "смешно́й", "ipa": "smʲɪʂˈnoj", "pos": "adj", "uz": "kulgili", "ex": "Э́тот мультфи́льм о́чень *смешно́й*.", "exUz": "Bu multfilm juda kulgili.", "pic": "🤡"},
+        {"w": "популя́рный", "ipa": "pəpʊˈlʲarnɨj", "pos": "adj", "uz": "mashhur, ommabop", "ex": "Э́то са́мый *популя́рный* фильм го́да.", "exUz": "Bu yilning eng mashhur filmi.", "pic": "🌟", "near": ["изве́стный"]},
+        {"w": "изве́стный", "ipa": "ɪzˈvʲesnɨj", "pos": "adj", "uz": "taniqli", "ex": "Мой сосе́д — *изве́стный* писа́тель.", "exUz": "Qo‘shnim — taniqli yozuvchi.", "pic": "🏆", "near": ["популя́рный"]}
+      ],
+      "story": [["Мо́мик игра́ет, а ста́нция хло́пает.", "Momiq o‘ynayapti, stansiya esa qarsak chalyapti."], ["Она́ смеётся! Она́ уже́ не бои́тся!", "U kulyapti! U endi qo‘rqmayapti!"], ["«Моя́ ма́ма — кора́бль», — говори́т она́.", "“Mening oyim — kema”, — deydi u."]] }
+  ]
+}

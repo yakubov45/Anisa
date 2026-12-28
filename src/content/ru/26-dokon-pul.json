@@ -1,0 +1,59 @@
+{
+  "id": "dokon-pul",
+  "level": "A2",
+  "order": 26,
+  "title": "Do‘kon va pul",
+  "pic": "🛒",
+  "kind": "words",
+  "lessons": [
+    { "rule": "sanoq", "words": [
+        {"w": "покупа́тель", "ipa": "pəkʊˈpatʲɪlʲ", "pos": "n", "uz": "xaridor", "ex": "В магази́не оди́н *покупа́тель*.", "exUz": "Do‘konda bitta xaridor bor.", "pic": "🛍️", "g": "m", "pl": "покупа́тели"},
+        {"w": "продаве́ц", "ipa": "prədɐˈvʲets", "pos": "n", "uz": "sotuvchi", "ex": "*Продаве́ц* даёт мне хлеб.", "exUz": "Sotuvchi menga non berdi.", "pic": "🧑‍💼", "g": "m", "pl": "продавцы́"},
+        {"w": "ка́сса", "ipa": "ˈkasːə", "pos": "n", "uz": "kassa", "ex": "Где тут *ка́сса*?", "exUz": "Bu yerda kassa qayerda?", "pic": "💵", "g": "f", "pl": "ка́ссы"},
+        {"w": "корзи́на", "ipa": "kɐrˈzʲinə", "pos": "n", "uz": "savat", "ex": "У ба́бушки по́лная *корзи́на* я́блок.", "exUz": "Buvimning savati olmaga to‘la.", "pic": "🧺", "g": "f", "pl": "корзи́ны"},
+        {"w": "о́чередь", "ipa": "ˈotɕɪrʲɪtʲ", "pos": "n", "uz": "navbat", "ex": "В магази́не дли́нная *о́чередь*.", "exUz": "Do‘konda navbat uzun.", "pic": "🧍", "g": "f", "pl": "о́череди"}
+      ],
+      "story": [["Для ста́нции нужна́ но́вая ла́мпа.", "Stansiyaga yangi chiroq kerak."], ["Мо́мик идёт в магази́н.", "Momiq do‘konga bordi."], ["Продаве́ц в ма́ске. Кто он?", "Sotuvchi niqobda. U kim?"]] },
+    { "words": [
+        {"w": "моне́та", "ipa": "mɐˈnʲetə", "pos": "n", "uz": "tanga", "ex": "У меня́ пять моне́т. Э́то ста́рая *моне́та*.", "exUz": "Menda beshta tanga bor. Bu eski tanga.", "pic": "🪙", "g": "f", "pl": "моне́ты"},
+        {"w": "кошелёк", "ipa": "kəʂɨˈlʲɵk", "pos": "n", "uz": "hamyon", "ex": "Па́па забы́л до́ма *кошелёк*.", "exUz": "Dadam hamyonini uyda unutibdi.", "pic": "👛", "g": "m", "pl": "кошельки́"},
+        {"w": "сда́ча", "ipa": "ˈzdatɕə", "pos": "n", "uz": "qaytim", "ex": "Вот ва́ша *сда́ча*, спаси́бо!", "exUz": "Mana qaytimingiz, rahmat!", "g": "f"},
+        {"w": "сум", "ipa": "sum", "pos": "n", "uz": "so‘m", "ex": "Ско́лько сто́ит сок? Ты́сяча? Э́то оди́н *сум*!", "exUz": "Sharbat qancha? Mingmi? Bu bir so‘m!", "g": "m", "pl": "су́мы", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "рубль", "ipa": "rublʲ", "pos": "n", "uz": "rubl", "ex": "*Рубль* — э́то де́ньги Росси́и.", "exUz": "Rubl — Rossiya puli.", "g": "m", "pl": "рубли́"}
+      ],
+      "story": [["«Ла́мпа сто́ит две мы́ши», — говори́т продаве́ц.", "“Chiroq ikkita sichqon turadi”, — deydi sotuvchi."], ["Мы́ши? У Мо́мика то́лько моне́ты.", "Sichqonmi? Momiqda faqat tangalar bor."], ["У продавца́ дли́нный се́рый хвост...", "Sotuvchining uzun kulrang dumi bor..."]] },
+    { "words": [
+        {"w": "продава́ть", "ipa": "prədɐˈvatʲ", "pos": "v", "uz": "sotmoq", "ex": "На ры́нке мо́жно *продава́ть* фру́кты.", "exUz": "Bozorda meva sotish mumkin.", "pic": "🏪", "pair": "прода́ть"},
+        {"w": "тра́тить", "ipa": "ˈtratʲɪtʲ", "pos": "v", "uz": "sarflamoq", "ex": "Не на́до *тра́тить* все де́ньги.", "exUz": "Hamma pulni sarflash kerak emas.", "pic": "💸", "pair": "потра́тить"},
+        {"w": "меня́ть", "ipa": "mʲɪˈnʲatʲ", "pos": "v", "uz": "almashtirmoq", "ex": "Мо́жно *меня́ть* э́ту кни́гу?", "exUz": "Bu kitobni almashtirsa bo‘ladimi?", "pic": "🔄", "pair": "поменя́ть"},
+        {"w": "счита́ть", "ipa": "ɕːɪˈtatʲ", "pos": "v", "uz": "sanamoq, hisoblamoq", "ex": "Малы́ш у́чится *счита́ть* до десяти́.", "exUz": "Kichkintoy o‘ngacha sanashni o‘rganyapti.", "pic": "🧮", "pair": "посчита́ть", "act": "Barmoqlaringni birga sana", "cmd": "Посчита́й!"},
+        {"w": "примеря́ть", "ipa": "prʲɪmʲɪˈrʲatʲ", "pos": "v", "uz": "kiyib ko‘rmoq", "ex": "Мо́жно *примеря́ть* э́ти ту́фли?", "exUz": "Bu tuflini kiyib ko‘rsam bo‘ladimi?", "pic": "👠", "pair": "приме́рить"}
+      ],
+      "story": [["Э́то кот! Он снял ма́ску.", "Bu mushuk ekan! U niqobini yechdi."], ["«Я продаю́ ла́мпы, а покупа́ю ры́бу».", "“Men chiroq sotaman, baliq esa sotib olaman”."], ["«Дава́й меня́ть?» — говори́т Мо́мик.", "“Almashtiramizmi?” — deydi Momiq."]] },
+    { "words": [
+        {"w": "теле́жка", "ipa": "tʲɪˈlʲeʂkə", "pos": "n", "uz": "aravacha", "ex": "У вхо́да стои́т больша́я *теле́жка*.", "exUz": "Kiraverishda katta aravacha turibdi.", "pic": "🛒", "g": "f", "pl": "теле́жки"},
+        {"w": "паке́т", "ipa": "pɐˈkʲet", "pos": "n", "uz": "paket", "ex": "Мне ну́жен оди́н *паке́т*.", "exUz": "Menga bitta paket kerak.", "pic": "🛍️", "g": "m", "pl": "паке́ты"},
+        {"w": "отде́л", "ipa": "ɐdˈdʲeɫ", "pos": "n", "uz": "bo‘lim", "ex": "Там *отде́л* игру́шек.", "exUz": "U yerda o‘yinchoqlar bo‘limi bor.", "g": "m", "pl": "отде́лы"},
+        {"w": "това́р", "ipa": "tɐˈvar", "pos": "n", "uz": "tovar, mol", "ex": "Э́то но́вый *това́р*.", "exUz": "Bu yangi tovar.", "pic": "📦", "g": "m", "pl": "това́ры"},
+        {"w": "ка́чество", "ipa": "ˈkatɕɪstvə", "pos": "n", "uz": "sifat (narsaniki)", "ex": "У э́той о́буви хоро́шее *ка́чество*.", "exUz": "Bu oyoq kiyimning sifati yaxshi.", "pic": "🏅", "g": "n", "pl": "ка́чества"}
+      ],
+      "story": [["Кот пока́зывает отде́л ры́бы.", "Mushuk baliq bo‘limini ko‘rsatdi."], ["Мо́мик берёт теле́жку и три ры́бы.", "Momiq aravacha va uchta baliq oldi."], ["Но у ка́ссы о́чередь: сто мыше́й!", "Lekin kassada navbat: yuzta sichqon!"]] },
+    { "words": [
+        {"w": "ско́лько сто́ит", "ipa": "ˈskolʲkə ˈstoɪt", "pos": "phr", "uz": "qancha turadi", "ex": "*Ско́лько сто́ит* э́тот мяч?", "exUz": "Bu koptok qancha turadi?", "pic": "🏷️"},
+        {"w": "беспла́тно", "ipa": "bʲɪsˈpɫatnə", "pos": "adv", "uz": "tekin, bepul", "ex": "В парк мо́жно войти́ *беспла́тно*.", "exUz": "Parkka bepul kirsa bo‘ladi.", "pic": "🆓"},
+        {"w": "до́рого", "ipa": "ˈdorəɡə", "pos": "adv", "uz": "qimmat", "ex": "Э́то о́чень *до́рого* для меня́.", "exUz": "Bu men uchun juda qimmat.", "pic": "💎"},
+        {"w": "дёшево", "ipa": "ˈdʲɵʂɨvə", "pos": "adv", "uz": "arzon", "ex": "На ры́нке фру́кты сто́ят *дёшево*.", "exUz": "Bozorda mevalar arzon."},
+        {"w": "ря́дом", "ipa": "ˈrʲadəm", "pos": "adv", "uz": "yonida, yaqinda", "ex": "Магази́н совсе́м *ря́дом*.", "exUz": "Do‘kon juda yaqin.", "near": ["бли́зко"]}
+      ],
+      "story": [["«Ско́лько сто́ит ры́ба?» — «Для друзе́й — беспла́тно!»", "“Baliq qancha?” — “Do‘stlarga tekin!”"], ["Мы́ши помога́ют Мо́мику.", "Sichqonlar Momiqqa yordam berishdi."], ["Они́ отдаю́т свою́ о́чередь.", "Ular o‘z navbatini berishdi."]] },
+    { "words": [
+        {"w": "поку́пка", "ipa": "pɐˈkupkə", "pos": "n", "uz": "xarid", "ex": "Э́то моя́ пе́рвая *поку́пка*!", "exUz": "Bu mening birinchi xaridim!", "pic": "🛍️", "g": "f", "pl": "поку́пки"},
+        {"w": "витри́на", "ipa": "vʲɪˈtrʲinə", "pos": "n", "uz": "vitrina", "ex": "В магази́не краси́вая *витри́на*.", "exUz": "Do‘konning vitrinasi chiroyli.", "g": "f", "pl": "витри́ны"},
+        {"w": "распрода́жа", "ipa": "rəsprɐˈdaʐə", "pos": "n", "uz": "arzon savdo", "ex": "За́втра в магази́не *распрода́жа*.", "exUz": "Ertaga do‘konda arzon savdo bo‘ladi.", "pic": "🏷️", "g": "f", "pl": "распрода́жи"},
+        {"w": "откры́тый", "ipa": "ɐtˈkrɨtɨj", "pos": "adj", "uz": "ochiq", "ex": "Вот *откры́тый* магази́н.", "exUz": "Mana ochiq do‘kon.", "pic": "🔓", "near": ["я́сный"]},
+        {"w": "закры́тый", "ipa": "zɐˈkrɨtɨj", "pos": "adj", "uz": "yopiq", "ex": "На двери́ *закры́тый* замо́к.", "exUz": "Eshikda yopiq qulf bor.", "pic": "🔒"},
+        {"w": "подходи́ть", "ipa": "pətxɐˈdʲitʲ", "pos": "v", "uz": "mos kelmoq, yaqinlashmoq", "ex": "Э́тот разме́р до́лжен *подходи́ть*.", "exUz": "Bu o‘lcham mos kelishi kerak.", "pic": "👌", "pair": "подойти́"}
+      ],
+      "story": [["Кот даёт ла́мпу. Она́ ма́ленькая, но я́ркая.", "Mushuk chiroqni berdi. U kichkina, lekin yorqin."], ["«Она́ подхо́дит ко всем ста́нциям».", "“U hamma stansiyaga mos keladi”."], ["На ла́мпе сло́во: «Сде́лано на Луне́».", "Chiroqda yozuv bor: “Oyda yasalgan”."]] }
+  ]
+}

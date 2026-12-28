@@ -1,0 +1,117 @@
+/* Rangli uylar va Qo‘shimcha poyezdi */
+.uy-soz {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 14px;
+  border-radius: var(--r-karta);
+  background: var(--karta);
+  text-align: center;
+}
+.uy-soz .soz-rasm {
+  width: 72px;
+  height: 72px;
+}
+.uy-soz b {
+  max-width: 100%;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.uy-soz span {
+  color: var(--siyoh-och);
+  font-size: 18px;
+}
+.uy-soz mark {
+  border-radius: 10px;
+  background: var(--ogoh);
+  color: inherit;
+  box-shadow: 0 0 0 3px var(--tilla);
+}
+.uy {
+  font-size: 26px;
+  font-weight: 900;
+}
+.uy[data-uy="m"] {
+  background: var(--ikkinchi);
+  box-shadow: 0 5px 0 var(--lojuvard);
+}
+.uy[data-uy="f"] {
+  background: var(--fon-pushti);
+  box-shadow: 0 5px 0 var(--anor);
+}
+.uy[data-uy="n"] {
+  background: var(--togri-fon);
+  box-shadow: 0 5px 0 var(--yaproq);
+}
+/* Uy o‘z rangida qoladi: to‘g‘risi hoshiya bilan ajraladi */
+.uy[data-holat="togri"] {
+  box-shadow: 0 0 0 5px var(--tilla);
+  color: var(--siyoh);
+}
+.qosh-poyezd {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+}
+.qosh-poyezd .soz-rasm {
+  width: 64px;
+  height: 64px;
+}
+.qosh-poyezd > span:last-child {
+  min-width: 120px;
+  padding: 10px 16px;
+  border: 3px dashed var(--lojuvard);
+  border-radius: 16px;
+  background: var(--karta);
+  font-size: 22px;
+  font-weight: 900;
+  text-align: center;
+}
+.qosh-poyezd > span[data-ulandi] {
+  border-style: solid;
+  border-color: var(--yaproq);
+  background: var(--togri-fon);
+}
+.oyin-karta.vagon {
+  min-height: 52px;
+  font-size: 22px;
+}
+
+@media (max-height: 759px) and (max-width: 1023px) {
+  [data-vidjet="qoshimcha"] .uy-soz {
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 12px;
+  }
+  [data-vidjet="qoshimcha"] .uy-soz b {
+    max-width: none;
+    min-width: 0;
+    font-size: 24px;
+  }
+  [data-vidjet="qoshimcha"] .uy-soz .soz-rasm {
+    flex: none;
+    width: 44px;
+    height: 44px;
+  }
+  .qosh-poyezd .soz-rasm {
+    width: 48px;
+    height: 48px;
+  }
+  .qosh-poyezd > span:last-child {
+    padding: 6px 14px;
+    font-size: 20px;
+  }
+  [data-vidjet="qoshimcha"] .oyin-kartalar {
+    gap: 9px;
+  }
+  .oyin-karta.vagon {
+    min-height: 46px;
+    padding-block: 4px;
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "texnika",
+  "level": "A2",
+  "order": 19.05,
+  "title": "Kundalik texnika",
+  "pic": "💻",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Uydagi texnika",
+      "words": [
+        {"w": "laptop", "ipa": "ˈlæptɒp", "pos": "n", "uz": "noutbuk", "ex": "My sister does homework on a *laptop*.", "exUz": "Opam uy vazifasini noutbukda qiladi.", "pic": "💻"},
+        {"w": "tablet", "ipa": "ˈtæblət", "pos": "n", "uz": "planshet", "ex": "I draw pictures on my *tablet*.", "exUz": "Planshetimda rasm chizaman.", "scene": "Telefondan katta, noutbukdan kichik, klaviaturasi yo‘q. Bu nima?"},
+        {"w": "charger", "ipa": "ˈtʃɑːdʒə", "pos": "n", "uz": "quvvatlagich, zaryadlovchi", "ex": "Where is my phone *charger*?", "exUz": "Telefonimning quvvatlagichi qani?", "pic": "🔌"},
+        {"w": "headphones", "ipa": "ˈhedfəʊnz", "pos": "n", "uz": "quloqchin (musiqa uchun)", "ex": "I listen to music with *headphones*.", "exUz": "Musiqani quloqchinda eshitaman.", "pic": "🎧"},
+        {"w": "printer", "ipa": "ˈprɪntə", "pos": "n", "uz": "printer", "ex": "The *printer* needs more paper.", "exUz": "Printerga yana qog‘oz kerak.", "pic": "🖨️"},
+        {"w": "smartphone", "ipa": "ˈsmɑːtfəʊn", "pos": "n", "uz": "smartfon", "ex": "My father has a new *smartphone*.", "exUz": "Dadamning yangi smartfoni bor.", "pic": "📱"}
+      ],
+      "story": [
+        ["At night the machines in Tom’s house wake up.", "Tunda Tomning uyidagi texnika uyg‘onadi."],
+        ["“I am tired,” says the laptop. “Tom plays all day.”", "“Charchadim, — deydi noutbuk. — Tom kun bo‘yi o‘ynaydi”."],
+        ["“Let us go on holiday!” says the printer.", "“Kelinglar, ta’tilga chiqamiz!” — deydi printer."]
+      ]
+    },
+    {
+      "title": "Quvvat",
+      "words": [
+        {"w": "battery", "ipa": "ˈbætri", "pos": "n", "uz": "batareya", "ex": "The *battery* is empty.", "exUz": "Batareya tugagan.", "pic": "🔋"},
+        {"w": "cable", "ipa": "ˈkeɪbl", "pos": "n", "uz": "sim, kabel", "ex": "This *cable* is too short.", "exUz": "Bu sim juda qisqa.", "scene": "Quvvatlagichdan telefongacha cho‘zilgan uzun ip. Bu nima?"},
+        {"w": "plug", "ipa": "plʌɡ", "pos": "n", "uz": "vilka (elektr)", "near": ["socket", "cable", "charger"], "ex": "Pull the *plug* out carefully.", "exUz": "Vilkani ehtiyotkorlik bilan sug‘ur.", "scene": "Simning uchidagi ikki “tishli” qism. Bu nima?"},
+        {"w": "socket", "ipa": "ˈsɒkɪt", "pos": "n", "uz": "rozetka", "near": ["plug"], "ex": "Don’t touch the *socket* with wet hands!", "exUz": "Rozetkaga ho‘l qo‘l bilan tegma!", "scene": "Devorda ikki teshigi bor, unga tegib bo‘lmaydi. Bu nima?"},
+        {"w": "switch", "ipa": "swɪtʃ", "pos": "n", "uz": "chiroq tugmasi, viklyuchatel", "near": ["button"], "ex": "The *switch* is next to the door.", "exUz": "Chiroq tugmasi eshik yonida.", "scene": "Uni bossang, xona yorishadi. Bu nima?", "check": "“Viklyuchatel” o‘rniga qaysi o‘zbekcha so‘z yaxshi"},
+        {"w": "speaker", "ipa": "ˈspiːkə", "pos": "n", "uz": "kolonka, karnay", "ex": "The *speaker* is small but loud.", "exUz": "Kolonka kichkina, lekin ovozi baland.", "pic": "🔊"}
+      ],
+      "story": [
+        ["The laptop pulls the plug out of the socket.", "Noutbuk vilkani rozetkadan sug‘uradi."],
+        ["The speaker plays a happy song. They walk to the door.", "Kolonka quvnoq qo‘shiq qo‘yadi. Ular eshikka yurishadi."],
+        ["But the battery is only ten per cent!", "Lekin batareya bor-yo‘g‘i o‘n foiz!"]
+      ]
+    },
+    {
+      "title": "Nima qilamiz?",
+      "words": [
+        {"w": "click", "ipa": "klɪk", "pos": "v", "uz": "bosmoq (sichqonchani)", "ex": "*Click* the green button.", "exUz": "Yashil tugmani bos.", "pic": "🖱️", "act": "Barmog‘ing bilan “chiq” et"},
+        {"w": "type", "ipa": "taɪp", "pos": "v", "uz": "yozmoq (klaviaturada)", "near": ["write"], "ex": "I can *type* very fast.", "exUz": "Klaviaturada juda tez yozaman.", "pic": "⌨️", "act": "Havoda klaviatura bosgandek qil"},
+        {"w": "print", "ipa": "prɪnt", "pos": "v", "uz": "chop etmoq", "ex": "*Print* two pages for me, please.", "exUz": "Menga ikki bet chop etib ber.", "pic": "📄"},
+        {"w": "charge", "ipa": "tʃɑːdʒ", "pos": "v", "uz": "quvvatlamoq", "ex": "I *charge* my phone at night.", "exUz": "Telefonimni kechasi quvvatlayman.", "pic": "⚡"},
+        {"w": "scroll", "ipa": "skrəʊl", "pos": "v", "uz": "varaqlamoq (ekranda)", "ex": "*Scroll* down to the last picture.", "exUz": "Pastga, oxirgi rasmgacha varaqla.", "scene": "Barmog‘ing ekranda pastdan tepaga yuradi va yangi rasmlar chiqadi.", "act": "Barmog‘ingni pastdan tepaga sur"},
+        {"w": "delete", "ipa": "dɪˈliːt", "pos": "v", "uz": "o‘chirib tashlamoq", "near": ["remove"], "ex": "Don’t *delete* my photos!", "exUz": "Suratlarimni o‘chirib tashlama!", "pic": "❌"}
+      ],
+      "story": [
+        ["The phone is clever. It types: “Taxi, please!”", "Telefon aqlli. U yozadi: “Taksi kerak!”"],
+        ["A yellow taxi comes. The driver sees nobody.", "Sariq taksi keladi. Haydovchi hech kimni ko‘rmaydi."],
+        ["Then a printer sits down next to him.", "Keyin yoniga printer o‘tiradi."]
+      ]
+    },
+    {
+      "title": "Yordamchilar",
+      "words": [
+        {"w": "microwave", "ipa": "ˈmaɪkrəweɪv", "pos": "n", "uz": "mikroto‘lqinli pech", "ex": "Put the soup in the *microwave*.", "exUz": "Sho‘rvani mikroto‘lqinli pechga qo‘y.", "scene": "Sovuq ovqatni bir daqiqada isitib, “ding” deydi. Bu nima?"},
+        {"w": "washing machine", "ipa": "ˈwɒʃɪŋ məʃiːn", "pos": "n", "uz": "kir yuvish mashinasi", "ex": "The *washing machine* is full of socks.", "exUz": "Kir yuvish mashinasi paypoqqa to‘la.", "pic": "🧦"},
+        {"w": "vacuum cleaner", "ipa": "ˈvækjuːm kliːnə", "pos": "n", "uz": "changyutgich", "ex": "Our cat hates the *vacuum cleaner*.", "exUz": "Mushugimiz changyutgichni yomon ko‘radi.", "scene": "Gilam ustida “vuuu” deb yuradi va changni yutadi. Bu nima?"},
+        {"w": "hairdryer", "ipa": "ˈheədraɪə", "pos": "n", "uz": "fen (soch quritgich)", "ex": "The *hairdryer* is hot and loud.", "exUz": "Fen issiq va ovozi baland.", "pic": "💨", "hook": "Hair — soch, dry — quruq."},
+        {"w": "kettle", "ipa": "ˈketl", "pos": "n", "uz": "choynak (suv qaynatadigan)", "ex": "The *kettle* is on. Tea is ready soon!", "exUz": "Choynak yoqilgan. Tez orada choy tayyor!", "pic": "🫖"},
+        {"w": "calculator", "ipa": "ˈkælkjuleɪtə", "pos": "n", "uz": "kalkulyator", "ex": "Can I use a *calculator* in class?", "exUz": "Darsda kalkulyator ishlatsam maylimi?", "pic": "🧮"}
+      ],
+      "story": [
+        ["“Where to?” asks the driver. “The beach!” they shout.", "“Qayerga?” — so‘raydi haydovchi. “Sohilga!” — deyishadi ular."],
+        ["The kettle loves the sun. The hairdryer dries the towels.", "Choynak quyoshni yaxshi ko‘radi. Fen sochiqlarni quritadi."],
+        ["But the battery is one per cent. The laptop falls asleep.", "Lekin batareya bir foiz. Noutbuk uxlab qoladi."]
+      ]
+    },
+    {
+      "title": "Telefon ichida",
+      "words": [
+        {"w": "app", "ipa": "æp", "pos": "n", "uz": "ilova", "ex": "This *app* teaches me new words.", "exUz": "Bu ilova menga yangi so‘z o‘rgatadi.", "pic": "📲"},
+        {"w": "video", "ipa": "ˈvɪdiəʊ", "pos": "n", "uz": "video", "ex": "We watch a funny *video*.", "exUz": "Kulgili video ko‘ryapmiz.", "pic": "📹"},
+        {"w": "emoji", "ipa": "ɪˈməʊdʒi", "pos": "n", "uz": "emoji", "ex": "Send me a happy *emoji*.", "exUz": "Menga quvnoq emoji yubor.", "pic": "😀"},
+        {"w": "selfie", "ipa": "ˈselfi", "pos": "n", "uz": "selfi", "ex": "Smile! I am taking a *selfie*.", "exUz": "Jilmay! Selfi olyapman.", "pic": "🤳"},
+        {"w": "video call", "ipa": "ˈvɪdiəʊ kɔːl", "pos": "n", "uz": "video qo‘ng‘iroq", "near": ["video"], "ex": "I have a *video call* with grandmother.", "exUz": "Buvim bilan video qo‘ng‘iroqdaman.", "pic": "👵"},
+        {"w": "folder", "ipa": "ˈfəʊldə", "pos": "n", "uz": "papka", "ex": "My photos are in this *folder*.", "exUz": "Suratlarim shu papkada.", "pic": "📁"}
+      ],
+      "story": [
+        ["The phone sends Tom a selfie from the beach.", "Telefon Tomga sohildan selfi yuboradi."],
+        ["“Where are you all?” types Tom. “Come home!”", "“Hammangiz qayerdasiz? — deb yozadi Tom. — Uyga keling!”"],
+        ["“OK, but no games on Sundays!” Tom sends a sad emoji.", "“Mayli, lekin yakshanba kuni o‘yin yo‘q!” Tom xafa emoji yuboradi."]
+      ]
+    }
+  ]
+}

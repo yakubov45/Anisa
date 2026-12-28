@@ -1,0 +1,69 @@
+{
+  "id": "oyinchoq-shakl",
+  "level": "A1",
+  "order": 19,
+  "title": "O‘yinchoqlar va shakllar",
+  "pic": "🧸",
+  "kind": "words",
+  "lessons": [
+    { "rule": "koplik", "words": [
+        {"w": "ку́бик", "ipa": "ˈkubʲɪk", "pos": "n", "uz": "kubik", "ex": "Малы́ш берёт кра́сный *ку́бик*.", "exUz": "Kichkintoy qizil kubikni olyapti.", "pic": "🧊", "g": "m", "pl": "ку́бики"},
+        {"w": "самока́т", "ipa": "səmɐˈkat", "pos": "n", "uz": "samokat", "ex": "Э́то мой но́вый *самока́т*.", "exUz": "Bu mening yangi samokatim.", "pic": "🛴", "g": "m", "pl": "самока́ты"},
+        {"w": "ша́рик", "ipa": "ˈʂarʲɪk", "pos": "n", "uz": "sharcha", "ex": "Мой *ша́рик* лети́т в не́бо!", "exUz": "Sharcham osmonga uchib ketyapti!", "pic": "🎈", "g": "m", "pl": "ша́рики"},
+        {"w": "каче́ли", "ipa": "kɐˈtɕelʲɪ", "pos": "n", "uz": "arg‘imchoq", "ex": "Во дворе́ есть *каче́ли*.", "exUz": "Hovlida arg‘imchoq bor.", "g": "pl"},
+        {"w": "го́рка", "ipa": "ˈɡorkə", "pos": "n", "uz": "sirpanchiq", "ex": "В па́рке больша́я *го́рка*.", "exUz": "Parkda katta sirpanchiq bor.", "pic": "🛝", "g": "f", "pl": "го́рки"},
+        {"w": "пазл", "ipa": "pazɫ", "pos": "n", "uz": "pazl", "ex": "Мы вме́сте де́лаем *пазл*.", "exUz": "Biz birga pazl yig‘yapmiz.", "pic": "🧩", "g": "m", "pl": "па́злы", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["Во дворе́ нико́го нет.", "Hovlida hech kim yo‘q."], ["Но каче́ли иду́т! Туда́-сюда́, туда́-сюда́...", "Lekin arg‘imchoq uchyapti! U yoqqa, bu yoqqa..."], ["На каче́лях сиди́т ро́бот!", "Arg‘imchoqda robot o‘tiribdi!"]] },
+    { "words": [
+        {"w": "ми́шка", "ipa": "ˈmʲiʂkə", "pos": "n", "uz": "ayiqcha (o‘yinchoq)", "ex": "Мой *ми́шка* спит со мной.", "exUz": "Ayiqcham men bilan uxlaydi.", "pic": "🧸", "g": "m", "pl": "ми́шки", "near": ["медве́дь"]},
+        {"w": "бараба́н", "ipa": "bərɐˈban", "pos": "n", "uz": "baraban", "ex": "Но́чью нельзя́ игра́ть! Где твой *бараба́н*?", "exUz": "Tunda chalish mumkin emas! Barabaning qani?", "pic": "🥁", "g": "m", "pl": "бараба́ны"},
+        {"w": "скака́лка", "ipa": "skɐˈkaɫkə", "pos": "n", "uz": "arg‘amchi", "ex": "У сестры́ но́вая *скака́лка*.", "exUz": "Singlimning yangi arg‘amchisi bor.", "g": "f", "pl": "скака́лки"},
+        {"w": "возду́шный змей", "ipa": "vɐzˈduʂnɨj zmʲej", "pos": "phr", "uz": "varrak", "ex": "Наш *возду́шный змей* высоко́ в не́бе.", "exUz": "Varragimiz osmonda, balandda.", "pic": "🪁", "g": "m"},
+        {"w": "са́нки", "ipa": "ˈsankʲɪ", "pos": "n", "uz": "chana", "ex": "Зимо́й мы берём *са́нки*.", "exUz": "Qishda biz chana olib chiqamiz.", "pic": "🛷", "g": "pl"},
+        {"w": "верёвка", "ipa": "vʲɪˈrʲɵfkə", "pos": "n", "uz": "arqon", "ex": "Дай мне дли́нную верёвку. Вот *верёвка*!", "exUz": "Menga uzun arqon ber. Mana arqon!", "pic": "🪢", "g": "f", "pl": "верёвки"}
+      ],
+      "story": [["Ро́бот говори́т: «Мой ми́шка на ста́нции».", "Robot: “Ayiqcham stansiyada”, deydi."], ["«У меня́ есть змей и верёвка».", "“Menda varrak va arqon bor”."], ["«Лети́м к ми́шке?»", "“Ayiqcha oldiga uchamizmi?”"]] },
+    { "words": [
+        {"w": "фигу́ра", "ipa": "fʲɪˈɡurə", "pos": "n", "uz": "shakl", "ex": "Круг — э́то проста́я *фигу́ра*.", "exUz": "Doira — oddiy shakl.", "pic": "🔷", "g": "f", "pl": "фигу́ры", "near": ["фо́рма"]},
+        {"w": "круг", "ipa": "kruk", "pos": "n", "uz": "doira", "ex": "Со́лнце похо́же на *круг*.", "exUz": "Quyosh doiraga o‘xshaydi.", "pic": "⚪", "g": "m", "pl": "круги́"},
+        {"w": "квадра́т", "ipa": "kvɐˈdrat", "pos": "n", "uz": "kvadrat", "ex": "Нарису́й большо́й *квадра́т*.", "exUz": "Katta kvadrat chiz.", "pic": "⬜", "g": "m", "pl": "квадра́ты"},
+        {"w": "треуго́льник", "ipa": "trʲɪʊˈɡolʲnʲɪk", "pos": "n", "uz": "uchburchak", "ex": "У до́ма кры́ша — *треуго́льник*.", "exUz": "Uyning tomi — uchburchak.", "pic": "🔺", "g": "m", "pl": "треуго́льники"},
+        {"w": "ли́ния", "ipa": "ˈlʲinʲɪjə", "pos": "n", "uz": "chiziq", "ex": "Э́то дли́нная пряма́я *ли́ния*.", "exUz": "Bu uzun to‘g‘ri chiziq.", "pic": "➖", "g": "f", "pl": "ли́нии"},
+        {"w": "у́гол", "ipa": "ˈuɡəɫ", "pos": "n", "uz": "burchak", "ex": "У квадра́та четвёртый *у́гол* здесь.", "exUz": "Kvadratning to‘rtinchi burchagi shu yerda.", "pic": "📐", "g": "m", "pl": "углы́"}
+      ],
+      "story": [["На ка́рте ро́бота круг и треуго́льник.", "Robotning xaritasida doira va uchburchak bor."], ["«Круг — э́то ста́нция», — говори́т он.", "“Doira — bu stansiya”, — deydi u."], ["А что тако́е треуго́льник?", "Uchburchak esa nima?"]] },
+    { "words": [
+        {"w": "ова́л", "ipa": "ɐˈvaɫ", "pos": "n", "uz": "oval", "ex": "Яйцо́ похо́же на *ова́л*.", "exUz": "Tuxum ovalga o‘xshaydi.", "pic": "🥚", "g": "m", "pl": "ова́лы"},
+        {"w": "то́чка", "ipa": "ˈtotɕkə", "pos": "n", "uz": "nuqta", "ex": "На ка́рте кра́сная *то́чка*.", "exUz": "Xaritada qizil nuqta bor.", "pic": "🔴", "g": "f", "pl": "то́чки"},
+        {"w": "фо́рма", "ipa": "ˈformə", "pos": "n", "uz": "shakl, ko‘rinish", "ex": "У э́той коро́бки стра́нная *фо́рма*.", "exUz": "Bu qutining shakli g‘alati.", "g": "f", "pl": "фо́рмы", "near": ["фигу́ра"]},
+        {"w": "сторона́", "ipa": "stərɐˈna", "pos": "n", "uz": "tomon", "ex": "Кака́я *сторона́* дли́нная?", "exUz": "Qaysi tomoni uzun?", "g": "f", "pl": "сто́роны"},
+        {"w": "край", "ipa": "kraj", "pos": "n", "uz": "chet, qirra", "ex": "Вот *край* стола́.", "exUz": "Mana stolning cheti.", "g": "m", "pl": "края́"}
+      ],
+      "story": [["Треуго́льник — э́то гора́!", "Uchburchak — bu tog‘!"], ["На горе́ кра́сная то́чка.", "Tog‘da qizil nuqta bor."], ["То́чка говори́т: «Пип, пип!»", "Nuqta: “Pip, pip!” deydi."]] },
+    { "words": [
+        {"w": "коро́бка", "ipa": "kɐˈropkə", "pos": "n", "uz": "quti", "ex": "Что в э́той коро́бке? Э́то моя́ *коро́бка*!", "exUz": "Bu qutida nima bor? Bu mening qutim!", "pic": "📦", "g": "f", "pl": "коро́бки"},
+        {"w": "я́щик", "ipa": "ˈjaɕːɪk", "pos": "n", "uz": "yashik", "ex": "Игру́шки лежа́т тут, э́то мой *я́щик*.", "exUz": "O‘yinchoqlar shu yerda, bu mening yashigim.", "pic": "🗃️", "g": "m", "pl": "я́щики", "near": ["коро́бка"]},
+        {"w": "клей", "ipa": "klʲej", "pos": "n", "uz": "yelim", "ex": "Мне нужны́ бума́га и *клей*.", "exUz": "Menga qog‘oz va yelim kerak.", "g": "m"},
+        {"w": "но́жницы", "ipa": "ˈnoʐnʲɪtsɨ", "pos": "n", "uz": "qaychi", "ex": "Где мои́ но́вые *но́жницы*?", "exUz": "Yangi qaychim qani?", "pic": "✂️", "g": "pl"},
+        {"w": "кра́ска", "ipa": "ˈkraskə", "pos": "n", "uz": "bo‘yoq", "ex": "На руке́ си́няя *кра́ска*.", "exUz": "Qo‘lda ko‘k bo‘yoq bor.", "pic": "🎨", "g": "f", "pl": "кра́ски"}
+      ],
+      "story": [["Мо́мик берёт клей, но́жницы и бума́гу.", "Momiq yelim, qaychi va qog‘oz oldi."], ["Он де́лает большу́ю раке́ту!", "U katta raketa yasayapti!"], ["Но у раке́ты нет окна́...", "Lekin raketaning derazasi yo‘q..."]] },
+    { "words": [
+        {"w": "рису́нок", "ipa": "rʲɪˈsunək", "pos": "n", "uz": "rasm (chizilgan)", "ex": "Э́то *рису́нок* мое́й сестры́.", "exUz": "Bu singlim chizgan rasm.", "pic": "🖼️", "g": "m", "pl": "рису́нки"},
+        {"w": "карти́на", "ipa": "kɐrˈtʲinə", "pos": "n", "uz": "surat (devordagi)", "ex": "В музе́е ста́рая *карти́на*.", "exUz": "Muzeyda eski surat bor.", "g": "f", "pl": "карти́ны", "near": ["рису́нок"]},
+        {"w": "накле́йка", "ipa": "nɐˈklʲejkə", "pos": "n", "uz": "stiker", "ex": "На тетра́ди но́вая *накле́йка*.", "exUz": "Daftarda yangi stiker bor.", "g": "f", "pl": "накле́йки"},
+        {"w": "пластили́н", "ipa": "pɫəstʲɪˈlʲin", "pos": "n", "uz": "plastilin", "ex": "У меня́ есть зелёный *пластили́н*.", "exUz": "Menda yashil plastilin bor.", "g": "m"},
+        {"w": "мел", "ipa": "mʲeɫ", "pos": "n", "uz": "bo‘r", "ex": "Учи́тель берёт бе́лый *мел*.", "exUz": "O‘qituvchi oq bo‘rni oldi.", "g": "m"}
+      ],
+      "story": [["Ро́бот даёт накле́йку: кру́глое окно́!", "Robot stiker berdi: dumaloq deraza!"], ["Тепе́рь раке́та гото́ва.", "Endi raketa tayyor."], ["Три, два, оди́н...", "Uch, ikki, bir..."]] },
+    { "words": [
+        {"w": "кру́глый", "ipa": "ˈkruɡɫɨj", "pos": "adj", "uz": "dumaloq", "ex": "У меня́ *кру́глый* стол.", "exUz": "Mening stolim dumaloq.", "pic": "🟢"},
+        {"w": "мя́гкий", "ipa": "ˈmʲaxkʲɪj", "pos": "adj", "uz": "yumshoq", "ex": "Мой ми́шка о́чень *мя́гкий*.", "exUz": "Ayiqcham juda yumshoq.", "pic": "🧸"},
+        {"w": "твёрдый", "ipa": "ˈtvʲɵrdɨj", "pos": "adj", "uz": "qattiq", "ex": "Ка́мень большо́й и *твёрдый*.", "exUz": "Tosh katta va qattiq.", "pic": "🪨"},
+        {"w": "о́стрый", "ipa": "ˈostrɨj", "pos": "adj", "uz": "o‘tkir", "ex": "Осторо́жно, нож *о́стрый*!", "exUz": "Ehtiyot bo‘l, pichoq o‘tkir!", "pic": "🔪"},
+        {"w": "лёгкий", "ipa": "ˈlʲɵxkʲɪj", "pos": "adj", "uz": "yengil", "ex": "Ша́рик о́чень *лёгкий*.", "exUz": "Sharcha juda yengil.", "pic": "🪶"}
+      ],
+      "story": [["Ой! Бума́га лёгкая, а ро́бот — нет.", "Voy! Qog‘oz yengil, robot esa yo‘q."], ["Раке́та лежи́т на мя́гкой траве́.", "Raketa yumshoq maysada yotibdi."], ["«Ничего́, — говори́т ро́бот. — Есть ещё змей!»", "“Hechqisi yo‘q, — deydi robot. — Hali varrak bor!”"]] }
+  ]
+}

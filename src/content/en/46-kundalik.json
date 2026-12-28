@@ -1,0 +1,90 @@
+{
+  "id": "kundalik",
+  "level": "A2",
+  "order": 19.01,
+  "title": "Kundalik ishlar",
+  "pic": "⏰",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Ertalab",
+      "words": [
+        {"w": "get dressed", "ipa": "ˌɡet ˈdrest", "pos": "v", "uz": "kiyinmoq", "ex": "I *get dressed* after breakfast.", "exUz": "Nonushtadan keyin kiyinaman.", "pic": "👕", "act": "Ko‘ylak kiygandek qil"},
+        {"w": "shower", "ipa": "ˈʃaʊə", "pos": "n", "uz": "dush", "ex": "I have a *shower* every morning.", "exUz": "Har kuni ertalab dush qabul qilaman.", "pic": "🚿"},
+        {"w": "alarm clock", "ipa": "əˈlɑːm klɒk", "pos": "n", "uz": "budilnik", "ex": "My *alarm clock* is very loud.", "exUz": "Budilnigim juda baland jiringlaydi.", "pic": "⏰"},
+        {"w": "comb", "ipa": "kəʊm", "pos": "n", "uz": "taroq", "ex": "I need a *comb* for my hair.", "exUz": "Sochim uchun taroq kerak.", "pic": "🪮", "hook": "“Koum”: oxirgi b tish orasida qolib ketgan."},
+        {"w": "toothpaste", "ipa": "ˈtuːθpeɪst", "pos": "n", "uz": "tish pastasi", "near": ["toothbrush"], "ex": "This *toothpaste* tastes sweet.", "exUz": "Bu tish pastasi shirin.", "scene": "Cho‘tkaga surtasan va tishingni yuvasan. Bu nima?"},
+        {"w": "routine", "ipa": "ruːˈtiːn", "pos": "n", "uz": "kun tartibi", "ex": "My morning *routine* is simple.", "exUz": "Ertalabki tartibim oddiy.", "scene": "Turaman, yuvinaman, ovqatlanaman, maktabga boraman. Har kuni shunday."}
+      ],
+      "story": [
+        ["Tom has a new alarm clock. It can speak!", "Tomning yangi budilnigi bor. U gapira oladi!"],
+        ["“Get up! Have a shower!” it shouts at six.", "“Tur! Dush qabul qil!” — deb baqiradi u soat oltida."],
+        ["Tom opens one eye. Today is Sunday!", "Tom bitta ko‘zini ochadi. Bugun yakshanba-ku!"]
+      ]
+    },
+    {
+      "title": "Kechasi",
+      "words": [
+        {"w": "go to bed", "ipa": "ˌɡəʊ tə ˈbed", "pos": "v", "uz": "yotmoq (uxlashga)", "ex": "I *go to bed* at nine.", "exUz": "Soat to‘qqizda yotaman.", "pic": "🛏️", "act": "Ko‘rpaga kirgandek qil"},
+        {"w": "fall asleep", "ipa": "ˌfɔːl əˈsliːp", "pos": "v", "uz": "uxlab qolmoq", "near": ["sleep", "nap"], "ex": "I *fall asleep* very quickly.", "exUz": "Men juda tez uxlab qolaman.", "pic": "😴", "act": "Boshingni qo‘lingga qo‘yib, ko‘zingni yum"},
+        {"w": "nap", "ipa": "næp", "pos": "n", "uz": "qisqa uyqu", "near": ["sleep"], "ex": "Grandfather has a *nap* after lunch.", "exUz": "Bobom tushlikdan keyin mizg‘ib oladi.", "scene": "Kunduzi yigirma daqiqa ko‘zini yumib oladi. Bu nima?"},
+        {"w": "blanket", "ipa": "ˈblæŋkɪt", "pos": "n", "uz": "ko‘rpa, adyol", "ex": "This *blanket* is soft and warm.", "exUz": "Bu adyol yumshoq va issiq.", "pic": "🛌"},
+        {"w": "snore", "ipa": "snɔː", "pos": "v", "uz": "xurrak otmoq", "ex": "My father can *snore* like a bear.", "exUz": "Dadam ayiqdek xurrak otadi.", "pic": "💤", "act": "Xurrak ot: xrrr!"},
+        {"w": "nightmare", "ipa": "ˈnaɪtmeə", "pos": "n", "uz": "qo‘rqinchli tush", "ex": "I had a *nightmare* about a big spider.", "exUz": "Tushimga katta o‘rgimchak kirib, qo‘rqdim.", "pic": "👻"}
+      ],
+      "story": [
+        ["Tom puts the clock under his blanket.", "Tom soatni adyol tagiga qo‘yadi."],
+        ["It is dark there. The clock falls asleep.", "U yer qorong‘i. Soat uxlab qoladi."],
+        ["It snores! Now Tom can’t sleep.", "U xurrak otadi! Endi Tom uxlay olmaydi."]
+      ]
+    },
+    {
+      "title": "Tez-tez!",
+      "words": [
+        {"w": "hurry", "ipa": "ˈhʌri", "pos": "v", "uz": "shoshilmoq", "ex": "We must *hurry*, the bus is here.", "exUz": "Shoshilishimiz kerak, avtobus keldi.", "pic": "🏃‍♂️", "act": "Joyingda tez-tez qadam tashla"},
+        {"w": "pack", "ipa": "pæk", "pos": "v", "uz": "yig‘ishtirmoq (sumkani)", "ex": "I *pack* my bag in the evening.", "exUz": "Sumkamni kechqurun yig‘ishtiraman.", "pic": "🎒", "act": "Sumkaga kitob solgandek qil"},
+        {"w": "lock", "ipa": "lɒk", "pos": "v", "uz": "qulflamoq", "ex": "*Lock* the door, please.", "exUz": "Iltimos, eshikni qulfla.", "pic": "🔒", "act": "Kalitni bura"},
+        {"w": "walk the dog", "ipa": "ˌwɔːk ðə ˈdɒɡ", "pos": "v", "uz": "itni sayr qildirmoq", "ex": "I *walk the dog* before school.", "exUz": "Maktabdan oldin itni sayr qildiraman.", "pic": "🐕", "act": "Itni tortib ketayotgandek yur"},
+        {"w": "catch the bus", "ipa": "ˌkætʃ ðə ˈbʌs", "pos": "v", "uz": "avtobusga ulgurmoq", "ex": "I *catch the bus* at eight.", "exUz": "Soat sakkizda avtobusga chiqaman.", "pic": "🚌", "act": "Avtobusga yugur"},
+        {"w": "daily", "ipa": "ˈdeɪli", "pos": "adj", "uz": "kundalik, har kungi", "ex": "This is my *daily* plan.", "exUz": "Bu mening kundalik rejam.", "pic": "📆"}
+      ],
+      "story": [
+        ["On Monday the clock is quiet. Tom wakes up at eight!", "Dushanba kuni soat jim. Tom sakkizda uyg‘onadi!"],
+        ["“Hurry! Pack your bag! Catch the bus!” he tells himself.", "“Tez bo‘l! Sumkangni yig‘! Avtobusga ulgur!” — deydi o‘ziga."],
+        ["He is on the bus now. But where are his shoes?", "Mana, u avtobusda. Lekin tuflisi qani?"]
+      ]
+    },
+    {
+      "title": "Bo‘sh vaqt",
+      "words": [
+        {"w": "chat", "ipa": "tʃæt", "pos": "v", "uz": "suhbatlashmoq", "near": ["talk", "speak"], "ex": "We *chat* after the lesson.", "exUz": "Darsdan keyin gaplashib o‘tiramiz.", "pic": "💬", "act": "Qo‘lingni og‘iz kabi och-yop"},
+        {"w": "hang out", "ipa": "ˌhæŋ ˈaʊt", "pos": "v", "uz": "birga vaqt o‘tkazmoq", "ex": "I *hang out* with my friends.", "exUz": "Do‘stlarim bilan vaqt o‘tkazaman.", "scene": "Uchta do‘st hovlida o‘tirib, gaplashib, kulyapti. Ular nima qilyapti?"},
+        {"w": "feed", "ipa": "fiːd", "pos": "v", "uz": "ovqat bermoq", "ex": "I *feed* our cat at seven.", "exUz": "Soat yettida mushugimizga ovqat beraman.", "pic": "🥣", "act": "Mushukka ovqat bergandek egil"},
+        {"w": "free time", "ipa": "ˌfriː ˈtaɪm", "pos": "n", "uz": "bo‘sh vaqt", "ex": "In my *free time* I draw.", "exUz": "Bo‘sh vaqtimda rasm chizaman.", "scene": "Darslar tugadi, uy vazifasi tayyor. Endi senda nima bor?"},
+        {"w": "go for a walk", "ipa": "ˌɡəʊ fər ə ˈwɔːk", "pos": "v", "uz": "sayrga chiqmoq", "near": ["walk"], "ex": "We *go for a walk* by the river.", "exUz": "Daryo bo‘yida sayrga chiqamiz.", "pic": "🚶", "act": "Joyingda sekin yur"},
+        {"w": "online", "ipa": "ˌɒnˈlaɪn", "pos": "adj", "uz": "onlayn", "ex": "My sister has an *online* lesson.", "exUz": "Opamning onlayn darsi bor.", "pic": "🌐"}
+      ],
+      "story": [
+        ["Tom is in class. He has one slipper and one boot.", "Tom sinfda. Oyog‘ida bitta shippak, bitta etik."],
+        ["His friends giggle. “Nice shoes!”", "Do‘stlari qiqirlaydi. “Zo‘r poyabzal!”"],
+        ["The teacher looks down. She has two different shoes too!", "O‘qituvchi pastga qaraydi. Uning ham ikki xil tuflisi bor!"]
+      ]
+    },
+    {
+      "title": "Vaqt so‘zlari",
+      "words": [
+        {"w": "diary", "ipa": "ˈdaɪəri", "pos": "n", "uz": "kundalik daftar", "near": ["notebook"], "ex": "I write in my *diary* at night.", "exUz": "Kechasi kundaligimga yozaman.", "pic": "📔"},
+        {"w": "timetable", "ipa": "ˈtaɪmteɪbl", "pos": "n", "uz": "dars jadvali", "near": ["calendar"], "ex": "Look at the *timetable*: maths is first.", "exUz": "Jadvalga qara: birinchi matematika.", "pic": "🗓️"},
+        {"w": "on time", "ipa": "ˌɒn ˈtaɪm", "pos": "phr", "uz": "o‘z vaqtida", "near": ["early"], "ex": "She is always *on time*.", "exUz": "U doim o‘z vaqtida keladi.", "scene": "Dars sakkizda. U sakkizda sinfda turibdi."},
+        {"w": "midday", "ipa": "ˌmɪdˈdeɪ", "pos": "n", "uz": "tush payti", "near": ["midnight"], "ex": "It is hot at *midday*.", "exUz": "Tush paytida issiq.", "pic": "🕛"},
+        {"w": "midnight", "ipa": "ˈmɪdnaɪt", "pos": "n", "uz": "yarim tun", "near": ["midday", "night"], "ex": "The city is quiet at *midnight*.", "exUz": "Yarim tunda shahar jimjit.", "pic": "🌃"},
+        {"w": "rarely", "ipa": "ˈreəli", "pos": "adv", "uz": "kamdan-kam", "near": ["never", "sometimes"], "ex": "I *rarely* eat sweets.", "exUz": "Shirinlikni kamdan-kam yeyman.", "scene": "Dadam oyda bir marta kinoga boradi. Ko‘pmi yoki kammi?"}
+      ],
+      "story": [
+        ["In the evening Tom opens his diary.", "Kechqurun Tom kundaligini ochadi."],
+        ["“Dear clock, let us be friends. Wake me at seven.”", "“Aziz soat, kel, do‘st bo‘laylik. Meni yettida uyg‘ot.”"],
+        ["“On time!” says the clock, and it goes to bed too.", "“O‘z vaqtida!” — deydi soat va u ham yotadi."]
+      ]
+    }
+  ]
+}

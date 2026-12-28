@@ -1,0 +1,74 @@
+{
+  "id": "tejash",
+  "level": "B1",
+  "order": 27.10,
+  "title": "Pulni tejash",
+  "pic": "🐷",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Cho‘ntak puli",
+      "words": [
+        {"w": "savings", "ipa": "ˈseɪvɪŋz", "pos": "n", "uz": "jamg‘arma", "ex": "My *savings* are for a new bike.", "exUz": "Jamg‘armam yangi velosiped uchun.", "pic": "💰"},
+        {"w": "pocket money", "ipa": "ˈpɒkɪt mʌni", "pos": "n", "uz": "cho‘ntak puli", "ex": "I get *pocket money* every Monday.", "exUz": "Har dushanba cho‘ntak puli olaman.", "pic": "💵"},
+        {"w": "piggy bank", "ipa": "ˈpɪɡi bæŋk", "pos": "n", "uz": "pulxona (cho‘chqacha idish)", "ex": "My *piggy bank* is nearly full.", "exUz": "Pulxonam deyarli to‘lgan.", "pic": "🐷", "check": "“Pulxona” yoki “kopilka”"},
+        {"w": "coin", "ipa": "kɔɪn", "pos": "n", "uz": "tanga", "ex": "I found an old *coin* in the garden.", "exUz": "Bog‘dan eski tanga topdim.", "pic": "🪙"},
+        {"w": "cash machine", "ipa": "ˈkæʃ məʃiːn", "pos": "n", "uz": "bankomat", "ex": "The *cash machine* is next to the bank.", "exUz": "Bankomat bank yonida.", "pic": "🏧"},
+        {"w": "credit card", "ipa": "ˈkredɪt kɑːd", "pos": "n", "uz": "kredit karta", "near": ["card"], "ex": "Mum pays with a *credit card*.", "exUz": "Oyim kredit karta bilan to‘laydi.", "pic": "💳"}
+      ],
+      "story": [
+        ["Ali wants a guitar. It costs ninety dollars.", "Ali gitara olmoqchi. U to‘qson dollar turadi."],
+        ["He opens his piggy bank: three coins and a button.", "U pulxonasini ochadi: uchta tanga va bitta tugma."],
+        ["“I need a plan,” he says.", "“Menga reja kerak”, — deydi u."]
+      ]
+    },
+    {
+      "title": "Aqlli xarid",
+      "words": [
+        {"w": "bargain", "ipa": "ˈbɑːɡən", "pos": "n", "uz": "arzon (foydali) xarid", "near": ["discount", "sale"], "ex": "These boots are a *bargain*!", "exUz": "Bu etik juda arzonga tushdi!", "pic": "🏷️"},
+        {"w": "refund", "ipa": "ˈriːfʌnd", "pos": "n", "uz": "pulni qaytarish", "ex": "It is broken, I want a *refund*.", "exUz": "U buzuq, pulimni qaytaring.", "pic": "↩️"},
+        {"w": "donate", "ipa": "dəʊˈneɪt", "pos": "v", "uz": "xayriya qilmoq", "near": ["give"], "ex": "We *donate* old toys every year.", "exUz": "Har yili eski o‘yinchoqlarni xayriya qilamiz.", "pic": "🎁"},
+        {"w": "charity", "ipa": "ˈtʃærəti", "pos": "n", "uz": "xayriya", "ex": "The concert money goes to *charity*.", "exUz": "Konsert puli xayriyaga ketadi.", "pic": "🫶"},
+        {"w": "invest", "ipa": "ɪnˈvest", "pos": "v", "uz": "sarmoya kiritmoq", "ex": "They *invest* money in a small farm.", "exUz": "Ular kichik fermaga sarmoya kiritadi.", "pic": "📈"},
+        {"w": "save up", "ipa": "ˌseɪv ˈʌp", "pos": "v", "uz": "pul yig‘moq", "near": ["save"], "ex": "I *save up* for a new phone.", "exUz": "Yangi telefonga pul yig‘yapman.", "pic": "🐖"}
+      ],
+      "story": [
+        ["Ali stops buying sweets. He sells his old scooter.", "Ali shirinlik olmay qo‘ydi. Eski samokatini sotdi."],
+        ["In a month he has sixty dollars. Hooray!", "Bir oyda oltmish dollar yig‘di. Ura!"],
+        ["On the way to the shop he sees a poor old musician.", "Do‘konga ketayotib kambag‘al qari musiqachini ko‘radi."]
+      ]
+    },
+    {
+      "title": "Pul so‘zlari",
+      "words": [
+        {"w": "income", "ipa": "ˈɪnkʌm", "pos": "n", "uz": "daromad", "near": ["salary"], "ex": "Her *income* is higher this year.", "exUz": "Bu yil uning daromadi yuqoriroq.", "pic": "💹"},
+        {"w": "purchase", "ipa": "ˈpɜːtʃəs", "pos": "n", "uz": "xarid", "ex": "Keep the receipt for your *purchase*.", "exUz": "Xaridingning chekini saqla.", "pic": "🛍️"},
+        {"w": "currency", "ipa": "ˈkʌrənsi", "pos": "n", "uz": "pul birligi, valyuta", "near": ["money"], "ex": "What is the *currency* here?", "exUz": "Bu yerning pul birligi nima?", "pic": "💱"},
+        {"w": "tax", "ipa": "tæks", "pos": "n", "uz": "soliq", "ex": "Everyone who works pays *tax*.", "exUz": "Ishlaydigan har bir kishi soliq to‘laydi.", "pic": "🧾"},
+        {"w": "owe", "ipa": "əʊ", "pos": "v", "uz": "qarzdor bo‘lmoq", "near": ["borrow", "lend"], "ex": "I *owe* my sister two dollars.", "exUz": "Opamdan ikki dollar qarzman."},
+        {"w": "interest", "ipa": "ˈɪntrəst", "pos": "n", "uz": "foiz (bank foizi); qiziqish", "near": ["per cent", "hobby"], "ex": "The bank pays *interest* on your savings.", "exUz": "Bank jamg‘armangga foiz to‘laydi.", "pic": "🏦"}
+      ],
+      "story": [
+        ["His guitar is very old and broken.", "Uning gitarasi juda eski va siniq."],
+        ["But his music is wonderful. People stop and listen.", "Lekin kuyi ajoyib. Odamlar to‘xtab tinglaydi."],
+        ["Ali looks at his money. Then at the old man...", "Ali puliga qaraydi. Keyin cholga..."]
+      ]
+    },
+    {
+      "title": "Qimmat yoki arzon?",
+      "words": [
+        {"w": "unnecessary", "ipa": "ʌnˈnesəsəri", "pos": "adj", "uz": "keraksiz", "near": ["useless", "necessary"], "ex": "A second umbrella is *unnecessary*.", "exUz": "Ikkinchi soyabon keraksiz.", "pic": "🙅‍♀️"},
+        {"w": "second-hand", "ipa": "ˌsekənd ˈhænd", "pos": "adj", "uz": "ishlatilgan (birovdan qolgan)", "near": ["old"], "ex": "I bought a *second-hand* bike.", "exUz": "Ishlatilgan velosiped sotib oldim.", "pic": "👕"},
+        {"w": "worth", "ipa": "wɜːθ", "pos": "adj", "uz": "arziydigan, ... turadigan", "near": ["valuable"], "ex": "The museum is *worth* a visit.", "exUz": "Muzeyga borishga arziydi.", "pic": "💎"},
+        {"w": "wealthy", "ipa": "ˈwelθi", "pos": "adj", "uz": "boy, badavlat", "near": ["poor"], "ex": "The *wealthy* man has nine cars.", "exUz": "Boy odamning to‘qqizta mashinasi bor.", "pic": "🤑"},
+        {"w": "poor", "ipa": "pʊə", "pos": "adj", "uz": "kambag‘al", "near": ["wealthy"], "ex": "The *poor* farmer had one goat.", "exUz": "Kambag‘al dehqonning bitta echkisi bor edi.", "pic": "🪙"},
+        {"w": "economical", "ipa": "ˌiːkəˈnɒmɪkl", "pos": "adj", "uz": "tejamkor", "near": ["cheap"], "ex": "Our new lamp is *economical*.", "exUz": "Yangi chirog‘imiz tejamkor.", "pic": "💡"}
+      ],
+      "story": [
+        ["Ali pays a man in a workshop. The guitar is fixed!", "Ali ustaxonadagi odamga pul to‘laydi. Gitara tuzaldi!"],
+        ["“You are kind,” says the man. “I am a guitar teacher.”", "“Mehribonsan, — deydi chol. — Men gitara o‘qituvchisiman”."],
+        ["“I have a second-hand guitar for you and one free lesson a week!”", "“Senga ishlatilgan gitaram bor, haftada bitta bepul dars ham!”"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "xarakter",
+  "level": "A2",
+  "order": 19.09,
+  "title": "Xarakter",
+  "pic": "🦊",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Yomon odatlar",
+      "words": [
+        {"w": "rude", "ipa": "ruːd", "pos": "adj", "uz": "qo‘pol", "near": ["unfriendly"], "ex": "It is *rude* to shout at people.", "exUz": "Odamlarga baqirish — qo‘pollik.", "pic": "😤"},
+        {"w": "selfish", "ipa": "ˈselfɪʃ", "pos": "adj", "uz": "xudbin", "near": ["greedy"], "ex": "Don’t be *selfish*, share the cake.", "exUz": "Xudbin bo‘lma, tortni bo‘lish.", "scene": "Hamma konfetni o‘ziga oldi va hech kimga bermadi. U qanday?"},
+        {"w": "greedy", "ipa": "ˈɡriːdi", "pos": "adj", "uz": "ochko‘z", "near": ["selfish"], "ex": "The *greedy* wolf wants all the meat.", "exUz": "Ochko‘z bo‘ri butun go‘shtni xohlaydi.", "pic": "🐺"},
+        {"w": "stubborn", "ipa": "ˈstʌbən", "pos": "adj", "uz": "qaysar", "ex": "My donkey is very *stubborn*.", "exUz": "Eshagim juda qaysar.", "pic": "🫏"},
+        {"w": "naughty", "ipa": "ˈnɔːti", "pos": "adj", "uz": "sho‘x, to‘polonchi", "ex": "The *naughty* kitten is on the table.", "exUz": "Sho‘x mushukcha stol ustida.", "pic": "😈"},
+        {"w": "bossy", "ipa": "ˈbɒsi", "pos": "adj", "uz": "buyruqboz", "ex": "My sister is *bossy* at home.", "exUz": "Opam uyda hammaga buyruq beradi.", "scene": "“Buni qil! Uni ol! Tez bo‘l!” Kun bo‘yi shunday deydi. U qanday?", "hook": "Boss — boshliq, bossy — o‘zini boshliq tutadigan."}
+      ],
+      "story": [
+        ["There is a new teacher at the forest school: an owl.", "O‘rmon maktabiga yangi o‘qituvchi keldi: boyo‘g‘li."],
+        ["The wolf is greedy. The donkey is stubborn.", "Bo‘ri ochko‘z. Eshak qaysar."],
+        ["“And you?” she asks the fox. The fox only smiles.", "“Sen-chi?” — so‘raydi u tulkidan. Tulki faqat jilmayadi."]
+      ]
+    },
+    {
+      "title": "Yaxshi fazilatlar",
+      "words": [
+        {"w": "hard-working", "ipa": "ˌhɑːd ˈwɜːkɪŋ", "pos": "adj", "uz": "mehnatkash", "ex": "The ant is small but *hard-working*.", "exUz": "Chumoli kichkina, lekin mehnatkash.", "pic": "🐜"},
+        {"w": "talkative", "ipa": "ˈtɔːkətɪv", "pos": "adj", "uz": "gapdon, sergap", "ex": "My *talkative* uncle never stops.", "exUz": "Sergap amakim hech to‘xtamaydi.", "pic": "🦜", "hook": "Talk — gapirmoq, talkative — ko‘p gapiradigan."},
+        {"w": "sociable", "ipa": "ˈsəʊʃəbl", "pos": "adj", "uz": "kirishimli", "near": ["friendly"], "ex": "She is *sociable* and has many friends.", "exUz": "U kirishimli, do‘stlari ko‘p.", "pic": "👯"},
+        {"w": "sensible", "ipa": "ˈsensəbl", "pos": "adj", "uz": "aql bilan ish tutadigan", "near": ["clever", "wise"], "ex": "Be *sensible*, take your coat.", "exUz": "Aqlli bo‘l, paltongni ol.", "scene": "Yomg‘ir yog‘ishi mumkin edi, u soyabon oldi. U qanday bola?"},
+        {"w": "wise", "ipa": "waɪz", "pos": "adj", "uz": "dono", "near": ["clever", "sensible"], "ex": "The *wise* old man knows the answer.", "exUz": "Dono chol javobni biladi.", "pic": "🦉"},
+        {"w": "modest", "ipa": "ˈmɒdɪst", "pos": "adj", "uz": "kamtar", "ex": "He is a champion, but he is *modest*.", "exUz": "U chempion, lekin kamtar.", "scene": "U birinchi o‘rin oldi, lekin maqtanmadi. U qanday?"}
+      ],
+      "story": [
+        ["“Who can find my glasses?” asks the owl.", "“Ko‘zoynagimni kim topadi?” — so‘raydi boyo‘g‘li."],
+        ["The hard-working ant looks everywhere.", "Mehnatkash chumoli hamma yerni qidiradi."],
+        ["The fox says, “I know who has them. It is the donkey!”", "Tulki deydi: “Kimdaligini bilaman. Eshakda!”"]
+      ]
+    },
+    {
+      "title": "Har xil odamlar",
+      "words": [
+        {"w": "optimistic", "ipa": "ˌɒptɪˈmɪstɪk", "pos": "adj", "uz": "yaxshi umidda yuradigan", "near": ["pessimistic"], "ex": "I am *optimistic* about the exam.", "exUz": "Imtihondan umidim katta.", "pic": "🌞"},
+        {"w": "pessimistic", "ipa": "ˌpesɪˈmɪstɪk", "pos": "adj", "uz": "yomonini o‘ylaydigan", "near": ["optimistic"], "ex": "Don’t be so *pessimistic*, we can win.", "exUz": "Umidsiz bo‘laverma, yuta olamiz.", "pic": "🌧️"},
+        {"w": "moody", "ipa": "ˈmuːdi", "pos": "adj", "uz": "kayfiyati tez o‘zgaradigan", "ex": "He is *moody* in the morning.", "exUz": "Ertalab uning kayfiyati tez o‘zgaradi.", "scene": "Hozir kulyapti, bir daqiqadan keyin qovog‘i soliq. U qanday?"},
+        {"w": "clumsy", "ipa": "ˈklʌmzi", "pos": "adj", "uz": "qo‘pol harakatli, beso‘naqay", "ex": "The *clumsy* bear falls on the cake.", "exUz": "Beso‘naqay ayiq tortning ustiga yiqiladi.", "pic": "🐻"},
+        {"w": "forgetful", "ipa": "fəˈɡetfl", "pos": "adj", "uz": "unutuvchan", "ex": "My *forgetful* grandfather looks for his hat.", "exUz": "Unutuvchan bobom shlyapasini qidiryapti.", "pic": "🤔", "hook": "Forget — unutmoq."},
+        {"w": "impatient", "ipa": "ɪmˈpeɪʃnt", "pos": "adj", "uz": "sabrsiz", "ex": "The *impatient* driver shouts.", "exUz": "Sabrsiz haydovchi baqiradi.", "scene": "Navbatda ikki daqiqa turib, “Tezroq!” deydi. U qanday?"}
+      ],
+      "story": [
+        ["The donkey is very sad. “I am clumsy, but I am not bad!”", "Eshak juda xafa. “Men beso‘naqayman, lekin yomon emasman!”"],
+        ["The owl is wise. She looks at the fox’s bag.", "Boyo‘g‘li dono. U tulkining sumkasiga qaraydi."],
+        ["“What do you have there, my friend?”", "“U yerda nima bor, do‘stim?”"]
+      ]
+    },
+    {
+      "title": "O‘zini tutish",
+      "words": [
+        {"w": "behave", "ipa": "bɪˈheɪv", "pos": "v", "uz": "o‘zini tutmoq", "ex": "*Behave* well at the museum.", "exUz": "Muzeyda o‘zingni yaxshi tut.", "scene": "Mehmonda jim o‘tirib, “rahmat” deding. O‘zingni yaxshi nima qilding?", "act": "Qo‘lingni tizzangga qo‘yib, to‘g‘ri o‘tir"},
+        {"w": "boast", "ipa": "bəʊst", "pos": "v", "uz": "maqtanmoq", "ex": "He likes to *boast* about his car.", "exUz": "U mashinasi bilan maqtanishni yaxshi ko‘radi.", "pic": "🦚"},
+        {"w": "obey", "ipa": "əˈbeɪ", "pos": "v", "uz": "itoat qilmoq, gapga kirmoq", "ex": "My dog can *obey* ten words.", "exUz": "Itim o‘nta buyruqqa itoat qiladi.", "pic": "🐕‍🦺"},
+        {"w": "admire", "ipa": "ədˈmaɪə", "pos": "v", "uz": "havas bilan qaramoq, qoyil qolmoq", "ex": "I *admire* brave firefighters.", "exUz": "Jasur o‘t o‘chiruvchilarga qoyilman.", "pic": "🤩"},
+        {"w": "tell the truth", "ipa": "ˌtel ðə ˈtruːθ", "pos": "v", "uz": "rostini aytmoq", "ex": "Always *tell the truth*.", "exUz": "Doim rostini ayt.", "scene": "Piyolani sen sindirding va “Bu men edim” deding. Nima qilding?"},
+        {"w": "pretend", "ipa": "prɪˈtend", "pos": "v", "uz": "o‘zini ... qilib ko‘rsatmoq", "ex": "Let us *pretend* we are lions.", "exUz": "Kel, sher bo‘lib o‘ynaymiz.", "pic": "🦁", "act": "O‘zingni uxlayotgan qilib ko‘rsat"}
+      ],
+      "story": [
+        ["“Tell the truth,” says the owl quietly.", "“Rostini ayt”, — deydi boyo‘g‘li sekin."],
+        ["The fox opens the bag. There are no glasses, only flowers.", "Tulki sumkani ochadi. Ko‘zoynak yo‘q, faqat gullar bor."],
+        ["“They are for you. Today is your birthday.”", "“Bular sizga. Bugun tug‘ilgan kuningiz.”"]
+      ]
+    },
+    {
+      "title": "Ichki kuch",
+      "words": [
+        {"w": "character", "ipa": "ˈkærəktə", "pos": "n", "uz": "xarakter, fe’l", "near": ["personality"], "ex": "She has a strong *character*.", "exUz": "Uning xarakteri kuchli.", "scene": "Kim mehribon, kim qaysar, kim quvnoq. Bularning hammasi odamning nimasi?"},
+        {"w": "personality", "ipa": "ˌpɜːsəˈnæləti", "pos": "n", "uz": "shaxsiyat", "near": ["character"], "ex": "He has a warm *personality*.", "exUz": "U iliq shaxsiyatli odam.", "scene": "O‘ylashi, gapirishi, kulishi: har bir odamni boshqalardan ajratadigan narsa."},
+        {"w": "strength", "ipa": "streŋθ", "pos": "n", "uz": "kuch, kuchli tomon", "near": ["weakness", "power"], "ex": "Reading is my *strength*.", "exUz": "O‘qish — mening kuchli tomonim.", "pic": "💪"},
+        {"w": "weakness", "ipa": "ˈwiːknəs", "pos": "n", "uz": "zaif tomon", "near": ["strength"], "ex": "Chocolate is my *weakness*.", "exUz": "Shokolad — mening zaif tomonim.", "pic": "🍫"},
+        {"w": "manners", "ipa": "ˈmænəz", "pos": "n", "uz": "odob", "ex": "Good *manners* are free.", "exUz": "Odob — tekin narsa.", "pic": "🎩"},
+        {"w": "talent", "ipa": "ˈtælənt", "pos": "n", "uz": "iste’dod", "ex": "You have a *talent* for music.", "exUz": "Senda musiqaga iste’dod bor.", "pic": "🌟"}
+      ],
+      "story": [
+        ["“So where are my glasses?” The ant laughs.", "“Unda ko‘zoynagim qani?” Chumoli kuladi."],
+        ["They are on the owl’s head!", "U boyo‘g‘lining boshida ekan!"],
+        ["“Good manners start with me,” she says. “Sorry, fox!”", "“Odob mendan boshlansin, — deydi u. — Kechir, tulki!”"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "meva-sabzavot",
+  "level": "A1",
+  "order": 11.1,
+  "title": "Meva va sabzavotlar",
+  "pic": "🍍",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Shirin mevalar",
+      "words": [
+        {"w": "orange", "ipa": "ˈɒrɪndʒ", "pos": "n", "uz": "apelsin", "ex": "I eat an *orange* every morning.", "exUz": "Men har kuni ertalab apelsin yeyman.", "pic": "🍊", "hook": "Orange — ham meva, ham rang. Meva o‘z rangida!"},
+        {"w": "pineapple", "ipa": "ˈpaɪnæpl", "pos": "n", "uz": "ananas", "ex": "This *pineapple* is very sweet.", "exUz": "Bu ananas juda shirin.", "pic": "🍍", "hook": "Pine + apple: ignabargli “olma”. Usti tikanli!"},
+        {"w": "mango", "ipa": "ˈmæŋɡəʊ", "pos": "n", "uz": "mango", "ex": "The *mango* is yellow and sweet.", "exUz": "Mango sariq va shirin.", "pic": "🥭", "hook": "“Mango” — ikkala tilda ham bir xil."},
+        {"w": "melon", "ipa": "ˈmelən", "pos": "n", "uz": "qovun", "ex": "We have a big *melon*.", "exUz": "Bizda katta qovun bor.", "pic": "🍈", "hook": "Watermelon — suvli qovun, melon — oddiy qovun."},
+        {"w": "plum", "ipa": "plʌm", "pos": "n", "uz": "olxo‘ri", "ex": "The *plum* is small and purple.", "exUz": "Olxo‘ri kichkina va binafsharang.", "scene": "Kichkina, binafsharang, ichida danagi bor meva. Bu nima?", "hook": "“Plam!” — olxo‘ri suvga tushib ketdi."},
+        {"w": "apricot", "ipa": "ˈeɪprɪkɒt", "pos": "n", "uz": "o‘rik", "ex": "I like this *apricot* juice.", "exUz": "Menga bu o‘rik sharbati yoqadi.", "scene": "Bahorda gullaydi, yozda sariq meva beradi. Quritsang, turshak bo‘ladi. Bu nima?", "hook": "“Eyprikot”: aprel oyida gullaydigan daraxt."}
+      ],
+      "story": [
+        ["Momiq has a shop. It is a fruit shop!", "Momiqning do‘koni bor. Bu meva do‘koni!"],
+        ["He has one pineapple, two melons and ten plums.", "Unda bitta ananas, ikkita qovun va o‘nta olxo‘ri bor."],
+        ["“Good morning! I want a mango,” says Laylo.", "“Xayrli tong! Menga mango kerak”, — deydi Laylo."],
+        ["Momiq looks in the box. The mango is not there!", "Momiq qutiga qaraydi. Mango u yerda yo‘q!"]
+      ]
+    },
+    {
+      "title": "Yana mevalar",
+      "words": [
+        {"w": "kiwi", "ipa": "ˈkiːwiː", "pos": "n", "uz": "kivi", "ex": "The *kiwi* is brown and green.", "exUz": "Kivi jigarrang va yashil.", "pic": "🥝"},
+        {"w": "coconut", "ipa": "ˈkəʊkənʌt", "pos": "n", "uz": "kokos yong‘og‘i", "ex": "The monkey has a *coconut*.", "exUz": "Maymunda kokos yong‘og‘i bor.", "pic": "🥥", "hook": "Coco + nut: nut — yong‘oq."},
+        {"w": "avocado", "ipa": "ˌævəˈkɑːdəʊ", "pos": "n", "uz": "avokado", "ex": "I eat *avocado* with bread.", "exUz": "Men avokadoni non bilan yeyman.", "pic": "🥑"},
+        {"w": "blueberry", "ipa": "ˈbluːbəri", "pos": "n", "uz": "ko‘k chernika", "ex": "One *blueberry* is very small.", "exUz": "Bitta chernika juda kichkina.", "pic": "🫐", "hook": "Blue — ko‘k, berry — rezavor meva."},
+        {"w": "raspberry", "ipa": "ˈrɑːzbəri", "pos": "n", "uz": "malina", "ex": "A bear can eat this *raspberry*.", "exUz": "Ayiq bu malinani yeyishi mumkin.", "scene": "Ayiq yaxshi ko‘radigan qizil, yumshoq rezavor meva. Bu nima?", "hook": "“Razberi”: p harfi o‘qilmaydi, ayiq uni ham yeb qo‘ygan!"},
+        {"w": "pomegranate", "ipa": "ˈpɒmɪɡrænɪt", "pos": "n", "uz": "anor", "ex": "This *pomegranate* is red and big.", "exUz": "Bu anor qizil va katta.", "scene": "Ichida yuzlab qizil donasi bor meva. Boshida toji ham bor. Bu nima?", "hook": "Ichi donaga to‘la, nomi ham harfga to‘la!"}
+      ],
+      "story": [
+        ["“Where is my mango?” says Momiq.", "“Mening mangom qani?” — deydi Momiq."],
+        ["The kiwi is here. The coconut is here.", "Kivi shu yerda. Kokos shu yerda."],
+        ["But look! There is a small door under the table!", "Lekin qara! Stol tagida kichkina eshik bor!"],
+        ["The door is open.", "Eshik ochiq."]
+      ]
+    },
+    {
+      "title": "Sabzavotlar",
+      "words": [
+        {"w": "vegetable", "ipa": "ˈvedʒtəbl", "pos": "n", "uz": "sabzavot", "ex": "Eat one *vegetable* every day.", "exUz": "Har kuni bitta sabzavot ye.", "pic": "🥕🥒", "hook": "“Vejtabl”: veg — yashil, foydali narsa."},
+        {"w": "cabbage", "ipa": "ˈkæbɪdʒ", "pos": "n", "uz": "karam", "ex": "The rabbit likes *cabbage*.", "exUz": "Quyon karamni yaxshi ko‘radi.", "scene": "Qatma-qat barglardan iborat yumaloq sabzavot. Quyon uni yaxshi ko‘radi. Bu nima?", "hook": "“Kebij”: karam yuz qavat kiyim kiygan."},
+        {"w": "corn", "ipa": "kɔːn", "pos": "n", "uz": "makkajo‘xori", "ex": "The *corn* is yellow and hot.", "exUz": "Makkajo‘xori sariq va issiq.", "pic": "🌽", "hook": "Popcorn — “pop” etib yorilgan corn!"},
+        {"w": "pepper", "ipa": "ˈpepə", "pos": "n", "uz": "qalampir", "ex": "This red *pepper* is hot!", "exUz": "Bu qizil qalampir achchiq!", "pic": "🫑", "hook": "“Pepa” desang, burning achishadi."},
+        {"w": "garlic", "ipa": "ˈɡɑːlɪk", "pos": "n", "uz": "sarimsoq", "ex": "Mother cooks fish with *garlic*.", "exUz": "Onam baliqni sarimsoq bilan pishiradi.", "pic": "🧄"},
+        {"w": "mushroom", "ipa": "ˈmʌʃrʊm", "pos": "n", "uz": "qo‘ziqorin", "ex": "The hedgehog has a *mushroom*.", "exUz": "Tipratikanda qo‘ziqorin bor.", "pic": "🍄", "hook": "Mush + room: qo‘ziqorin soyabon tagidagi xonaga o‘xshaydi."}
+      ],
+      "story": [
+        ["Momiq goes in. It is dark.", "Momiq ichkariga kiradi. U yer qorong‘i."],
+        ["He sees a corn, a cabbage and a red mushroom.", "U makkajo‘xori, karam va qizil qo‘ziqorinni ko‘radi."],
+        ["The mushroom is a lamp! It is near a small bed.", "Qo‘ziqorin chiroq ekan! U kichkina karavot yonida."],
+        ["Who sleeps here?", "Bu yerda kim uxlaydi?"]
+      ]
+    },
+    {
+      "title": "Bog‘dan",
+      "words": [
+        {"w": "pumpkin", "ipa": "ˈpʌmpkɪn", "pos": "n", "uz": "oshqovoq", "ex": "The *pumpkin* is very big.", "exUz": "Oshqovoq juda katta.", "pic": "🎃", "hook": "“Pampkin”: pufakdek shishgan qovoq."},
+        {"w": "broccoli", "ipa": "ˈbrɒkəli", "pos": "n", "uz": "brokkoli", "ex": "My sister eats *broccoli*.", "exUz": "Singlim brokkoli yeydi.", "pic": "🥦"},
+        {"w": "lettuce", "ipa": "ˈletɪs", "pos": "n", "uz": "salat bargi", "ex": "The turtle eats green *lettuce*.", "exUz": "Toshbaqa yashil salat bargini yeydi.", "pic": "🥬", "hook": "“Letis”: let us — “bizga ber!” deydi toshbaqa."},
+        {"w": "beans", "ipa": "biːnz", "pos": "n", "uz": "loviya", "ex": "I like rice and *beans*.", "exUz": "Men guruch va loviyani yaxshi ko‘raman.", "pic": "🫘"},
+        {"w": "peas", "ipa": "piːz", "pos": "n", "uz": "no‘xat", "ex": "The *peas* are small and round.", "exUz": "No‘xat kichkina va dumaloq.", "pic": "🫛", "hook": "“Piiz”: please ham “iz” bilan tugaydi. Peas, please!"},
+        {"w": "radish", "ipa": "ˈrædɪʃ", "pos": "n", "uz": "rediska", "ex": "This *radish* is red and white.", "exUz": "Bu rediska qizil va oq.", "scene": "Usti qizil, ichi oppoq, tishlasang qarsillaydi. Bu nima?"}
+      ],
+      "story": [
+        ["A small hedgehog is in the bed. He is sad.", "Karavotda kichkina tipratikan yotibdi. U xafa."],
+        ["“I want food,” he says. “I do not like broccoli.”", "“Menga ovqat kerak, — deydi u. — Brokkoli menga yoqmaydi”."],
+        ["“And peas? And beans?” says Momiq.", "“No‘xat-chi? Loviya-chi?” — deydi Momiq."],
+        ["“No. I like one sweet yellow fruit...”", "“Yo‘q. Menga bitta shirin sariq meva yoqadi...”"]
+      ]
+    },
+    {
+      "title": "Qanday yeymiz?",
+      "words": [
+        {"w": "peel", "ipa": "piːl", "pos": "v", "uz": "po‘stini archmoq", "ex": "I *peel* the orange.", "exUz": "Men apelsinning po‘stini archaman.", "scene": "Banan yemoqchisan. Avval po‘stini nima qilasan?", "act": "Bananni archgandek qil"},
+        {"w": "pick", "ipa": "pɪk", "pos": "v", "uz": "termoq, uzmoq", "ex": "We *pick* apples in autumn.", "exUz": "Biz kuzda olma teramiz.", "scene": "Daraxtda pishgan olmalar bor. Ularni savatga solish uchun nima qilasan?", "act": "Daraxtdan olma uzgandek qil"},
+        {"w": "bite", "ipa": "baɪt", "pos": "v", "uz": "tishlamoq", "ex": "Do not *bite* the lemon!", "exUz": "Limonni tishlama!", "scene": "Olmani og‘zingga olib bording. Endi tishlaring nima qiladi?", "act": "Olmani tishlagandek qil"},
+        {"w": "mix", "ipa": "mɪks", "pos": "v", "uz": "aralashtirmoq", "ex": "*Mix* the milk and the eggs.", "exUz": "Sut va tuxumni aralashtir.", "scene": "Idishga sut va tuxum quyding. Qoshiq bilan nima qilasan?", "act": "Qozon kovlagandek qo‘lingni aylantir"},
+        {"w": "ripe", "ipa": "raɪp", "pos": "adj", "uz": "pishgan", "near": ["cooked"], "ex": "The banana is yellow. It is *ripe*.", "exUz": "Banan sariq. U pishgan.", "scene": "Yashil o‘rik nordon. Sariq o‘rik shirin, chunki u qanday?"},
+        {"w": "juicy", "ipa": "ˈdʒuːsi", "pos": "adj", "uz": "sersuv", "ex": "This peach is very *juicy*.", "exUz": "Bu shaftoli juda sersuv.", "scene": "Shaftolini tishlading, suvi qo‘lingga oqdi. U qanday ekan?", "hook": "Juice — sharbat, juicy — sharbatga to‘la."}
+      ],
+      "story": [
+        ["“I know!” says Momiq. “It is ripe and juicy. It is my mango!”", "“Bilaman! — deydi Momiq. — U pishgan va sersuv. Bu mening mangom!”"],
+        ["“Sorry,” the hedgehog says. “I love mangoes so much.”", "“Kechir, — deydi tipratikan. — Mangoni juda yaxshi ko‘raman”."],
+        ["“It is okay. We can peel it and eat together.”", "“Mayli. Uni birga archib yeymiz”."],
+        ["But Laylo is in the shop. She wants the mango too!", "Lekin Laylo do‘konda. Mango unga ham kerak!"]
+      ]
+    },
+    {
+      "title": "Dasturxonda",
+      "words": [
+        {"w": "bowl", "ipa": "bəʊl", "pos": "n", "uz": "kosa", "near": ["cup", "plate"], "ex": "The soup is in the *bowl*.", "exUz": "Sho‘rva kosada.", "pic": "🥣", "hook": "“Boul”: ball kabi dumaloq idish."},
+        {"w": "basket", "ipa": "ˈbɑːskɪt", "pos": "n", "uz": "savat", "ex": "There are ten apples in the *basket*.", "exUz": "Savatda o‘nta olma bor.", "pic": "🧺", "hook": "Basketball — savatga to‘p tashlash o‘yini!"},
+        {"w": "salad", "ipa": "ˈsæləd", "pos": "n", "uz": "salat", "ex": "I make a *salad* with tomatoes.", "exUz": "Men pomidorli salat tayyorlayman.", "pic": "🥗"},
+        {"w": "jam", "ipa": "dʒæm", "pos": "n", "uz": "murabbo", "ex": "I like bread and *jam*.", "exUz": "Men non va murabboni yaxshi ko‘raman.", "scene": "Mevani shakar bilan qaynatib, bankaga solishdi. Choy bilan yeysan. Bu nima?", "hook": "“Jem” — bizda ham shunday deymiz."},
+        {"w": "pie", "ipa": "paɪ", "pos": "n", "uz": "pirog", "ex": "Grandmother makes an apple *pie*.", "exUz": "Buvim olmali pirog pishiradi.", "pic": "🥧"},
+        {"w": "snack", "ipa": "snæk", "pos": "n", "uz": "yengil yegulik", "ex": "A banana is a good *snack*.", "exUz": "Banan yaxshi yegulik.", "scene": "Tushlikkacha hali uzoq. Bitta olma yeb olding. Bu nima bo‘ldi?"}
+      ],
+      "story": [
+        ["“Let’s make a fruit salad!” says Momiq.", "“Keling, mevali salat tayyorlaymiz!” — deydi Momiq."],
+        ["Laylo has a big bowl. The hedgehog has a basket.", "Layloda katta kosa bor. Tipratikanda savat bor."],
+        ["They mix the mango, the kiwi and the plums.", "Ular mango, kivi va olxo‘rini aralashtiradi."],
+        ["“One more thing,” says the hedgehog. “My secret seed!”", "“Yana bir narsa, — deydi tipratikan. — Mening sirli urug‘im!”"]
+      ]
+    },
+    {
+      "title": "Mazasi qanday?",
+      "words": [
+        {"w": "tasty", "ipa": "ˈteɪsti", "pos": "adj", "uz": "mazali", "near": ["delicious", "sweet"], "ex": "The pie is hot and *tasty*.", "exUz": "Pirog issiq va mazali.", "scene": "Bir tishlading va “mmm!” deding. Ovqat qanday ekan?"},
+        {"w": "crunchy", "ipa": "ˈkrʌntʃi", "pos": "adj", "uz": "qarsildoq", "ex": "A carrot is *crunchy*.", "exUz": "Sabzi qarsildoq bo‘ladi.", "scene": "Sabzini tishlasang, “qars-qurs” qiladi. U qanday?", "hook": "“Kranch-kranch” — sabzi yegan quyonning ovozi."},
+        {"w": "seed", "ipa": "siːd", "pos": "n", "uz": "urug‘", "ex": "This small *seed* is a tree.", "exUz": "Bu kichkina urug‘ — bo‘lajak daraxt.", "pic": "🌱", "hook": "“Siid”: urug‘ yerda sit — o‘tiradi."},
+        {"w": "eggplant", "ipa": "ˈeɡplɑːnt", "pos": "n", "uz": "baqlajon", "syn": ["aubergine"], "ex": "The *eggplant* is long and purple.", "exUz": "Baqlajon uzun va binafsharang.", "pic": "🍆", "hook": "Egg + plant: birinchi baqlajonlar tuxumdek oq bo‘lgan."}
+      ],
+      "story": [
+        ["The salad is very tasty. The nuts are crunchy.", "Salat juda mazali. Yong‘oqlar qarsillaydi."],
+        ["The seed is in a cup with water.", "Urug‘ suvli piyolada turibdi."],
+        ["Good morning! What is this? A big tree is in the shop!", "Xayrli tong! Bu nima? Do‘konda katta daraxt turibdi!"],
+        ["The tree has a hundred mangoes. Thank you, little seed!", "Daraxtda yuzta mango bor. Rahmat, kichkina urug‘!"]
+      ]
+    }
+  ]
+}

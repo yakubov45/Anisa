@@ -15,7 +15,11 @@
         {"w": "goat", "ipa": "ɡəʊt", "pos": "n", "uz": "echki", "ex": "The *goat* is on the mountain.", "exUz": "Echki tog‘da.", "pic": "🐐"},
         {"w": "hen", "ipa": "hen", "pos": "n", "uz": "tovuq", "ex": "The *hen* has six eggs.", "exUz": "Tovuqning oltita tuxumi bor.", "pic": "🐔"}
       ],
-      "story": [] },
+      "story": [
+        ["The dog, the cow and the hen have a school.", "It, sigir va tovuqning maktabi bor."],
+        ["The cat is the teacher.", "Mushuk — o‘qituvchi."],
+        ["“Today we say meow,” she says.", "“Bugun “miyov” deymiz”, — deydi u."]
+      ] },
     { "words": [
         {"w": "duck", "ipa": "dʌk", "pos": "n", "uz": "o‘rdak", "ex": "The *duck* is on the lake.", "exUz": "O‘rdak ko‘lda.", "pic": "🦆"},
         {"w": "rabbit", "ipa": "ˈræbɪt", "pos": "n", "uz": "quyon", "ex": "The *rabbit* has long ears.", "exUz": "Quyonning quloqlari uzun.", "pic": "🐇"},
@@ -25,7 +29,11 @@
         {"w": "lion", "ipa": "ˈlaɪən", "pos": "n", "uz": "sher", "ex": "The *lion* is very strong.", "exUz": "Sher juda kuchli.", "pic": "🦁"},
         {"w": "tiger", "ipa": "ˈtaɪɡə", "pos": "n", "uz": "yo‘lbars", "ex": "The *tiger* is orange and black.", "exUz": "Yo‘lbars to‘q sariq va qora.", "pic": "🐯"}
       ],
-      "story": [] },
+      "story": [
+        ["The lion can’t say it. He is sad.", "Sher buni ayta olmaydi. U xafa."],
+        ["The little mouse helps him.", "Kichkina sichqon unga yordam beradi."],
+        ["“Meow!” says the lion. All the animals run away!", "“Miyov!” — deydi sher. Hamma hayvon qochib ketadi!"]
+      ] },
     { "words": [
         {"w": "bear", "ipa": "beə", "pos": "n", "uz": "ayiq", "ex": "The *bear* sleeps in winter.", "exUz": "Ayiq qishda uxlaydi.", "pic": "🐻"},
         {"w": "wolf", "ipa": "wʊlf", "pos": "n", "uz": "bo‘ri", "ex": "The *wolf* lives in the forest.", "exUz": "Bo‘ri o‘rmonda yashaydi.", "pic": "🐺"},
@@ -34,7 +42,11 @@
         {"w": "monkey", "ipa": "ˈmʌŋki", "pos": "n", "uz": "maymun", "ex": "The *monkey* climbs a tree.", "exUz": "Maymun daraxtga chiqadi.", "pic": "🐒"},
         {"w": "giraffe", "ipa": "dʒəˈrɑːf", "pos": "n", "uz": "jirafa", "ex": "The *giraffe* is very tall.", "exUz": "Jirafa juda baland.", "pic": "🦒"}
       ],
-      "story": [] },
+      "story": [
+        ["Only the elephant and the giraffe stay.", "Faqat fil bilan jirafa qoladi."],
+        ["“You are good, lion. But we are very small!”", "“Yaxshi aytding, sher. Lekin biz juda kichkinamiz!”"],
+        ["The monkey laughs on a tree.", "Maymun daraxtda kuladi."]
+      ] },
     { "words": [
         {"w": "zebra", "ipa": "ˈzebrə", "pos": "n", "uz": "zebra", "ex": "The *zebra* is black and white.", "exUz": "Zebra qora va oq.", "pic": "🦓"},
         {"w": "snake", "ipa": "sneɪk", "pos": "n", "uz": "ilon", "ex": "The *snake* is very long.", "exUz": "Ilon juda uzun.", "pic": "🐍"},
@@ -43,7 +55,11 @@
         {"w": "bee", "ipa": "biː", "pos": "n", "uz": "asalari", "ex": "The *bee* makes honey.", "exUz": "Asalari asal tayyorlaydi.", "pic": "🐝"},
         {"w": "ant", "ipa": "ænt", "pos": "n", "uz": "chumoli", "ex": "The *ant* is very strong.", "exUz": "Chumoli juda kuchli.", "pic": "🐜"}
       ],
-      "story": [] },
+      "story": [
+        ["The turtle comes to school. The lesson is over!", "Toshbaqa maktabga keladi. Dars tugab bo‘lgan!"],
+        ["“I am always late,” it says.", "“Men doim kech qolaman”, — deydi u."],
+        ["“Come with me,” says the zebra. “I am fast.”", "“Men bilan yur, — deydi zebra. — Men tezman”."]
+      ] },
     { "words": [
         {"w": "butterfly", "ipa": "ˈbʌtəflaɪ", "pos": "n", "uz": "kapalak", "ex": "The *butterfly* is on a flower.", "exUz": "Kapalak gul ustida.", "pic": "🦋"},
         {"w": "spider", "ipa": "ˈspaɪdə", "pos": "n", "uz": "o‘rgimchak", "ex": "A *spider* has eight legs.", "exUz": "O‘rgimchakning sakkizta oyog‘i bor.", "pic": "🕷️"},
@@ -52,7 +68,11 @@
         {"w": "penguin", "ipa": "ˈpeŋɡwɪn", "pos": "n", "uz": "pingvin", "ex": "A *penguin* can not fly.", "exUz": "Pingvin ucha olmaydi.", "pic": "🐧"},
         {"w": "dolphin", "ipa": "ˈdɒlfɪn", "pos": "n", "uz": "delfin", "ex": "The *dolphin* lives in the sea.", "exUz": "Delfin dengizda yashaydi.", "pic": "🐬"}
       ],
-      "story": [] },
+      "story": [
+        ["At night the owl is the teacher.", "Kechasi boyo‘g‘li o‘qituvchi."],
+        ["The dolphin and the penguin learn to fly.", "Delfin va pingvin uchishni o‘rganadi."],
+        ["They can’t fly, but they are very happy!", "Ular ucha olmaydi, lekin juda xursand!"]
+      ] },
     { "words": [
         {"w": "whale", "ipa": "weɪl", "pos": "n", "uz": "kit", "ex": "The *whale* is very big.", "exUz": "Kit juda katta.", "pic": "🐋"},
         {"w": "shark", "ipa": "ʃɑːk", "pos": "n", "uz": "akula", "ex": "The *shark* has many teeth.", "exUz": "Akulaning tishi ko‘p.", "pic": "🦈"},

@@ -1,0 +1,90 @@
+{
+  "id": "tarix",
+  "level": "B1",
+  "order": 27.15,
+  "title": "Tarix",
+  "pic": "🏺",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Qadim zamonlar",
+      "words": [
+        {"w": "century", "ipa": "ˈsentʃəri", "pos": "n", "uz": "asr", "near": ["era"], "ex": "A *century* is a hundred years.", "exUz": "Bir asr — yuz yil.", "pic": "💯"},
+        {"w": "ancient", "ipa": "ˈeɪnʃənt", "pos": "adj", "uz": "qadimgi", "near": ["old", "historical"], "ex": "Samarkand is an *ancient* city.", "exUz": "Samarqand — qadimgi shahar.", "pic": "🏛️"},
+        {"w": "empire", "ipa": "ˈempaɪə", "pos": "n", "uz": "imperiya", "near": ["kingdom"], "ex": "The *empire* had a million soldiers.", "exUz": "Imperiyaning million askari bor edi.", "pic": "🗺️"},
+        {"w": "king", "ipa": "kɪŋ", "pos": "n", "uz": "qirol, podshoh", "near": ["queen", "emperor"], "ex": "The *king* lives in a palace.", "exUz": "Podshoh saroyda yashaydi.", "pic": "🤴"},
+        {"w": "queen", "ipa": "kwiːn", "pos": "n", "uz": "malika, qirolicha", "near": ["king"], "ex": "The *queen* has a gold crown.", "exUz": "Qirolichaning oltin toji bor.", "pic": "👸"},
+        {"w": "emperor", "ipa": "ˈempərə", "pos": "n", "uz": "imperator", "near": ["king"], "ex": "The *emperor* built a long wall.", "exUz": "Imperator uzun devor qurdirgan.", "pic": "👑"}
+      ],
+      "story": [
+        ["Ali’s school visits an ancient city in the desert.", "Alining maktabi cho‘ldagi qadimgi shaharga boradi."],
+        ["“A king lost his crown here,” says the guide.", "“Bu yerda bir podshoh tojini yo‘qotgan”, — deydi gid."],
+        ["Ali sits on a stone. It moves!", "Ali toshga o‘tiradi. Tosh qimirlaydi!"]
+      ]
+    },
+    {
+      "title": "Jang maydonida",
+      "words": [
+        {"w": "war", "ipa": "wɔː", "pos": "n", "uz": "urush", "near": ["battle", "peace"], "ex": "Nobody wins in a *war*.", "exUz": "Urushda hech kim yutmaydi.", "pic": "🕊️"},
+        {"w": "battle", "ipa": "ˈbætl", "pos": "n", "uz": "jang", "near": ["war"], "ex": "The *battle* was long and hard.", "exUz": "Jang uzoq va og‘ir bo‘ldi.", "pic": "⚔️"},
+        {"w": "army", "ipa": "ˈɑːmi", "pos": "n", "uz": "qo‘shin, armiya", "near": ["soldier"], "ex": "His *army* crossed the river at night.", "exUz": "Qo‘shini daryodan kechasi o‘tdi.", "pic": "🪖"},
+        {"w": "sword", "ipa": "sɔːd", "pos": "n", "uz": "qilich", "ex": "The old *sword* is in the museum.", "exUz": "Eski qilich muzeyda.", "pic": "🗡️", "hook": "“Sord”: w harfi qinida qolgan."},
+        {"w": "shield", "ipa": "ʃiːld", "pos": "n", "uz": "qalqon", "ex": "He holds a round *shield*.", "exUz": "U dumaloq qalqon ushlab turibdi.", "pic": "🛡️"},
+        {"w": "armour", "ipa": "ˈɑːmə", "pos": "n", "uz": "sovut", "syn": ["armor"], "ex": "The *armour* is very heavy.", "exUz": "Sovut juda og‘ir.", "pic": "🦾"}
+      ],
+      "story": [
+        ["Under the stone there are stairs. It is dark.", "Tosh tagida zinapoya bor. Qorong‘i."],
+        ["Ali sees swords and shields on the walls.", "Ali devorlarda qilich va qalqonlarni ko‘radi."],
+        ["An old armour is standing there. It turns its head...", "U yerda eski sovut turibdi. U boshini buradi..."]
+      ]
+    },
+    {
+      "title": "Yer ostidagi sir",
+      "words": [
+        {"w": "archaeologist", "ipa": "ˌɑːkiˈɒlədʒɪst", "pos": "n", "uz": "arxeolog", "ex": "The *archaeologist* cleans the old cup slowly.", "exUz": "Arxeolog eski kosani asta tozalaydi.", "pic": "👷‍♂️"},
+        {"w": "ruins", "ipa": "ˈruːɪnz", "pos": "n", "uz": "xarobalar", "ex": "We walked in the *ruins* of a castle.", "exUz": "Qal’a xarobalarini aylandik.", "pic": "🏚️"},
+        {"w": "treasure", "ipa": "ˈtreʒə", "pos": "n", "uz": "xazina", "ex": "They found *treasure* under the tree.", "exUz": "Ular daraxt tagidan xazina topishdi.", "pic": "💎"},
+        {"w": "tomb", "ipa": "tuːm", "pos": "n", "uz": "maqbara, qabr", "ex": "The *tomb* of the king is blue.", "exUz": "Podshohning maqbarasi ko‘k rangda.", "pic": "🕌", "hook": "“Tuum”: oxirgi b jimgina uxlaydi."},
+        {"w": "manuscript", "ipa": "ˈmænjuskrɪpt", "pos": "n", "uz": "qo‘lyozma", "near": ["script", "book"], "ex": "This *manuscript* is nine centuries old.", "exUz": "Bu qo‘lyozmaga to‘qqiz asr bo‘lgan.", "pic": "📜"},
+        {"w": "pottery", "ipa": "ˈpɒtəri", "pos": "n", "uz": "sopol idishlar", "near": ["ceramics"], "ex": "There is old *pottery* under the city.", "exUz": "Shahar ostida eski sopol idishlar bor.", "pic": "🏺"}
+      ],
+      "story": [
+        ["“Don’t be afraid,” says the armour. “I protect the treasure.”", "“Qo‘rqma, — deydi sovut. — Men xazinani asrayman”."],
+        ["“For seven centuries nobody talked to me.”", "“Yetti asrdan beri hech kim men bilan gaplashmadi.”"],
+        ["Ali sees no gold. Only an old manuscript.", "Ali oltin ko‘rmaydi. Faqat eski qo‘lyozma bor."]
+      ]
+    },
+    {
+      "title": "Buyuk ipak yo‘li",
+      "words": [
+        {"w": "Silk Road", "ipa": "ˌsɪlk ˈrəʊd", "pos": "n", "uz": "Ipak yo‘li", "ex": "The *Silk Road* went through Samarkand.", "exUz": "Ipak yo‘li Samarqanddan o‘tgan.", "pic": "🐫"},
+        {"w": "merchant", "ipa": "ˈmɜːtʃənt", "pos": "n", "uz": "savdogar", "near": ["shop assistant"], "ex": "The *merchant* sold tea and salt.", "exUz": "Savdogar choy va tuz sotgan.", "pic": "⚖️"},
+        {"w": "caravan", "ipa": "ˈkærəvæn", "pos": "n", "uz": "karvon", "ex": "A *caravan* of forty camels crossed the desert.", "exUz": "Qirq tuyali karvon cho‘ldan o‘tdi.", "pic": "🐪"},
+        {"w": "trade", "ipa": "treɪd", "pos": "n", "uz": "savdo", "near": ["business"], "ex": "*Trade* made the city big and famous.", "exUz": "Savdo shaharni katta va mashhur qildi.", "pic": "🤝"},
+        {"w": "conquer", "ipa": "ˈkɒŋkə", "pos": "v", "uz": "zabt etmoq", "near": ["win"], "ex": "The king wanted to *conquer* the world.", "exUz": "Podshoh dunyoni zabt etmoqchi edi.", "pic": "🚩"},
+        {"w": "kingdom", "ipa": "ˈkɪŋdəm", "pos": "n", "uz": "qirollik, podsholik", "near": ["empire"], "ex": "It was a small, happy *kingdom*.", "exUz": "Bu kichik, baxtli podsholik edi.", "pic": "🏰"}
+      ],
+      "story": [
+        ["The manuscript is a merchant’s diary from the Silk Road.", "Qo‘lyozma — Ipak yo‘lidagi savdogarning kundaligi."],
+        ["“The king gave his crown for water,” reads Ali.", "“Podshoh tojini suvga almashdi”, — deb o‘qiydi Ali."],
+        ["“He saved his people. So the crown was not lost!”", "“U xalqini qutqargan. Demak, toj yo‘qolmagan!”"]
+      ]
+    },
+    {
+      "title": "O‘zgarishlar davri",
+      "words": [
+        {"w": "independence", "ipa": "ˌɪndɪˈpendəns", "pos": "n", "uz": "mustaqillik", "near": ["freedom"], "ex": "Our *independence* is important to us.", "exUz": "Mustaqilligimiz biz uchun muhim.", "pic": "🕊️"},
+        {"w": "revolution", "ipa": "ˌrevəˈluːʃn", "pos": "n", "uz": "inqilob", "ex": "The internet was a real *revolution*.", "exUz": "Internet haqiqiy inqilob bo‘ldi.", "pic": "💥"},
+        {"w": "leader", "ipa": "ˈliːdə", "pos": "n", "uz": "yetakchi, rahbar", "near": ["boss", "manager"], "ex": "A good *leader* listens first.", "exUz": "Yaxshi yetakchi avval tinglaydi.", "pic": "🚶‍♂️"},
+        {"w": "era", "ipa": "ˈɪərə", "pos": "n", "uz": "davr", "near": ["century"], "ex": "We live in the *era* of computers.", "exUz": "Kompyuterlar davrida yashaymiz.", "pic": "⏳"},
+        {"w": "slave", "ipa": "sleɪv", "pos": "n", "uz": "qul", "ex": "The *slave* dreamed about freedom.", "exUz": "Qul ozodlikni orzu qilardi.", "pic": "⛓️"},
+        {"w": "historical", "ipa": "hɪˈstɒrɪkl", "pos": "adj", "uz": "tarixiy", "near": ["ancient"], "ex": "This is a *historical* film.", "exUz": "Bu tarixiy film.", "pic": "🎥"}
+      ],
+      "story": [
+        ["The archaeologist reads it and starts to cry.", "Arxeolog uni o‘qib, yig‘lab yuboradi."],
+        ["“This is the real treasure, Ali.”", "“Haqiqiy xazina shu, Ali.”"],
+        ["Now it is in the museum. Next to it stands an armour. It winks!", "Endi u muzeyda. Yonida sovut turibdi. U ko‘z qisadi!"]
+      ]
+    }
+  ]
+}

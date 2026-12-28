@@ -1,0 +1,90 @@
+{
+  "id": "uy-ishlari",
+  "level": "A2",
+  "order": 19.10,
+  "title": "Uy ishlari",
+  "pic": "🧹",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Tozalaymiz",
+      "words": [
+        {"w": "housework", "ipa": "ˈhaʊswɜːk", "pos": "n", "uz": "uy ishlari", "near": ["homework", "chore"], "ex": "We do the *housework* together.", "exUz": "Uy ishlarini birga qilamiz.", "pic": "🏠"},
+        {"w": "sweep", "ipa": "swiːp", "pos": "v", "uz": "supurmoq", "ex": "I *sweep* the floor every day.", "exUz": "Har kuni polni supuraman.", "pic": "🧹", "act": "Supurgi bilan pol supur"},
+        {"w": "mop", "ipa": "mɒp", "pos": "v", "uz": "artmoq (polni)", "near": ["sweep", "wipe"], "ex": "*Mop* the kitchen floor, please.", "exUz": "Iltimos, oshxona polini art.", "scene": "Ho‘l latta va uzun tayoq bilan pol yaltirab qoldi. Nima qilding?", "act": "Pol artgandek qil"},
+        {"w": "dust", "ipa": "dʌst", "pos": "n", "uz": "chang", "ex": "There is *dust* on the shelf.", "exUz": "Tokchada chang bor.", "pic": "🌫️"},
+        {"w": "polish", "ipa": "ˈpɒlɪʃ", "pos": "v", "uz": "yaltiratmoq", "ex": "I *polish* my black shoes.", "exUz": "Qora tuflimni yaltirataman.", "pic": "✨", "act": "Tuflingni art"},
+        {"w": "wipe", "ipa": "waɪp", "pos": "v", "uz": "artmoq", "near": ["mop", "clean"], "ex": "*Wipe* the table after dinner.", "exUz": "Kechki ovqatdan keyin stolni art.", "pic": "🧽", "act": "Stolni art"}
+      ],
+      "story": [
+        ["Mum is not at home. The house is messy!", "Oyim uyda yo‘q. Uy to‘zib yotibdi!"],
+        ["“I can do the housework,” says Bolt the robot.", "“Uy ishlarini men qilaman”, — deydi robot Bolt."],
+        ["He sweeps the floor very fast. Where is the carpet?", "U polni juda tez supuradi. Gilam qani?"]
+      ]
+    },
+    {
+      "title": "Yordam beramiz",
+      "words": [
+        {"w": "do the washing-up", "ipa": "ˌduː ðə ˌwɒʃɪŋ ˈʌp", "pos": "v", "uz": "idish yuvmoq", "ex": "I *do the washing-up* after lunch.", "exUz": "Tushlikdan keyin idish yuvaman.", "pic": "🍽️", "act": "Likopcha yuvgandek qil"},
+        {"w": "lay the table", "ipa": "ˌleɪ ðə ˈteɪbl", "pos": "v", "uz": "dasturxon tuzatmoq", "ex": "*Lay the table* for six people.", "exUz": "Olti kishiga dasturxon tuzat.", "scene": "Likopcha, qoshiq, vilka, salfetka... Mehmon kelyapti. Nima qilyapsan?"},
+        {"w": "take out the rubbish", "ipa": "ˌteɪk aʊt ðə ˈrʌbɪʃ", "pos": "v", "uz": "axlatni olib chiqmoq", "ex": "I *take out the rubbish* at night.", "exUz": "Axlatni kechqurun olib chiqaman.", "pic": "🚮"},
+        {"w": "iron", "ipa": "ˈaɪən", "pos": "v", "uz": "dazmollamoq", "ex": "I *iron* my shirt on Sunday.", "exUz": "Yakshanba kuni ko‘ylagimni dazmollayman.", "pic": "👔", "hook": "“Ayən”: r harfi dazmoldan qo‘rqib jim turadi.", "act": "Dazmol bosgandek qil"},
+        {"w": "sew", "ipa": "səʊ", "pos": "v", "uz": "tikmoq", "ex": "My grandmother can *sew* a dress.", "exUz": "Buvim ko‘ylak tika oladi.", "pic": "🪡", "act": "Igna bilan tikkandek qil"},
+        {"w": "vacuum", "ipa": "ˈvækjuːm", "pos": "v", "uz": "changyutgich bilan tozalamoq", "near": ["sweep", "clean"], "ex": "I *vacuum* the carpet on Saturday.", "exUz": "Shanba kuni gilamni changyutgichda tozalayman.", "scene": "“Vuuu!” Mushuk qochdi, gilam toza bo‘ldi. Nima qilding?"}
+      ],
+      "story": [
+        ["Bolt lays the table: ten forks, no plates.", "Bolt dasturxon tuzatadi: o‘nta vilka, likopcha yo‘q."],
+        ["He irons the shirts... and Tom’s homework!", "U ko‘ylaklarni dazmollaydi... Tomning uy vazifasini ham!"],
+        ["“Stop!” shouts Tom. But Bolt is happy.", "“To‘xta!” — deb baqiradi Tom. Lekin Bolt xursand."]
+      ]
+    },
+    {
+      "title": "Tozalash anjomlari",
+      "words": [
+        {"w": "broom", "ipa": "bruːm", "pos": "n", "uz": "supurgi", "ex": "The *broom* is behind the door.", "exUz": "Supurgi eshik orqasida.", "pic": "🧹"},
+        {"w": "bucket", "ipa": "ˈbʌkɪt", "pos": "n", "uz": "chelak", "ex": "The *bucket* is full of water.", "exUz": "Chelak suvga to‘la.", "pic": "🪣"},
+        {"w": "sponge", "ipa": "spʌndʒ", "pos": "n", "uz": "yuvish gubkasi", "ex": "This yellow *sponge* is for plates.", "exUz": "Bu sariq gubka likopcha uchun.", "pic": "🧽"},
+        {"w": "cloth", "ipa": "klɒθ", "pos": "n", "uz": "latta, mato", "ex": "Clean the window with a *cloth*.", "exUz": "Derazani latta bilan tozala.", "scene": "Ho‘llab, siqib, stolni artasan. Bu nima?"},
+        {"w": "rubbish", "ipa": "ˈrʌbɪʃ", "pos": "n", "uz": "axlat", "ex": "Put the *rubbish* in the bin.", "exUz": "Axlatni qutiga tashla.", "pic": "🗑️"},
+        {"w": "washing powder", "ipa": "ˈwɒʃɪŋ paʊdə", "pos": "n", "uz": "kir yuvish kukuni", "ex": "The *washing powder* is in this box.", "exUz": "Kir yuvish kukuni shu qutida.", "pic": "🧼"}
+      ],
+      "story": [
+        ["Bolt puts washing powder in the bucket. All of it!", "Bolt chelakka kir kukuni soladi. Hammasini!"],
+        ["The bubbles go up, up, up...", "Pufaklar ko‘tariladi, ko‘tariladi..."],
+        ["The cat is on top of the bubbles. It is flying!", "Mushuk pufaklar tepasida. U uchyapti!"]
+      ]
+    },
+    {
+      "title": "Oshxona va hammom",
+      "words": [
+        {"w": "tap", "ipa": "tæp", "pos": "n", "uz": "jo‘mrak, kran", "ex": "Turn off the *tap*, please.", "exUz": "Iltimos, jo‘mrakni yop.", "pic": "🚰"},
+        {"w": "sink", "ipa": "sɪŋk", "pos": "n", "uz": "rakovina", "ex": "The cups are in the *sink*.", "exUz": "Piyolalar rakovinada.", "scene": "Jo‘mrak tagida turadi, unda qo‘l va idish yuvamiz. Bu nima?"},
+        {"w": "bath", "ipa": "bɑːθ", "pos": "n", "uz": "vanna", "ex": "The baby loves his *bath*.", "exUz": "Chaqaloq vannada cho‘milishni yaxshi ko‘radi.", "pic": "🛁"},
+        {"w": "stove", "ipa": "stəʊv", "pos": "n", "uz": "gaz plita", "near": ["oven"], "ex": "The soup is on the *stove*.", "exUz": "Sho‘rva plitada.", "pic": "🍲"},
+        {"w": "oven", "ipa": "ˈʌvn", "pos": "n", "uz": "pech, duxovka", "near": ["stove", "microwave"], "ex": "The cake is in the *oven*.", "exUz": "Tort pechda.", "pic": "🔥", "hook": "“Avn”: palov emas, tort pishadi."},
+        {"w": "dishwasher", "ipa": "ˈdɪʃwɒʃə", "pos": "n", "uz": "idish yuvish mashinasi", "near": ["washing machine"], "ex": "The *dishwasher* is full of plates.", "exUz": "Idish yuvish mashinasi likopchalarga to‘la.", "scene": "Kir emas, idish yuvadigan mashina. Bu nima?"}
+      ],
+      "story": [
+        ["Tom turns off the tap. Anna opens the window.", "Tom jo‘mrakni yopadi. Anna derazani ochadi."],
+        ["The bubbles and the cat fly to the garden!", "Pufaklar va mushuk bog‘ga uchib ketadi!"],
+        ["“Meow!” It is on the roof now.", "“Miyov!” U endi tomda."]
+      ]
+    },
+    {
+      "title": "Uy buyumlari",
+      "words": [
+        {"w": "drawer", "ipa": "drɔː", "pos": "n", "uz": "tortma", "near": ["cupboard"], "ex": "My socks are in the top *drawer*.", "exUz": "Paypoqlarim yuqori tortmada.", "pic": "🗄️"},
+        {"w": "cupboard", "ipa": "ˈkʌbəd", "pos": "n", "uz": "shkaf, javon", "near": ["drawer", "shelf"], "ex": "The cups are in the *cupboard*.", "exUz": "Piyolalar javonda.", "pic": "🚪", "hook": "“Kabəd”: p harfi javon ichida qolib ketgan."},
+        {"w": "curtain", "ipa": "ˈkɜːtn", "pos": "n", "uz": "parda", "ex": "Open the *curtain*, it is morning!", "exUz": "Pardani och, tong otdi!", "scene": "Derazada osilib turadi, kechasi uni yopamiz. Bu nima?"},
+        {"w": "ladder", "ipa": "ˈlædə", "pos": "n", "uz": "narvon", "near": ["stairs"], "ex": "Hold the *ladder*, please.", "exUz": "Iltimos, narvonni ushlab tur.", "pic": "🪜"},
+        {"w": "hammer", "ipa": "ˈhæmə", "pos": "n", "uz": "bolg‘a", "ex": "The *hammer* is very heavy.", "exUz": "Bolg‘a juda og‘ir.", "pic": "🔨"},
+        {"w": "chore", "ipa": "tʃɔː", "pos": "n", "uz": "uy yumushi", "near": ["housework", "task"], "ex": "My favorite *chore* is cooking.", "exUz": "Eng yoqtirgan yumushim — ovqat pishirish.", "scene": "Idish yuvish, axlat chiqarish, gulga suv quyish. Har biri nima?"}
+      ],
+      "story": [
+        ["Bolt brings the ladder and saves the cat.", "Bolt narvon olib kelib, mushukni qutqaradi."],
+        ["Mum opens the door. The house is very clean!", "Oyim eshikni ochadi. Uy top-toza!"],
+        ["“And why is the cat so white?” she asks.", "“Nega mushuk buncha oppoq?” — so‘raydi u."]
+      ]
+    }
+  ]
+}

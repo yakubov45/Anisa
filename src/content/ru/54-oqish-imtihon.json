@@ -1,0 +1,87 @@
+{
+  "id": "oqish-imtihon",
+  "level": "B1",
+  "order": 54,
+  "title": "O‘qish va imtihon",
+  "pic": "🎓",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "экза́мен", "ipa": "ɪɡˈzamʲɪn", "pos": "n", "uz": "imtihon", "ex": "За́втра у сестры́ тру́дный *экза́мен*.", "exUz": "Ertaga opamning qiyin imtihoni bor.", "pic": "📝", "g": "m", "pl": "экза́мены"},
+        {"w": "тест", "ipa": "tʲest", "pos": "n", "uz": "test", "ex": "Мы пи́шем *тест* по биоло́гии.", "exUz": "Biz biologiyadan test yozyapmiz.", "pic": "✅", "g": "m", "pl": "те́сты"},
+        {"w": "университе́т", "ipa": "ʊnʲɪvʲɪrsʲɪˈtʲet", "pos": "n", "uz": "universitet", "ex": "В столи́це есть большо́й *университе́т*.", "exUz": "Poytaxtda katta universitet bor.", "pic": "🏛️", "g": "m", "pl": "университе́ты"},
+        {"w": "студе́нт", "ipa": "stʊˈdʲent", "pos": "n", "uz": "talaba", "ex": "*Студе́нт* сиди́т в библиоте́ке.", "exUz": "Talaba kutubxonada o‘tiribdi.", "pic": "🧑‍🎓", "g": "m", "pl": "студе́нты"},
+        {"w": "студе́нтка", "ipa": "stʊˈdʲentkə", "pos": "n", "uz": "talaba qiz", "ex": "*Студе́нтка* чита́ет нау́чный журна́л.", "exUz": "Talaba qiz ilmiy jurnal o‘qiyapti.", "pic": "👩‍🎓", "g": "f", "pl": "студе́нтки"},
+        {"w": "преподава́тель", "ipa": "prʲɪpədɐˈvatʲɪlʲ", "pos": "n", "uz": "o‘qituvchi (oliygohda)", "ex": "*Преподава́тель* объясня́ет но́вую те́му.", "exUz": "O‘qituvchi yangi mavzuni tushuntiryapti.", "pic": "👨‍🏫", "g": "m", "pl": "преподава́тели", "near": ["учи́тель"]}
+      ],
+      "story": [["Мо́мик сно́ва в кла́ссе на де́реве.", "Momiq yana daraxtdagi sinfda."], ["«Учи́тель, а когда́ экза́мен?»", "“Ustoz, imtihon qachon?”"], ["Экза́мен?! Он сам бои́тся э́того сло́ва.", "Imtihon?! Bu so‘zdan uning o‘zi qo‘rqadi."]] },
+    { "words": [
+        {"w": "ле́кция", "ipa": "ˈlʲektsɨjə", "pos": "n", "uz": "ma’ruza", "ex": "*Ле́кция* о звёздах была́ интере́сная.", "exUz": "Yulduzlar haqidagi ma’ruza qiziq bo‘ldi.", "pic": "🎙️", "g": "f", "pl": "ле́кции"},
+        {"w": "те́ма", "ipa": "ˈtʲemə", "pos": "n", "uz": "mavzu", "ex": "*Те́ма* уро́ка — вулка́н.", "exUz": "Dars mavzusi — vulqon.", "pic": "📌", "g": "f", "pl": "те́мы"},
+        {"w": "конспе́кт", "ipa": "kɐnsˈpʲekt", "pos": "n", "uz": "konspekt, qisqa yozuv", "ex": "Дай мне твой *конспе́кт*, пожа́луйста.", "exUz": "Konspektingni berib tur, iltimos.", "pic": "📒", "g": "m", "pl": "конспе́кты"},
+        {"w": "докла́д", "ipa": "dɐˈkɫat", "pos": "n", "uz": "ma’ruza, doklad", "ex": "Я гото́влю *докла́д* о пингви́нах.", "exUz": "Pingvinlar haqida doklad tayyorlayapman.", "pic": "🐧", "g": "m", "pl": "докла́ды"},
+        {"w": "заме́тка", "ipa": "zɐˈmʲetkə", "pos": "n", "uz": "qayd, eslatma", "ex": "В тетра́ди есть ва́жная *заме́тка*.", "exUz": "Daftarda muhim qayd bor.", "pic": "🗒️", "g": "f", "pl": "заме́тки"},
+        {"w": "шпарга́лка", "ipa": "ʂpɐrˈɡaɫkə", "pos": "n", "uz": "shpargalka", "ex": "*Шпарга́лка* не помо́жет, лу́чше вы́учи!", "exUz": "Shpargalka yordam bermaydi, yaxshisi yodla!", "pic": "🤫", "g": "f", "pl": "шпарга́лки"}
+      ],
+      "story": [["«Пиши́те докла́д о Земле́», — про́сит он.", "“Yer haqida doklad yozing”, — deb so‘radi u."], ["Де́ти пи́шут: «Земля́ — э́то ме́сто, где есть кот».", "Bolalar yozdi: “Yer — mushuk bor joy”."], ["Кот о́чень дово́лен докла́дом.", "Mushuk dokladdan juda mamnun."]] },
+    { "words": [
+        {"w": "факульте́т", "ipa": "fəkʊlʲˈtʲet", "pos": "n", "uz": "fakultet", "ex": "Э́то *факульте́т* фи́зики.", "exUz": "Bu fizika fakulteti.", "pic": "⚛️", "g": "m", "pl": "факульте́ты"},
+        {"w": "курс", "ipa": "kurs", "pos": "n", "uz": "kurs", "ex": "Ле́том я зако́нчил *курс* пла́вания.", "exUz": "Yozda suzish kursini tugatdim.", "pic": "📘", "g": "m", "pl": "ку́рсы"},
+        {"w": "дипло́м", "ipa": "dʲɪˈpɫom", "pos": "n", "uz": "diplom", "ex": "По́сле пяти́ лет учёбы он получи́л *дипло́м*.", "exUz": "Besh yil o‘qib, diplom oldi.", "pic": "📜", "g": "m", "pl": "дипло́мы"},
+        {"w": "аттеста́т", "ipa": "ɐtʲːɪsˈtat", "pos": "n", "uz": "attestat, shahodatnoma", "ex": "По́сле шко́лы даю́т *аттеста́т*.", "exUz": "Maktabdan keyin attestat beriladi.", "pic": "🏅", "g": "m", "pl": "аттеста́ты"},
+        {"w": "стипе́ндия", "ipa": "stʲɪˈpʲendʲɪjə", "pos": "n", "uz": "stipendiya", "ex": "У хоро́шего студе́нта есть *стипе́ндия*.", "exUz": "Yaxshi talabaning stipendiyasi bor.", "pic": "💶", "g": "f", "pl": "стипе́ндии"},
+        {"w": "общежи́тие", "ipa": "ɐpɕːɪˈʐɨtʲɪje", "pos": "n", "uz": "yotoqxona", "ex": "*Общежи́тие* стои́т ря́дом с университе́том.", "exUz": "Yotoqxona universitet yonida.", "pic": "🏢", "g": "n", "pl": "общежи́тия"}
+      ],
+      "story": [["Са́мый ти́хий учени́к всегда́ получа́ет ноль.", "Eng jimjit o‘quvchi doim nol oladi."], ["Но в тетра́ди у него́ всё пра́вильно!", "Lekin daftarida hammasi to‘g‘ri!"], ["Почему́ он отдаёт пусто́й лист?", "Nega u bo‘sh varaq topshiradi?"]] },
+    { "words": [
+        {"w": "поступа́ть", "ipa": "pəstʊˈpatʲ", "pos": "v", "uz": "o‘qishga kirmoq", "ex": "Она́ хо́чет *поступа́ть* в университе́т.", "exUz": "U universitetga kirmoqchi.", "pic": "🚪", "pair": "поступи́ть"},
+        {"w": "сдава́ть", "ipa": "zdɐˈvatʲ", "pos": "v", "uz": "topshirmoq", "ex": "Стра́шно *сдава́ть* экза́мен пе́рвый раз.", "exUz": "Birinchi marta imtihon topshirish qo‘rqinchli.", "pic": "📝", "pair": "сдать"},
+        {"w": "гото́виться", "ipa": "ɡɐˈtovʲɪtsːə", "pos": "v", "uz": "tayyorlanmoq", "ex": "На́до *гото́виться* к те́сту.", "exUz": "Testga tayyorlanish kerak.", "pic": "📚", "pair": "подгото́виться"},
+        {"w": "прова́ливать", "ipa": "prɐˈvalʲɪvətʲ", "pos": "v", "uz": "yiqilmoq (imtihondan)", "ex": "Никто́ не хо́чет *прова́ливать* экза́мен.", "exUz": "Hech kim imtihondan yiqilishni xohlamaydi.", "pic": "🕳️", "pair": "провали́ть"},
+        {"w": "сосредота́чиваться", "ipa": "səsrʲɪdɐˈtatɕɪvətsːə", "pos": "v", "uz": "diqqatni jamlamoq", "ex": "Му́зыка меша́ет мне *сосредота́чиваться*.", "exUz": "Musiqa diqqatimni jamlashga xalaqit beradi.", "pic": "🎯", "pair": "сосредото́читься"}
+      ],
+      "story": [["Мо́мик остаётся с ним по́сле уро́ка.", "Momiq darsdan keyin u bilan qoldi."], ["«Я бою́сь ошиби́ться», — говори́т малы́ш.", "“Xato qilishdan qo‘rqaman”, — dedi bola sekin."], ["Мо́мик пока́зывает свою́ тетра́дь: оши́бка, оши́бка...", "Momiq o‘z daftarini ko‘rsatdi: xato, xato..."]] },
+    { "words": [
+        {"w": "зна́ние", "ipa": "ˈznanʲɪje", "pos": "n", "uz": "bilim", "ex": "*Зна́ние* — э́то свет.", "exUz": "Bilim — nur.", "pic": "💡", "g": "n", "pl": "зна́ния"},
+        {"w": "грамма́тика", "ipa": "ɡrɐmˈmatʲɪkə", "pos": "n", "uz": "grammatika", "ex": "Ру́сская *грамма́тика* похо́жа на игру́.", "exUz": "Rus grammatikasi o‘yinga o‘xshaydi.", "pic": "🧩", "g": "f"},
+        {"w": "произноше́ние", "ipa": "prɐɪznɐˈʂɛnʲɪje", "pos": "n", "uz": "talaffuz", "ex": "У тебя́ хоро́шее *произноше́ние*.", "exUz": "Talaffuzing yaxshi.", "pic": "👄", "g": "n"},
+        {"w": "глаго́л", "ipa": "ɡɫɐˈɡoɫ", "pos": "n", "uz": "fe’l", "ex": "«Бежа́ть» — э́то *глаго́л*.", "exUz": "“Bejat” — bu fe’l.", "pic": "🏃", "g": "m", "pl": "глаго́лы"},
+        {"w": "существи́тельное", "ipa": "sʊɕːɪstˈvʲitʲɪlʲnəje", "pos": "n", "uz": "ot (so‘z turkumi)", "ex": "«Дом» — э́то *существи́тельное*.", "exUz": "“Dom” — bu ot.", "pic": "🏠", "g": "n", "pl": "существи́тельные"},
+        {"w": "прилага́тельное", "ipa": "prʲɪɫɐˈɡatʲɪlʲnəje", "pos": "n", "uz": "sifat (so‘z turkumi)", "ex": "«Си́ний» — э́то *прилага́тельное*.", "exUz": "“Siniy” — bu sifat.", "pic": "🎨", "g": "n", "pl": "прилага́тельные", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["«Ви́дишь? Э́то мои́ лу́чшие учителя́».", "“Ko‘ryapsanmi? Bular mening eng yaxshi ustozlarim”."], ["«Ка́ждая оши́бка дала́ мне зна́ние».", "“Har bir xato menga bilim berdi”."], ["Малы́ш берёт ру́чку и... пи́шет!", "Bola ruchkani oldi va... yozdi!"]] },
+    { "words": [
+        {"w": "обяза́тельный", "ipa": "ɐbʲɪˈzatʲɪlʲnɨj", "pos": "adj", "uz": "majburiy", "ex": "Э́то *обяза́тельный* предме́т.", "exUz": "Bu majburiy fan.", "pic": "❗"},
+        {"w": "тру́дный", "ipa": "ˈtrudnɨj", "pos": "adj", "uz": "qiyin", "ex": "Э́то *тру́дный* экза́мен, но мы гото́вы.", "exUz": "Bu qiyin imtihon, lekin biz tayyormiz.", "pic": "🧗", "near": ["сло́жный"]},
+        {"w": "пи́сьменный", "ipa": "ˈpʲisʲmʲɪnːɨj", "pos": "adj", "uz": "yozma", "ex": "У нас за́втра *пи́сьменный* экза́мен.", "exUz": "Ertaga bizda yozma imtihon.", "pic": "✍️"},
+        {"w": "у́стный", "ipa": "ˈustnɨj", "pos": "adj", "uz": "og‘zaki", "ex": "Я люблю́ *у́стный* счёт.", "exUz": "Og‘zaki hisobni yaxshi ko‘raman.", "pic": "🗣️"},
+        {"w": "зачёт", "ipa": "zɐˈtɕɵt", "pos": "n", "uz": "sinov, zachyot", "ex": "Сего́дня у нас *зачёт* по пла́ванию.", "exUz": "Bugun suzishdan sinovimiz bor.", "pic": "✔️", "g": "m", "pl": "зачёты"},
+        {"w": "отли́чник", "ipa": "ɐˈtlʲitɕnʲɪk", "pos": "n", "uz": "a’lochi", "ex": "*Отли́чник* помога́ет дру́гу с зада́чей.", "exUz": "A’lochi do‘stiga masalada yordam beryapti.", "pic": "🌟", "g": "m", "pl": "отли́чники"}
+      ],
+      "story": [["День экза́мена. Все ученики́ молча́т.", "Imtihon kuni. Hamma o‘quvchilar jim."], ["У́стный вопро́с: «Что важне́е: отве́т и́ли друг?»", "Og‘zaki savol: “Qaysi biri muhim: javobmi yoki do‘st?”"], ["Кто же отве́тит пе́рвым?", "Kim birinchi javob berar ekan?"]] },
+    { "words": [
+        {"w": "предме́т", "ipa": "prʲɪdˈmʲet", "pos": "n", "uz": "fan; buyum", "ex": "Мой люби́мый *предме́т* — хи́мия.", "exUz": "Sevimli fanim — kimyo.", "pic": "⚗️", "g": "m", "pl": "предме́ты"},
+        {"w": "ка́федра", "ipa": "ˈkafʲɪdrə", "pos": "n", "uz": "kafedra", "ex": "*Ка́федра* исто́рии на второ́м этаже́.", "exUz": "Tarix kafedrasi ikkinchi qavatda.", "pic": "🏫", "g": "f", "pl": "ка́федры"},
+        {"w": "объясне́ние", "ipa": "ɐbjɪsˈnʲenʲɪje", "pos": "n", "uz": "tushuntirish", "ex": "Спаси́бо за я́сное *объясне́ние*!", "exUz": "Aniq tushuntirganingiz uchun rahmat!", "pic": "💬", "g": "n", "pl": "объясне́ния"},
+        {"w": "упо́рство", "ipa": "ʊˈporstvə", "pos": "n", "uz": "qat’iyat", "ex": "*Упо́рство* помога́ет бо́льше, чем тала́нт.", "exUz": "Qat’iyat iste’doddan ko‘proq yordam beradi.", "pic": "🐜", "g": "n"},
+        {"w": "лень", "ipa": "lʲenʲ", "pos": "n", "uz": "dangasalik", "ex": "Сего́дня победи́ла *лень*.", "exUz": "Bugun dangasalik yutdi.", "pic": "🛋️", "g": "f"}
+      ],
+      "story": [["Ти́хий малы́ш встаёт: «Друг помо́жет найти́ отве́т».", "Jimjit bola turdi: “Do‘st javobni topishga yordam beradi”."], ["«Зна́чит, друг важне́е!»", "“Demak, do‘st muhimroq!”"], ["Класс хло́пает так, что летя́т ли́стья.", "Sinf shunday qarsak chaldiki, barglar uchib ketdi."]] },
+    { "words": [
+        {"w": "экзамена́тор", "ipa": "ɪɡzəmʲɪˈnatər", "pos": "n", "uz": "imtihon oluvchi", "ex": "*Экзамена́тор* за́дал до́брый вопро́с.", "exUz": "Imtihon oluvchi yengil savol berdi.", "pic": "🧐", "g": "m", "pl": "экзамена́торы"},
+        {"w": "олимпиа́да", "ipa": "ɐlʲɪmpʲɪˈadə", "pos": "n", "uz": "olimpiada", "ex": "В ма́рте бу́дет *олимпиа́да* по матема́тике.", "exUz": "Martda matematika olimpiadasi bo‘ladi.", "pic": "🏆", "g": "f", "pl": "олимпиа́ды"},
+        {"w": "достиже́ние", "ipa": "dəstʲɪˈʐɛnʲɪje", "pos": "n", "uz": "yutuq", "ex": "Э́то моё большо́е *достиже́ние*.", "exUz": "Bu mening katta yutug‘im.", "pic": "🥇", "g": "n", "pl": "достиже́ния"},
+        {"w": "семе́стр", "ipa": "sʲɪˈmʲestr", "pos": "n", "uz": "semestr, yarim yil", "ex": "Пе́рвый *семе́стр* зако́нчился.", "exUz": "Birinchi semestr tugadi.", "pic": "📅", "g": "m", "pl": "семе́стры"},
+        {"w": "вступи́тельный", "ipa": "fstʊˈpʲitʲɪlʲnɨj", "pos": "adj", "uz": "kirish (imtihoni)", "ex": "Ле́том у бра́та *вступи́тельный* экза́мен.", "exUz": "Yozda akamning kirish imtihoni bor.", "pic": "🎫"}
+      ],
+      "story": [["Все сда́ли экза́мен! И учи́тель то́же.", "Hamma imtihondan o‘tdi! O‘qituvchi ham."], ["Де́ти да́рят ему́ зелёный дипло́м.", "Bolalar unga yashil diplom berishdi."], ["На нём: «Мо́мику, кото́рый не бои́тся оши́бок».", "Unda: “Xatodan qo‘rqmaydigan Momiqqa”."]] },
+    { "words": [
+        {"w": "задава́ть", "ipa": "zədɐˈvatʲ", "pos": "v", "uz": "bermoq (savol, vazifa)", "ex": "Не бо́йся *задава́ть* вопро́сы.", "exUz": "Savol berishdan qo‘rqma.", "pic": "🙋", "pair": "зада́ть"},
+        {"w": "усва́ивать", "ipa": "ʊsˈvaɪvətʲ", "pos": "v", "uz": "o‘zlashtirmoq (bilimni)", "ex": "Ле́гче *усва́ивать* те́му в игре́.", "exUz": "Mavzuni o‘yinda o‘zlashtirish osonroq.", "pic": "🧠", "pair": "усво́ить"},
+        {"w": "образо́ванный", "ipa": "ɐbrɐˈzovənːɨj", "pos": "adj", "uz": "bilimli, o‘qimishli", "ex": "Мой дя́дя — *образо́ванный* челове́к.", "exUz": "Amakim — bilimli odam.", "pic": "🎩"},
+        {"w": "нача́льная шко́ла", "ipa": "nɐˈtɕalʲnəjə ˈʂkoɫə", "pos": "phr", "uz": "boshlang‘ich maktab", "ex": "Ря́дом с до́мом но́вая *нача́льная шко́ла*.", "exUz": "Uy yonida yangi boshlang‘ich maktab bor.", "pic": "🏫", "g": "f"},
+        {"w": "дома́шнее зада́ние", "ipa": "dɐˈmaʂnʲɪje zɐˈdanʲɪje", "pos": "phr", "uz": "uyga vazifa", "ex": "У нас сего́дня лёгкое *дома́шнее зада́ние*.", "exUz": "Bugungi uyga vazifamiz oson.", "pic": "📓", "g": "n"}
+      ],
+      "story": [["Пора́ домо́й. Де́ти задаю́т после́дний вопро́с.", "Uyga vaqt bo‘ldi. Bolalar oxirgi savolni berdi."], ["«А вы вернётесь?» — «Коне́чно!»", "“Yana kelasizmi?” — “Albatta!”"], ["Но кора́бль не заво́дится...", "Lekin kema o‘t olmayapti..."]] }
+  ]
+}

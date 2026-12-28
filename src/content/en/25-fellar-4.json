@@ -14,7 +14,11 @@
         {"w": "concentrate", "ipa": "ˈkɒnsntreɪt", "pos": "v", "uz": "diqqatni jamlamoq", "ex": "I can not *concentrate* here.", "exUz": "Bu yerda diqqatimni jamlay olmayapman."},
         {"w": "confirm", "ipa": "kənˈfɜːm", "pos": "v", "uz": "tasdiqlamoq", "ex": "Please *confirm* your order.", "exUz": "Iltimos, buyurtmangizni tasdiqlang.", "near": ["check", "inspect", "investigate", "verify"]}
       ],
-      "story": [] },
+      "story": [
+        ["Every morning one letter disappears from the town.", "Har tongda shahardan bitta harf yo‘qoladi."],
+        ["Today it is the letter B.", "Bugun — B harfi."],
+        ["The baker can’t concentrate. He sells “read”!", "Novvoy diqqatini jamlay olmaydi. U “read” sotyapti!"]
+      ] },
     { "words": [
         {"w": "consider", "ipa": "kənˈsɪdə", "pos": "v", "uz": "hisobga olmoq, o‘ylab ko‘rmoq", "ex": "Please *consider* my idea.", "exUz": "Iltimos, g‘oyamni o‘ylab ko‘ring."},
         {"w": "consist", "ipa": "kənˈsɪst", "pos": "v", "uz": "iborat bo‘lmoq", "ex": "All teams *consist* of five people.", "exUz": "Hamma jamoa besh kishidan iborat."},
@@ -23,7 +27,11 @@
         {"w": "depend", "ipa": "dɪˈpend", "pos": "v", "uz": "bog‘liq bo‘lmoq", "ex": "Children *depend* on their parents.", "exUz": "Bolalar ota-onasiga bog‘liq.", "near": ["rely"]},
         {"w": "divide", "ipa": "dɪˈvaɪd", "pos": "v", "uz": "bo‘lmoq (taqsimlamoq)", "ex": "*Divide* the cake into six.", "exUz": "Tortni oltiga bo‘l.", "pic": "➗", "near": ["distinguish", "separate"]}
       ],
-      "story": [] },
+      "story": [
+        ["Laylo considers every possible answer.", "Laylo har bir javobni o‘ylab ko‘radi."],
+        ["What does a letter depend on?", "Harf nimaga bog‘liq bo‘ladi?"],
+        ["“On words!” says her little brother.", "“So‘zlarga!” — deydi ukasi."]
+      ] },
     { "words": [
         {"w": "doubt", "ipa": "daʊt", "pos": "v", "uz": "shubhalanmoq", "ex": "I *doubt* this story is true.", "exUz": "Bu hikoya rostligiga shubham bor."},
         {"w": "earn", "ipa": "ɜːn", "pos": "v", "uz": "ishlab topmoq (pul)", "ex": "They *earn* good money.", "exUz": "Ular yaxshi pul ishlab topishadi.", "pic": "💰"},
@@ -32,7 +40,11 @@
         {"w": "fail", "ipa": "feɪl", "pos": "v", "uz": "muvaffaqiyatsizlikka uchramoq", "ex": "Do not worry if you *fail*.", "exUz": "Muvaffaqiyatsizlikka uchrasang, xavotirlanma.", "near": ["give up"]},
         {"w": "guess", "ipa": "ɡes", "pos": "v", "uz": "taxmin qilmoq", "ex": "*Guess* what is in the box!", "exUz": "Qutida nima borligini top (taxmin qil)!", "pic": "🎲"}
       ],
-      "story": [] },
+      "story": [
+        ["They guess that the letters exist somewhere else.", "Ular harflar boshqa joyda bo‘lsa kerak, deb taxmin qilishadi."],
+        ["At night they follow the letter C.", "Kechasi ular C harfining ortidan borishadi."],
+        ["It walks to the old library!", "U eski kutubxonaga yuradi!"]
+      ] },
     { "words": [
         {"w": "happen", "ipa": "ˈhæpən", "pos": "v", "uz": "sodir bo‘lmoq", "ex": "Accidents *happen* every day.", "exUz": "Baxtsiz hodisalar har kuni sodir bo‘ladi.", "near": ["appear", "arise", "emerge", "occur"]},
         {"w": "imagine", "ipa": "ɪˈmædʒɪn", "pos": "v", "uz": "tasavvur qilmoq", "ex": "*Imagine* a house on the moon.", "exUz": "Oydagi uyni tasavvur qil.", "pic": "💭🦄"},
@@ -41,7 +53,11 @@
         {"w": "manage", "ipa": "ˈmænɪdʒ", "pos": "v", "uz": "boshqarmoq, uddalamoq", "ex": "She can *manage* a big team.", "exUz": "U katta jamoani boshqara oladi.", "near": ["control", "dominate"]},
         {"w": "notice", "ipa": "ˈnəʊtɪs", "pos": "v", "uz": "payqamoq", "ex": "Did you *notice* the new sign?", "exUz": "Yangi belgini payqadingmi?", "pic": "👀❗", "near": ["detect", "identify", "recognize"]}
       ],
-      "story": [] },
+      "story": [
+        ["Imagine it: a room full of dancing letters!", "Tasavvur qil: raqs tushayotgan harflarga to‘la xona!"],
+        ["Nobody notices the children.", "Bolalarni hech kim sezmaydi."],
+        ["“What is happening here?” asks Laylo.", "“Bu yerda nima bo‘lyapti?” — so‘raydi Laylo."]
+      ] },
     { "words": [
         {"w": "overcome", "ipa": "ˌəʊvəˈkʌm", "pos": "v", "uz": "yengib o‘tmoq", "ex": "We can *overcome* our fear.", "exUz": "Biz qo‘rquvimizni yenga olamiz."},
         {"w": "own", "ipa": "əʊn", "pos": "v", "uz": "egalik qilmoq", "ex": "They *own* two small shops.", "exUz": "Ular ikkita kichik do‘konga egalik qiladi."},
@@ -50,7 +66,11 @@
         {"w": "prevent", "ipa": "prɪˈvent", "pos": "v", "uz": "oldini olmoq", "ex": "Good rules *prevent* accidents.", "exUz": "Yaxshi qoidalar baxtsiz hodisaning oldini oladi."},
         {"w": "prove", "ipa": "pruːv", "pos": "v", "uz": "isbotlamoq", "ex": "I can *prove* that it is true.", "exUz": "Buning rostligini isbotlay olaman."}
       ],
-      "story": [] },
+      "story": [
+        ["“We perform a play tonight,” says the letter A.", "“Bugun spektakl ko‘rsatamiz”, — deydi A harfi."],
+        ["“Nobody reads books now. We have free time!”", "“Endi hech kim kitob o‘qimaydi. Vaqtimiz bo‘sh!”"],
+        ["“I can prove that is wrong,” says Laylo.", "“Bu noto‘g‘riligini isbotlay olaman”, — deydi Laylo."]
+      ] },
     { "words": [
         {"w": "provide", "ipa": "prəˈvaɪd", "pos": "v", "uz": "ta’minlamoq", "ex": "Schools *provide* free books.", "exUz": "Maktablar bepul kitob bilan ta’minlaydi."},
         {"w": "publish", "ipa": "ˈpʌblɪʃ", "pos": "v", "uz": "nashr qilmoq", "ex": "They *publish* books for children.", "exUz": "Ular bolalar uchun kitob nashr qiladi.", "pic": "📖🖨️"},
@@ -59,7 +79,11 @@
         {"w": "recognize", "ipa": "ˈrekəɡnaɪz", "pos": "v", "uz": "tanimoq, tan olmoq", "ex": "Do you *recognize* this place?", "exUz": "Bu joyni taniyapsanmi?", "near": ["detect", "identify", "notice"]},
         {"w": "recover", "ipa": "rɪˈkʌvə", "pos": "v", "uz": "sog‘aymoq, tiklanmoq", "ex": "You need time to *recover*.", "exUz": "Sog‘ayish uchun senga vaqt kerak."}
       ],
-      "story": [] },
+      "story": [
+        ["She provides them with a plan.", "U ularga reja beradi."],
+        ["Every evening the town reads one book together.", "Har oqshom shahar birga bitta kitob o‘qiydi."],
+        ["The letters realize that people need them.", "Harflar odamlarga kerakligini tushunadi."]
+      ] },
     { "words": [
         {"w": "register", "ipa": "ˈredʒɪstə", "pos": "v", "uz": "ro‘yxatdan o‘tmoq", "ex": "*Register* on the website first.", "exUz": "Avval veb-saytda ro‘yxatdan o‘t.", "pic": "📝"},
         {"w": "regret", "ipa": "rɪˈɡret", "pos": "v", "uz": "afsuslanmoq", "ex": "I *regret* my angry words.", "exUz": "Jahl bilan aytgan so‘zlarimdan afsusdaman."},
@@ -67,7 +91,11 @@
         {"w": "reserve", "ipa": "rɪˈzɜːv", "pos": "v", "uz": "band qilmoq", "ex": "I want to *reserve* a table.", "exUz": "Men stol band qilmoqchiman."},
         {"w": "separate", "ipa": "ˈsepəreɪt", "pos": "v", "uz": "ajratmoq", "ex": "*Separate* the red balls from the blue.", "exUz": "Qizil koptoklarni ko‘kidan ajrat.", "near": ["distinguish", "divide"]}
       ],
-      "story": [] },
+      "story": [
+        ["The letters register at home again.", "Harflar yana uylariga yoziladi."],
+        ["“Do you regret it?” asks an old book.", "“Afsuslanmaysizmi?” — so‘raydi eski kitob."],
+        ["“No! We reserve Friday night for dancing!”", "“Yo‘q! Juma oqshomini raqsga band qildik!”"]
+      ] },
     { "words": [
         {"w": "solve", "ipa": "sɒlv", "pos": "v", "uz": "hal qilmoq, yechmoq", "ex": "I can *solve* this puzzle.", "exUz": "Men bu boshqotirmani yecha olaman.", "pic": "🧩", "near": ["address", "deal", "resolve", "tackle"]},
         {"w": "succeed", "ipa": "səkˈsiːd", "pos": "v", "uz": "muvaffaqiyatga erishmoq", "ex": "Work hard and you will *succeed*.", "exUz": "Ko‘p mehnat qil, muvaffaqiyatga erishasan.", "pic": "🥇"},

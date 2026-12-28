@@ -3,7 +3,7 @@ import { normalize, stripStress } from "@/lib/text";
 import { sentence, type Lang } from "./pack";
 import type { LangTopic } from "./types";
 
-const NAMES = ["ali", "laylo", "tom", "anna", "momiq", "momiqs", "tashkent", "samarkand", "london", "али", "лайло", "анна", "тимур", "мадина", "момик", "ташкент", "ташкента", "ташкенте", "самарканд", "самарканда"];
+const NAMES = ["ali", "laylo", "tom", "anna", "momiq", "momiqs", "bolt", "sara", "tashkent", "samarkand", "london", "али", "лайло", "анна", "тимур", "мадина", "момик", "ташкент", "ташкента", "ташкенте", "самарканд", "самарканда"];
 export const VOWELS = /[аеёиоуыэюя]/gi;
 
 /** Ko‘p bo‘g‘inli so‘zda urg‘u yoki ё bormi */

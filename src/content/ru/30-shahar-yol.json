@@ -1,0 +1,59 @@
+{
+  "id": "shahar-yol",
+  "level": "A2",
+  "order": 30,
+  "title": "Shahar, yo‘l va xavfsizlik",
+  "pic": "🚦",
+  "kind": "words",
+  "lessons": [
+    { "rule": "ga", "words": [
+        {"w": "движе́ние", "ipa": "dvʲɪˈʐɛnʲɪje", "pos": "n", "uz": "harakat", "ex": "На э́той у́лице большо́е *движе́ние*.", "exUz": "Bu ko‘chada harakat katta.", "pic": "🚗", "g": "n", "pl": "движе́ния"},
+        {"w": "пешехо́д", "ipa": "pʲɪʂɨˈxot", "pos": "n", "uz": "piyoda", "ex": "*Пешехо́д* идёт на зелёный свет.", "exUz": "Piyoda yashil chiroqda yuradi.", "pic": "🚶", "g": "m", "pl": "пешехо́ды"},
+        {"w": "тротуа́р", "ipa": "trətʊˈar", "pos": "n", "uz": "yo‘lka (piyodalar uchun)", "ex": "Де́ти иду́т по тротуа́ру. Э́то *тротуа́р*.", "exUz": "Bolalar yo‘lkada ketyapti. Bu yo‘lka.", "g": "m", "pl": "тротуа́ры"},
+        {"w": "перехо́д", "ipa": "pʲɪrʲɪˈxot", "pos": "n", "uz": "o‘tish joyi", "ex": "Вот пешехо́дный *перехо́д*.", "exUz": "Mana piyodalar o‘tish joyi.", "pic": "🦓", "g": "m", "pl": "перехо́ды"},
+        {"w": "велосипеди́ст", "ipa": "vʲɪɫəsʲɪpʲɪˈdʲist", "pos": "n", "uz": "velosipedchi", "ex": "По доро́ге е́дет *велосипеди́ст*.", "exUz": "Yo‘lda velosipedchi ketyapti.", "pic": "🚴", "g": "m", "pl": "велосипеди́сты"}
+      ],
+      "story": [["За чёрной две́рью го́род ро́ботов.", "Qora eshik ortida robotlar shahri."], ["На у́лице движе́ние, но светофо́р не рабо́тает.", "Ko‘chada harakat bor, lekin svetofor ishlamayapti."], ["Как перейти́ доро́гу?", "Yo‘ldan qanday o‘tsa bo‘ladi?"]] },
+    { "words": [
+        {"w": "знак", "ipa": "znak", "pos": "n", "uz": "belgi", "ex": "Э́тот *знак* говори́т: «Стой!»", "exUz": "Bu belgi “To‘xta!” deydi.", "pic": "🛑", "g": "m", "pl": "зна́ки"},
+        {"w": "про́бка", "ipa": "ˈpropkə", "pos": "n", "uz": "tirbandlik", "ex": "У́тром в го́роде больша́я *про́бка*.", "exUz": "Ertalab shaharda katta tirbandlik bo‘ladi.", "pic": "🚗", "g": "f", "pl": "про́бки"},
+        {"w": "ско́рость", "ipa": "ˈskorəstʲ", "pos": "n", "uz": "tezlik", "ex": "У э́той маши́ны больша́я *ско́рость*.", "exUz": "Bu mashinaning tezligi katta.", "pic": "💨", "g": "f", "pl": "ско́рости"},
+        {"w": "ава́рия", "ipa": "ɐˈvarʲɪjə", "pos": "n", "uz": "avariya, halokat", "ex": "На доро́ге *ава́рия*, е́дем ме́дленно.", "exUz": "Yo‘lda avariya, sekin yuramiz.", "pic": "💥", "g": "f", "pl": "ава́рии"},
+        {"w": "реме́нь", "ipa": "rʲɪˈmʲenʲ", "pos": "n", "uz": "kamar (xavfsizlik)", "ex": "В маши́не ну́жен *реме́нь*.", "exUz": "Mashinada kamar taqish kerak.", "pic": "🚘", "g": "m", "pl": "ремни́", "near": ["по́яс"]}
+      ],
+      "story": [["Ро́боты е́дут бы́стро. Ско́ро бу́дет ава́рия!", "Robotlar tez yuryapti. Hozir avariya bo‘ladi!"], ["Мо́мик рису́ет знак «Стоп».", "Momiq “Stop” belgisini chizdi."], ["Все маши́ны стоя́т. Как ти́хо...", "Hamma mashina to‘xtadi. Qanday jimjit..."]] },
+    { "words": [
+        {"w": "переходи́ть", "ipa": "pʲɪrʲɪxɐˈdʲitʲ", "pos": "v", "uz": "(yo‘ldan) o‘tmoq", "ex": "На́до *переходи́ть* у́лицу на зелёный свет.", "exUz": "Ko‘chadan yashil chiroqda o‘tish kerak.", "pic": "🚸", "pair": "перейти́"},
+        {"w": "повора́чивать", "ipa": "pəvɐˈratɕɪvətʲ", "pos": "v", "uz": "burilmoq", "ex": "Здесь нельзя́ *повора́чивать* нале́во.", "exUz": "Bu yerda chapga burilish mumkin emas.", "pic": "↩️", "pair": "поверну́ть", "act": "O‘ngga, keyin chapga buril", "cmd": "Поверни́!"},
+        {"w": "тормози́ть", "ipa": "tərmɐˈzʲitʲ", "pos": "v", "uz": "tormoz bermoq", "ex": "На льду тру́дно *тормози́ть*.", "exUz": "Muzda tormoz berish qiyin.", "pair": "затормози́ть"},
+        {"w": "торопи́ться", "ipa": "tərɐˈpʲitsːə", "pos": "v", "uz": "shoshilmoq", "ex": "Не на́до *торопи́ться* на доро́ге.", "exUz": "Yo‘lda shoshilish kerak emas.", "pic": "🏃", "pair": "поторопи́ться"},
+        {"w": "спаса́ть", "ipa": "spɐˈsatʲ", "pos": "v", "uz": "qutqarmoq", "ex": "Пожа́рные уме́ют *спаса́ть* люде́й.", "exUz": "O‘t o‘chiruvchilar odamlarni qutqara oladi.", "pic": "🛟", "pair": "спасти́"}
+      ],
+      "story": [["Ма́ленький ро́бот перехо́дит у́лицу.", "Kichkina robot ko‘chadan o‘tyapti."], ["Он торо́пится и не смо́трит нале́во!", "U shoshib, chapga qaramayapti!"], ["«Стой!» — Мо́мик бежи́т спаса́ть его́.", "“To‘xta!” — Momiq uni qutqargani yugurdi."]] },
+    { "words": [
+        {"w": "поли́ция", "ipa": "pɐˈlʲitsɨjə", "pos": "n", "uz": "politsiya", "ex": "На пло́щади стои́т *поли́ция*.", "exUz": "Maydonda politsiya turibdi.", "pic": "🚓", "g": "f"},
+        {"w": "пожа́рный", "ipa": "pɐˈʐarnɨj", "pos": "n", "uz": "o‘t o‘chiruvchi", "ex": "Мой дя́дя — сме́лый *пожа́рный*.", "exUz": "Amakim — jasur o‘t o‘chiruvchi.", "pic": "🧑‍🚒", "g": "m", "pl": "пожа́рные"},
+        {"w": "пожа́р", "ipa": "pɐˈʐar", "pos": "n", "uz": "yong‘in", "ex": "В лесу́ был *пожа́р*.", "exUz": "O‘rmonda yong‘in bo‘lgan edi.", "pic": "🔥", "g": "m", "pl": "пожа́ры"},
+        {"w": "опа́сность", "ipa": "ɐˈpasnəstʲ", "pos": "n", "uz": "xavf", "ex": "Осторо́жно, там *опа́сность*!", "exUz": "Ehtiyot bo‘l, u yerda xavf bor!", "pic": "⚠️", "g": "f", "pl": "опа́сности"},
+        {"w": "безопа́сность", "ipa": "bʲɪzɐˈpasnəstʲ", "pos": "n", "uz": "xavfsizlik", "ex": "*Безопа́сность* — э́то о́чень ва́жно.", "exUz": "Xavfsizlik — bu juda muhim.", "pic": "🦺", "g": "f"}
+      ],
+      "story": [["Опа́сности бо́льше нет. Ро́бот говори́т: «Спаси́бо!»", "Xavf o‘tib ketdi. Robot: “Rahmat!” dedi."], ["Э́то сын гла́вного пожа́рного!", "Bu bosh o‘t o‘chiruvchining o‘g‘li ekan!"], ["«Мой па́па зна́ет доро́гу к ста́нции».", "“Dadam stansiyaga boradigan yo‘lni biladi”."]] },
+    { "words": [
+        {"w": "райо́н", "ipa": "rɐˈjon", "pos": "n", "uz": "tuman, mahalla", "ex": "Мы живём в ти́хом райо́не. Э́то наш *райо́н*.", "exUz": "Biz tinch mahallada yashaymiz. Bu bizning mahalla.", "pic": "🏘️", "g": "m", "pl": "райо́ны", "near": ["тума́н"]},
+        {"w": "зда́ние", "ipa": "ˈzdanʲɪje", "pos": "n", "uz": "bino", "ex": "Э́то высо́кое *зда́ние* — банк.", "exUz": "Bu baland bino — bank.", "pic": "🏢", "g": "n", "pl": "зда́ния"},
+        {"w": "столи́ца", "ipa": "stɐˈlʲitsə", "pos": "n", "uz": "poytaxt", "ex": "Ташке́нт — *столи́ца* на́шей стра́ны.", "exUz": "Toshkent — mamlakatimiz poytaxti.", "pic": "🏙️", "g": "f", "pl": "столи́цы"},
+        {"w": "жи́тель", "ipa": "ˈʐɨtʲɪlʲ", "pos": "n", "uz": "aholi, yashovchi", "ex": "Ка́ждый *жи́тель* го́рода лю́бит парк.", "exUz": "Shaharning har bir aholisi parkni yaxshi ko‘radi.", "pic": "👤", "g": "m", "pl": "жи́тели"},
+        {"w": "парко́вка", "ipa": "pɐrˈkofkə", "pos": "n", "uz": "avtoturargoh", "ex": "За до́мом есть *парко́вка*.", "exUz": "Uy orqasida avtoturargoh bor.", "pic": "🅿️", "g": "f", "pl": "парко́вки"}
+      ],
+      "story": [["В са́мом высо́ком зда́нии живёт пожа́рный.", "Eng baland binoda o‘t o‘chiruvchi yashaydi."], ["Все жи́тели го́рода пришли́ к нему́.", "Shaharning hamma aholisi uning oldiga kelgan."], ["«Где Мо́мик? Мы ждём его́ три дня!»", "“Momiq qani? Uni uch kundan beri kutyapmiz!”"]] },
+    { "words": [
+        {"w": "о́коло", "ipa": "ˈokəɫə", "pos": "prep", "uz": "yonida, atrofida", "ex": "Мы стои́м *о́коло* шко́лы.", "exUz": "Biz maktab yonida turibmiz.", "near": ["ря́дом", "вокру́г"]},
+        {"w": "ме́жду", "ipa": "ˈmʲeʐdʊ", "pos": "prep", "uz": "orasida", "ex": "Банк стои́т *ме́жду* по́чтой и кафе́.", "exUz": "Bank pochta bilan kafe orasida turibdi."},
+        {"w": "напро́тив", "ipa": "nɐˈprotʲɪf", "pos": "prep", "uz": "ro‘parasida", "ex": "Парк нахо́дится *напро́тив* музе́я.", "exUz": "Park muzeyning ro‘parasida."},
+        {"w": "ми́мо", "ipa": "ˈmʲimə", "pos": "prep", "uz": "yonidan (o‘tib)", "ex": "Мы идём *ми́мо* теа́тра.", "exUz": "Biz teatr yonidan o‘tib ketyapmiz."},
+        {"w": "вокру́г", "ipa": "vɐˈkruk", "pos": "prep", "uz": "atrofida, tevaragida", "ex": "*Вокру́г* до́ма расту́т дере́вья.", "exUz": "Uy atrofida daraxtlar o‘sadi.", "pic": "🔄", "near": ["о́коло"]},
+        {"w": "внутри́", "ipa": "vnʊˈtrʲi", "pos": "prep", "uz": "ichida", "ex": "Что *внутри́* э́той коро́бки?", "exUz": "Bu quti ichida nima bor?", "pic": "📦"}
+      ],
+      "story": [["«Ста́нция не вверху́ и не внизу́», — говори́т пожа́рный.", "“Stansiya tepada ham, pastda ham emas”, — deydi o‘t o‘chiruvchi."], ["«Она́ внутри́ на́шего го́рода!»", "“U shahrimizning ichida!”"], ["Мо́мик смо́трит вокру́г. Под ним танцу́ет земля́...", "Momiq atrofga qaradi. Oyog‘i ostida yer raqsga tushyapti..."]] }
+  ]
+}

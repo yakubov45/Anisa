@@ -1,0 +1,71 @@
+{
+  "id": "transport-joy",
+  "level": "A1",
+  "order": 21,
+  "title": "Transport va joylar",
+  "pic": "🚒",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "мотоци́кл", "ipa": "mətɐˈtsɨkɫ", "pos": "n", "uz": "mototsikl", "ex": "У дя́ди бы́стрый *мотоци́кл*.", "exUz": "Amakimning tez mototsikli bor.", "pic": "🏍️", "g": "m", "pl": "мотоци́клы"},
+        {"w": "грузови́к", "ipa": "ɡrʊzɐˈvʲik", "pos": "n", "uz": "yuk mashinasi", "ex": "По доро́ге е́дет большо́й *грузови́к*.", "exUz": "Yo‘lda katta yuk mashinasi ketyapti.", "pic": "🚚", "g": "m", "pl": "грузовики́"},
+        {"w": "вертолёт", "ipa": "vʲɪrtɐˈlʲɵt", "pos": "n", "uz": "vertolyot", "ex": "В не́бе лети́т *вертолёт*.", "exUz": "Osmonda vertolyot uchyapti.", "pic": "🚁", "g": "m", "pl": "вертолёты"},
+        {"w": "ло́дка", "ipa": "ˈɫotkə", "pos": "n", "uz": "qayiq", "ex": "На о́зере ма́ленькая *ло́дка*.", "exUz": "Ko‘lda kichkina qayiq bor.", "pic": "🛶", "g": "f", "pl": "ло́дки"},
+        {"w": "ско́рая по́мощь", "ipa": "ˈskorəjə ˈpoməɕː", "pos": "phr", "uz": "tez yordam", "ex": "По у́лице е́дет *ско́рая по́мощь*.", "exUz": "Ko‘chada tez yordam ketyapti.", "pic": "🚑", "g": "f"},
+        {"w": "пожа́рная маши́на", "ipa": "pɐˈʐarnəjə mɐˈʂɨnə", "pos": "phr", "uz": "o‘t o‘chirish mashinasi", "ex": "Больша́я *пожа́рная маши́на* о́чень кра́сная.", "exUz": "Katta o‘t o‘chirish mashinasi qip-qizil.", "pic": "🚒", "g": "f"}
+      ],
+      "story": [["Ра́дио говори́т: «Вертолёт ждёт Мо́мика».", "Radio: “Vertolyot Momiqni kutyapti”, deydi."], ["Но где он? Вот грузови́к, вот ло́дка...", "Lekin u qani? Mana yuk mashinasi, mana qayiq..."], ["Вертолёт на кры́ше!", "Vertolyot tomda ekan!"]] },
+    { "words": [
+        {"w": "колесо́", "ipa": "kəlʲɪˈso", "pos": "n", "uz": "g‘ildirak", "ex": "У самока́та одно́ *колесо́* кра́сное.", "exUz": "Samokatning bitta g‘ildiragi qizil.", "pic": "🛞", "g": "n", "pl": "колёса"},
+        {"w": "руль", "ipa": "rulʲ", "pos": "n", "uz": "rul", "ex": "Па́па де́ржит *руль*.", "exUz": "Dadam rulni ushlab turibdi.", "pic": "🚘", "g": "m", "pl": "рули́"},
+        {"w": "светофо́р", "ipa": "svʲɪtɐˈfor", "pos": "n", "uz": "svetofor", "ex": "Стой! *Светофо́р* кра́сный.", "exUz": "To‘xta! Svetofor qizil.", "pic": "🚦", "g": "m", "pl": "светофо́ры"},
+        {"w": "пассажи́р", "ipa": "pəsːɐˈʐɨr", "pos": "n", "uz": "yo‘lovchi", "ex": "В авто́бусе оди́н *пассажи́р*.", "exUz": "Avtobusda bitta yo‘lovchi bor.", "pic": "💺", "g": "m", "pl": "пассажи́ры"},
+        {"w": "ме́сто", "ipa": "ˈmʲestə", "pos": "n", "uz": "joy", "ex": "Э́то моё *ме́сто* у окна́.", "exUz": "Bu mening deraza yonidagi joyim.", "pic": "📍", "g": "n", "pl": "места́"},
+        {"w": "запра́вка", "ipa": "zɐˈprafkə", "pos": "n", "uz": "yoqilg‘i shoxobchasi", "ex": "За мосто́м есть *запра́вка*.", "exUz": "Ko‘prik ortida yoqilg‘i shoxobchasi bor.", "pic": "⛽", "g": "f", "pl": "запра́вки"}
+      ],
+      "story": [["В вертолёте оди́н пассажи́р: кот!", "Vertolyotda bitta yo‘lovchi bor: mushuk!"], ["«Э́то моё ме́сто», — говори́т кот.", "“Bu mening joyim”, — deydi mushuk."], ["«Хорошо́. А кто де́ржит руль?»", "“Mayli. Rulni kim ushlaydi?”"]] },
+    { "words": [
+        {"w": "библиоте́ка", "ipa": "bʲɪblʲɪɐˈtʲekə", "pos": "n", "uz": "kutubxona", "ex": "В го́роде но́вая *библиоте́ка*.", "exUz": "Shaharda yangi kutubxona bor.", "pic": "📚", "g": "f", "pl": "библиоте́ки"},
+        {"w": "бассе́йн", "ipa": "bɐsˈsʲejn", "pos": "n", "uz": "basseyn", "ex": "По суббо́там мы идём в *бассе́йн*.", "exUz": "Shanba kunlari biz basseynga boramiz.", "pic": "🏊", "g": "m", "pl": "бассе́йны"},
+        {"w": "стадио́н", "ipa": "stədʲɪˈon", "pos": "n", "uz": "stadion", "ex": "Там большо́й *стадио́н*.", "exUz": "U yerda katta stadion bor.", "pic": "🏟️", "g": "m", "pl": "стадио́ны"},
+        {"w": "суперма́ркет", "ipa": "sʊpʲɪrˈmarkʲɪt", "pos": "n", "uz": "supermarket", "ex": "Ма́ма идёт в *суперма́ркет*.", "exUz": "Oyim supermarketga ketyapti.", "pic": "🛒", "g": "m", "pl": "суперма́ркеты"},
+        {"w": "пло́щадь", "ipa": "ˈpɫoɕːətʲ", "pos": "n", "uz": "maydon", "ex": "В це́нтре го́рода больша́я *пло́щадь*.", "exUz": "Shahar markazida katta maydon bor.", "g": "f", "pl": "пло́щади"},
+        {"w": "кафе́", "ipa": "kɐˈfʲe", "pos": "n", "uz": "kafe", "ex": "Э́то о́чень хоро́шее *кафе́*.", "exUz": "Bu juda yaxshi kafe.", "pic": "☕", "g": "n", "near": ["рестора́н"]}
+      ],
+      "story": [["«Лети́м!» Внизу́ го́род.", "“Uchdik!” Pastda shahar."], ["Вот стадио́н, вот бассе́йн, вот библиоте́ка.", "Mana stadion, mana basseyn, mana kutubxona."], ["«Смотри́! На пло́щади больша́я бу́ква С!»", "“Qara! Maydonda katta S harfi bor!”"]] },
+    { "words": [
+        {"w": "мече́ть", "ipa": "mʲɪˈtɕetʲ", "pos": "n", "uz": "masjid", "ex": "У нас краси́вая *мече́ть*.", "exUz": "Bizda chiroyli masjid bor.", "pic": "🕌", "g": "f", "pl": "мече́ти"},
+        {"w": "дворе́ц", "ipa": "dvɐˈrʲets", "pos": "n", "uz": "saroy", "ex": "Э́то ста́рый краси́вый *дворе́ц*.", "exUz": "Bu eski chiroyli saroy.", "pic": "🏰", "g": "m", "pl": "дворцы́"},
+        {"w": "фонта́н", "ipa": "fɐnˈtan", "pos": "n", "uz": "favvora", "ex": "В па́рке но́вый *фонта́н*.", "exUz": "Parkda yangi favvora bor.", "pic": "⛲", "g": "m", "pl": "фонта́ны"},
+        {"w": "па́мятник", "ipa": "ˈpamʲɪtnʲɪk", "pos": "n", "uz": "haykal, yodgorlik", "ex": "На пло́щади стои́т *па́мятник*.", "exUz": "Maydonda haykal turibdi.", "pic": "🗿", "g": "m", "pl": "па́мятники"},
+        {"w": "ба́шня", "ipa": "ˈbaʂnʲə", "pos": "n", "uz": "minora", "ex": "Кака́я высо́кая *ба́шня*!", "exUz": "Qanday baland minora!", "pic": "🗼", "g": "f", "pl": "ба́шни"},
+        {"w": "забо́р", "ipa": "zɐˈbor", "pos": "n", "uz": "devor (panjara)", "ex": "За до́мом зелёный *забо́р*.", "exUz": "Uy orqasida yashil devor bor.", "g": "m", "pl": "забо́ры"}
+      ],
+      "story": [["С — э́то «ста́нция»!", "S — bu “stansiya”!"], ["Но ста́нция не на пло́щади. Она́ в не́бе!", "Lekin stansiya maydonda emas. U osmonda!"], ["«Лети́м к ба́шне», — говори́т кот.", "“Minoraga uchamiz”, — deydi mushuk."]] },
+    { "words": [
+        {"w": "двор", "ipa": "dvor", "pos": "n", "uz": "hovli", "ex": "У нас зелёный *двор*.", "exUz": "Hovlimiz yam-yashil.", "pic": "🏡", "g": "m", "pl": "дворы́"},
+        {"w": "подъе́зд", "ipa": "pɐˈdjest", "pos": "n", "uz": "yo‘lak (uyga kirish)", "ex": "Наш *подъе́зд* тре́тий.", "exUz": "Bizning yo‘lagimiz uchinchi.", "g": "m", "pl": "подъе́зды"},
+        {"w": "ле́стница", "ipa": "ˈlʲesnʲɪtsə", "pos": "n", "uz": "zina, narvon", "ex": "В до́ме высо́кая *ле́стница*.", "exUz": "Uyda baland zina bor.", "pic": "🪜", "g": "f", "pl": "ле́стницы"},
+        {"w": "лифт", "ipa": "lʲift", "pos": "n", "uz": "lift", "ex": "*Лифт* стои́т на пя́том этаже́.", "exUz": "Lift beshinchi qavatda turibdi.", "pic": "🛗", "g": "m", "pl": "ли́фты"},
+        {"w": "эта́ж", "ipa": "ɪˈtaʂ", "pos": "n", "uz": "qavat", "ex": "Наш *эта́ж* — второ́й.", "exUz": "Bizning qavatimiz — ikkinchi.", "pic": "🏢", "g": "m", "pl": "этажи́"},
+        {"w": "кры́ша", "ipa": "ˈkrɨʂə", "pos": "n", "uz": "tom", "ex": "У до́ма кра́сная *кры́ша*.", "exUz": "Uyning tomi qizil.", "pic": "🏠", "g": "f", "pl": "кры́ши"}
+      ],
+      "story": [["В ба́шне нет ли́фта.", "Minorada lift yo‘q."], ["Ле́стница о́чень дли́нная: сто этаже́й!", "Zina juda uzun: yuz qavat!"], ["На кры́ше ба́шни кто́-то ждёт.", "Minora tomida kimdir kutyapti."]] },
+    { "words": [
+        {"w": "а́дрес", "ipa": "ˈadrʲɪs", "pos": "n", "uz": "manzil", "ex": "Напиши́ мне свой *а́дрес*.", "exUz": "Menga manzilingni yozib ber.", "pic": "📫", "g": "m", "pl": "адреса́"},
+        {"w": "перекрёсток", "ipa": "pʲɪrʲɪˈkrʲɵstək", "pos": "n", "uz": "chorraha", "ex": "Там большо́й *перекрёсток* и светофо́р.", "exUz": "U yerda katta chorraha va svetofor bor.", "g": "m", "pl": "перекрёстки"},
+        {"w": "напра́во", "ipa": "nɐˈpravə", "pos": "adv", "uz": "o‘ngga", "ex": "Иди́ пря́мо, пото́м *напра́во*.", "exUz": "To‘g‘riga yur, keyin o‘ngga.", "pic": "➡️", "near": ["спра́ва"]},
+        {"w": "нале́во", "ipa": "nɐˈlʲevə", "pos": "adv", "uz": "chapga", "ex": "На перекрёстке иди́те *нале́во*.", "exUz": "Chorrahada chapga yuring.", "pic": "⬅️", "near": ["сле́ва"]},
+        {"w": "пря́мо", "ipa": "ˈprʲamə", "pos": "adv", "uz": "to‘g‘riga", "ex": "Иди́ *пря́мо*, там шко́ла.", "exUz": "To‘g‘riga yur, u yerda maktab.", "pic": "⬆️"}
+      ],
+      "story": [["На кры́ше сиди́т сова́ с ка́ртой.", "Tomda xaritali boyqush o‘tiribdi."], ["«Пря́мо, напра́во, нале́во... и вверх!»", "“To‘g‘riga, o‘ngga, chapga... va tepaga!”"], ["«Э́то а́дрес ста́нции», — говори́т она́.", "“Bu stansiyaning manzili”, — deydi u."]] },
+    { "words": [
+        {"w": "дере́вня", "ipa": "dʲɪˈrʲevnʲə", "pos": "n", "uz": "qishloq", "ex": "Ба́бушкина *дере́вня* у реки́.", "exUz": "Buvimning qishlog‘i daryo bo‘yida.", "pic": "🏘️", "g": "f", "pl": "дере́вни"},
+        {"w": "фе́рма", "ipa": "ˈfʲermə", "pos": "n", "uz": "ferma", "ex": "На горе́ ма́ленькая *фе́рма*.", "exUz": "Tog‘da kichkina ferma bor.", "pic": "🐄", "g": "f", "pl": "фе́рмы"},
+        {"w": "пляж", "ipa": "plʲaʂ", "pos": "n", "uz": "plyaj", "ex": "У мо́ря краси́вый *пляж*.", "exUz": "Dengiz bo‘yida chiroyli plyaj bor.", "pic": "🏖️", "g": "m", "pl": "пля́жи"},
+        {"w": "по́ле", "ipa": "ˈpolʲe", "pos": "n", "uz": "dala", "ex": "За дере́вней большо́е *по́ле*.", "exUz": "Qishloq ortida katta dala bor.", "pic": "🌾", "g": "n", "pl": "поля́"},
+        {"w": "ла́герь", "ipa": "ˈɫaɡʲɪrʲ", "pos": "n", "uz": "lager", "ex": "Ле́том де́ти е́дут в *ла́герь*.", "exUz": "Yozda bolalar lagerga boradi.", "pic": "⛺", "g": "m", "pl": "лагеря́"}
+      ],
+      "story": [["Вверх! Внизу́ по́ле, фе́рма, дере́вня.", "Tepaga! Pastda dala, ferma, qishloq."], ["Кот смо́трит: «Ста́нция уже́ бли́зко!»", "Mushuk qarayapti: “Stansiya yaqin qoldi!”"], ["Ой... у вертолёта кра́сная ла́мпа!", "Voy... vertolyotning qizil chirog‘i yondi!"]] }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "texnologiya",
+  "level": "A2",
+  "order": 33,
+  "title": "Texnologiya",
+  "pic": "💻",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "экра́н", "ipa": "ɪˈkran", "pos": "n", "uz": "ekran", "ex": "У телеви́зора большо́й *экра́н*.", "exUz": "Televizorning ekrani katta.", "pic": "🖥️", "g": "m", "pl": "экра́ны"},
+        {"w": "кно́пка", "ipa": "ˈknopkə", "pos": "n", "uz": "tugma (qurilmada)", "ex": "Осторо́жно, э́то кра́сная *кно́пка*!", "exUz": "Ehtiyot bo‘l, bu qizil tugma!", "pic": "🔴", "g": "f", "pl": "кно́пки", "near": ["пу́говица"]},
+        {"w": "клавиату́ра", "ipa": "kɫəvʲɪɐˈturə", "pos": "n", "uz": "klaviatura", "ex": "У компью́тера но́вая *клавиату́ра*.", "exUz": "Kompyuterning klaviaturasi yangi.", "pic": "⌨️", "g": "f", "pl": "клавиату́ры"},
+        {"w": "нау́шники", "ipa": "nɐˈuʂnʲɪkʲɪ", "pos": "n", "uz": "quloqchin", "ex": "Где мои́ бе́лые *нау́шники*?", "exUz": "Oq quloqchinim qani?", "pic": "🎧", "g": "m", "pl": "нау́шники"},
+        {"w": "про́вод", "ipa": "ˈprovət", "pos": "n", "uz": "sim", "ex": "От ла́мпы идёт дли́нный *про́вод*.", "exUz": "Chiroqdan uzun sim ketgan.", "pic": "🔌", "g": "m", "pl": "провода́"}
+      ],
+      "story": [["На корабле́ сто кно́пок. Экра́н чёрный.", "Kemada yuzta tugma bor. Ekran qora."], ["Мо́мик надева́ет нау́шники.", "Momiq quloqchin taqdi."], ["«Не нажима́й кра́сную!» — ти́хо говори́т ра́дио.", "“Qizilini bosma!” — deb shivirladi radio."]] },
+    { "words": [
+        {"w": "ноутбу́к", "ipa": "nɐʊdˈbuk", "pos": "n", "uz": "noutbuk", "ex": "Па́па берёт в о́фис *ноутбу́к*.", "exUz": "Dadam ofisga noutbuk oladi.", "pic": "💻", "g": "m", "pl": "ноутбу́ки"},
+        {"w": "планше́т", "ipa": "pɫɐnˈʂɛt", "pos": "n", "uz": "planshet", "ex": "У сестры́ ма́ленький *планше́т*.", "exUz": "Opamning kichkina plansheti bor.", "g": "m", "pl": "планше́ты"},
+        {"w": "при́нтер", "ipa": "ˈprʲintʲɪr", "pos": "n", "uz": "printer", "ex": "*При́нтер* печа́тает но́вую страни́цу.", "exUz": "Printer yangi bet chiqaryapti.", "pic": "🖨️", "g": "m", "pl": "при́нтеры"},
+        {"w": "ка́мера", "ipa": "ˈkamʲɪrə", "pos": "n", "uz": "kamera", "ex": "Улыбни́сь, тут *ка́мера*!", "exUz": "Jilmay, bu yerda kamera bor!", "pic": "📹", "g": "f", "pl": "ка́меры"},
+        {"w": "батаре́йка", "ipa": "bətɐˈrʲejkə", "pos": "n", "uz": "batareyka", "ex": "В игру́шке ма́ленькая *батаре́йка*.", "exUz": "O‘yinchoqda kichkina batareyka bor.", "pic": "🔋", "g": "f", "pl": "батаре́йки"}
+      ],
+      "story": [["При́нтер сам печа́тает письмо́.", "Printer o‘zi xat chiqaryapti."], ["«Капита́н, нам нужна́ батаре́йка!»", "“Kapitan, bizga batareyka kerak!”"], ["Батаре́йка должна́ быть больша́я, как дом.", "Batareyka uydek katta bo‘lishi kerak."]] },
+    { "words": [
+        {"w": "включа́ть", "ipa": "fklʲʊˈtɕatʲ", "pos": "v", "uz": "yoqmoq (qurilmani)", "ex": "Мо́жно *включа́ть* телеви́зор?", "exUz": "Televizorni yoqsam bo‘ladimi?", "pic": "💡", "pair": "включи́ть", "near": ["свети́ть"]},
+        {"w": "выключа́ть", "ipa": "vɨklʲʊˈtɕatʲ", "pos": "v", "uz": "o‘chirmoq (qurilmani)", "ex": "Не забыва́й *выключа́ть* свет.", "exUz": "Chiroqni o‘chirishni unutma.", "pic": "🌑", "pair": "вы́ключить"},
+        {"w": "нажима́ть", "ipa": "nəʐɨˈmatʲ", "pos": "v", "uz": "bosmoq", "ex": "Нельзя́ *нажима́ть* э́ту кно́пку!", "exUz": "Bu tugmani bosish mumkin emas!", "pic": "👇", "pair": "нажа́ть", "act": "Barmog‘ing bilan tugma bos", "cmd": "Нажми́!"},
+        {"w": "заряжа́ть", "ipa": "zərʲɪˈʐatʲ", "pos": "v", "uz": "quvvatlamoq", "ex": "На́до *заряжа́ть* телефо́н но́чью.", "exUz": "Telefonni tunda quvvatlash kerak.", "pic": "🔋", "pair": "заряди́ть"},
+        {"w": "печа́тать", "ipa": "pʲɪˈtɕatətʲ", "pos": "v", "uz": "bosib chiqarmoq, (klaviaturada) termoq", "ex": "Я уме́ю бы́стро *печа́тать*.", "exUz": "Men tez tera olaman.", "pic": "⌨️", "pair": "напеча́тать", "act": "Klaviaturada tergandek qil", "cmd": "Печа́тай!"}
+      ],
+      "story": [["Кот включа́ет ла́мпу, выключа́ет ла́мпу...", "Mushuk chiroqni yoqyapti, o‘chiryapti..."], ["Экра́н говори́т: «Приве́т, капита́н!»", "Ekran: “Salom, kapitan!” deydi."], ["Но батаре́йка почти́ зако́нчилась.", "Lekin batareyka deyarli tugagan."]] },
+    { "words": [
+        {"w": "сообще́ние", "ipa": "sɐɐpˈɕːenʲɪje", "pos": "n", "uz": "xabar", "ex": "У меня́ но́вое *сообще́ние* от дру́га.", "exUz": "Do‘stimdan yangi xabar keldi.", "pic": "💬", "g": "n", "pl": "сообще́ния"},
+        {"w": "файл", "ipa": "fajɫ", "pos": "n", "uz": "fayl", "ex": "Откро́й э́тот *файл*, там фо́то.", "exUz": "Bu faylni och, u yerda surat bor.", "pic": "📄", "g": "m", "pl": "фа́йлы"},
+        {"w": "па́пка", "ipa": "ˈpapkə", "pos": "n", "uz": "papka, jild", "ex": "На столе́ си́няя *па́пка*.", "exUz": "Stolda ko‘k jild bor.", "pic": "📁", "g": "f", "pl": "па́пки"},
+        {"w": "паро́ль", "ipa": "pɐˈrolʲ", "pos": "n", "uz": "parol", "ex": "Нико́му не говори́ свой *паро́ль*!", "exUz": "Parolingni hech kimga aytma!", "pic": "🔑", "g": "m", "pl": "паро́ли"},
+        {"w": "програ́мма", "ipa": "prɐˈɡramːə", "pos": "n", "uz": "dastur", "ex": "Э́то хоро́шая *програ́мма* для рисова́ния.", "exUz": "Bu rasm chizish uchun yaxshi dastur.", "pic": "💾", "g": "f", "pl": "програ́ммы"}
+      ],
+      "story": [["На экра́не па́пка: «Секре́т».", "Ekranda papka bor: “Sir”."], ["Ну́жен паро́ль. Мо́мик пи́шет: «торт».", "Parol kerak. Momiq “tort” deb yozdi."], ["Па́пка откры́та! В ней одно́ сообще́ние.", "Papka ochildi! Unda bitta xabar bor."]] },
+    { "words": [
+        {"w": "связь", "ipa": "svʲasʲ", "pos": "n", "uz": "aloqa", "ex": "В гора́х плоха́я *связь*.", "exUz": "Tog‘da aloqa yomon.", "pic": "📶", "g": "f", "pl": "свя́зи"},
+        {"w": "анте́нна", "ipa": "ɐnˈtʲenːə", "pos": "n", "uz": "antenna", "ex": "На кры́ше стои́т *анте́нна*.", "exUz": "Tomda antenna turibdi.", "pic": "📡", "g": "f", "pl": "анте́нны"},
+        {"w": "розе́тка", "ipa": "rɐˈzʲetkə", "pos": "n", "uz": "rozetka", "ex": "Осторо́жно, э́то *розе́тка*!", "exUz": "Ehtiyot bo‘l, bu rozetka!", "pic": "🔌", "g": "f", "pl": "розе́тки"},
+        {"w": "электри́чество", "ipa": "ɪlʲɪkˈtrʲitɕɪstvə", "pos": "n", "uz": "elektr", "ex": "В дере́вне есть *электри́чество*.", "exUz": "Qishloqda elektr bor.", "pic": "⚡", "g": "n"},
+        {"w": "те́хника", "ipa": "ˈtʲexnʲɪkə", "pos": "n", "uz": "texnika", "ex": "В магази́не но́вая *те́хника*.", "exUz": "Do‘konda yangi texnika bor.", "g": "f"}
+      ],
+      "story": [["«Ста́нция — э́то голова́. Кора́бль — э́то те́ло».", "“Stansiya — bosh. Kema — tana”."], ["Связь плоха́я, анте́нна ста́рая.", "Aloqa yomon, antenna eski."], ["Кто́-то до́лжен вы́йти на кры́шу корабля́.", "Kimdir kemaning tomiga chiqishi kerak."]] },
+    { "words": [
+        {"w": "электро́нный", "ipa": "ɪlʲɪkˈtronːɨj", "pos": "adj", "uz": "elektron", "ex": "Э́то *электро́нный* слова́рь.", "exUz": "Bu elektron lug‘at."},
+        {"w": "совреме́нный", "ipa": "səvrʲɪˈmʲenːɨj", "pos": "adj", "uz": "zamonaviy", "ex": "В го́роде *совреме́нный* вокза́л.", "exUz": "Shaharda zamonaviy vokzal bor.", "pic": "🏙️"},
+        {"w": "гро́мкий", "ipa": "ˈɡromkʲɪj", "pos": "adj", "uz": "baland ovozli", "ex": "Како́й *гро́мкий* звук!", "exUz": "Qanday baland tovush!", "pic": "🔊"},
+        {"w": "ти́хий", "ipa": "ˈtʲixʲɪj", "pos": "adj", "uz": "sokin, past ovozli", "ex": "У ба́бушки *ти́хий* го́лос.", "exUz": "Buvimning ovozi past.", "pic": "🤫", "near": ["споко́йный"]},
+        {"w": "сло́манный", "ipa": "ˈsɫomənːɨj", "pos": "adj", "uz": "singan, buzilgan", "ex": "В углу́ лежи́т *сло́манный* ро́бот.", "exUz": "Burchakda buzilgan robot yotibdi.", "pic": "💔"}
+      ],
+      "story": [["Мо́мик ста́вит но́вую анте́нну.", "Momiq yangi antenna o‘rnatdi."], ["Гро́мкий звук! Пото́м ти́хий го́лос...", "Baland tovush! Keyin past ovoz..."], ["Го́лос говори́т: «Ма́ма?»", "Ovoz: “Oyi?” deydi."]] }
+  ]
+}

@@ -15,7 +15,11 @@
         {"w": "five", "ipa": "faɪv", "pos": "num", "uz": "besh", "ex": "I see *five* birds.", "exUz": "Men beshta qush ko‘ryapman.", "pic": "5️⃣"},
         {"w": "six", "ipa": "sɪks", "pos": "num", "uz": "olti", "ex": "My brother is *six*.", "exUz": "Ukam olti yoshda.", "pic": "6️⃣"}
       ],
-      "story": [] },
+      "story": [
+        ["Zero is sad. “I am nothing,” it says.", "Nol xafa. “Men hech narsaman”, — deydi u."],
+        ["One, two and three play without it.", "Bir, ikki va uch usiz o‘ynaydi."],
+        ["“Come here,” says One. “Stand next to me.”", "“Bu yoqqa kel, — deydi Bir. — Yonimda tur”."]
+      ] },
     { "words": [
         {"w": "seven", "ipa": "ˈsevn", "pos": "num", "uz": "yetti", "ex": "A week has *seven* days.", "exUz": "Haftada yetti kun bor.", "pic": "7️⃣"},
         {"w": "eight", "ipa": "eɪt", "pos": "num", "uz": "sakkiz", "ex": "It is *eight* now.", "exUz": "Hozir soat sakkiz.", "pic": "8️⃣"},
@@ -24,7 +28,11 @@
         {"w": "eleven", "ipa": "ɪˈlevn", "pos": "num", "uz": "o‘n bir", "ex": "She is *eleven* years old.", "exUz": "U o‘n bir yoshda."},
         {"w": "twelve", "ipa": "twelv", "pos": "num", "uz": "o‘n ikki", "ex": "A year has *twelve* months.", "exUz": "Bir yilda o‘n ikki oy bor.", "pic": "🕛"}
       ],
-      "story": [] },
+      "story": [
+        ["Zero stands next to One. Now they are ten!", "Nol Birning yonida turadi. Endi ular o‘n!"],
+        ["Seven, eight and nine look at them.", "Yetti, sakkiz va to‘qqiz ularga qaraydi."],
+        ["“You are big now!” they say.", "“Endi sizlar kattasiz!” — deyishadi."]
+      ] },
     { "words": [
         {"w": "twenty", "ipa": "ˈtwenti", "pos": "num", "uz": "yigirma", "ex": "I can count to *twenty*.", "exUz": "Men yigirmagacha sanay olaman."},
         {"w": "fifty", "ipa": "ˈfɪfti", "pos": "num", "uz": "ellik", "ex": "My father has *fifty* books.", "exUz": "Otamning ellikta kitobi bor."},
@@ -33,7 +41,11 @@
         {"w": "first", "ipa": "fɜːst", "pos": "num", "uz": "birinchi", "ex": "This is my *first* book.", "exUz": "Bu mening birinchi kitobim.", "pic": "🥇"},
         {"w": "second", "ipa": "ˈsekənd", "pos": "num", "uz": "ikkinchi", "ex": "The *second* house is ours.", "exUz": "Ikkinchi uy bizniki.", "pic": "🥈"}
       ],
-      "story": [] },
+      "story": [
+        ["“I want to be big too!” says Two.", "“Men ham katta bo‘lmoqchiman!” — deydi Ikki."],
+        ["Two and Zero make twenty. Five and Zero make fifty!", "Ikki va Nol yigirma bo‘ladi. Besh va Nol — ellik!"],
+        ["Now all the numbers want to play with Zero.", "Endi hamma son Nol bilan o‘ynamoqchi."]
+      ] },
     { "words": [
         {"w": "third", "ipa": "θɜːd", "pos": "num", "uz": "uchinchi", "ex": "It is the *third* door.", "exUz": "Bu uchinchi eshik.", "pic": "🥉"},
         {"w": "time", "ipa": "taɪm", "pos": "n", "uz": "vaqt", "ex": "What *time* is it?", "exUz": "Soat necha? (Vaqt qancha?)", "pic": "⏳"},
@@ -42,7 +54,11 @@
         {"w": "morning", "ipa": "ˈmɔːnɪŋ", "pos": "n", "uz": "tong, ertalab", "ex": "I drink milk in the *morning*.", "exUz": "Men ertalab sut ichaman.", "pic": "🌅"},
         {"w": "afternoon", "ipa": "ˌɑːftəˈnuːn", "pos": "n", "uz": "tushdan keyin", "ex": "We play in the *afternoon*.", "exUz": "Biz tushdan keyin o‘ynaymiz."}
       ],
-      "story": [] },
+      "story": [
+        ["In the morning Zero plays with Three.", "Ertalab Nol Uch bilan o‘ynaydi."],
+        ["In the afternoon it plays with Four.", "Tushdan keyin To‘rt bilan o‘ynaydi."],
+        ["At night Zero sleeps well.", "Kechasi Nol maza qilib uxlaydi."]
+      ] },
     { "words": [
         {"w": "evening", "ipa": "ˈiːvnɪŋ", "pos": "n", "uz": "kechqurun", "ex": "We read in the *evening*.", "exUz": "Biz kechqurun o‘qiymiz.", "pic": "🌆"},
         {"w": "yesterday", "ipa": "ˈjestədeɪ", "pos": "adv", "uz": "kecha", "ex": "*Yesterday* was a cold day.", "exUz": "Kecha sovuq kun edi."},
@@ -51,7 +67,11 @@
         {"w": "month", "ipa": "mʌnθ", "pos": "n", "uz": "oy", "ex": "My birthday is this *month*.", "exUz": "Tug‘ilgan kunim shu oyda.", "pic": "📅"},
         {"w": "year", "ipa": "jɪə", "pos": "n", "uz": "yil", "ex": "A *year* has twelve months.", "exUz": "Bir yilda o‘n ikki oy bor."}
       ],
-      "story": [] },
+      "story": [
+        ["“I have friends every day of the year now.”", "“Endi yilning har kuni do‘stlarim bor.”"],
+        ["“Yesterday I was nothing,” says Zero.", "“Kecha hech narsa edim”, — deydi Nol."],
+        ["“You are a good friend,” says One.", "“Sen yaxshi do‘stsan”, — deydi Bir."]
+      ] },
     { "words": [
         {"w": "hour", "ipa": "ˈaʊə", "pos": "n", "uz": "soat", "ex": "The film is one *hour* long.", "exUz": "Film bir soat davom etadi.", "pic": "🕐"},
         {"w": "minute", "ipa": "ˈmɪnɪt", "pos": "n", "uz": "daqiqa", "ex": "Wait one *minute*, please.", "exUz": "Iltimos, bir daqiqa kut.", "pic": "⏱️"},
@@ -60,7 +80,11 @@
         {"w": "Wednesday", "ipa": "ˈwenzdeɪ", "pos": "n", "uz": "chorshanba", "ex": "We swim on *Wednesday*.", "exUz": "Biz chorshanba kuni suzamiz."},
         {"w": "Thursday", "ipa": "ˈθɜːzdeɪ", "pos": "n", "uz": "payshanba", "ex": "*Thursday* is a long day.", "exUz": "Payshanba uzun kun."}
       ],
-      "story": [] },
+      "story": [
+        ["On Monday they sit on a clock.", "Dushanba kuni ular soat ustida o‘tirishadi."],
+        ["The clock says: “I need you, Zero!”", "Soat deydi: “Sen menga keraksan, Nol!”"],
+        ["“Without you there is no ten o’clock!”", "“Sensiz soat o‘n bo‘lmaydi!”"]
+      ] },
     { "words": [
         {"w": "Friday", "ipa": "ˈfraɪdeɪ", "pos": "n", "uz": "juma", "ex": "I like *Friday* very much.", "exUz": "Men jumani juda yoqtiraman."},
         {"w": "Saturday", "ipa": "ˈsætədeɪ", "pos": "n", "uz": "shanba", "ex": "We play football on *Saturday*.", "exUz": "Biz shanba kuni futbol o‘ynaymiz."},
@@ -69,7 +93,11 @@
         {"w": "summer", "ipa": "ˈsʌmə", "pos": "n", "uz": "yoz", "ex": "In *summer* we swim.", "exUz": "Yozda biz suzamiz.", "pic": "🏖️"},
         {"w": "autumn", "ipa": "ˈɔːtəm", "pos": "n", "uz": "kuz", "ex": "*Autumn* is yellow and red.", "exUz": "Kuz sariq va qizil.", "pic": "🍂"}
       ],
-      "story": [] },
+      "story": [
+        ["On Saturday the numbers sing and eat cake.", "Shanba kuni sonlar kuylab, tort yeydi."],
+        ["One and two zeros dance. They are a hundred!", "Bir va ikkita nol raqsga tushadi. Ular yuz!"],
+        ["Happy birthday, little Zero!", "Tug‘ilgan kuning bilan, kichkina Nol!"]
+      ] },
     { "words": [
         {"w": "winter", "ipa": "ˈwɪntə", "pos": "n", "uz": "qish", "ex": "*Winter* is very cold here.", "exUz": "Bu yerda qish juda sovuq.", "pic": "⛄"},
         {"w": "birthday", "ipa": "ˈbɜːθdeɪ", "pos": "n", "uz": "tug‘ilgan kun", "ex": "Today is my *birthday*!", "exUz": "Bugun mening tug‘ilgan kunim!", "pic": "🎂"},

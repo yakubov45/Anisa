@@ -1,0 +1,59 @@
+{
+  "id": "sayohat",
+  "level": "A2",
+  "order": 29,
+  "title": "Sayohat",
+  "pic": "🧳",
+  "kind": "words",
+  "lessons": [
+    { "rule": "dan", "words": [
+        {"w": "путеше́ствие", "ipa": "pʊtʲɪˈʂɛstvʲɪje", "pos": "n", "uz": "sayohat", "ex": "Э́то моё пе́рвое *путеше́ствие*.", "exUz": "Bu mening birinchi sayohatim.", "pic": "🗺️", "g": "n", "pl": "путеше́ствия"},
+        {"w": "тури́ст", "ipa": "tʊˈrʲist", "pos": "n", "uz": "sayyoh", "ex": "В Самарка́нде мно́го тури́стов. Он то́же *тури́ст*.", "exUz": "Samarqandda sayyohlar ko‘p. U ham sayyoh.", "pic": "🧳", "g": "m", "pl": "тури́сты"},
+        {"w": "гид", "ipa": "ɡʲit", "pos": "n", "uz": "gid, yo‘lboshlovchi", "ex": "Наш *гид* зна́ет всё о го́роде.", "exUz": "Gidimiz shahar haqida hamma narsani biladi.", "g": "m", "pl": "ги́ды"},
+        {"w": "экску́рсия", "ipa": "ɪksˈkursʲɪjə", "pos": "n", "uz": "ekskursiya", "ex": "За́втра у нас *экску́рсия* в музе́й.", "exUz": "Ertaga muzeyga ekskursiyamiz bor.", "pic": "🏛️", "g": "f", "pl": "экску́рсии"},
+        {"w": "маршру́т", "ipa": "mɐrʂˈrut", "pos": "n", "uz": "yo‘nalish, marshrut", "ex": "На ка́рте кра́сный *маршру́т*.", "exUz": "Xaritada qizil yo‘nalish bor.", "pic": "🧭", "g": "m", "pl": "маршру́ты"}
+      ],
+      "story": [["Ка́рта из рестора́на све́тится но́чью.", "Restorandan olingan xarita tunda yonib turibdi."], ["На ней но́вый маршру́т: Луна́ — Чёрная Дверь.", "Unda yangi yo‘nalish bor: Oy — Qora Eshik."], ["Мо́мику ну́жен гид. Но како́й?", "Momiqqa gid kerak. Lekin qanaqasi?"]] },
+    { "words": [
+        {"w": "чемода́н", "ipa": "tɕɪmɐˈdan", "pos": "n", "uz": "chamadon", "ex": "Мой *чемода́н* о́чень большо́й.", "exUz": "Chamadonim juda katta.", "pic": "🧳", "g": "m", "pl": "чемода́ны"},
+        {"w": "пала́тка", "ipa": "pɐˈɫatkə", "pos": "n", "uz": "chodir", "ex": "Но́чью мы спим в пала́тке. Вот на́ша *пала́тка*.", "exUz": "Tunda chodirda uxlaymiz. Mana chodirimiz.", "pic": "⛺", "g": "f", "pl": "пала́тки"},
+        {"w": "ви́за", "ipa": "ˈvʲizə", "pos": "n", "uz": "viza", "ex": "Для э́той страны́ нужна́ *ви́за*.", "exUz": "Bu mamlakat uchun viza kerak.", "pic": "🛂", "g": "f", "pl": "ви́зы"},
+        {"w": "фотоаппара́т", "ipa": "fətɐɐpːɐˈrat", "pos": "n", "uz": "fotoapparat", "ex": "Не забу́дь взять *фотоаппара́т*!", "exUz": "Fotoapparatni olishni unutma!", "pic": "📷", "g": "m", "pl": "фотоаппара́ты"},
+        {"w": "фона́рик", "ipa": "fɐˈnarʲɪk", "pos": "n", "uz": "fonarcha", "ex": "Дай *фона́рик*, здесь темно́.", "exUz": "Fonarchani ber, bu yer qorong‘i.", "pic": "🔦", "g": "m", "pl": "фона́рики"}
+      ],
+      "story": [["Гид — э́то ста́рый чемода́н. Он говори́т!", "Gid — eski chamadon ekan. U gapiradi!"], ["«Возьми́ фона́рик и пала́тку», — говори́т он.", "“Fonarcha va chodirni ol”, — deydi u."], ["«А ви́за?» — «Ви́за на Луне́ — э́то улы́бка».", "“Viza-chi?” — “Oyda viza — bu tabassum”."]] },
+    { "words": [
+        {"w": "ваго́н", "ipa": "vɐˈɡon", "pos": "n", "uz": "vagon", "ex": "Наш *ваго́н* пя́тый.", "exUz": "Bizning vagonimiz beshinchi.", "pic": "🚃", "g": "m", "pl": "ваго́ны"},
+        {"w": "купе́", "ipa": "kʊˈpʲe", "pos": "n", "uz": "kupe", "ex": "В на́шем *купе́* четы́ре ме́ста́.", "exUz": "Kupemizda to‘rtta joy bor.", "g": "n"},
+        {"w": "платфо́рма", "ipa": "pɫɐtˈformə", "pos": "n", "uz": "platforma", "ex": "Где тре́тья *платфо́рма*?", "exUz": "Uchinchi platforma qayerda?", "pic": "🚉", "g": "f", "pl": "платфо́рмы"},
+        {"w": "расписа́ние", "ipa": "rəspʲɪˈsanʲɪje", "pos": "n", "uz": "jadval", "ex": "На вокза́ле но́вое *расписа́ние* поездо́в.", "exUz": "Vokzalda poyezdlarning yangi jadvali bor.", "pic": "🗓️", "g": "n", "pl": "расписа́ния"},
+        {"w": "рейс", "ipa": "rʲejs", "pos": "n", "uz": "reys", "ex": "Наш *рейс* бу́дет у́тром.", "exUz": "Reysimiz ertalab bo‘ladi.", "pic": "🛫", "g": "m", "pl": "ре́йсы"}
+      ],
+      "story": [["На Луне́ есть ма́ленький по́езд.", "Oyda kichkina poyezd bor."], ["В расписа́нии то́лько оди́н рейс: «Туда́».", "Jadvalda faqat bitta reys bor: “U yoqqa”."], ["А ре́йса «Домо́й» нет...", "“Uyga” degan reys esa yo‘q..."]] },
+    { "words": [
+        {"w": "собира́ть", "ipa": "səbʲɪˈratʲ", "pos": "v", "uz": "yig‘moq, to‘plamoq", "ex": "Пора́ *собира́ть* чемода́н.", "exUz": "Chamadon yig‘ish vaqti keldi.", "pic": "🎒", "pair": "собра́ть"},
+        {"w": "отправля́ться", "ipa": "ɐtprɐvˈlʲatsːə", "pos": "v", "uz": "yo‘lga chiqmoq", "ex": "По́езд до́лжен *отправля́ться* в во́семь.", "exUz": "Poyezd soat sakkizda yo‘lga chiqishi kerak.", "pic": "🚂", "pair": "отпра́виться"},
+        {"w": "опа́здывать", "ipa": "ɐˈpazdɨvətʲ", "pos": "v", "uz": "kech qolmoq", "ex": "Нельзя́ *опа́здывать* на по́езд.", "exUz": "Poyezdga kech qolish mumkin emas.", "pic": "⏰", "pair": "опозда́ть", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "остана́вливаться", "ipa": "ɐstɐˈnavlʲɪvətsːə", "pos": "v", "uz": "to‘xtamoq", "ex": "Авто́бус бу́дет *остана́вливаться* у па́рка.", "exUz": "Avtobus park yonida to‘xtaydi.", "pic": "🛑", "pair": "останови́ться", "act": "Joyingda qotib tur", "cmd": "Останови́сь!"},
+        {"w": "фотографи́ровать", "ipa": "fətəɡrɐˈfʲirəvətʲ", "pos": "v", "uz": "suratga olmoq", "ex": "В музе́е нельзя́ *фотографи́ровать*.", "exUz": "Muzeyda suratga olish mumkin emas.", "pic": "📸", "pair": "сфотографи́ровать", "act": "Suratga olayotgandek qil", "cmd": "Сфотографи́руй!"}
+      ],
+      "story": [["По́езд отправля́ется. За окно́м звёзды.", "Poyezd yo‘lga chiqdi. Deraza ortida yulduzlar."], ["Мо́мик фотографи́рует Зе́млю.", "Momiq Yerni suratga oldi."], ["Но на фо́то не Земля́, а большо́й глаз!", "Lekin suratda Yer emas, katta ko‘z bor!"]] },
+    { "words": [
+        {"w": "грани́ца", "ipa": "ɡrɐˈnʲitsə", "pos": "n", "uz": "chegara", "ex": "За реко́й уже́ *грани́ца*.", "exUz": "Daryo ortida chegara bor.", "pic": "🚧", "g": "f", "pl": "грани́цы"},
+        {"w": "се́вер", "ipa": "ˈsʲevʲɪr", "pos": "n", "uz": "shimol", "ex": "На ка́рте *се́вер* вверху́.", "exUz": "Xaritada shimol tepada.", "pic": "🧭", "g": "m"},
+        {"w": "юг", "ipa": "juk", "pos": "n", "uz": "janub", "ex": "Пти́цы летя́т на *юг*.", "exUz": "Qushlar janubga uchyapti.", "pic": "🌴", "g": "m"},
+        {"w": "за́пад", "ipa": "ˈzapət", "pos": "n", "uz": "g‘arb", "ex": "Со́лнце идёт на *за́пад*.", "exUz": "Quyosh g‘arbga ketyapti.", "pic": "🌇", "g": "m"},
+        {"w": "восто́к", "ipa": "vɐsˈtok", "pos": "n", "uz": "sharq", "ex": "Окно́ смо́трит на *восто́к*.", "exUz": "Deraza sharqqa qaragan.", "pic": "🌅", "g": "m"}
+      ],
+      "story": [["«Э́то глаз Луны́, — говори́т чемода́н. — Не бо́йся».", "“Bu Oyning ko‘zi, — deydi chamadon. — Qo‘rqma”."], ["По́езд идёт на се́вер. Грани́ца!", "Poyezd shimolga ketyapti. Chegara!"], ["«Ви́за?» Мо́мик улыба́ется.", "“Viza?” Momiq jilmaydi."]] },
+    { "words": [
+        {"w": "океа́н", "ipa": "ɐkʲɪˈan", "pos": "n", "uz": "okean", "ex": "Ти́хий *океа́н* о́чень большо́й.", "exUz": "Tinch okeani juda katta.", "pic": "🌊", "g": "m", "pl": "океа́ны"},
+        {"w": "бе́рег", "ipa": "ˈbʲerʲɪk", "pos": "n", "uz": "qirg‘oq", "ex": "На реке́ краси́вый *бе́рег*.", "exUz": "Daryoning chiroyli qirg‘og‘i bor.", "pic": "🏖️", "g": "m", "pl": "берега́"},
+        {"w": "кани́кулы", "ipa": "kɐˈnʲikʊɫɨ", "pos": "n", "uz": "ta’til", "ex": "Ура́, ско́ро ле́тние *кани́кулы*!", "exUz": "Ura, yaqinda yozgi ta’til!", "pic": "🎉", "g": "pl"},
+        {"w": "сувени́р", "ipa": "sʊvʲɪˈnʲir", "pos": "n", "uz": "esdalik sovg‘a", "ex": "Э́то *сувени́р* из Ташке́нта.", "exUz": "Bu Toshkentdan esdalik sovg‘a.", "pic": "🎁", "g": "m", "pl": "сувени́ры"},
+        {"w": "откры́тка", "ipa": "ɐtˈkrɨtkə", "pos": "n", "uz": "otkritka", "ex": "Для ба́бушки у меня́ *откры́тка*.", "exUz": "Buvimga otkritkam bor.", "pic": "💌", "g": "f", "pl": "откры́тки"},
+        {"w": "вид", "ipa": "vʲit", "pos": "n", "uz": "manzara, ko‘rinish", "ex": "Из окна́ краси́вый *вид* на го́ры.", "exUz": "Derazadan tog‘larning chiroyli manzarasi ko‘rinadi.", "pic": "🏞️", "g": "m", "pl": "ви́ды"}
+      ],
+      "story": [["Вот лу́нный океа́н. В нём нет воды́!", "Mana oy okeani. Unda suv yo‘q!"], ["На берегу́ стои́т чёрная дверь.", "Qirg‘oqda qora eshik turibdi."], ["На двери́ откры́тка: «Мо́мику. Бы́стро!»", "Eshikda otkritka bor: “Momiqqa. Tez!”"]] }
+  ]
+}

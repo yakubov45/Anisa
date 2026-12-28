@@ -1,0 +1,74 @@
+{
+  "id": "sanat",
+  "level": "B1",
+  "order": 27.14,
+  "title": "San’at",
+  "pic": "🎨",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Rasmlar",
+      "words": [
+        {"w": "painting", "ipa": "ˈpeɪntɪŋ", "pos": "n", "uz": "rasm (bo‘yoqda chizilgan)", "near": ["picture", "sketch", "portrait"], "ex": "This *painting* is three hundred years old.", "exUz": "Bu rasmga uch yuz yil bo‘lgan.", "pic": "🖼️"},
+        {"w": "portrait", "ipa": "ˈpɔːtreɪt", "pos": "n", "uz": "portret", "near": ["painting"], "ex": "It is a *portrait* of my grandmother.", "exUz": "Bu buvimning portreti.", "pic": "👵"},
+        {"w": "landscape", "ipa": "ˈlændskeɪp", "pos": "n", "uz": "manzara", "ex": "I like *landscape* paintings with mountains.", "exUz": "Tog‘li manzara rasmlarini yoqtiraman.", "pic": "🏞️"},
+        {"w": "sketch", "ipa": "sketʃ", "pos": "n", "uz": "xomaki rasm, eskiz", "near": ["painting", "draft"], "ex": "First he makes a quick *sketch*.", "exUz": "Avval u tez eskiz chizadi.", "pic": "✏️"},
+        {"w": "sculpture", "ipa": "ˈskʌlptʃə", "pos": "n", "uz": "haykal (san’at asari)", "near": ["statue"], "ex": "The *sculpture* is made of stone.", "exUz": "Haykal toshdan yasalgan.", "pic": "🗿"},
+        {"w": "gallery", "ipa": "ˈɡæləri", "pos": "n", "uz": "galereya", "near": ["museum", "exhibition"], "ex": "The *gallery* is free on Sundays.", "exUz": "Galereya yakshanba kuni bepul.", "pic": "🏛️"}
+      ],
+      "story": [
+        ["Laylo’s class visits the city gallery.", "Layloning sinfi shahar galereyasiga boradi."],
+        ["She stops at a portrait of a sad girl.", "U g‘amgin qizning portreti oldida to‘xtaydi."],
+        ["The girl in the painting looks at her. And winks!", "Rasmdagi qiz unga qaraydi. Va ko‘z qisadi!"]
+      ]
+    },
+    {
+      "title": "Rassom xonasi",
+      "words": [
+        {"w": "canvas", "ipa": "ˈkænvəs", "pos": "n", "uz": "rasm matosi, xolst", "near": ["paper"], "ex": "She paints on a big *canvas*.", "exUz": "U katta xolstga rasm chizadi."},
+        {"w": "easel", "ipa": "ˈiːzl", "pos": "n", "uz": "molbert", "ex": "The *easel* stands by the window.", "exUz": "Molbert deraza yonida turibdi.", "pic": "🎨"},
+        {"w": "clay", "ipa": "kleɪ", "pos": "n", "uz": "loy, gil", "ex": "We make cups from *clay*.", "exUz": "Loydan piyola yasaymiz.", "pic": "🏺"},
+        {"w": "watercolour", "ipa": "ˈwɔːtəkʌlə", "pos": "n", "uz": "akvarel bo‘yoq", "syn": ["watercolor"], "ex": "*Watercolour* is light and soft.", "exUz": "Akvarel yengil va mayin.", "pic": "💧"},
+        {"w": "palette", "ipa": "ˈpælət", "pos": "n", "uz": "palitra", "ex": "There are nine colors on his *palette*.", "exUz": "Uning palitrasida to‘qqiz xil rang bor.", "pic": "🌈"},
+        {"w": "frame", "ipa": "freɪm", "pos": "n", "uz": "ramka", "ex": "The *frame* is gold and heavy.", "exUz": "Ramka oltin rang va og‘ir.", "pic": "🪟"}
+      ],
+      "story": [
+        ["“Help me,” whispers the girl. “I want to smile.”", "“Menga yordam ber, — deb shivirlaydi qiz. — Jilmaygim keladi”."],
+        ["“The artist lost his brush, and I am sad for ever.”", "“Rassom mo‘yqalamini yo‘qotgan, men esa doim g‘amginman.”"],
+        ["Laylo looks in her bag. She has watercolours!", "Laylo sumkasiga qaraydi. Unda akvarel bor!"]
+      ]
+    },
+    {
+      "title": "Ko‘rgazmada",
+      "words": [
+        {"w": "exhibition", "ipa": "ˌeksɪˈbɪʃn", "pos": "n", "uz": "ko‘rgazma", "near": ["gallery"], "ex": "The *exhibition* opens tomorrow.", "exUz": "Ko‘rgazma ertaga ochiladi.", "pic": "🎟️"},
+        {"w": "masterpiece", "ipa": "ˈmɑːstəpiːs", "pos": "n", "uz": "shoh asar", "ex": "This carpet is a real *masterpiece*.", "exUz": "Bu gilam — haqiqiy shoh asar.", "pic": "👑"},
+        {"w": "sculptor", "ipa": "ˈskʌlptə", "pos": "n", "uz": "haykaltarosh", "near": ["artist"], "ex": "The *sculptor* works with wood and stone.", "exUz": "Haykaltarosh yog‘och va tosh bilan ishlaydi.", "pic": "👨‍🎨"},
+        {"w": "collection", "ipa": "kəˈlekʃn", "pos": "n", "uz": "to‘plam, kolleksiya", "ex": "He has a *collection* of old coins.", "exUz": "Uning eski tangalar to‘plami bor.", "pic": "🗃️"},
+        {"w": "ceramics", "ipa": "səˈræmɪks", "pos": "n", "uz": "kulolchilik buyumlari", "near": ["pottery", "clay"], "ex": "Blue *ceramics* from Uzbekistan are famous.", "exUz": "O‘zbekistonning ko‘k sopol buyumlari mashhur.", "pic": "🍶"},
+        {"w": "craft", "ipa": "krɑːft", "pos": "n", "uz": "hunar, hunarmandchilik", "near": ["art", "skill"], "ex": "Making carpets is an old *craft*.", "exUz": "Gilam to‘qish — qadimiy hunar.", "pic": "🧵"}
+      ],
+      "story": [
+        ["But you can’t paint in a gallery! A guide is near.", "Lekin galereyada rasm chizib bo‘lmaydi! Gid yaqinda."],
+        ["“Tom, talk to him about the masterpieces!”", "“Tom, u bilan shoh asarlar haqida gaplashib tur!”"],
+        ["One small line... Laylo’s hand shakes.", "Bitta kichkina chiziq... Layloning qo‘li titraydi."]
+      ]
+    },
+    {
+      "title": "San’at so‘zlari",
+      "words": [
+        {"w": "abstract", "ipa": "ˈæbstrækt", "pos": "adj", "uz": "mavhum, abstrakt", "ex": "His paintings are *abstract*: lines and dots.", "exUz": "Uning rasmlari abstrakt: chiziq va nuqtalar.", "pic": "🌀"},
+        {"w": "colourful", "ipa": "ˈkʌləfl", "pos": "adj", "uz": "rang-barang", "syn": ["colorful"], "near": ["bright"], "ex": "The bazaar is *colourful* and loud.", "exUz": "Bozor rang-barang va shovqinli.", "pic": "🌈"},
+        {"w": "original", "ipa": "əˈrɪdʒənl", "pos": "adj", "uz": "asl; o‘ziga xos", "ex": "This is the *original* painting, not a photo.", "exUz": "Bu surat emas, asl rasm.", "pic": "✅"},
+        {"w": "talented", "ipa": "ˈtæləntɪd", "pos": "adj", "uz": "iste’dodli", "ex": "She is a *talented* young artist.", "exUz": "U iste’dodli yosh rassom.", "pic": "🌟"},
+        {"w": "carve", "ipa": "kɑːv", "pos": "v", "uz": "o‘ymoq (yog‘ochni)", "near": ["cut"], "ex": "They *carve* patterns in wood.", "exUz": "Ular yog‘ochga naqsh o‘yishadi.", "pic": "🪵"},
+        {"w": "shadow", "ipa": "ˈʃædəʊ", "pos": "n", "uz": "soya", "near": ["dark"], "ex": "My *shadow* is longer than me.", "exUz": "Soyam o‘zimdan uzunroq.", "pic": "👤"}
+      ],
+      "story": [
+        ["The girl smiles! Her frame is full of light.", "Qiz jilmaydi! Ramkasi nurga to‘ladi."],
+        ["“Was she always so happy?” asks the guide, puzzled.", "“U doim shunday xursandmidi?” — so‘raydi gid hayron bo‘lib."],
+        ["“Of course,” says Laylo. “It is the original!”", "“Albatta, — deydi Laylo. — Bu asl nusxasi-ku!”"]
+      ]
+    }
+  ]
+}

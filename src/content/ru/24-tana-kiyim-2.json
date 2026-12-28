@@ -1,0 +1,71 @@
+{
+  "id": "tana-kiyim-2",
+  "level": "A1",
+  "order": 24,
+  "title": "Tana va kiyim: davomi",
+  "pic": "🧦",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "па́лец", "ipa": "ˈpalʲɪts", "pos": "n", "uz": "barmoq", "ex": "На руке́ пя́тый *па́лец* ма́ленький.", "exUz": "Qo‘ldagi beshinchi barmoq kichkina.", "pic": "☝️", "g": "m", "pl": "па́льцы"},
+        {"w": "коле́но", "ipa": "kɐˈlʲenə", "pos": "n", "uz": "tizza", "ex": "У меня́ боли́т *коле́но*.", "exUz": "Tizzam og‘riyapti.", "pic": "🦵", "g": "n", "pl": "коле́ни"},
+        {"w": "спина́", "ipa": "spʲɪˈna", "pos": "n", "uz": "orqa, bel", "ex": "У де́душки боли́т *спина́*.", "exUz": "Bobomning beli og‘riyapti.", "g": "f", "pl": "спи́ны"},
+        {"w": "ше́я", "ipa": "ˈʂɛjə", "pos": "n", "uz": "bo‘yin", "ex": "У ло́шади дли́нная *ше́я*.", "exUz": "Otning bo‘yni uzun.", "g": "f", "pl": "ше́и"},
+        {"w": "плечо́", "ipa": "plʲɪˈtɕo", "pos": "n", "uz": "yelka", "ex": "У меня́ на плече́ пти́ца. Вот моё *плечо́*!", "exUz": "Yelkamda qush bor. Mana yelkam!", "g": "n", "pl": "пле́чи"},
+        {"w": "ло́коть", "ipa": "ˈɫokətʲ", "pos": "n", "uz": "tirsak", "ex": "Убери́ *ло́коть* со стола́.", "exUz": "Tirsagingni stoldan ol.", "pic": "💪", "g": "m", "pl": "ло́кти"}
+      ],
+      "story": [["На ста́нции хо́лодно.", "Stansiya sovuq."], ["Мо́мик рису́ет челове́ка: ше́я, спина́, пле́чи.", "Momiq odam rasmini chizyapti: bo‘yin, bel, yelkalar."], ["Рису́нок улыба́ется! Он живо́й!", "Rasm jilmayyapti! U tirik!"]] },
+    { "words": [
+        {"w": "щека́", "ipa": "ɕːɪˈka", "pos": "n", "uz": "yuz (lunj), yonoq", "ex": "У малыша́ кра́сная *щека́*.", "exUz": "Kichkintoyning yuzi qizil.", "pic": "☺️", "g": "f", "pl": "щёки"},
+        {"w": "губа́", "ipa": "ɡʊˈba", "pos": "n", "uz": "lab", "ex": "У меня́ боли́т *губа́*.", "exUz": "Labim og‘riyapti.", "pic": "💋", "g": "f", "pl": "гу́бы"},
+        {"w": "лоб", "ipa": "ɫop", "pos": "n", "uz": "peshana", "ex": "У па́пы высо́кий *лоб*.", "exUz": "Dadamning peshanasi keng.", "g": "m", "pl": "лбы"},
+        {"w": "ко́жа", "ipa": "ˈkoʐə", "pos": "n", "uz": "teri", "ex": "У слона́ се́рая *ко́жа*.", "exUz": "Filning terisi kulrang.", "pic": "🐘", "g": "f"},
+        {"w": "кость", "ipa": "kostʲ", "pos": "n", "uz": "suyak", "ex": "Соба́ка нашла́ большу́ю *кость*.", "exUz": "Kuchuk katta suyak topdi.", "pic": "🦴", "g": "f", "pl": "ко́сти"},
+        {"w": "кровь", "ipa": "krofʲ", "pos": "n", "uz": "qon", "ex": "Ой, на па́льце *кровь*!", "exUz": "Voy, barmoqda qon bor!", "pic": "🩸", "g": "f"}
+      ],
+      "story": [["«Мне хо́лодно! — говори́т рису́нок. — Где моя́ оде́жда?»", "“Sovqotyapman! — deydi rasm. — Kiyimim qani?”"], ["Щёки и нос у него́ си́ние.", "Uning yuzi va burni ko‘karib ketgan."], ["Мо́мик берёт каранда́ш.", "Momiq qalamni oldi."]] },
+    { "words": [
+        {"w": "брю́ки", "ipa": "ˈbrʲʉkʲɪ", "pos": "n", "uz": "shim", "ex": "Мне нужны́ чёрные *брю́ки*.", "exUz": "Menga qora shim kerak.", "pic": "👖", "g": "pl"},
+        {"w": "джи́нсы", "ipa": "ˈdʐɨnsɨ", "pos": "n", "uz": "jinsi shim", "ex": "У бра́та но́вые *джи́нсы*.", "exUz": "Akamning yangi jinsisi bor.", "g": "pl"},
+        {"w": "футбо́лка", "ipa": "fʊdˈboɫkə", "pos": "n", "uz": "futbolka", "ex": "На мне бе́лая *футбо́лка*.", "exUz": "Egnimda oq futbolka bor.", "pic": "👕", "g": "f", "pl": "футбо́лки"},
+        {"w": "ю́бка", "ipa": "ˈjupkə", "pos": "n", "uz": "yubka", "ex": "У сестры́ дли́нная *ю́бка*.", "exUz": "Opamning yubkasi uzun.", "pic": "👗", "g": "f", "pl": "ю́бки"},
+        {"w": "носки́", "ipa": "nɐsˈkʲi", "pos": "n", "uz": "paypoq", "ex": "Где мой второ́й носо́к? Вот *носки́*!", "exUz": "Ikkinchi paypog‘im qani? Mana paypoqlar!", "pic": "🧦", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "ту́фли", "ipa": "ˈtuflʲɪ", "pos": "n", "uz": "tufli", "ex": "У ма́мы кра́сные *ту́фли*.", "exUz": "Oyimning tuflisi qizil.", "pic": "👠", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"}
+      ],
+      "story": [["Мо́мик рису́ет футбо́лку, брю́ки и носки́.", "Momiq futbolka, shim va paypoq chizdi."], ["«Спаси́бо! А где ту́фли?»", "“Rahmat! Tufli-chi?”"], ["Каранда́ш ма́ленький. Он ско́ро зако́нчится!", "Qalam kichkina. U tez orada tugaydi!"]] },
+    { "words": [
+        {"w": "боти́нки", "ipa": "bɐˈtʲinkʲɪ", "pos": "n", "uz": "botinka", "ex": "Зимо́й нужны́ тёплые *боти́нки*.", "exUz": "Qishda issiq botinka kerak.", "pic": "🥾", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "сапоги́", "ipa": "səpɐˈɡʲi", "pos": "n", "uz": "etik", "ex": "У де́душки больши́е *сапоги́*.", "exUz": "Bobomning etigi katta.", "pic": "👢", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "шарф", "ipa": "ʂarf", "pos": "n", "uz": "sharf", "ex": "Мой *шарф* кра́сный и тёплый.", "exUz": "Sharfim qizil va issiq.", "pic": "🧣", "g": "m", "pl": "ша́рфы"},
+        {"w": "перча́тки", "ipa": "pʲɪrˈtɕatkʲɪ", "pos": "n", "uz": "qo‘lqop", "ex": "Наде́нь *перча́тки*, там моро́з.", "exUz": "Qo‘lqop kiy, u yerda ayoz.", "pic": "🧤", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "пальто́", "ipa": "pɐlʲˈto", "pos": "n", "uz": "palto", "ex": "У тёти зелёное *пальто́*.", "exUz": "Xolamning paltosi yashil.", "pic": "🧥", "g": "n"},
+        {"w": "сви́тер", "ipa": "ˈsvʲitʲɪr", "pos": "n", "uz": "sviter", "ex": "Како́й тёплый *сви́тер*!", "exUz": "Qanday issiq sviter!", "g": "m", "pl": "сви́теры"}
+      ],
+      "story": [["«Мне ещё нужны́ шарф и пальто́!»", "“Menga yana sharf va palto kerak!”"], ["Карандаша́ бо́льше нет.", "Qalam tugadi."], ["Мо́мик даёт ему́ свой шарф.", "Momiq unga o‘z sharfini berdi."]] },
+    { "words": [
+        {"w": "пу́говица", "ipa": "ˈpuɡəvʲɪtsə", "pos": "n", "uz": "tugma", "ex": "На руба́шке нет одной́ пу́говицы. Вот *пу́говица*!", "exUz": "Ko‘ylakning bitta tugmasi yo‘q. Mana tugma!", "pic": "🔘", "g": "f", "pl": "пу́говицы"},
+        {"w": "карма́н", "ipa": "kɐrˈman", "pos": "n", "uz": "cho‘ntak", "ex": "У ку́ртки большо́й *карма́н*.", "exUz": "Kurtkaning cho‘ntagi katta.", "g": "m", "pl": "карма́ны"},
+        {"w": "по́яс", "ipa": "ˈpojɪs", "pos": "n", "uz": "kamar, belbog‘", "ex": "У бра́та краси́вый *по́яс*.", "exUz": "Akamning kamari chiroyli.", "g": "m", "pl": "пояса́"},
+        {"w": "плато́к", "ipa": "pɫɐˈtok", "pos": "n", "uz": "ro‘mol", "ex": "У ба́бушки бе́лый *плато́к*.", "exUz": "Buvimning ro‘moli oq.", "pic": "🧕", "g": "m", "pl": "платки́"},
+        {"w": "костю́м", "ipa": "kɐsˈtʲʉm", "pos": "n", "uz": "kostyum", "ex": "На пра́зднике па́па но́сит *костю́м*.", "exUz": "Bayramda dadam kostyum kiyadi.", "pic": "🤵", "g": "m", "pl": "костю́мы"},
+        {"w": "пижа́ма", "ipa": "pʲɪˈʐamə", "pos": "n", "uz": "pijama", "ex": "Моя́ *пижа́ма* с медве́дями.", "exUz": "Pijamamda ayiqlar bor.", "g": "f", "pl": "пижа́мы"}
+      ],
+      "story": [["В карма́не ша́рфа? Нет, в карма́не пальто́!", "Sharfning cho‘ntagidami? Yo‘q, paltoning cho‘ntagida!"], ["Там пу́говица. На ней звезда́.", "U yerda tugma bor. Unda yulduz bor."], ["«Смотри́!» — говори́т рису́нок.", "“Qara!” — deydi rasm."]] },
+    { "words": [
+        {"w": "надева́ть", "ipa": "nədʲɪˈvatʲ", "pos": "v", "uz": "kiymoq", "ex": "Зимо́й на́до *надева́ть* ша́пку.", "exUz": "Qishda shapka kiyish kerak.", "pic": "🧢", "pair": "наде́ть", "act": "Shapka kiyayotgandek qil", "cmd": "Наде́нь!"},
+        {"w": "снима́ть", "ipa": "snʲɪˈmatʲ", "pos": "v", "uz": "yechmoq (kiyimni)", "ex": "До́ма на́до *снима́ть* о́бувь.", "exUz": "Uyda oyoq kiyimni yechish kerak.", "pair": "снять", "act": "Oyoq kiyim yechayotgandek qil"},
+        {"w": "одева́ться", "ipa": "ɐdʲɪˈvatsːə", "pos": "v", "uz": "kiyinmoq", "ex": "Малы́ш уме́ет сам *одева́ться*.", "exUz": "Kichkintoy o‘zi kiyina oladi.", "pic": "👕", "pair": "оде́ться"},
+        {"w": "гла́дить", "ipa": "ˈɡɫadʲɪtʲ", "pos": "v", "uz": "silamoq, dazmollamoq", "ex": "Я люблю́ *гла́дить* кота́.", "exUz": "Mushukni silashni yaxshi ko‘raman.", "pic": "🐈", "pair": "погла́дить", "act": "Mushukni silagandek qil", "cmd": "Погла́дь!"},
+        {"w": "стира́ть", "ipa": "stʲɪˈratʲ", "pos": "v", "uz": "kir yuvmoq", "ex": "Мне на́до *стира́ть* футбо́лку.", "exUz": "Futbolkamni yuvishim kerak.", "pic": "🧺", "pair": "постира́ть"}
+      ],
+      "story": [["Пу́говица говори́т: «На́до одева́ться! Мы лети́м!»", "Tugma: “Kiyinish kerak! Uchamiz!” deydi."], ["Дверь открыва́ется. Там ещё одна́ ко́мната!", "Eshik ochildi. U yerda yana bitta xona bor!"], ["В ко́мнате сто костю́мов...", "Xonada yuzta kostyum bor..."]] },
+    { "words": [
+        {"w": "у́зкий", "ipa": "ˈuskʲɪj", "pos": "adj", "uz": "tor", "ex": "Э́тот сви́тер о́чень *у́зкий*.", "exUz": "Bu sviter juda tor."},
+        {"w": "широ́кий", "ipa": "ʂɨˈrokʲɪj", "pos": "adj", "uz": "keng", "ex": "Како́й *широ́кий* стол!", "exUz": "Qanday keng stol!"},
+        {"w": "мо́дный", "ipa": "ˈmodnɨj", "pos": "adj", "uz": "urfdagi", "ex": "Како́й *мо́дный* шарф!", "exUz": "Qanday urfdagi sharf!", "pic": "🕶️"},
+        {"w": "гря́зный", "ipa": "ˈɡrʲaznɨj", "pos": "adj", "uz": "iflos, kir", "ex": "По́сле и́гры я *гря́зный*.", "exUz": "O‘yindan keyin ust-boshim kir.", "pic": "🐷"},
+        {"w": "чи́стый", "ipa": "ˈtɕistɨj", "pos": "adj", "uz": "toza", "ex": "Наде́нь *чи́стый* костю́м.", "exUz": "Toza kostyum kiy.", "pic": "✨"}
+      ],
+      "story": [["Оди́н костю́м у́зкий, друго́й широ́кий.", "Bitta kostyum tor, boshqasi keng."], ["Тре́тий — как для Мо́мика! Чи́стый и но́вый.", "Uchinchisi — xuddi Momiqqa! Toza va yangi."], ["На нём слова́: «Космона́вт Мо́мик».", "Unda yozuv bor: “Kosmonavt Momiq”."]] }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "his-tuygular",
+  "level": "A1",
+  "order": 11.6,
+  "title": "His-tuyg‘ular",
+  "pic": "😊",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Yuzingda nima yozilgan?",
+      "words": [
+        {"w": "bored", "ipa": "bɔːd", "pos": "adj", "uz": "zerikkan", "ex": "I am *bored*. Let us play!", "exUz": "Zerikdim. Kel, o‘ynaymiz!", "pic": "🥱"},
+        {"w": "scared", "ipa": "skeəd", "pos": "adj", "uz": "qo‘rqqan", "syn": ["afraid"], "ex": "The kitten is *scared* of dogs.", "exUz": "Mushukcha itlardan qo‘rqadi.", "pic": "😨"},
+        {"w": "cross", "ipa": "krɒs", "pos": "adj", "uz": "jahli chiqqan", "syn": ["angry"], "ex": "Mum is *cross* with me.", "exUz": "Oyim mendan xafa: jahli chiqqan.", "pic": "😠", "check": "Britancha “cross” so‘zi A1 uchun mosmi"},
+        {"w": "shy", "ipa": "ʃaɪ", "pos": "adj", "uz": "uyatchan", "ex": "My little sister is very *shy*.", "exUz": "Singlim juda uyatchan.", "pic": "🫣"},
+        {"w": "sleepy", "ipa": "ˈsliːpi", "pos": "adj", "uz": "uyqusi kelgan", "ex": "The baby is *sleepy* now.", "exUz": "Chaqaloqning hozir uyqusi kelgan.", "pic": "😪", "hook": "Sleep — uxlamoq, sleepy — uyqusi kelgan."},
+        {"w": "cheerful", "ipa": "ˈtʃɪəfl", "pos": "adj", "uz": "quvnoq", "near": ["happy", "glad", "funny"], "ex": "Our teacher is always *cheerful*.", "exUz": "O‘qituvchimiz doim quvnoq.", "pic": "😄"}
+      ],
+      "story": [
+        ["Momiq has a new mask. It is a magic mask!", "Momiqda yangi niqob bor. Bu sehrli niqob!"],
+        ["He says “I am shy”. His face is red.", "U “Men uyatchanman” deydi. Yuzi qizaradi."],
+        ["He says “I am sleepy”. Oh no! He sleeps on the table.", "U “Uyqum keldi” deydi. Voy! U stol ustida uxlab qoladi."]
+      ]
+    },
+    {
+      "title": "Tovush va harakat",
+      "words": [
+        {"w": "giggle", "ipa": "ˈɡɪɡl", "pos": "v", "uz": "qiqirlab kulmoq", "near": ["laugh"], "ex": "The girls *giggle* in the classroom.", "exUz": "Qizlar sinfda qiqirlashadi.", "pic": "🤭", "act": "Og‘zingni yopib, qiqirlab kul"},
+        {"w": "scream", "ipa": "skriːm", "pos": "v", "uz": "chinqirmoq", "near": ["shout", "cheer"], "ex": "Don’t *scream*! It is a small spider.", "exUz": "Chinqirma! Bu kichkina o‘rgimchak-ku.", "pic": "😱", "act": "Ovozsiz chinqir: og‘zingni katta och"},
+        {"w": "frown", "ipa": "fraʊn", "pos": "v", "uz": "qovog‘ini uymoq", "ex": "Why do you *frown*, my friend?", "exUz": "Nega qovog‘ingni uyasan, do‘stim?", "pic": "☹️", "act": "Qoshlaringni chimir"},
+        {"w": "sigh", "ipa": "saɪ", "pos": "v", "uz": "xo‘rsinmoq", "ex": "I *sigh* and close the book.", "exUz": "Men xo‘rsinib, kitobni yopaman.", "pic": "😮‍💨", "act": "Chuqur nafas olib, “uff” de"},
+        {"w": "shiver", "ipa": "ˈʃɪvə", "pos": "v", "uz": "qaltiramoq", "ex": "We *shiver* in the cold snow.", "exUz": "Sovuq qorda qaltiraymiz.", "pic": "🥶", "act": "Sovqotgandek qaltira"},
+        {"w": "relax", "ipa": "rɪˈlæks", "pos": "v", "uz": "bo‘shashib dam olmoq", "near": ["rest"], "ex": "I *relax* with a good book.", "exUz": "Yaxshi kitob o‘qib dam olaman.", "pic": "😌", "act": "Yelkangni tushirib, bo‘shash"}
+      ],
+      "story": [
+        ["Laylo takes the mask. She wants to giggle.", "Laylo niqobni oladi. U qiqirlamoqchi."],
+        ["But she can only shiver! It is hot, but she is cold.", "Lekin u faqat qaltiraydi! Issiq, ammo u sovqotyapti."],
+        ["“Take it off!” says Momiq. The mask stays there.", "“Yech uni!” — deydi Momiq. Niqob qimirlamaydi."]
+      ]
+    },
+    {
+      "title": "Ichingda nima bor?",
+      "words": [
+        {"w": "glad", "ipa": "ɡlæd", "pos": "adj", "uz": "xursand", "syn": ["happy"], "ex": "I am *glad* to see you.", "exUz": "Seni ko‘rganimdan xursandman.", "pic": "☺️"},
+        {"w": "lonely", "ipa": "ˈləʊnli", "pos": "adj", "uz": "yolg‘iz (zerikkan)", "near": ["alone"], "ex": "The old dog is *lonely*.", "exUz": "Qari it yolg‘iz.", "scene": "Hamma o‘ynayapti, sen esa bir o‘zingsan. O‘zingni qanday his qilasan?"},
+        {"w": "worried", "ipa": "ˈwʌrid", "pos": "adj", "uz": "xavotirda", "near": ["scared", "nervous"], "ex": "Mum is *worried*. Where is my brother?", "exUz": "Oyim xavotirda. Ukam qani?", "pic": "😟"},
+        {"w": "upset", "ipa": "ʌpˈset", "pos": "adj", "uz": "ranjigan", "near": ["sad"], "ex": "Tom is *upset* about his toy.", "exUz": "Tom o‘yinchog‘i uchun ranjigan.", "pic": "🥺"},
+        {"w": "silly", "ipa": "ˈsɪli", "pos": "adj", "uz": "bema’ni, kulgili", "near": ["funny"], "ex": "This is a *silly* hat!", "exUz": "Bu kulgili shlyapa-ku!", "pic": "🤪"},
+        {"w": "jealous", "ipa": "ˈdʒeləs", "pos": "adj", "uz": "qizg‘angan, rashkchi", "ex": "He is *jealous* of his baby brother.", "exUz": "U chaqaloq ukasini qizg‘anadi.", "pic": "😒"}
+      ],
+      "story": [
+        ["Tom is worried. “Laylo, are you upset?”", "Tom xavotirda. “Laylo, ranjidingmi?”"],
+        ["She wants to say “no”. She says “I am a silly potato!”", "U “yo‘q” demoqchi. “Men kulgili kartoshkaman!” deydi."],
+        ["The mask is glad. It can talk!", "Niqob xursand. U gapira oladi!"]
+      ]
+    },
+    {
+      "title": "Tuyg‘u so‘zlari",
+      "words": [
+        {"w": "tear", "ipa": "tɪə", "pos": "n", "uz": "ko‘z yoshi", "ex": "There is a *tear* on your cheek.", "exUz": "Yanog‘ingda ko‘z yoshi bor.", "pic": "😢"},
+        {"w": "kiss", "ipa": "kɪs", "pos": "n", "uz": "bo‘sa", "ex": "Give your grandmother a *kiss*.", "exUz": "Buvingni o‘pib qo‘y.", "pic": "😘"},
+        {"w": "surprise", "ipa": "səˈpraɪz", "pos": "n", "uz": "kutilmagan sovg‘a, syurpriz", "ex": "Close your eyes! It is a *surprise*.", "exUz": "Ko‘zingni yum! Bu syurpriz.", "pic": "🎁"},
+        {"w": "feeling", "ipa": "ˈfiːlɪŋ", "pos": "n", "uz": "his, tuyg‘u", "ex": "Love is a warm *feeling*.", "exUz": "Sevgi — iliq tuyg‘u.", "pic": "❤️"},
+        {"w": "fun", "ipa": "fʌn", "pos": "n", "uz": "xursandchilik", "ex": "We have *fun* at the zoo.", "exUz": "Hayvonot bog‘ida maza qilamiz.", "pic": "🎉"},
+        {"w": "wish", "ipa": "wɪʃ", "pos": "n", "uz": "tilak", "ex": "Make a *wish* and close your eyes.", "exUz": "Tilak qilib, ko‘zingni yum.", "pic": "🌠"}
+      ],
+      "story": [
+        ["“I have a wish,” says the mask.", "“Mening bitta tilagim bor”, — deydi niqob."],
+        ["“I am lonely. I want one kiss.”", "“Men yolg‘izman. Bitta bo‘sa kerak.”"],
+        ["Laylo looks at Tom. Tom looks at Momiq. Who can help?", "Laylo Tomga qaraydi. Tom Momiqqa. Kim yordam beradi?"]
+      ]
+    },
+    {
+      "title": "Zo‘r yoki yomon?",
+      "words": [
+        {"w": "amazing", "ipa": "əˈmeɪzɪŋ", "pos": "adj", "uz": "hayratlanarli", "near": ["wonderful", "great"], "ex": "The circus is *amazing*!", "exUz": "Sirk hayratlanarli!", "pic": "🤩"},
+        {"w": "awful", "ipa": "ˈɔːfl", "pos": "adj", "uz": "juda yomon", "syn": ["terrible"], "ex": "This soup is *awful*.", "exUz": "Bu sho‘rva juda yomon.", "pic": "🤢"},
+        {"w": "terrible", "ipa": "ˈterəbl", "pos": "adj", "uz": "dahshatli, yomon", "syn": ["awful"], "near": ["bad"], "ex": "It is a *terrible* day.", "exUz": "Dahshatli kun.", "scene": "Yomg‘ir, sumkang ho‘l, avtobus ham ketib qoldi. Bu qanday kun?"},
+        {"w": "wonderful", "ipa": "ˈwʌndəfl", "pos": "adj", "uz": "ajoyib", "near": ["amazing", "great", "lovely", "perfect"], "ex": "My family is *wonderful*.", "exUz": "Mening oilam ajoyib.", "pic": "🥰"},
+        {"w": "perfect", "ipa": "ˈpɜːfɪkt", "pos": "adj", "uz": "mukammal", "near": ["wonderful", "great"], "ex": "Your answer is *perfect*!", "exUz": "Javobing mukammal!", "pic": "💯"},
+        {"w": "lovely", "ipa": "ˈlʌvli", "pos": "adj", "uz": "yoqimli, go‘zal", "near": ["wonderful", "beautiful", "nice"], "ex": "What a *lovely* little house!", "exUz": "Qanday yoqimli uycha!", "pic": "🌷"}
+      ],
+      "story": [
+        ["Momiq gives the mask a big kiss.", "Momiq niqobni qattiq o‘padi."],
+        ["“Wonderful! Perfect!” says the mask. Now it is off!", "“Ajoyib! Mukammal!” — deydi niqob. Endi u yechildi!"],
+        ["But now Momiq is a silly potato!", "Lekin endi Momiq kulgili kartoshka bo‘lib qoldi!"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "restoran",
+  "level": "A2",
+  "order": 27,
+  "title": "Restoranda",
+  "pic": "🍽️",
+  "kind": "words",
+  "lessons": [
+    { "rule": "ni", "words": [
+        {"w": "меню́", "ipa": "mʲɪˈnʲʉ", "pos": "n", "uz": "menyu", "ex": "Да́йте, пожа́луйста, *меню́*.", "exUz": "Iltimos, menyuni bering.", "pic": "📋", "g": "n"},
+        {"w": "зака́з", "ipa": "zɐˈkas", "pos": "n", "uz": "buyurtma", "ex": "Ваш *зака́з* уже́ гото́в.", "exUz": "Buyurtmangiz tayyor bo‘ldi.", "pic": "🛎️", "g": "m", "pl": "зака́зы"},
+        {"w": "по́рция", "ipa": "ˈportsɨjə", "pos": "n", "uz": "porsiya", "ex": "Одна́ *по́рция* пло́ва, пожа́луйста.", "exUz": "Bir porsiya palov bering, iltimos.", "pic": "🍛", "g": "f", "pl": "по́рции"},
+        {"w": "блю́до", "ipa": "ˈblʲʉdə", "pos": "n", "uz": "taom", "ex": "Плов — моё люби́мое *блю́до*.", "exUz": "Palov — mening sevimli taomim.", "pic": "🥘", "g": "n", "pl": "блю́да"},
+        {"w": "напи́ток", "ipa": "nɐˈpʲitək", "pos": "n", "uz": "ichimlik", "ex": "Како́й холо́дный *напи́ток*!", "exUz": "Qanday sovuq ichimlik!", "pic": "🥤", "g": "m", "pl": "напи́тки"}
+      ],
+      "story": [["На Луне́ есть ма́ленький рестора́н.", "Oyda kichkina restoran bor."], ["Мо́мик чита́ет меню́: суп из звёзд...", "Momiq menyuni o‘qiyapti: yulduz sho‘rva..."], ["«Кто тут по́вар?» — спра́шивает он.", "“Bu yerda oshpaz kim?” — deb so‘radi u."]] },
+    { "words": [
+        {"w": "салфе́тка", "ipa": "sɐɫˈfʲetkə", "pos": "n", "uz": "salfetka", "ex": "На столе́ бе́лая *салфе́тка*.", "exUz": "Stolda oq salfetka bor.", "pic": "🧻", "g": "f", "pl": "салфе́тки"},
+        {"w": "стака́н", "ipa": "stɐˈkan", "pos": "n", "uz": "stakan", "ex": "Дай мне чи́стый *стака́н*.", "exUz": "Menga toza stakan ber.", "pic": "🥛", "g": "m", "pl": "стака́ны"},
+        {"w": "буты́лка", "ipa": "bʊˈtɨɫkə", "pos": "n", "uz": "shisha idish, butilka", "ex": "В рюкзаке́ *буты́лка* воды́.", "exUz": "Ryukzakda bir shisha suv bor.", "pic": "🍾", "g": "f", "pl": "буты́лки"},
+        {"w": "ча́йник", "ipa": "ˈtɕajnʲɪk", "pos": "n", "uz": "choynak", "ex": "На ку́хне горя́чий *ча́йник*.", "exUz": "Oshxonada issiq choynak bor.", "pic": "🫖", "g": "m", "pl": "ча́йники"},
+        {"w": "подно́с", "ipa": "pɐdˈnos", "pos": "n", "uz": "patnis", "ex": "Официа́нт несёт большо́й *подно́с*.", "exUz": "Ofitsiant katta patnis olib kelyapti.", "g": "m", "pl": "подно́сы"}
+      ],
+      "story": [["Подно́с лети́т без официа́нта!", "Patnis ofitsiantsiz uchib yuribdi!"], ["На нём ча́йник и два стака́на.", "Unda choynak va ikkita stakan bor."], ["«Второ́й стака́н для кого́?»", "“Ikkinchi stakan kimga?”"]] },
+    { "words": [
+        {"w": "зака́зывать", "ipa": "zɐˈkazɨvətʲ", "pos": "v", "uz": "buyurtma bermoq", "ex": "Дава́й *зака́зывать* пи́ццу!", "exUz": "Kel, pitsa buyuramiz!", "pic": "📞", "pair": "заказа́ть"},
+        {"w": "про́бовать", "ipa": "ˈprobəvətʲ", "pos": "v", "uz": "tatib ko‘rmoq, sinab ko‘rmoq", "ex": "Я люблю́ *про́бовать* но́вые блю́да.", "exUz": "Yangi taomlarni tatib ko‘rishni yaxshi ko‘raman.", "pic": "😋", "pair": "попро́бовать", "act": "Shirin narsani tatib ko‘rgandek qil", "cmd": "Попро́буй!"},
+        {"w": "ре́зать", "ipa": "ˈrʲezətʲ", "pos": "v", "uz": "kesmoq, to‘g‘ramoq", "ex": "Осторо́жно! На́до *ре́зать* ме́дленно.", "exUz": "Ehtiyot bo‘l! Sekin to‘g‘rash kerak.", "pic": "🔪", "pair": "наре́зать", "act": "Sabzi to‘g‘rayotgandek qil", "cmd": "Режь!", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "вари́ть", "ipa": "vɐˈrʲitʲ", "pos": "v", "uz": "qaynatib pishirmoq", "ex": "Ба́бушка уме́ет *вари́ть* вку́сный суп.", "exUz": "Buvim mazali sho‘rva pishiradi.", "pic": "🍲", "pair": "свари́ть"},
+        {"w": "жа́рить", "ipa": "ˈʐarʲɪtʲ", "pos": "v", "uz": "qovurmoq", "ex": "Па́па лю́бит *жа́рить* карто́шку.", "exUz": "Dadam kartoshka qovurishni yaxshi ko‘radi.", "pic": "🍳", "pair": "пожа́рить"}
+      ],
+      "story": [["По́вар — э́то ро́бот! Он ва́рит чай.", "Oshpaz — robot! U choy qaynatyapti."], ["Он не зна́ет, что тако́е соль.", "U tuz nimaligini bilmaydi."], ["«Мо́мик, помоги́ мне про́бовать!»", "“Momiq, tatib ko‘rishga yordam ber!”"]] },
+    { "words": [
+        {"w": "котле́та", "ipa": "kɐˈtlʲetə", "pos": "n", "uz": "kotlet", "ex": "На таре́лке горя́чая *котле́та*.", "exUz": "Likopchada issiq kotlet bor.", "g": "f", "pl": "котле́ты"},
+        {"w": "макаро́ны", "ipa": "məkɐˈronɨ", "pos": "n", "uz": "makaron", "ex": "Де́ти лю́бят *макаро́ны* с сы́ром.", "exUz": "Bolalar pishloqli makaronni yaxshi ko‘radi.", "pic": "🍝", "g": "pl"},
+        {"w": "пельме́ни", "ipa": "pʲɪlʲˈmʲenʲɪ", "pos": "n", "uz": "chuchvara", "ex": "Сего́дня на обе́д *пельме́ни*.", "exUz": "Bugun tushlikka chuchvara.", "pic": "🥟", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "омле́т", "ipa": "ɐmˈlʲet", "pos": "n", "uz": "omlet", "ex": "На за́втрак у нас *омле́т*.", "exUz": "Nonushtaga bizda omlet.", "pic": "🍳", "g": "m", "pl": "омле́ты"},
+        {"w": "шашлы́к", "ipa": "ʂɐʂˈɫɨk", "pos": "n", "uz": "shashlik", "ex": "У де́душки вку́сный *шашлы́к*.", "exUz": "Bobomning shashligi mazali.", "pic": "🍢", "g": "m", "pl": "шашлыки́"}
+      ],
+      "story": [["Суп сла́дкий, а торт солёный!", "Sho‘rva shirin, tort esa sho‘r!"], ["Мо́мик де́лает просто́й омле́т.", "Momiq oddiy omlet pishirdi."], ["Ро́бот смо́трит и всё пи́шет.", "Robot qarab, hammasini yozib oldi."]] },
+    { "words": [
+        {"w": "аппети́т", "ipa": "ɐpʲːɪˈtʲit", "pos": "n", "uz": "ishtaha", "ex": "У малыша́ хоро́ший *аппети́т*.", "exUz": "Kichkintoyning ishtahasi yaxshi.", "pic": "😋", "g": "m"},
+        {"w": "вкус", "ipa": "fkus", "pos": "n", "uz": "ta’m, maza", "ex": "У э́того со́ка стра́нный *вкус*.", "exUz": "Bu sharbatning ta’mi g‘alati.", "pic": "👅", "g": "m"},
+        {"w": "за́пах", "ipa": "ˈzapəx", "pos": "n", "uz": "hid", "ex": "Како́й прия́тный *за́пах*!", "exUz": "Qanday yoqimli hid!", "pic": "👃", "g": "m", "pl": "за́пахи"},
+        {"w": "реце́пт", "ipa": "rʲɪˈtsɛpt", "pos": "n", "uz": "retsept", "ex": "Ба́бушка зна́ет ста́рый *реце́пт* пло́ва.", "exUz": "Buvim palovning eski retseptini biladi.", "pic": "📜", "g": "m", "pl": "реце́пты"},
+        {"w": "десе́рт", "ipa": "dʲɪˈsʲert", "pos": "n", "uz": "desert, shirinlik", "ex": "На *десе́рт* у нас моро́женое.", "exUz": "Desertga muzqaymoq bor.", "pic": "🍨", "g": "m", "pl": "десе́рты"}
+      ],
+      "story": [["Како́й за́пах! К рестора́ну иду́т го́сти.", "Qanday hid! Restoranga mehmonlar kelyapti."], ["Ма́ленькие зелёные го́сти с Луны́!", "Oydan kelgan mitti yashil mehmonlar!"], ["У всех большо́й аппети́т.", "Hammasining ishtahasi katta."]] },
+    { "words": [
+        {"w": "жи́рный", "ipa": "ˈʐɨrnɨj", "pos": "adj", "uz": "yog‘li", "ex": "Э́тот суп о́чень *жи́рный*.", "exUz": "Bu sho‘rva juda yog‘li."},
+        {"w": "варёный", "ipa": "vɐˈrʲɵnɨj", "pos": "adj", "uz": "qaynatib pishirilgan", "ex": "На за́втрак — *варёный* рис.", "exUz": "Nonushtaga — pishirilgan guruch.", "pic": "🍚", "check": "варёный: \"qaynatilgan\"mi yoki \"suvda pishirilgan\"mi?"},
+        {"w": "жа́реный", "ipa": "ˈʐarʲɪnɨj", "pos": "adj", "uz": "qovurilgan", "ex": "Мне нра́вится *жа́реный* лук.", "exUz": "Menga qovurilgan piyoz yoqadi."},
+        {"w": "поле́зный", "ipa": "pɐˈlʲeznɨj", "pos": "adj", "uz": "foydali", "ex": "Э́тот сок о́чень *поле́зный*.", "exUz": "Bu sharbat juda foydali.", "pic": "🥗"},
+        {"w": "сы́тый", "ipa": "ˈsɨtɨj", "pos": "adj", "uz": "to‘q, qorni to‘q", "ex": "Спаси́бо, я уже́ *сы́тый*.", "exUz": "Rahmat, qornim to‘ydi.", "pic": "😌", "near": ["тёмный"]}
+      ],
+      "story": [["Все го́сти сы́тые. Они́ говоря́т: «Спаси́бо!»", "Mehmonlar to‘yishdi. Ular: “Rahmat!” deyishdi."], ["Вме́сто де́нег они́ даю́т ка́рту.", "Pul o‘rniga ular xarita berishdi."], ["На ка́рте доро́га к чёрной двери́.", "Xaritada qora eshikka olib boradigan yo‘l bor."]] }
+  ]
+}

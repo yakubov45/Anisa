@@ -1,0 +1,58 @@
+{
+  "id": "kasblar",
+  "level": "A2",
+  "order": 31,
+  "title": "Kasblar",
+  "pic": "👷",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "профе́ссия", "ipa": "prɐˈfʲesʲːɪjə", "pos": "n", "uz": "kasb", "ex": "Врач — о́чень ва́жная *профе́ссия*.", "exUz": "Shifokorlik — juda muhim kasb.", "pic": "💼", "g": "f", "pl": "профе́ссии"},
+        {"w": "инжене́р", "ipa": "ɪnʐɨˈnʲer", "pos": "n", "uz": "muhandis", "ex": "Мой па́па стро́ит мосты́. Он *инжене́р*.", "exUz": "Dadam ko‘prik quradi. U muhandis.", "pic": "📐", "g": "m", "pl": "инжене́ры"},
+        {"w": "строи́тель", "ipa": "strɐˈitʲɪlʲ", "pos": "n", "uz": "quruvchi", "ex": "*Строи́тель* стро́ит но́вый дом.", "exUz": "Quruvchi yangi uy quryapti.", "pic": "👷", "g": "m", "pl": "строи́тели"},
+        {"w": "архите́ктор", "ipa": "ɐrxʲɪˈtʲektər", "pos": "n", "uz": "arxitektor, me’mor", "ex": "*Архите́ктор* рису́ет краси́вое зда́ние.", "exUz": "Me’mor chiroyli bino chizyapti.", "pic": "🏛️", "g": "m", "pl": "архите́кторы"},
+        {"w": "эле́ктрик", "ipa": "ɪˈlʲektrʲɪk", "pos": "n", "uz": "elektrik", "ex": "В до́ме нет све́та, ну́жен *эле́ктрик*.", "exUz": "Uyda chiroq yo‘q, elektrik kerak.", "pic": "🔌", "g": "m", "pl": "эле́ктрики"}
+      ],
+      "story": [["Под го́родом больша́я ко́мната.", "Shahar ostida katta xona bor."], ["Там инжене́р, строи́тель и эле́ктрик.", "U yerda muhandis, quruvchi va elektrik bor."], ["Они́ стро́ят ста́нцию!", "Ular stansiya quryapti!"]] },
+    { "words": [
+        {"w": "актёр", "ipa": "ɐkˈtʲɵr", "pos": "n", "uz": "aktyor", "ex": "В э́том фи́льме игра́ет изве́стный *актёр*.", "exUz": "Bu filmda taniqli aktyor o‘ynaydi.", "pic": "🎭", "g": "m", "pl": "актёры"},
+        {"w": "худо́жник", "ipa": "xʊˈdoʐnʲɪk", "pos": "n", "uz": "rassom", "ex": "*Худо́жник* рису́ет мо́ре.", "exUz": "Rassom dengiz rasmini chizyapti.", "pic": "🧑‍🎨", "g": "m", "pl": "худо́жники"},
+        {"w": "писа́тель", "ipa": "pʲɪˈsatʲɪlʲ", "pos": "n", "uz": "yozuvchi", "ex": "Э́тот *писа́тель* пи́шет кни́ги для дете́й.", "exUz": "Bu yozuvchi bolalarga kitob yozadi.", "pic": "✍️", "g": "m", "pl": "писа́тели"},
+        {"w": "журнали́ст", "ipa": "ʐʊrnɐˈlʲist", "pos": "n", "uz": "jurnalist", "ex": "*Журнали́ст* задаёт вопро́сы.", "exUz": "Jurnalist savol beryapti.", "pic": "🎤", "g": "m", "pl": "журнали́сты"},
+        {"w": "фото́граф", "ipa": "fɐˈtoɡrəf", "pos": "n", "uz": "fotograf", "ex": "На пра́зднике рабо́тает *фото́граф*.", "exUz": "Bayramda fotograf ishlayapti.", "pic": "📸", "g": "m", "pl": "фото́графы"}
+      ],
+      "story": [["«Нам нужны́ но́вые лю́ди», — говори́т инжене́р.", "“Bizga yangi odamlar kerak”, — deydi muhandis."], ["Худо́жник рису́ет карти́ны, фото́граф снима́ет звёзды.", "Rassom surat chizadi, fotograf yulduzlarni suratga oladi."], ["«А что уме́ешь ты, Мо́мик?»", "“Sen nima qila olasan, Momiq?”"]] },
+    { "words": [
+        {"w": "полице́йский", "ipa": "pəlʲɪˈtsɛjskʲɪj", "pos": "n", "uz": "politsiyachi", "ex": "На доро́ге стои́т *полице́йский*.", "exUz": "Yo‘lda politsiyachi turibdi.", "pic": "👮", "g": "m", "pl": "полице́йские"},
+        {"w": "судья́", "ipa": "sʊˈdʲja", "pos": "n", "uz": "sudya, hakam", "ex": "*Судья́* говори́т: «Гол!»", "exUz": "Hakam: “Gol!” deydi.", "pic": "🧑‍⚖️", "g": "m", "pl": "су́дьи"},
+        {"w": "адвока́т", "ipa": "ɐdvɐˈkat", "pos": "n", "uz": "advokat", "ex": "Мой дя́дя — хоро́ший *адвока́т*.", "exUz": "Amakim — yaxshi advokat.", "g": "m", "pl": "адвока́ты"},
+        {"w": "спаса́тель", "ipa": "spɐˈsatʲɪlʲ", "pos": "n", "uz": "qutqaruvchi", "ex": "*Спаса́тель* помога́ет лю́дям на мо́ре.", "exUz": "Qutqaruvchi dengizda odamlarga yordam beradi.", "pic": "🛟", "g": "m", "pl": "спаса́тели"},
+        {"w": "охра́нник", "ipa": "ɐxˈranʲːɪk", "pos": "n", "uz": "qorovul", "ex": "У двери́ ба́нка стои́т *охра́нник*.", "exUz": "Bank eshigi oldida qorovul turibdi.", "pic": "💂", "g": "m", "pl": "охра́нники"}
+      ],
+      "story": [["Охра́нник не открыва́ет после́днюю дверь.", "Qorovul oxirgi eshikni ochmayapti."], ["«Снача́ла отве́ть: кто спаса́ет люде́й?»", "“Avval javob ber: odamlarni kim qutqaradi?”"], ["«Спаса́тель! И пожа́рный! И друг!»", "“Qutqaruvchi! O‘t o‘chiruvchi ham! Do‘st ham!”"]] },
+    { "words": [
+        {"w": "фе́рмер", "ipa": "ˈfʲermʲɪr", "pos": "n", "uz": "fermer", "ex": "У фе́рмера мно́го коро́в. Он *фе́рмер*.", "exUz": "Fermerning sigirlari ko‘p. U fermer.", "pic": "🧑‍🌾", "g": "m", "pl": "фе́рмеры"},
+        {"w": "парикма́хер", "ipa": "pərʲɪkˈmaxʲɪr", "pos": "n", "uz": "sartarosh", "ex": "*Парикма́хер* стрижёт мне во́лосы.", "exUz": "Sartarosh sochimni olyapti.", "pic": "💇", "g": "m", "pl": "парикма́херы"},
+        {"w": "портно́й", "ipa": "pɐrtˈnoj", "pos": "n", "uz": "tikuvchi", "ex": "*Портно́й* де́лает нам костю́м.", "exUz": "Tikuvchi bizga kostyum tikyapti.", "pic": "🧵", "g": "m", "pl": "портны́е"},
+        {"w": "почтальо́н", "ipa": "pətɕtɐˈlʲon", "pos": "n", "uz": "pochtachi", "ex": "*Почтальо́н* несёт нам письмо́.", "exUz": "Pochtachi bizga xat olib kelyapti.", "pic": "📬", "g": "m", "pl": "почтальо́ны"},
+        {"w": "пе́карь", "ipa": "ˈpʲekərʲ", "pos": "n", "uz": "novvoy", "ex": "Ра́но у́тром *пе́карь* печёт хлеб.", "exUz": "Erta tongda novvoy non yopadi.", "pic": "🥖", "g": "m", "pl": "пе́кари"}
+      ],
+      "story": [["За две́рью почтальо́н. У него́ письмо́.", "Eshik ortida pochtachi bor. Unda xat bor."], ["«Оно́ идёт сто лет», — говори́т он.", "“U yuz yildan beri yo‘lda”, — deydi u."], ["На письме́ и́мя: «Мо́мик».", "Xatda ism yozilgan: “Momiq”."]] },
+    { "words": [
+        {"w": "дире́ктор", "ipa": "dʲɪˈrʲektər", "pos": "n", "uz": "direktor", "ex": "*Дире́ктор* шко́лы о́чень стро́гий.", "exUz": "Maktab direktori juda talabchan.", "pic": "👔", "g": "m", "pl": "директора́"},
+        {"w": "бухга́лтер", "ipa": "bʊxˈɡaɫtʲɪr", "pos": "n", "uz": "buxgalter", "ex": "*Бухга́лтер* счита́ет де́ньги.", "exUz": "Buxgalter pul hisoblayapti.", "pic": "🧮", "g": "m", "pl": "бухга́лтеры"},
+        {"w": "программи́ст", "ipa": "prəɡrɐmˈmʲist", "pos": "n", "uz": "dasturchi", "ex": "Мой брат — *программи́ст*.", "exUz": "Akam — dasturchi.", "pic": "🧑‍💻", "g": "m", "pl": "программи́сты"},
+        {"w": "учёный", "ipa": "ʊˈtɕɵnɨj", "pos": "n", "uz": "olim", "ex": "*Учёный* смо́трит на звёзды.", "exUz": "Olim yulduzlarni kuzatyapti.", "pic": "🧑‍🔬", "g": "m", "pl": "учёные", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "ветерина́р", "ipa": "vʲɪtʲɪrʲɪˈnar", "pos": "n", "uz": "veterinar", "ex": "*Ветерина́р* ле́чит на́шего кота́.", "exUz": "Veterinar mushugimizni davolayapti.", "pic": "🐕", "g": "m", "pl": "ветерина́ры"}
+      ],
+      "story": [["Письмо́ написа́л ста́рый учёный.", "Xatni keksa olim yozgan."], ["«Мо́мик! Ста́нция — э́то не дом. Э́то кора́бль!»", "“Momiq! Stansiya — uy emas. Bu kema!”"], ["«Ему́ ну́жен капита́н».", "“Unga kapitan kerak”."]] },
+    { "words": [
+        {"w": "зарпла́та", "ipa": "zɐrˈpɫatə", "pos": "n", "uz": "oylik maosh", "ex": "У па́пы сего́дня *зарпла́та*.", "exUz": "Dadam bugun maosh oladi.", "pic": "💵", "g": "f", "pl": "зарпла́ты"},
+        {"w": "о́фис", "ipa": "ˈofʲɪs", "pos": "n", "uz": "ofis", "ex": "Ма́ма рабо́тает в большо́м о́фисе. Вот её *о́фис*.", "exUz": "Oyim katta ofisda ishlaydi. Mana uning ofisi.", "pic": "🏢", "g": "m", "pl": "о́фисы"},
+        {"w": "рабо́чий", "ipa": "rɐˈbotɕɪj", "pos": "n", "uz": "ishchi", "ex": "На стро́йке рабо́тает *рабо́чий*.", "exUz": "Qurilishda ishchi ishlayapti.", "pic": "🧑‍🏭", "g": "m", "pl": "рабо́чие"},
+        {"w": "о́пыт", "ipa": "ˈopɨt", "pos": "n", "uz": "tajriba", "ex": "У э́того врача́ большо́й *о́пыт*.", "exUz": "Bu shifokorning tajribasi katta.", "g": "m"},
+        {"w": "инструме́нт", "ipa": "ɪnstrʊˈmʲent", "pos": "n", "uz": "asbob", "ex": "Молото́к — э́то *инструме́нт*.", "exUz": "Bolg‘a — bu asbob.", "pic": "🔧", "g": "m", "pl": "инструме́нты"}
+      ],
+      "story": [["«Капита́н? Но у меня́ нет о́пыта!»", "“Kapitan? Lekin mening tajribam yo‘q-ku!”"], ["«О́пыт придёт», — улыба́ется инжене́р.", "“Tajriba keladi”, — deb jilmaydi muhandis."], ["Он даёт Мо́мику пе́рвый инструме́нт: ко́мпас.", "U Momiqqa birinchi asbobni berdi: kompas."]] }
+  ]
+}

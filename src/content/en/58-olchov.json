@@ -1,0 +1,90 @@
+{
+  "id": "olchov",
+  "level": "A2",
+  "order": 19.13,
+  "title": "O‘lchov va miqdor",
+  "pic": "📏",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Birliklar",
+      "words": [
+        {"w": "metre", "ipa": "ˈmiːtə", "pos": "n", "uz": "metr", "syn": ["meter"], "ex": "This table is one *metre* long.", "exUz": "Bu stolning uzunligi bir metr.", "pic": "📏"},
+        {"w": "centimetre", "ipa": "ˈsentɪmiːtə", "pos": "n", "uz": "santimetr", "syn": ["centimeter"], "ex": "One *centimetre* is very short.", "exUz": "Bir santimetr juda qisqa.", "scene": "Chizg‘ichdagi ikki katta chiziqcha orasi. Bu nima?"},
+        {"w": "kilometre", "ipa": "ˈkɪləmiːtə", "pos": "n", "uz": "kilometr", "syn": ["kilometer"], "ex": "The school is one *kilometre* away.", "exUz": "Maktab bir kilometr narida.", "pic": "🛣️"},
+        {"w": "kilogram", "ipa": "ˈkɪləɡræm", "pos": "n", "uz": "kilogramm", "syn": ["kilo"], "ex": "I need one *kilogram* of rice.", "exUz": "Menga bir kilogramm guruch kerak.", "pic": "⚖️"},
+        {"w": "gram", "ipa": "ɡræm", "pos": "n", "uz": "gramm", "ex": "One *gram* is very light.", "exUz": "Bir gramm juda yengil.", "scene": "Kilogrammning mingdan bir qismi. Bu nima?"},
+        {"w": "litre", "ipa": "ˈliːtə", "pos": "n", "uz": "litr", "syn": ["liter"], "ex": "Drink one *litre* of water every day.", "exUz": "Har kuni bir litr suv ich.", "pic": "🧴"}
+      ],
+      "story": [
+        ["Momiq opens a shop: “A metre of everything!”", "Momiq do‘kon ochadi: “Hamma narsa metrlab!”"],
+        ["“I want one litre of milk,” says Laylo.", "“Menga bir litr sut kerak”, — deydi Laylo."],
+        ["“Sorry, I only have a metre of milk,” says Momiq.", "“Kechir, menda faqat bir metr sut bor”, — deydi Momiq."]
+      ]
+    },
+    {
+      "title": "O‘lchaymiz",
+      "words": [
+        {"w": "length", "ipa": "leŋθ", "pos": "n", "uz": "uzunlik", "near": ["width", "height", "depth"], "ex": "What is the *length* of this snake?", "exUz": "Bu ilonning uzunligi qancha?", "pic": "🐍", "hook": "Long — uzun, length — uzunlik."},
+        {"w": "width", "ipa": "wɪdθ", "pos": "n", "uz": "en, kenglik", "near": ["length", "depth"], "ex": "The *width* of the road is ten metres.", "exUz": "Yo‘lning eni o‘n metr.", "pic": "↔️"},
+        {"w": "depth", "ipa": "depθ", "pos": "n", "uz": "chuqurlik", "near": ["length", "width"], "ex": "What is the *depth* of this lake?", "exUz": "Bu ko‘lning chuqurligi qancha?", "pic": "🌊"},
+        {"w": "measure", "ipa": "ˈmeʒə", "pos": "v", "uz": "o‘lchamoq", "near": ["weigh"], "ex": "We *measure* the room together.", "exUz": "Xonani birga o‘lchaymiz.", "pic": "📐", "act": "Qulochingni yozib, stolni o‘lcha"},
+        {"w": "weigh", "ipa": "weɪ", "pos": "v", "uz": "tarozida tortmoq", "near": ["measure"], "ex": "*Weigh* the apples, please.", "exUz": "Iltimos, olmani tortib bering.", "pic": "🍏", "hook": "“Vey”: gh harflari vaznsiz, eshitilmaydi."},
+        {"w": "scales", "ipa": "skeɪlz", "pos": "n", "uz": "tarozi", "ex": "Put the fish on the *scales*.", "exUz": "Baliqni taroziga qo‘y.", "scene": "Oshpaz un va shakarni uning ustiga qo‘yib, grammini ko‘radi. Bu nima?"}
+      ],
+      "story": [
+        ["Laylo gives Momiq scales. “Now you can weigh things.”", "Laylo Momiqqa tarozi beradi. “Endi narsalarni torta olasan.”"],
+        ["Momiq weighs the milk. He weighs the cat too.", "Momiq sutni tortadi. Mushukni ham tortadi."],
+        ["Then he sits on the scales... Oh no!", "Keyin o‘zi taroziga o‘tiradi... Qars!"]
+      ]
+    },
+    {
+      "title": "Bo‘lak va idish",
+      "words": [
+        {"w": "slice", "ipa": "slaɪs", "pos": "n", "uz": "tilim", "near": ["piece"], "ex": "One *slice* of melon, please.", "exUz": "Bir tilim qovun bering.", "pic": "🍉"},
+        {"w": "piece", "ipa": "piːs", "pos": "n", "uz": "bo‘lak", "near": ["slice", "part"], "ex": "I want a big *piece* of cake.", "exUz": "Menga katta bo‘lak tort kerak.", "pic": "🧩"},
+        {"w": "packet", "ipa": "ˈpækɪt", "pos": "n", "uz": "paket, pachka", "near": ["box"], "ex": "There is one *packet* of tea.", "exUz": "Bir pachka choy bor.", "pic": "📦"},
+        {"w": "jar", "ipa": "dʒɑː", "pos": "n", "uz": "banka (shisha)", "near": ["tin", "bottle"], "ex": "The *jar* is full of honey.", "exUz": "Banka asalga to‘la.", "pic": "🫙"},
+        {"w": "tin", "ipa": "tɪn", "pos": "n", "uz": "konserva bankasi", "near": ["jar"], "ex": "The cat wants a *tin* of fish.", "exUz": "Mushuk baliq konservasini xohlaydi.", "pic": "🥫"},
+        {"w": "dozen", "ipa": "ˈdʌzn", "pos": "n", "uz": "o‘n ikkita (dyujina)", "ex": "A *dozen* eggs is twelve eggs.", "exUz": "Bir dyujina tuxum — o‘n ikkita tuxum.", "pic": "🥚"}
+      ],
+      "story": [
+        ["“I can’t count big numbers,” says Momiq sadly.", "“Katta sonlarni sanay olmayman”, — deydi Momiq g‘amgin."],
+        ["“Then sell in pieces,” says Laylo. “One jar, one slice.”", "“Unda bo‘laklab sot, — deydi Laylo. — Bitta banka, bitta tilim”."],
+        ["A big bear comes in. “A dozen jars of honey!”", "Katta ayiq kiradi. “Bir dyujina banka asal!”"]
+      ]
+    },
+    {
+      "title": "Qancha qismi?",
+      "words": [
+        {"w": "half", "ipa": "hɑːf", "pos": "n", "uz": "yarim", "near": ["quarter"], "ex": "Give me *half* of your apple.", "exUz": "Olmangning yarmini menga ber.", "pic": "🌗"},
+        {"w": "quarter", "ipa": "ˈkwɔːtə", "pos": "n", "uz": "chorak", "near": ["half"], "ex": "A *quarter* of the pizza is mine.", "exUz": "Pitsaning choragi meniki.", "pic": "🍕"},
+        {"w": "double", "ipa": "ˈdʌbl", "pos": "adj", "uz": "ikki baravar, qo‘sh", "near": ["twice"], "ex": "I want a *double* ice cream!", "exUz": "Menga ikki qavatli muzqaymoq kerak!", "pic": "🍨"},
+        {"w": "per cent", "ipa": "pə ˈsent", "pos": "n", "uz": "foiz", "syn": ["percent"], "ex": "Fifty *per cent* is a half.", "exUz": "Ellik foiz — bu yarmi.", "pic": "💯"},
+        {"w": "total", "ipa": "ˈtəʊtl", "pos": "n", "uz": "jami", "near": ["sum"], "ex": "The *total* is nine dollars.", "exUz": "Jami to‘qqiz dollar.", "scene": "Hamma narxni qo‘shib chiqding. Chekning eng pastida nima turadi?"},
+        {"w": "twice", "ipa": "twaɪs", "pos": "adv", "uz": "ikki marta", "near": ["double"], "ex": "I brush my teeth *twice* a day.", "exUz": "Tishimni kuniga ikki marta yuvaman.", "scene": "Ertalab bir marta, kechqurun yana bir marta. Hammasi necha marta?"}
+      ],
+      "story": [
+        ["Momiq has only ten jars. The bear is angry.", "Momiqda faqat o‘nta banka bor. Ayiqning jahli chiqadi."],
+        ["“Ten jars and half a melon?” asks Momiq.", "“O‘nta banka va yarimta qovun-chi?” — so‘raydi Momiq."],
+        ["The bear thinks. “Double melon!” he says.", "Ayiq o‘ylaydi. “Qovun ikki baravar!” — deydi u."]
+      ]
+    },
+    {
+      "title": "Ko‘p va oz",
+      "words": [
+        {"w": "few", "ipa": "fjuː", "pos": "det", "uz": "oz, kam", "near": ["several", "some", "many"], "ex": "*Few* people know this secret.", "exUz": "Bu sirni kam odam biladi.", "scene": "Katta zalda uchta odam o‘tiribdi. Odam ko‘pmi yoki ozmi?"},
+        {"w": "several", "ipa": "ˈsevrəl", "pos": "det", "uz": "bir nechta", "near": ["few", "some", "many"], "ex": "I have *several* good friends.", "exUz": "Bir nechta yaxshi do‘stim bor.", "scene": "Ikkitadan ko‘p, lekin juda ko‘p emas."},
+        {"w": "plenty of", "ipa": "ˈplenti əv", "pos": "phr", "uz": "yetarlicha, mo‘l", "near": ["enough", "many", "much"], "ex": "We have *plenty of* time.", "exUz": "Vaqtimiz bemalol.", "scene": "Mehmon oz, taom esa mo‘l. Hammaga yetadi!"},
+        {"w": "exactly", "ipa": "ɪɡˈzæktli", "pos": "adv", "uz": "aynan, roppa-rosa", "near": ["nearly"], "ex": "It is *exactly* seven now.", "exUz": "Hozir roppa-rosa yetti.", "scene": "Soat 7:00. Bir daqiqa kam ham emas, ko‘p ham emas."},
+        {"w": "nearly", "ipa": "ˈnɪəli", "pos": "adv", "uz": "deyarli, -ga yaqin", "syn": ["almost"], "near": ["exactly"], "ex": "It is *nearly* midnight.", "exUz": "Deyarli yarim tun bo‘ldi.", "scene": "Soat 7:58. Sakkiz bo‘ldimi? Hali yo‘q, lekin..."},
+        {"w": "maximum", "ipa": "ˈmæksɪməm", "pos": "n", "uz": "eng ko‘pi, maksimum", "ex": "The *maximum* is ten people.", "exUz": "Eng ko‘pi bilan o‘n kishi.", "scene": "Liftda “8 kishi” deb yozilgan. To‘qqizinchi odam chiqa olmaydi."}
+      ],
+      "story": [
+        ["In the evening the shop is nearly empty.", "Kechqurun do‘kon deyarli bo‘m-bo‘sh."],
+        ["“How much money do you have?” asks Laylo.", "“Qancha pul ishlading?” — so‘raydi Laylo."],
+        ["“Exactly one dollar. But I have plenty of friends!”", "“Roppa-rosa bir dollar. Lekin do‘stim ko‘p!”"]
+      ]
+    }
+  ]
+}

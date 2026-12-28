@@ -1,0 +1,59 @@
+{
+  "id": "tabiat-2",
+  "level": "A2",
+  "order": 32,
+  "title": "Tabiat sirlari",
+  "pic": "🌋",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "лист", "ipa": "lʲist", "pos": "n", "uz": "barg, varaq", "ex": "На траве́ лежи́т жёлтый *лист*.", "exUz": "Maysada sariq barg yotibdi.", "pic": "🍁", "g": "m", "pl": "ли́стья"},
+        {"w": "ве́тка", "ipa": "ˈvʲetkə", "pos": "n", "uz": "shox (daraxtniki)", "ex": "На ве́тке сиди́т пти́ца. Вот её *ве́тка*.", "exUz": "Shoxda qush o‘tiribdi. Mana uning shoxi.", "pic": "🌿", "g": "f", "pl": "ве́тки"},
+        {"w": "ко́рень", "ipa": "ˈkorʲɪnʲ", "pos": "n", "uz": "ildiz", "ex": "У де́рева дли́нный *ко́рень*.", "exUz": "Daraxtning ildizi uzun.", "g": "m", "pl": "ко́рни"},
+        {"w": "куст", "ipa": "kust", "pos": "n", "uz": "buta", "ex": "Под окно́м растёт *куст* ро́зы.", "exUz": "Deraza tagida atirgul butasi o‘sadi.", "pic": "🌳", "g": "m", "pl": "кусты́"},
+        {"w": "се́мя", "ipa": "ˈsʲemʲə", "pos": "n", "uz": "urug‘", "ex": "Э́то ма́ленькое *се́мя* цветка́.", "exUz": "Bu gulning kichkina urug‘i.", "pic": "🌱", "g": "n", "pl": "семена́"}
+      ],
+      "story": [["Ко́мпас пока́зывает не на се́вер, а в сад.", "Kompas shimolni emas, bog‘ni ko‘rsatyapti."], ["Под листо́м лежи́т чёрное се́мя.", "Barg tagida qora urug‘ yotibdi."], ["Оно́ тёплое, как рука́.", "U qo‘ldek iliq."]] },
+    { "words": [
+        {"w": "ро́за", "ipa": "ˈrozə", "pos": "n", "uz": "atirgul", "ex": "У ма́мы кра́сная *ро́за*.", "exUz": "Oyimda qizil atirgul bor.", "pic": "🌹", "g": "f", "pl": "ро́зы"},
+        {"w": "рома́шка", "ipa": "rɐˈmaʂkə", "pos": "n", "uz": "moychechak", "ex": "Бе́лая *рома́шка* — мой люби́мый цвето́к.", "exUz": "Oq moychechak — mening sevimli gulim.", "pic": "🌼", "g": "f", "pl": "рома́шки"},
+        {"w": "тюльпа́н", "ipa": "tʲʊlʲˈpan", "pos": "n", "uz": "lola", "ex": "Весно́й в гора́х цветёт *тюльпа́н*.", "exUz": "Bahorda tog‘da lola ochiladi.", "pic": "🌷", "g": "m", "pl": "тюльпа́ны"},
+        {"w": "берёза", "ipa": "bʲɪˈrʲɵzə", "pos": "n", "uz": "qayin", "ex": "У реки́ бе́лая *берёза*.", "exUz": "Daryo bo‘yida oq qayin bor.", "g": "f", "pl": "берёзы"},
+        {"w": "сосна́", "ipa": "sɐsˈna", "pos": "n", "uz": "qarag‘ay", "ex": "В лесу́ ста́рая высо́кая *сосна́*.", "exUz": "O‘rmonda eski baland qarag‘ay bor.", "pic": "🌲", "g": "f", "pl": "со́сны"}
+      ],
+      "story": [["Мо́мик сажа́ет се́мя у сосны́.", "Momiq urug‘ni qarag‘ay yoniga ekdi."], ["Но́чью вы́росла ро́за. Нет, не ро́за!", "Tunda atirgul o‘sib chiqdi. Yo‘q, atirgul emas!"], ["На ве́тках вися́т ма́ленькие ла́мпы.", "Shoxlarida mitti chiroqlar osilib turibdi."]] },
+    { "words": [
+        {"w": "холм", "ipa": "xoɫm", "pos": "n", "uz": "tepalik", "ex": "За дере́вней зелёный *холм*.", "exUz": "Qishloq ortida yashil tepalik bor.", "pic": "⛰️", "g": "m", "pl": "холмы́"},
+        {"w": "скала́", "ipa": "skɐˈɫa", "pos": "n", "uz": "qoya", "ex": "У мо́ря стои́т больша́я *скала́*.", "exUz": "Dengiz bo‘yida katta qoya turibdi.", "pic": "🪨", "g": "f", "pl": "ска́лы"},
+        {"w": "пеще́ра", "ipa": "pʲɪˈɕːerə", "pos": "n", "uz": "g‘or", "ex": "В горе́ есть тёмная *пеще́ра*.", "exUz": "Tog‘da qorong‘i g‘or bor.", "g": "f", "pl": "пеще́ры"},
+        {"w": "водопа́д", "ipa": "vədɐˈpat", "pos": "n", "uz": "sharshara", "ex": "В гора́х есть большо́й *водопа́д*.", "exUz": "Tog‘da katta sharshara bor.", "pic": "💦", "g": "m", "pl": "водопа́ды"},
+        {"w": "доли́на", "ipa": "dɐˈlʲinə", "pos": "n", "uz": "vodiy", "ex": "Ме́жду гора́ми зелёная *доли́на*.", "exUz": "Tog‘lar orasida yashil vodiy bor.", "pic": "🏞️", "g": "f", "pl": "доли́ны"}
+      ],
+      "story": [["Ла́мпы све́тят на холм. Там пеще́ра!", "Chiroqlar tepalikni yoritdi. U yerda g‘or bor!"], ["В пеще́ре водопа́д.", "G‘orda sharshara bor."], ["Он па́дает не вниз, а вверх!", "U pastga emas, tepaga oqyapti!"]] },
+    { "words": [
+        {"w": "песо́к", "ipa": "pʲɪˈsok", "pos": "n", "uz": "qum", "ex": "На пля́же горя́чий *песо́к*.", "exUz": "Plyajda qum issiq.", "pic": "🏜️", "g": "m"},
+        {"w": "по́чва", "ipa": "ˈpotɕvə", "pos": "n", "uz": "tuproq", "ex": "Для цвето́в нужна́ хоро́шая *по́чва*.", "exUz": "Gullar uchun yaxshi tuproq kerak.", "g": "f"},
+        {"w": "во́здух", "ipa": "ˈvozdʊx", "pos": "n", "uz": "havo (nafas olinadigan)", "ex": "В лесу́ чи́стый *во́здух*.", "exUz": "O‘rmonda havo toza.", "pic": "🌬️", "g": "m"},
+        {"w": "вулка́н", "ipa": "vʊɫˈkan", "pos": "n", "uz": "vulqon", "ex": "На о́строве ста́рый *вулка́н*.", "exUz": "Orolda eski vulqon bor.", "pic": "🌋", "g": "m", "pl": "вулка́ны"},
+        {"w": "землетрясе́ние", "ipa": "zʲɪmlʲɪtrʲɪˈsʲenʲɪje", "pos": "n", "uz": "zilzila", "ex": "Вчера́ бы́ло ма́ленькое *землетрясе́ние*.", "exUz": "Kecha kichik zilzila bo‘ldi.", "pic": "🏚️", "g": "n", "pl": "землетрясе́ния"}
+      ],
+      "story": [["Земля́ пры́гает! Э́то землетрясе́ние?", "Yer sakrayapti! Bu zilzilami?"], ["Нет! Под горо́й просыпа́ется кора́бль.", "Yo‘q! Tog‘ ostida kema uyg‘onyapti."], ["Песо́к па́дает, и видна́ дверь.", "Qum to‘kilib, eshik ko‘rindi."]] },
+    { "words": [
+        {"w": "приро́да", "ipa": "prʲɪˈrodə", "pos": "n", "uz": "tabiat", "ex": "Весно́й *приро́да* о́чень краси́вая.", "exUz": "Bahorda tabiat juda chiroyli.", "pic": "🏞️", "g": "f"},
+        {"w": "расте́ние", "ipa": "rɐsˈtʲenʲɪje", "pos": "n", "uz": "o‘simlik", "ex": "На окне́ стои́т зелёное *расте́ние*.", "exUz": "Deraza oldida yashil o‘simlik turibdi.", "pic": "🪴", "g": "n", "pl": "расте́ния"},
+        {"w": "насеко́мое", "ipa": "nəsʲɪˈkoməje", "pos": "n", "uz": "hasharot", "ex": "Ба́бочка — э́то краси́вое *насеко́мое*.", "exUz": "Kapalak — chiroyli hasharot.", "pic": "🐞", "g": "n", "pl": "насеко́мые"},
+        {"w": "зака́т", "ipa": "zɐˈkat", "pos": "n", "uz": "quyosh botishi", "ex": "Мы смо́трим на кра́сный *зака́т*.", "exUz": "Biz qizil quyosh botishini tomosha qilyapmiz.", "pic": "🌇", "g": "m", "pl": "зака́ты"},
+        {"w": "рассве́т", "ipa": "rɐsːˈvʲet", "pos": "n", "uz": "tong otishi", "ex": "Мы встреча́ем *рассве́т* на горе́.", "exUz": "Biz tong otishini tog‘da kutib olamiz.", "pic": "🌄", "g": "m", "pl": "рассве́ты"}
+      ],
+      "story": [["Дверь откро́ется то́лько на рассве́те.", "Eshik faqat tong otganda ochiladi."], ["Мо́мик ждёт. Вокру́г спит приро́да.", "Momiq kutyapti. Atrofda tabiat uxlayapti."], ["Одно́ насеко́мое све́тится и ждёт его́.", "Bitta hasharot nur sochib, uni kutyapti."]] },
+    { "words": [
+        {"w": "расти́", "ipa": "rɐsˈtʲi", "pos": "v", "uz": "o‘smoq", "ex": "Де́рево мо́жет *расти́* сто лет.", "exUz": "Daraxt yuz yil o‘sishi mumkin.", "pic": "🌱", "pair": "вы́расти", "act": "O‘tirib, sekin o‘sib tur"},
+        {"w": "цвести́", "ipa": "tsvʲɪsˈtʲi", "pos": "v", "uz": "gullamoq", "ex": "Ви́шня начина́ет *цвести́* в ма́рте.", "exUz": "Olcha martda gullay boshlaydi.", "pic": "🌸", "pair": "расцвести́"},
+        {"w": "свети́ть", "ipa": "svʲɪˈtʲitʲ", "pos": "v", "uz": "nur sochmoq", "ex": "Со́лнце бу́дет *свети́ть* весь день.", "exUz": "Quyosh kun bo‘yi nur sochadi.", "pic": "🔆", "pair": "посвети́ть"},
+        {"w": "дуть", "ipa": "dutʲ", "pos": "v", "uz": "esmoq, puflamoq", "ex": "Ве́тер начина́ет *дуть* си́льно.", "exUz": "Shamol kuchli esa boshladi.", "pic": "🌬️", "pair": "поду́ть", "act": "Shamol bo‘lib pufla", "cmd": "Дуй!", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "сажа́ть", "ipa": "sɐˈʐatʲ", "pos": "v", "uz": "ekmoq (daraxt)", "ex": "Весно́й мы бу́дем *сажа́ть* дере́вья.", "exUz": "Bahorda daraxt ekamiz.", "pic": "🌳", "pair": "посади́ть", "act": "Ko‘chat ekayotgandek qil", "cmd": "Посади́!"},
+        {"w": "та́ять", "ipa": "ˈtajɪtʲ", "pos": "v", "uz": "erimoq", "ex": "Моро́женое начина́ет *та́ять*!", "exUz": "Muzqaymoq eriy boshladi!", "pic": "🫠", "pair": "раста́ять"}
+      ],
+      "story": [["Рассве́т! Дверь начина́ет та́ять, как лёд.", "Tong otdi! Eshik muzdek eriy boshladi."], ["За ней большо́й кора́бль и сто свобо́дных мест.", "Uning ortida katta kema va yuzta bo‘sh joy bor."], ["На пе́рвом ме́сте слова́: «Капита́н Мо́мик».", "Birinchi joyda yozuv bor: “Kapitan Momiq”."]] }
+  ]
+}

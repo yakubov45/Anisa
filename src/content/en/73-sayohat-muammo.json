@@ -1,0 +1,74 @@
+{
+  "id": "sayohat-muammo",
+  "level": "B1",
+  "order": 27.12,
+  "title": "Sayohatdagi muammolar",
+  "pic": "🧳",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Aeroportda",
+      "words": [
+        {"w": "delay", "ipa": "dɪˈleɪ", "pos": "n", "uz": "kechikish", "ex": "There is a long *delay*.", "exUz": "Uzoq kechikish bor.", "pic": "⏳"},
+        {"w": "cancel", "ipa": "ˈkænsl", "pos": "v", "uz": "bekor qilmoq", "near": ["delete"], "ex": "They had to *cancel* our flight.", "exUz": "Reysimizni bekor qilishga majbur bo‘lishdi.", "pic": "❌"},
+        {"w": "queue", "ipa": "kjuː", "pos": "n", "uz": "navbat", "near": ["line"], "ex": "The *queue* for tickets is long.", "exUz": "Chipta uchun navbat uzun.", "pic": "🧍‍♂️🧍‍♀️", "hook": "“Kyu”: bitta harf aytiladi, qolgan to‘rttasi navbatda turibdi!"},
+        {"w": "customs", "ipa": "ˈkʌstəmz", "pos": "n", "uz": "bojxona", "ex": "They open bags at *customs*.", "exUz": "Bojxonada sumkalarni ochishadi.", "pic": "🛃"},
+        {"w": "boarding pass", "ipa": "ˈbɔːdɪŋ pɑːs", "pos": "n", "uz": "samolyotga chiqish taloni", "near": ["ticket"], "ex": "Show your *boarding pass*, please.", "exUz": "Iltimos, chiqish talonini ko‘rsating.", "pic": "🎫"},
+        {"w": "departure", "ipa": "dɪˈpɑːtʃə", "pos": "n", "uz": "jo‘nash", "ex": "The *departure* is at midnight.", "exUz": "Jo‘nash yarim tunda.", "pic": "🛫"}
+      ],
+      "story": [
+        ["The family is going to the sea.", "Oila dengizga ketyapti."],
+        ["The queue at customs is very long. Then a delay...", "Bojxonada navbat juda uzun. Keyin kechikish..."],
+        ["“Mum,” whispers little Sara, “my bag is moving.”", "“Oyi, — deb shivirlaydi kichkina Sara, — sumkam qimirlayapti”."]
+      ]
+    },
+    {
+      "title": "Yo‘lda qoldik",
+      "words": [
+        {"w": "break down", "ipa": "ˌbreɪk ˈdaʊn", "pos": "v", "uz": "buzilib qolmoq", "ex": "Old cars often *break down*.", "exUz": "Eski mashinalar tez-tez buzilib qoladi.", "pic": "🚗"},
+        {"w": "get stuck", "ipa": "ˌɡet ˈstʌk", "pos": "v", "uz": "tiqilib qolmoq", "ex": "We *get stuck* in traffic every day.", "exUz": "Har kuni tirbandlikda qolamiz.", "pic": "🚧"},
+        {"w": "flat tyre", "ipa": "ˌflæt ˈtaɪə", "pos": "n", "uz": "yorilgan (yel chiqqan) shina", "near": ["tyre"], "ex": "We have a *flat tyre* and no help.", "exUz": "Shinamiz yorildi, yordam esa yo‘q.", "pic": "🛞"},
+        {"w": "embassy", "ipa": "ˈembəsi", "pos": "n", "uz": "elchixona", "ex": "I lost my passport: where is the *embassy*?", "exUz": "Pasportimni yo‘qotdim: elchixona qayerda?", "pic": "🏛️"},
+        {"w": "insurance", "ipa": "ɪnˈʃʊərəns", "pos": "n", "uz": "sug‘urta", "ex": "Buy travel *insurance* before the trip.", "exUz": "Safardan oldin sug‘urta ol.", "pic": "📑"},
+        {"w": "pickpocket", "ipa": "ˈpɪkpɒkɪt", "pos": "n", "uz": "kissavur", "near": ["thief"], "ex": "A *pickpocket* took my wallet.", "exUz": "Kissavur hamyonimni o‘g‘irladi.", "pic": "👛"}
+      ],
+      "story": [
+        ["On the road to the hotel the taxi breaks down.", "Mehmonxona yo‘lida taksi buzilib qoladi."],
+        ["A flat tyre! And it is raining.", "Shina yorildi! Yomg‘ir ham yog‘yapti."],
+        ["Sara’s bag opens. It is their cat!", "Saraning sumkasi ochiladi. Bu ularning mushugi!"]
+      ]
+    },
+    {
+      "title": "Mehmonxonada",
+      "words": [
+        {"w": "visa", "ipa": "ˈviːzə", "pos": "n", "uz": "viza", "ex": "You need a *visa* for that country.", "exUz": "U davlatga viza kerak.", "pic": "🛂"},
+        {"w": "reservation", "ipa": "ˌrezəˈveɪʃn", "pos": "n", "uz": "band qilish, bron", "ex": "We have a *reservation* for two nights.", "exUz": "Ikki kechaga joy band qilganmiz.", "pic": "📖"},
+        {"w": "check in", "ipa": "ˌtʃek ˈɪn", "pos": "v", "uz": "ro‘yxatdan o‘tmoq (kelganda)", "near": ["check out", "register"], "ex": "We *check in* at the hotel at two.", "exUz": "Soat ikkida mehmonxonaga joylashamiz.", "pic": "🛎️"},
+        {"w": "check out", "ipa": "ˌtʃek ˈaʊt", "pos": "v", "uz": "xonani topshirib ketmoq", "near": ["check in"], "ex": "We must *check out* before noon.", "exUz": "Tushgacha xonani topshirishimiz kerak.", "pic": "🗝️"},
+        {"w": "accommodation", "ipa": "əˌkɒməˈdeɪʃn", "pos": "n", "uz": "turar joy", "near": ["hotel", "hostel"], "ex": "*Accommodation* near the beach is expensive.", "exUz": "Sohil yonida turar joy qimmat.", "pic": "🏨"},
+        {"w": "hostel", "ipa": "ˈhɒstl", "pos": "n", "uz": "yotoqxona, hostel", "near": ["hotel", "accommodation"], "ex": "The *hostel* is cheap and clean.", "exUz": "Hostel arzon va toza.", "pic": "🛏️"}
+      ],
+      "story": [
+        ["At the hotel there is a sign: “No animals!”", "Mehmonxonada yozuv bor: “Hayvon mumkin emas!”"],
+        ["“We have a reservation for four,” says Dad. “Meow,” says the bag.", "“To‘rt kishiga joy band qilganmiz”, — deydi dadasi. “Miyov”, — deydi sumka."],
+        ["The manager looks at the bag. Everyone stops breathing.", "Menejer sumkaga qaraydi. Hammaning nafasi ichiga tushadi."]
+      ]
+    },
+    {
+      "title": "Safar tuyg‘ulari",
+      "words": [
+        {"w": "homesick", "ipa": "ˈhəʊmsɪk", "pos": "adj", "uz": "uyini sog‘ingan", "near": ["lonely"], "ex": "On the third day I was *homesick*.", "exUz": "Uchinchi kuni uyimni sog‘indim.", "pic": "🏠"},
+        {"w": "seasick", "ipa": "ˈsiːsɪk", "pos": "adj", "uz": "dengizda ko‘ngli aynigan", "near": ["sick"], "ex": "I feel *seasick* on small boats.", "exUz": "Kichkina qayiqda ko‘nglim ayniydi.", "pic": "🤢"},
+        {"w": "jet lag", "ipa": "ˈdʒet læɡ", "pos": "n", "uz": "uzoq parvozdan keyingi charchoq", "ex": "With *jet lag* I wake up at three.", "exUz": "Parvozdan keyin uyqum buzilgan: uchda uyg‘onaman.", "pic": "🥱", "check": "Qisqa o‘zbekcha atamasi bormi"},
+        {"w": "exhausted", "ipa": "ɪɡˈzɔːstɪd", "pos": "adj", "uz": "holdan toygan", "near": ["tired"], "ex": "We were *exhausted* after the long flight.", "exUz": "Uzoq parvozdan keyin holdan toydik.", "pic": "😫"},
+        {"w": "unexpected", "ipa": "ˌʌnɪkˈspektɪd", "pos": "adj", "uz": "kutilmagan", "near": ["sudden"], "ex": "An *unexpected* guest is at the door.", "exUz": "Eshik oldida kutilmagan mehmon turibdi.", "pic": "😲"},
+        {"w": "abroad", "ipa": "əˈbrɔːd", "pos": "adv", "uz": "chet elda", "ex": "My aunt lives *abroad*.", "exUz": "Xolam chet elda yashaydi.", "pic": "🗺️"}
+      ],
+      "story": [
+        ["The manager is homesick too. He misses his own cat.", "Menejer ham uyini sog‘ingan. O‘z mushugini qo‘msaydi."],
+        ["“What an unexpected guest!” he smiles.", "“Qanday kutilmagan mehmon!” — deb jilmayadi u."],
+        ["Now the cat has her own bed, and the family sleeps on the sofa.", "Endi mushukning o‘z karavoti bor, oila esa divanda uxlaydi."]
+      ]
+    }
+  ]
+}

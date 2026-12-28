@@ -1,0 +1,90 @@
+{
+  "id": "otgan-zamon",
+  "level": "A2",
+  "order": 19.14,
+  "title": "O‘tgan zamon fe’llari",
+  "pic": "⏪",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Kecha nima bo‘ldi?",
+      "words": [
+        {"w": "went", "ipa": "went", "pos": "v", "uz": "bordi, ketdi", "ex": "We *went* to the zoo yesterday.", "exUz": "Kecha hayvonot bog‘iga bordik.", "scene": "Bugun: I go. Kecha-chi?", "hook": "Go — went. “Goed” degan so‘z yo‘q!"},
+        {"w": "came", "ipa": "keɪm", "pos": "v", "uz": "keldi", "ex": "My cousin *came* to our house.", "exUz": "Amakivachcham uyimizga keldi.", "scene": "Bugun: they come. Kecha-chi?"},
+        {"w": "saw", "ipa": "sɔː", "pos": "v", "uz": "ko‘rdi", "ex": "I *saw* a big elephant.", "exUz": "Men katta filni ko‘rdim.", "scene": "Bugun: I see. Kecha-chi?"},
+        {"w": "ate", "ipa": "eɪt", "pos": "v", "uz": "yedi", "ex": "She *ate* two ice creams.", "exUz": "U ikkita muzqaymoq yedi.", "scene": "Bugun: she eats. Kecha-chi?", "hook": "Ate — eight kabi aytiladi: sakkizta somsa yedi!"},
+        {"w": "drank", "ipa": "dræŋk", "pos": "v", "uz": "ichdi", "ex": "He *drank* all the juice.", "exUz": "U sharbatning hammasini ichdi.", "scene": "Bugun: he drinks. Kecha-chi?"},
+        {"w": "slept", "ipa": "slept", "pos": "v", "uz": "uxladi", "ex": "The baby *slept* all night.", "exUz": "Chaqaloq tun bo‘yi uxladi.", "scene": "Bugun: the baby sleeps. Kecha-chi?"}
+      ],
+      "story": [
+        ["Yesterday Tom went to his grandfather’s old house.", "Kecha Tom bobosining eski uyiga bordi."],
+        ["He saw an old clock on the wall. It had no numbers!", "Devorda eski soatni ko‘rdi. Unda raqam yo‘q edi!"],
+        ["He touched it... and it was sixty years ago.", "Unga tegdi... va oltmish yil oldinga tushib qoldi."]
+      ]
+    },
+    {
+      "title": "Oldi va berdi",
+      "words": [
+        {"w": "took", "ipa": "tʊk", "pos": "v", "uz": "oldi", "near": ["got"], "ex": "She *took* my umbrella.", "exUz": "U soyabonimni oldi.", "scene": "Bugun: she takes. Kecha-chi?"},
+        {"w": "gave", "ipa": "ɡeɪv", "pos": "v", "uz": "berdi", "ex": "Dad *gave* me a new ball.", "exUz": "Dadam menga yangi koptok berdi.", "scene": "Bugun: he gives. Kecha-chi?"},
+        {"w": "got", "ipa": "ɡɒt", "pos": "v", "uz": "oldi, ega bo‘ldi", "near": ["took", "had"], "ex": "I *got* a letter today.", "exUz": "Bugun xat oldim.", "scene": "Bugun: I get. Kecha-chi?"},
+        {"w": "made", "ipa": "meɪd", "pos": "v", "uz": "yasadi, qildi", "near": ["did"], "ex": "We *made* a big snowman.", "exUz": "Katta qorbobo yasadik.", "scene": "Bugun: we make. Kecha-chi?"},
+        {"w": "had", "ipa": "hæd", "pos": "v", "uz": "bor edi, ega edi", "near": ["got"], "ex": "I *had* a small red bike.", "exUz": "Kichkina qizil velosipedim bor edi.", "scene": "Bugun: I have. Kecha-chi?"},
+        {"w": "did", "ipa": "dɪd", "pos": "v", "uz": "qildi, bajardi", "near": ["made"], "ex": "I *did* my homework at school.", "exUz": "Uy vazifamni maktabda qildim.", "scene": "Bugun: I do. Kecha-chi?"}
+      ],
+      "story": [
+        ["A boy with a big hat came to him.", "Yoniga katta shapkali bola keldi."],
+        ["“I am Karim,” he said, and he gave Tom an apple.", "“Men Karimman”, — dedi u va Tomga olma berdi."],
+        ["“Karim? My grandfather’s name is Karim!” thought Tom.", "“Karim? Bobomning ismi ham Karim-ku!” — deb o‘yladi Tom."]
+      ]
+    },
+    {
+      "title": "Dedi va o‘yladi",
+      "words": [
+        {"w": "said", "ipa": "sed", "pos": "v", "uz": "dedi", "near": ["told", "spoke"], "ex": "“Good night,” *said* the moon.", "exUz": "“Xayrli tun”, — dedi oy.", "scene": "Bugun: he says. Kecha-chi?", "hook": "“Sed” deb aytiladi, “seyd” emas."},
+        {"w": "told", "ipa": "təʊld", "pos": "v", "uz": "aytib berdi", "near": ["said", "spoke"], "ex": "He *told* me a funny story.", "exUz": "U menga kulgili voqea aytib berdi.", "scene": "Bugun: he tells. Kecha-chi?"},
+        {"w": "thought", "ipa": "θɔːt", "pos": "v", "uz": "o‘yladi", "ex": "I *thought* it was a dog.", "exUz": "Men uni it deb o‘yladim.", "scene": "Bugun: I think. Kecha-chi?"},
+        {"w": "knew", "ipa": "njuː", "pos": "v", "uz": "bilardi", "ex": "She *knew* the answer.", "exUz": "U javobni bilardi.", "scene": "Bugun: she knows. Kecha-chi?", "hook": "Knew — new kabi aytiladi, k jim."},
+        {"w": "wrote", "ipa": "rəʊt", "pos": "v", "uz": "yozdi", "ex": "I *wrote* a letter to Anna.", "exUz": "Annaga xat yozdim.", "scene": "Bugun: I write. Kecha-chi?"},
+        {"w": "spoke", "ipa": "spəʊk", "pos": "v", "uz": "gapirdi", "near": ["said", "told"], "ex": "He *spoke* English very well.", "exUz": "U inglizcha juda yaxshi gapirdi.", "scene": "Bugun: he speaks. Kecha-chi?"}
+      ],
+      "story": [
+        ["They played all day. Karim spoke about his dream.", "Ular kun bo‘yi o‘ynashdi. Karim orzusi haqida gapirdi."],
+        ["“I want to build a clock without numbers,” he said.", "“Raqamsiz soat yasamoqchiman”, — dedi u."],
+        ["Tom knew that clock. But how could he go home?", "Tom o‘sha soatni bilardi. Lekin uyga qanday qaytadi?"]
+      ]
+    },
+    {
+      "title": "Topdi va yo‘qotdi",
+      "words": [
+        {"w": "bought", "ipa": "bɔːt", "pos": "v", "uz": "sotib oldi", "near": ["brought"], "ex": "Mum *bought* a green coat.", "exUz": "Oyim yashil palto sotib oldi.", "scene": "Bugun: she buys. Kecha-chi?"},
+        {"w": "found", "ipa": "faʊnd", "pos": "v", "uz": "topdi", "ex": "I *found* my key in the bag.", "exUz": "Kalitimni sumkadan topdim.", "scene": "Bugun: I find. Kecha-chi?"},
+        {"w": "lost", "ipa": "lɒst", "pos": "v", "uz": "yo‘qotdi", "ex": "Tom *lost* his hat in the park.", "exUz": "Tom shapkasini parkda yo‘qotdi.", "scene": "Bugun: he loses. Kecha-chi?"},
+        {"w": "won", "ipa": "wʌn", "pos": "v", "uz": "yutdi, g‘olib bo‘ldi", "ex": "Our team *won* the match.", "exUz": "Jamoamiz o‘yinda yutdi.", "scene": "Bugun: we win. Kecha-chi?", "hook": "Won — one kabi aytiladi: birinchi bo‘ldi!"},
+        {"w": "broke", "ipa": "brəʊk", "pos": "v", "uz": "sindirdi", "ex": "The ball *broke* the window.", "exUz": "Koptok derazani sindirdi.", "scene": "Bugun: it breaks. Kecha-chi?"},
+        {"w": "fell", "ipa": "fel", "pos": "v", "uz": "yiqildi, tushdi", "ex": "The cup *fell* on the floor.", "exUz": "Piyola polga tushdi.", "scene": "Yurib ketayotib, muzda sirpanding. Keyin nima bo‘ldi?"}
+      ],
+      "story": [
+        ["Karim made a small clock. But it fell and broke!", "Karim kichkina soat yasadi. Lekin u tushib sindi!"],
+        ["“I lost the key,” he cried.", "“Kalitini yo‘qotib qo‘ydim”, — deb yig‘ladi u."],
+        ["Tom found something in his pocket: a small gold key.", "Tom cho‘ntagidan bir narsa topdi: kichkina oltin kalit."]
+      ]
+    },
+    {
+      "title": "Yugurdi va uchdi",
+      "words": [
+        {"w": "ran", "ipa": "ræn", "pos": "v", "uz": "yugurdi", "ex": "The horse *ran* very fast.", "exUz": "Ot juda tez yugurdi.", "scene": "Bugun: it runs. Kecha-chi?"},
+        {"w": "swam", "ipa": "swæm", "pos": "v", "uz": "suzdi", "ex": "We *swam* in the river.", "exUz": "Daryoda suzdik.", "scene": "Bugun: we swim. Kecha-chi?"},
+        {"w": "sang", "ipa": "sæŋ", "pos": "v", "uz": "kuyladi", "ex": "The children *sang* a song.", "exUz": "Bolalar qo‘shiq kuylashdi.", "scene": "Bugun: they sing. Kecha-chi?"},
+        {"w": "flew", "ipa": "fluː", "pos": "v", "uz": "uchdi", "ex": "The bird *flew* over the house.", "exUz": "Qush uy ustidan uchib o‘tdi.", "scene": "Bugun: it flies. Kecha-chi?"},
+        {"w": "caught", "ipa": "kɔːt", "pos": "v", "uz": "tutib oldi", "ex": "Grandfather *caught* a big fish.", "exUz": "Bobom katta baliq tutdi.", "scene": "Bugun: he catches. Kecha-chi?"},
+        {"w": "brought", "ipa": "brɔːt", "pos": "v", "uz": "olib keldi", "near": ["bought"], "ex": "The dog *brought* my shoe.", "exUz": "It tuflimni olib keldi.", "scene": "Bugun: it brings. Kecha-chi?", "hook": "Brought — bring, bought — buy. R bor joyda bring!"}
+      ],
+      "story": [
+        ["Tom put the key into the clock. The birds flew up...", "Tom kalitni soatga soldi. Qushlar uchib ketdi..."],
+        ["He was home again! His grandfather sat next to the clock.", "U yana uyda edi! Bobosi soat yonida o‘tirardi."],
+        ["“I waited sixty years to say thank you,” he said.", "“Rahmat aytish uchun oltmish yil kutdim”, — dedi u."]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ish-kelajak",
+  "level": "B1",
+  "order": 46,
+  "title": "Ish va kelajak",
+  "pic": "💼",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "карье́ра", "ipa": "kɐˈrʲjerə", "pos": "n", "uz": "martaba, karyera", "ex": "У актёра хоро́шая *карье́ра*.", "exUz": "Aktyorning martabasi yaxshi.", "pic": "📈", "g": "f", "pl": "карье́ры"},
+        {"w": "нача́льник", "ipa": "nɐˈtɕalʲnʲɪk", "pos": "n", "uz": "boshliq", "ex": "Наш *нача́льник* стро́гий, но че́стный.", "exUz": "Boshlig‘imiz qattiqqo‘l, lekin halol.", "pic": "👔", "g": "m", "pl": "нача́льники"},
+        {"w": "колле́га", "ipa": "kɐɫˈlʲeɡə", "pos": "n", "uz": "hamkasb", "ex": "Моя́ *колле́га* сиди́т ря́дом.", "exUz": "Hamkasbim yonimda o‘tiradi.", "pic": "🧑‍💼", "g": "m", "pl": "колле́ги", "check": "Jinsini tekshiring"},
+        {"w": "сотру́дник", "ipa": "sɐˈtrudnʲɪk", "pos": "n", "uz": "xodim", "ex": "В о́фис пришёл но́вый *сотру́дник*.", "exUz": "Ofisga yangi xodim keldi.", "pic": "🪪", "g": "m", "pl": "сотру́дники"},
+        {"w": "компа́ния", "ipa": "kɐmˈpanʲɪjə", "pos": "n", "uz": "kompaniya", "ex": "Э́та *компа́ния* де́лает игру́шки.", "exUz": "Bu kompaniya o‘yinchoq ishlab chiqaradi.", "pic": "🏢", "g": "f", "pl": "компа́нии"},
+        {"w": "собесе́дование", "ipa": "səbʲɪˈsʲedəvənʲɪje", "pos": "n", "uz": "ish suhbati", "ex": "За́втра у па́пы *собесе́дование*.", "exUz": "Ertaga dadamning ish suhbati bor.", "pic": "🤝", "g": "n"}
+      ],
+      "story": [["На ста́нцию прилета́ет больша́я компа́ния ро́ботов.", "Stansiyaga robotlarning katta kompaniyasi uchib keldi."], ["«Нам ну́жен сотру́дник. Собесе́дование сейча́с!»", "“Bizga xodim kerak. Suhbat hozir!”"], ["Кот бы́стро надева́ет костю́м.", "Mushuk tezda kostyum kiydi."]] },
+    { "words": [
+        {"w": "резюме́", "ipa": "rʲɪzʲʊˈmʲe", "pos": "n", "uz": "rezyume", "ex": "Он написа́л коро́ткое *резюме́*.", "exUz": "U qisqa rezyume yozdi.", "pic": "📄", "g": "n"},
+        {"w": "вака́нсия", "ipa": "vɐˈkansʲɪjə", "pos": "n", "uz": "bo‘sh ish o‘rni", "ex": "В библиоте́ке есть *вака́нсия*.", "exUz": "Kutubxonada bo‘sh ish o‘rni bor.", "pic": "📌", "g": "f", "pl": "вака́нсии"},
+        {"w": "догово́р", "ipa": "dəɡɐˈvor", "pos": "n", "uz": "shartnoma", "ex": "Ма́ма подписа́ла *догово́р*.", "exUz": "Oyim shartnomani imzoladi.", "pic": "📝", "g": "m", "pl": "догово́ры"},
+        {"w": "совеща́ние", "ipa": "səvʲɪˈɕːanʲɪje", "pos": "n", "uz": "yig‘ilish, majlis", "ex": "В де́вять начина́ется *совеща́ние*.", "exUz": "To‘qqizda yig‘ilish boshlanadi.", "pic": "👥", "g": "n", "pl": "совеща́ния"},
+        {"w": "командиро́вка", "ipa": "kəməndʲɪˈrofkə", "pos": "n", "uz": "xizmat safari", "ex": "У па́пы *командиро́вка* в Самарка́нд.", "exUz": "Dadamning Samarqandga xizmat safari bor.", "pic": "🧳", "g": "f", "pl": "командиро́вки"}
+      ],
+      "story": [["В резюме́ кота́: «Уме́ю спать и есть».", "Mushukning rezyumesida: “Uxlash va yeyishni bilaman”."], ["«Подхо́дит! Вот догово́р», — говори́т ро́бот.", "“Bo‘ladi! Mana shartnoma”, — deydi robot."], ["Но внизу́ ма́ленькие бу́квы...", "Lekin pastda mayda harflar bor..."]] },
+    { "words": [
+        {"w": "на́вык", "ipa": "ˈnavɨk", "pos": "n", "uz": "ko‘nikma, malaka", "ex": "Чита́ть бы́стро — поле́зный *на́вык*.", "exUz": "Tez o‘qish — foydali ko‘nikma.", "pic": "🧠", "g": "m", "pl": "на́выки"},
+        {"w": "образова́ние", "ipa": "ɐbrəzɐˈvanʲɪje", "pos": "n", "uz": "ta’lim, ma’lumot", "ex": "Хоро́шее *образова́ние* помога́ет в жи́зни.", "exUz": "Yaxshi ta’lim hayotda yordam beradi.", "pic": "🎓", "g": "n"},
+        {"w": "тала́нт", "ipa": "tɐˈɫant", "pos": "n", "uz": "iste’dod", "ex": "У тебя́ настоя́щий *тала́нт*!", "exUz": "Sende haqiqiy iste’dod bor!", "pic": "🌟", "g": "m", "pl": "тала́нты"},
+        {"w": "спосо́бность", "ipa": "spɐˈsobnəstʲ", "pos": "n", "uz": "qobiliyat", "ex": "У него́ *спосо́бность* к языка́м.", "exUz": "Uning tillarga qobiliyati bor.", "pic": "💫", "g": "f", "pl": "спосо́бности"},
+        {"w": "успе́х", "ipa": "ʊsˈpʲex", "pos": "n", "uz": "muvaffaqiyat", "ex": "Большо́й *успе́х* начина́ется с ма́ленького де́ла.", "exUz": "Katta muvaffaqiyat kichik ishdan boshlanadi.", "pic": "🏆", "g": "m", "pl": "успе́хи"},
+        {"w": "цель", "ipa": "tsɛlʲ", "pos": "n", "uz": "maqsad", "ex": "Моя́ *цель* — стать врачо́м.", "exUz": "Maqsadim — shifokor bo‘lish.", "pic": "🎯", "g": "f", "pl": "це́ли"}
+      ],
+      "story": [["«Рабо́тать без выходны́х сто лет»!", "“Yuz yil dam olishsiz ishlash”!"], ["Кот уже́ подписа́л. Что де́лать?", "Mushuk imzo chekib bo‘ldi. Endi nima qilamiz?"], ["Мы́шка чита́ет догово́р ещё раз.", "Sichqoncha shartnomani yana bir bor o‘qidi."]] },
+    { "words": [
+        {"w": "добива́ться", "ipa": "dəbʲɪˈvatsːə", "pos": "v", "uz": "erishmoq", "ex": "На́до рабо́тать, что́бы *добива́ться* це́ли.", "exUz": "Maqsadga erishish uchun ishlash kerak.", "pic": "🏅", "pair": "доби́ться"},
+        {"w": "стара́ться", "ipa": "stɐˈratsːə", "pos": "v", "uz": "harakat qilmoq, tirishmoq", "ex": "Ва́жно *стара́ться* ка́ждый день.", "exUz": "Har kuni harakat qilish muhim.", "pic": "💪", "pair": "постара́ться"},
+        {"w": "зараба́тывать", "ipa": "zərɐˈbatɨvətʲ", "pos": "v", "uz": "ishlab topmoq", "ex": "Брат на́чал сам *зараба́тывать* де́ньги.", "exUz": "Akam o‘zi pul ishlab topa boshladi.", "pic": "💵", "pair": "зарабо́тать"},
+        {"w": "нанима́ть", "ipa": "nənʲɪˈmatʲ", "pos": "v", "uz": "ishga olmoq", "ex": "Дире́ктор хо́чет *нанима́ть* но́вого по́вара.", "exUz": "Direktor yangi oshpaz olmoqchi.", "pic": "🧑‍🍳", "pair": "наня́ть"},
+        {"w": "увольня́ться", "ipa": "ʊvɐlʲˈnʲatsːə", "pos": "v", "uz": "ishdan bo‘shamoq", "ex": "Он не хо́чет *увольня́ться*.", "exUz": "U ishdan bo‘shashni xohlamaydi.", "pic": "📦", "pair": "уво́литься"},
+        {"w": "уча́ствовать", "ipa": "ʊˈtɕastvəvətʲ", "pos": "v", "uz": "qatnashmoq", "ex": "Я хочу́ *уча́ствовать* в ко́нкурсе.", "exUz": "Men tanlovda qatnashmoqchiman.", "pic": "🙋", "pair": "поуча́ствовать"}
+      ],
+      "story": [["«Тут напи́сано: коту́ ну́жен о́тпуск!»", "“Bu yerda yozilgan: mushukka ta’til kerak!”"], ["«Где?» — «Вот, ма́ленькими бу́квами».", "“Qayerda?” — “Mana, mayda harflar bilan”."], ["Мы́шка сама́ написа́ла э́то!", "Buni sichqonchaning o‘zi yozib qo‘ygan!"]] },
+    { "words": [
+        {"w": "перево́дчик", "ipa": "pʲɪrʲɪˈvotɕɪk", "pos": "n", "uz": "tarjimon", "ex": "*Перево́дчик* зна́ет пять языко́в.", "exUz": "Tarjimon beshta tilni biladi.", "pic": "🗣️", "g": "m", "pl": "перево́дчики"},
+        {"w": "диза́йнер", "ipa": "dʲɪˈzajnʲɪr", "pos": "n", "uz": "dizayner", "ex": "*Диза́йнер* рису́ет но́вую крова́ть.", "exUz": "Dizayner yangi karavot chizyapti.", "pic": "🎨", "g": "m", "pl": "диза́йнеры"},
+        {"w": "ме́неджер", "ipa": "ˈmʲenʲɪdʐɨr", "pos": "n", "uz": "menejer", "ex": "*Ме́неджер* отвеча́ет на вопро́сы.", "exUz": "Menejer savollarga javob beryapti.", "pic": "📋", "g": "m", "pl": "ме́неджеры"},
+        {"w": "юри́ст", "ipa": "jʊˈrʲist", "pos": "n", "uz": "yurist, huquqshunos", "ex": "*Юри́ст* проверя́ет догово́р.", "exUz": "Yurist shartnomani tekshiryapti.", "pic": "⚖️", "g": "m", "pl": "юри́сты"},
+        {"w": "меха́ник", "ipa": "mʲɪˈxanʲɪk", "pos": "n", "uz": "mexanik", "ex": "*Меха́ник* чи́нит наш авто́бус.", "exUz": "Mexanik avtobusimizni tuzatyapti.", "pic": "🔧", "g": "m", "pl": "меха́ники"},
+        {"w": "бизнесме́н", "ipa": "bʲɪznʲɪsˈmʲen", "pos": "n", "uz": "biznesmen, tadbirkor", "ex": "*Бизнесме́н* откры́л магази́н фру́ктов.", "exUz": "Biznesmen meva do‘koni ochdi.", "pic": "🤵", "g": "m", "pl": "бизнесме́ны"}
+      ],
+      "story": [["Прихо́дит юри́ст ро́ботов, о́чень стро́гий.", "Robotlarning juda qattiqqo‘l yuristi keldi."], ["«Кто писа́л э́ти бу́квы?» Тишина́...", "“Bu harflarni kim yozgan?” Jimlik..."], ["«Они́ честне́е на́шего догово́ра!» — смеётся он.", "“Ular bizning shartnomadan halolroq!” — deb kuldi u."]] },
+    { "words": [
+        {"w": "о́тпуск", "ipa": "ˈotpʊsk", "pos": "n", "uz": "mehnat ta’tili", "ex": "Ле́том у ма́мы *о́тпуск*.", "exUz": "Yozda oyim ta’tilga chiqadi.", "pic": "🏖️", "g": "m", "pl": "о́тпуски"},
+        {"w": "пе́нсия", "ipa": "ˈpʲensʲɪjə", "pos": "n", "uz": "nafaqa, pensiya", "ex": "У де́душки хоро́шая *пе́нсия*.", "exUz": "Bobomning nafaqasi yaxshi.", "pic": "👴", "g": "f", "pl": "пе́нсии"},
+        {"w": "сме́на", "ipa": "ˈsmʲenə", "pos": "n", "uz": "smena, navbat", "ex": "У медсестры́ ночна́я *сме́на*.", "exUz": "Hamshiraning tungi navbati bor.", "pic": "🌙", "g": "f", "pl": "сме́ны"},
+        {"w": "гра́фик", "ipa": "ˈɡrafʲɪk", "pos": "n", "uz": "jadval, grafik", "ex": "У па́пы удо́бный *гра́фик* рабо́ты.", "exUz": "Dadamning ish jadvali qulay.", "pic": "📅", "g": "m", "pl": "гра́фики"},
+        {"w": "переры́в", "ipa": "pʲɪrʲɪˈrɨf", "pos": "n", "uz": "tanaffus", "ex": "В час у нас *переры́в*.", "exUz": "Soat birda tanaffusimiz bor.", "pic": "☕", "g": "m", "pl": "переры́вы", "near": ["переме́на"]}
+      ],
+      "story": [["Кот получи́л о́тпуск и сра́зу лёг спать.", "Mushuk ta’til oldi-yu, darrov uxlab qoldi."], ["А ро́боты уви́дели переры́в пе́рвый раз.", "Robotlar esa tanaffusni birinchi marta ko‘rishdi."], ["«Кака́я прия́тная вещь!» — говоря́т они́.", "“Qanday yoqimli narsa ekan!” — deyishdi ular."]] },
+    { "words": [
+        {"w": "отве́тственный", "ipa": "ɐtˈvʲetstvʲɪnːɨj", "pos": "adj", "uz": "mas’uliyatli", "ex": "Мой брат о́чень *отве́тственный* челове́к.", "exUz": "Akam juda mas’uliyatli odam.", "pic": "🫡"},
+        {"w": "о́пытный", "ipa": "ˈopɨtnɨj", "pos": "adj", "uz": "tajribali", "ex": "Нам ну́жен *о́пытный* води́тель.", "exUz": "Bizga tajribali haydovchi kerak.", "pic": "🚚"},
+        {"w": "тво́рческий", "ipa": "ˈtvortɕɪskʲɪj", "pos": "adj", "uz": "ijodiy, ijodkor", "ex": "У Лайло́ *тво́рческий* хара́ктер.", "exUz": "Layloning fe’li ijodkor.", "pic": "🎭"},
+        {"w": "успе́шный", "ipa": "ʊsˈpʲeʂnɨj", "pos": "adj", "uz": "muvaffaqiyatli", "ex": "Э́то был *успе́шный* год.", "exUz": "Bu muvaffaqiyatli yil bo‘ldi.", "pic": "📊"},
+        {"w": "профессиона́льный", "ipa": "prəfʲɪsʲːɪɐˈnalʲnɨj", "pos": "adj", "uz": "professional, kasbiy", "ex": "Он *профессиона́льный* футболи́ст.", "exUz": "U professional futbolchi.", "pic": "⚽"},
+        {"w": "уве́ренный", "ipa": "ʊˈvʲerʲɪnːɨj", "pos": "adj", "uz": "ishonchi komil, dadil", "ex": "У неё *уве́ренный* го́лос.", "exUz": "Uning ovozi dadil.", "pic": "😎"}
+      ],
+      "story": [["Са́мый о́пытный ро́бот у́чится рисова́ть.", "Eng tajribali robot rasm chizishni o‘rganyapti."], ["Друго́й, тво́рческий, пи́шет стихи́.", "Boshqasi, ijodkori, she’r yozyapti."], ["Они́ бо́льше не хотя́т рабо́тать сто лет!", "Ular endi yuz yil ishlashni xohlashmayapti!"]] },
+    { "words": [
+        {"w": "плани́ровать", "ipa": "pɫɐˈnʲirəvətʲ", "pos": "v", "uz": "rejalashtirmoq", "ex": "Поле́зно *плани́ровать* свой день.", "exUz": "Kunni rejalashtirish foydali.", "pic": "🗓️", "pair": "заплани́ровать", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "достига́ть", "ipa": "dəstʲɪˈɡatʲ", "pos": "v", "uz": "yetib bormoq, erishmoq", "ex": "Тру́дно *достига́ть* це́ли одному́.", "exUz": "Maqsadga yolg‘iz erishish qiyin.", "pic": "🏔️", "pair": "дости́гнуть", "near": ["добива́ться"]},
+        {"w": "развива́ть", "ipa": "rəzvʲɪˈvatʲ", "pos": "v", "uz": "rivojlantirmoq", "ex": "Кни́ги помога́ют *развива́ть* па́мять.", "exUz": "Kitoblar xotirani rivojlantirishga yordam beradi.", "pic": "🌱", "pair": "разви́ть"},
+        {"w": "выполня́ть", "ipa": "vɨpɐɫˈnʲatʲ", "pos": "v", "uz": "bajarmoq", "ex": "На́до *выполня́ть* обеща́ния.", "exUz": "Va’dalarni bajarish kerak.", "pic": "✅", "pair": "вы́полнить"},
+        {"w": "предлага́ть", "ipa": "prʲɪdɫɐˈɡatʲ", "pos": "v", "uz": "taklif qilmoq", "ex": "Я хочу́ *предлага́ть* друго́й план.", "exUz": "Men boshqa reja taklif qilmoqchiman.", "pic": "💡", "pair": "предложи́ть"}
+      ],
+      "story": [["Нача́льник ро́ботов се́рдится: «Кто бу́дет рабо́тать?!»", "Robotlar boshlig‘i jahli chiqdi: “Kim ishlaydi?!”"], ["Мо́мик предлага́ет но́вый гра́фик.", "Momiq yangi jadval taklif qildi."], ["Пять дней — де́ло, два дня — мечты́.", "Besh kun — ish, ikki kun — orzular."]] },
+    { "words": [
+        {"w": "план", "ipa": "pɫan", "pos": "n", "uz": "reja", "ex": "У меня́ есть *план* на ле́то.", "exUz": "Yozga rejam bor.", "pic": "🗺️", "g": "m", "pl": "пла́ны"},
+        {"w": "возмо́жность", "ipa": "vɐzˈmoʐnəstʲ", "pos": "n", "uz": "imkoniyat", "ex": "Э́то хоро́шая *возмо́жность* всё испра́вить.", "exUz": "Bu hammasini tuzatish uchun yaxshi imkoniyat.", "pic": "🚪", "g": "f", "pl": "возмо́жности"},
+        {"w": "произво́дство", "ipa": "prɐɪzˈvotstvə", "pos": "n", "uz": "ishlab chiqarish", "ex": "На заво́де но́вое *произво́дство* маши́н.", "exUz": "Zavodda yangi mashina ishlab chiqarilyapti.", "pic": "🏭", "g": "n", "pl": "произво́дства"},
+        {"w": "фа́брика", "ipa": "ˈfabrʲɪkə", "pos": "n", "uz": "fabrika", "ex": "Э́та *фа́брика* де́лает конфе́ты.", "exUz": "Bu fabrika konfet ishlab chiqaradi.", "pic": "🍬", "g": "f", "pl": "фа́брики"},
+        {"w": "ма́стер", "ipa": "ˈmastʲɪr", "pos": "n", "uz": "usta", "ex": "*Ма́стер* сде́лал краси́вый стол.", "exUz": "Usta chiroyli stol yasadi.", "pic": "🛠️", "g": "m", "pl": "мастера́"}
+      ],
+      "story": [["Тепе́рь фа́брика де́лает зонты́ и пе́сни.", "Endi fabrika soyabon va qo‘shiq ishlab chiqaradi."], ["Нача́льник подари́л Мо́мику золото́й каранда́ш.", "Boshliq Momiqqa oltin qalam sovg‘a qildi."], ["Всё, что он рису́ет, ожива́ет!", "U nimani chizsa, jonlanib qoladi!"]] }
+  ]
+}

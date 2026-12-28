@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { sentence, type Entry, type Lang } from "@/lang/pack";
 import { langByCode } from "@/lang";
 import { ruleTopic } from "@/lang/rules";
+import { ochilganBolak } from "@/lang/kun";
 import { COIN, isLearned, TEST_PASS, TEST_SIZE } from "@/lang/run";
 import { listenOnly } from "@/lang/tasks";
 import type { Game, Run } from "@/lang/types";
@@ -16,9 +17,17 @@ import { Coin } from "../icons";
 import { LessonPlayer } from "../LessonPlayer";
 import { Play } from "./Play";
 import { Momiq } from "../Momiq";
+import { rasm } from "../qismlar";
 import { Bottom, Page, Says, TopBar } from "../ui";
-import { BalloonGame, GapGame, MatchGame, SnakeGame, SpyGame } from "./games";
-import { Listen, NextBar, Pic, readAs, WordTag } from "./parts";
+import { BalloonGame, GapGame, MatchGame, SnakeGame } from "./games";
+import { JosusHarf } from "./JosusHarf";
+import { DetectiveGame, TaleGame } from "./oqish";
+import { OyinEkrani, type OyinProps } from "./Oyin";
+import { Listen, Pic, readAs, WordTag } from "./parts";
+import { HAFTA_NOMI, OYINCHI, PoygaYoli } from "./qoshimcha";
+import { HouseGame, SuffixGame } from "./RusOyin";
+import { CommandGame, MarketGame } from "./tinglash";
+import { CrossGame, EchoGame } from "./yozish";
 
 export const GAMES: Record<Game, { name: string; pic: string }> = {
   balon: { name: "Balon", pic: "🎈" },
@@ -26,8 +35,34 @@ export const GAMES: Record<Game, { name: string; pic: string }> = {
   ilon: { name: "So‘z iloni", pic: "🐍" },
   poyezd: { name: "Gap poyezdi", pic: "🚂" },
   josus: { name: "Josus ovi", pic: "🕵️" },
+  bozor: { name: "Bozor", pic: "🧺" },
+  buyruq: { name: "Buyruq", pic: "📣" },
+  detektiv: { name: "Detektiv", pic: "🔍" },
+  hikoya: { name: "Tanlovli hikoya", pic: "🔀" },
+  krossvord: { name: "Krossvord", pic: "🔠" },
+  aks: { name: "Aks-sado", pic: "🎤" },
+  adashdi: { name: "Qahramon adashdi", pic: "🙃" },
+  uylar: { name: "Rangli uylar", pic: "🏠" },
+  qoshimcha: { name: "Qo‘shimcha poyezdi", pic: "🚃" },
 };
-const YES = ["Zo‘r!", "Barakalla!", "Topding!", "Qoyil!", "Ajoyib!"];
+/** Yangi qolipdagi o‘yinlar (Oyin.tsx). Gap yig‘iladigan topshiriqlar Play.tsx da */
+const OYIN: Partial<Record<Game, (p: OyinProps) => React.ReactNode>> = {
+  balon: BalloonGame,
+  juft: MatchGame,
+  ilon: SnakeGame,
+  poyezd: GapGame,
+  josus: JosusHarf,
+  uylar: HouseGame,
+  qoshimcha: SuffixGame,
+  bozor: MarketGame,
+  buyruq: CommandGame,
+  detektiv: DetectiveGame,
+  hikoya: TaleGame,
+  krossvord: CrossGame,
+  aks: EchoGame,
+};
+/** Xato so‘z o‘yinning o‘zida tuzatiladigan o‘yinlar. Qolganlarida eslatma ekrani chiqadi */
+const JOYIDA: Game[] = ["balon", "josus", "uylar", "qoshimcha", "bozor", "buyruq", "detektiv"];
 
 export function LangGame({ code, topicId, run: wanted }: { code: string; topicId: string; run: string }) {
   const lang = langByCode(code)!;
@@ -51,7 +86,7 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
   const task = run?.queue[0];
   const where = run ? `${run.at}-${run.total}-${run.queue.length}-${run.played.length}-${seg?.t === "learn" ? seg.i : ""}` : "";
   const busy = !!task?.session && task.session.phase === "fix";
-  const canSwitch = seg?.t === "game" && !!seg.game && run?.kind !== "sinov" && !busy && (run?.phase === "ask" || run?.phase === undefined);
+  const canSwitch = seg?.t === "game" && !!seg.game && run?.kind !== "sinov" && run?.kind !== "joy" && !run?.race && !busy && (run?.phase === "ask" || run?.phase === undefined);
   const change = () => {
     sfx("pop");
     langActions.switchGame(code, topicId);
@@ -101,9 +136,41 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
     );
   }
 
+  const topic = lang.topic(topicId)!;
+  const OyinTuri = seg.t === "game" && seg.game && task && !task.session ? OYIN[task.game] : undefined;
+  if (OyinTuri && task && seg.t === "game" && (run.phase !== "help" || JOYIDA.includes(task.game))) {
+    const joy = run.kind === "joy";
+    const javob = (wrong: string[]) => {
+      langActions.words(code, topicId, wrong);
+      sfx(joy || !task.words.length ? "pop" : wrong.length ? "hmm" : "yay");
+      bored.report(wrong.length === 0);
+    };
+    const beads = run.beads ?? [];
+    const soni = run.kind === "sinov" ? Math.max(TEST_SIZE, beads.length + run.queue.length) : joy ? seg.count : beads.length + run.queue.length;
+    return (
+      <>
+        <OyinEkrani lang={lang} topic={topic} home={home} nom={joy ? "Qayerdan boshlaymiz?" : run.kind === "hafta" ? HAFTA_NOMI(lang, run.no) : task.game === "josus" ? "Josus harflar" : undefined} beads={beads} soni={soni} yol={run.race && <PoygaYoli race={run.race} turn={run.turn!} />}>
+          <OyinTuri
+            // Javobdan keyin ham o‘sha ekran qoladi: faqat savol almashganda yangisi chiziladi
+            key={`${run.at}-${run.played.length}-${beads.length}-${task.kind}${task.hol ?? ""}-${task.words.join()}`}
+            lang={lang}
+            topic={topic}
+            task={task}
+            locked={run.phase === "right"}
+            tuzat={run.phase === "help"}
+            joy={joy}
+            onDone={javob}
+            onNext={next}
+          />
+        </OyinEkrani>
+        <BoredLayer bored={bored} onSwitch={canSwitch ? change : undefined} numbers={lang.info.numbers} langName={lang.info.short} />
+      </>
+    );
+  }
+
   const body = () => {
     if (seg.t === "learn") return <Learn key={seg.words[seg.i]} lang={lang} e={lang.word(seg.words[seg.i])} no={seg.i + 1} of={seg.words.length} onNext={forward} />;
-    if (seg.t === "story") return <Story lang={lang} lines={seg.lines} last={run.no + 1 >= lang.topic(topicId)!.lessons.length} onNext={forward} />;
+    if (seg.t === "story") return <Story lang={lang} lines={seg.lines} last={run.no + 1 >= topic.lessons.length} onNext={forward} />;
     if (seg.t === "end") return <End lang={lang} run={run} onLeave={leave} />;
     if (!seg.game)
       return (
@@ -138,27 +205,7 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
         />
       );
     if (run.phase === "help") return <Remember key={where} lang={lang} ids={run.help} onNext={next} />;
-    const Game = task.game === "juft" ? MatchGame : task.game === "ilon" ? SnakeGame : task.game === "josus" ? SpyGame : task.game === "poyezd" ? GapGame : BalloonGame;
-    return (
-      <>
-        <Game
-          key={`${where.split("-").slice(0, 1)}-${run.played.length}-${task.kind}-${task.words.join()}-${run.phase === "right" ? run.total - 1 : run.total}`}
-          lang={lang}
-          task={task}
-          locked={run.phase === "right"}
-          onDone={(wrong) => {
-            langActions.words(code, topicId, wrong);
-            sfx(wrong.length ? "hmm" : "yay");
-            bored.report(wrong.length === 0);
-          }}
-        />
-        {run.phase === "right" && (
-          <div className="sticky bottom-3 mt-auto pt-3">
-            <NextBar text={YES[run.total % YES.length]} onNext={next} />
-          </div>
-        )}
-      </>
-    );
+    return null;
   };
 
   return (
@@ -340,13 +387,24 @@ function End({ lang, run, onLeave }: { lang: Lang; run: Run; onLeave: (to: strin
   const test = run.kind === "sinov";
   const passed = run.right >= TEST_PASS;
   useEffect(() => void sfx("win"), []);
-  const text = test
-    ? passed
-      ? `${TEST_SIZE} tadan ${run.right} ta. Sinovdan o‘tding!`
-      : `${TEST_SIZE} tadan ${run.right} ta. ${TEST_PASS} ta bo‘lsa, sinovdan o‘tasan. Yana mashq qilamiz!`
-    : topic.kind === "starter"
-      ? `Ko‘rdingmi? Sen allaqachon ${met} ta ${lang.info.short}cha so‘zni taniysan!`
-      : `Sen ${met} ta so‘z bilan tanishding. ${known > 0 ? `${known} tasi butunlay o‘rganildi.` : "Ular ertaga ham isinishda qaytadi."}`;
+  const joy = run.kind === "joy" ? lang.topic(lp.start!)! : null;
+  const [bir, ikki] = run.race ?? [0, 0];
+  const text = joy
+    ? `Senga mos joy: “${joy.title}”. Undan oldingi mavzular ham ochiq turadi.`
+    : run.race
+      ? bir === ikki
+        ? "Ikkala mashina marraga birga keldi. Do‘stlik yutdi!"
+        : `${OYINCHI[bir > ikki ? 0 : 1]} marraga birinchi keldi. Ikkalangiz ham zo‘r o‘ynadingiz!`
+      : test
+        ? passed
+          ? `${TEST_SIZE} tadan ${run.right} ta. Sinovdan o‘tding!`
+          : `${TEST_SIZE} tadan ${run.right} ta. ${TEST_PASS} ta bo‘lsa, sinovdan o‘tasan. Yana mashq qilamiz!`
+        : topic.kind === "starter" && run.kind === "dars"
+          ? `Ko‘rdingmi? Sen allaqachon ${met} ta ${lang.info.short}cha so‘zni taniysan!`
+          : `Sen ${met} ta so‘z bilan tanishding. ${known > 0 ? `${known} tasi butunlay o‘rganildi.` : "Ular ertaga ham isinishda qaytadi."}`;
+  // Birinchi marta o‘tilgan mavzu sirli xatning navbatdagi bo‘lagini ochadi
+  const bolak = test && passed && run.coins > 0 ? ochilganBolak(lang, lp) : 0;
+  const xat = bolak ? lang.info.serial?.parts[bolak - 1] : undefined;
   const more = run.kind === "dars" && run.no + 1 < topic.lessons.length;
   return (
     <>
@@ -354,9 +412,23 @@ function End({ lang, run, onLeave }: { lang: Lang; run: Run; onLeave: (to: strin
         <Momiq mood="happy" worn={profile?.worn} className="w-40" />
         <h1 className="text-3xl font-extrabold text-balance">{test && !passed ? "Yaxshi urinish!" : "Barakalla!"}</h1>
         <p className="max-w-md text-xl font-medium text-balance">{text}</p>
-        <p className="flex items-center gap-2 rounded-3xl bg-ogoh px-6 py-3 text-2xl font-bold">
-          <Coin size={32} />+{run.coins}
-        </p>
+        {xat && (
+          <div className="flex w-full max-w-md items-center gap-3 rounded-3xl bg-white p-4 text-left" data-xat-bolak={bolak}>
+            <img src={rasm(lang.info.serial!.rasm)} alt="" className="w-16" />
+            <p className="min-w-0 flex-1 text-lg leading-snug">
+              <span className="block text-base text-siyoh-och">
+                {lang.info.serial!.title}, {bolak}-bo‘lak
+              </span>
+              <b lang={lang.code}>{xat[0]}</b>
+              <span className="block text-base text-siyoh-och">{xat[1]}</span>
+            </p>
+          </div>
+        )}
+        {!joy && (
+          <p className="flex items-center gap-2 rounded-3xl bg-ogoh px-6 py-3 text-2xl font-bold">
+            <Coin size={32} />+{run.coins}
+          </p>
+        )}
       </div>
       <Bottom>
         {more && (
@@ -364,8 +436,8 @@ function End({ lang, run, onLeave }: { lang: Lang; run: Run; onLeave: (to: strin
             {topic.lessons[run.no].story.length > 0 ? "Hikoyaning davomi" : "Keyingi dars"}
           </button>
         )}
-        <button type="button" data-yopish className={`tugma ${more ? "tugma--oq" : ""}`} onClick={() => onLeave(home)}>
-          Darslarga qaytish
+        <button type="button" data-yopish className={`tugma ${more ? "tugma--oq" : ""}`} onClick={() => onLeave(joy ? `/til/${lang.code}/${joy.id}` : home)}>
+          {joy ? "Shu mavzuni ochamiz" : "Darslarga qaytish"}
         </button>
       </Bottom>
     </>

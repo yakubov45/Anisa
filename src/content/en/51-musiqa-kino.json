@@ -1,0 +1,90 @@
+{
+  "id": "musiqa-kino",
+  "level": "A2",
+  "order": 19.06,
+  "title": "Musiqa va kino",
+  "pic": "🎬",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Cholg‘ular",
+      "words": [
+        {"w": "violin", "ipa": "ˌvaɪəˈlɪn", "pos": "n", "uz": "skripka", "ex": "She plays the *violin* very well.", "exUz": "U skripkani juda yaxshi chaladi.", "pic": "🎻"},
+        {"w": "trumpet", "ipa": "ˈtrʌmpɪt", "pos": "n", "uz": "truba, karnay", "near": ["speaker"], "ex": "The *trumpet* is loud and gold.", "exUz": "Truba baland ovozli va oltin rang.", "pic": "🎺"},
+        {"w": "flute", "ipa": "fluːt", "pos": "n", "uz": "fleyta, nay", "ex": "The *flute* sounds like a bird.", "exUz": "Fleyta ovozi qushnikiga o‘xshaydi.", "pic": "🪈"},
+        {"w": "saxophone", "ipa": "ˈsæksəfəʊn", "pos": "n", "uz": "saksofon", "ex": "My uncle has an old *saxophone*.", "exUz": "Amakimning eski saksofoni bor.", "pic": "🎷"},
+        {"w": "microphone", "ipa": "ˈmaɪkrəfəʊn", "pos": "n", "uz": "mikrofon", "ex": "Sing into the *microphone*!", "exUz": "Mikrofonga kuyla!", "pic": "🎤"},
+        {"w": "band", "ipa": "bænd", "pos": "n", "uz": "musiqa guruhi", "near": ["orchestra"], "ex": "There are four people in our *band*.", "exUz": "Guruhimizda to‘rt kishi bor.", "pic": "🎸"}
+      ],
+      "story": [
+        ["Tom, Anna, Ali and Laylo have a band.", "Tom, Anna, Ali va Laylo guruh tuzishdi."],
+        ["Tom has a trumpet. Anna has a violin.", "Tomda truba, Annada skripka bor."],
+        ["Tonight they play for the whole school. But where is Ali?", "Bugun kechqurun butun maktab uchun chalishadi. Lekin Ali qani?"]
+      ]
+    },
+    {
+      "title": "Konsertda",
+      "words": [
+        {"w": "concert", "ipa": "ˈkɒnsət", "pos": "n", "uz": "konsert", "ex": "The *concert* starts at seven.", "exUz": "Konsert soat yettida boshlanadi.", "pic": "🎟️"},
+        {"w": "dancer", "ipa": "ˈdɑːnsə", "pos": "n", "uz": "raqqos(a)", "ex": "The *dancer* wears a red dress.", "exUz": "Raqqosa qizil ko‘ylak kiygan.", "pic": "💃"},
+        {"w": "musician", "ipa": "mjuːˈzɪʃn", "pos": "n", "uz": "musiqachi", "ex": "A good *musician* plays every day.", "exUz": "Yaxshi musiqachi har kuni chaladi.", "pic": "👨‍🎤"},
+        {"w": "orchestra", "ipa": "ˈɔːkɪstrə", "pos": "n", "uz": "orkestr", "near": ["band"], "ex": "The *orchestra* has sixty people.", "exUz": "Orkestrda oltmish kishi bor.", "pic": "🎼"},
+        {"w": "melody", "ipa": "ˈmelədi", "pos": "n", "uz": "kuy, ohang", "near": ["tune", "song"], "ex": "This *melody* is slow and beautiful.", "exUz": "Bu kuy sekin va go‘zal.", "pic": "🎶"},
+        {"w": "rhythm", "ipa": "ˈrɪðəm", "pos": "n", "uz": "ritm", "ex": "Clap your hands to the *rhythm*.", "exUz": "Ritmga mos qarsak chal.", "pic": "🥁"}
+      ],
+      "story": [
+        ["Ali is under the piano. He is afraid.", "Ali pianino tagida. U qo‘rqyapti."],
+        ["“I forget the melody!” he whispers.", "“Kuyni unutib qo‘yyapman!” — deb shivirlaydi."],
+        ["A mouse looks at him. It knows the rhythm!", "Sichqon unga qarab turibdi. U ritmni biladi!"]
+      ]
+    },
+    {
+      "title": "Kino turlari",
+      "words": [
+        {"w": "cartoon", "ipa": "kɑːˈtuːn", "pos": "n", "uz": "multfilm", "ex": "This *cartoon* is about a brave cat.", "exUz": "Bu multfilm jasur mushuk haqida.", "pic": "📺"},
+        {"w": "comedy", "ipa": "ˈkɒmədi", "pos": "n", "uz": "komediya", "ex": "A *comedy* makes me laugh.", "exUz": "Komediya meni kuldiradi.", "pic": "😂"},
+        {"w": "horror film", "ipa": "ˈhɒrə fɪlm", "pos": "n", "uz": "qo‘rqinchli kino", "ex": "I can’t sleep after a *horror film*.", "exUz": "Qo‘rqinchli kinodan keyin uxlay olmayman.", "pic": "🧟"},
+        {"w": "documentary", "ipa": "ˌdɒkjuˈmentri", "pos": "n", "uz": "hujjatli film", "ex": "We watch a *documentary* about whales.", "exUz": "Kitlar haqida hujjatli film ko‘ryapmiz.", "pic": "🐋"},
+        {"w": "series", "ipa": "ˈsɪəriːz", "pos": "n", "uz": "serial", "ex": "This *series* has ten parts.", "exUz": "Bu serial o‘n qismdan iborat.", "scene": "Bugun birinchi qismi, ertaga ikkinchi qismi. Oxiri doim qiziq joyida uziladi!"},
+        {"w": "scene", "ipa": "siːn", "pos": "n", "uz": "sahna (filmdagi lavha)", "ex": "The last *scene* is very sad.", "exUz": "Oxirgi lavha juda qayg‘uli.", "pic": "🎬"}
+      ],
+      "story": [
+        ["Tick, tick. The mouse taps with its foot.", "Tik, tik. Sichqon oyog‘i bilan taqillatadi."],
+        ["Ali listens and remembers the melody!", "Ali quloq solib, kuyni eslaydi!"],
+        ["He puts the mouse in his pocket. Show time!", "U sichqonni cho‘ntagiga soladi. Sahnaga!"]
+      ]
+    },
+    {
+      "title": "Film qahramonlari",
+      "words": [
+        {"w": "director", "ipa": "dəˈrektə", "pos": "n", "uz": "rejissyor", "ex": "The *director* shouts “Stop!”", "exUz": "Rejissyor “To‘xta!” deb baqiradi.", "pic": "📣", "check": "“Direktor” ma’nosi ham bor, film uchun “rejissyor” berildi"},
+        {"w": "hero", "ipa": "ˈhɪərəʊ", "pos": "n", "uz": "qahramon", "ex": "The *hero* saves the city.", "exUz": "Qahramon shaharni qutqaradi.", "pic": "🦸"},
+        {"w": "villain", "ipa": "ˈvɪlən", "pos": "n", "uz": "yovuz qahramon", "ex": "The *villain* has a black hat.", "exUz": "Yovuzning shlyapasi qora.", "pic": "🦹"},
+        {"w": "actress", "ipa": "ˈæktrəs", "pos": "n", "uz": "aktrisa", "ex": "The *actress* cries in this scene.", "exUz": "Aktrisa bu lavhada yig‘laydi.", "pic": "🎭"},
+        {"w": "role", "ipa": "rəʊl", "pos": "n", "uz": "rol", "ex": "He plays the *role* of a king.", "exUz": "U podshoh rolini o‘ynaydi.", "pic": "👑"},
+        {"w": "script", "ipa": "skrɪpt", "pos": "n", "uz": "ssenariy", "ex": "The actress learns the *script* at home.", "exUz": "Aktrisa ssenariyni uyda yodlaydi.", "pic": "📜"}
+      ],
+      "story": [
+        ["They play. But the mouse wants to be the hero!", "Ular chalishyapti. Lekin sichqon qahramon bo‘lmoqchi!"],
+        ["It jumps out and dances on the microphone.", "U sakrab chiqib, mikrofon ustida raqsga tushadi."],
+        ["The music teacher screams. The school laughs.", "Musiqa o‘qituvchisi chinqiradi. Maktab kuladi."]
+      ]
+    },
+    {
+      "title": "Kino oqshomi",
+      "words": [
+        {"w": "lyrics", "ipa": "ˈlɪrɪks", "pos": "n", "uz": "qo‘shiq so‘zlari", "ex": "I know the *lyrics* of this song.", "exUz": "Bu qo‘shiqning so‘zlarini bilaman.", "pic": "📝"},
+        {"w": "album", "ipa": "ˈælbəm", "pos": "n", "uz": "albom", "ex": "Their new *album* has nine songs.", "exUz": "Ularning yangi albomida to‘qqizta qo‘shiq bor.", "pic": "💿"},
+        {"w": "applause", "ipa": "əˈplɔːz", "pos": "n", "uz": "qarsaklar", "ex": "We hear loud *applause*.", "exUz": "Gulduros qarsaklar eshitilyapti.", "pic": "👏"},
+        {"w": "popcorn", "ipa": "ˈpɒpkɔːn", "pos": "n", "uz": "popkorn", "ex": "I eat *popcorn* at the cinema.", "exUz": "Kinoda popkorn yeyman.", "pic": "🍿"},
+        {"w": "hum", "ipa": "hʌm", "pos": "v", "uz": "xirgoyi qilmoq", "near": ["sing"], "ex": "I *hum* a song in the kitchen.", "exUz": "Oshxonada qo‘shiq xirgoyi qilaman.", "pic": "🐝", "act": "Og‘zingni ochmay “mmm” deb kuyla"},
+        {"w": "clip", "ipa": "klɪp", "pos": "n", "uz": "klip, qisqa video", "near": ["video"], "ex": "This *clip* is only one minute.", "exUz": "Bu klip bor-yo‘g‘i bir daqiqa.", "pic": "🎞️"}
+      ],
+      "story": [
+        ["The applause is very loud. “One more song!”", "Qarsaklar gulduros. “Yana bitta qo‘shiq!”"],
+        ["Now the band has five names on the album.", "Endi albomda beshta ism bor."],
+        ["The last one is “Mouse, dancer”. It gets popcorn.", "Oxirgisi: “Sichqon, raqqos”. Unga popkorn berishadi."]
+      ]
+    }
+  ]
+}

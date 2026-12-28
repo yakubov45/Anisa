@@ -1,0 +1,87 @@
+{
+  "id": "madaniyat",
+  "level": "B1",
+  "order": 47,
+  "title": "Madaniyat",
+  "pic": "🏺",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "культу́ра", "ipa": "kʊlʲˈturə", "pos": "n", "uz": "madaniyat", "ex": "У ка́ждой стра́ны своя́ *культу́ра*.", "exUz": "Har bir mamlakatning o‘z madaniyati bor.", "pic": "🏺", "g": "f", "pl": "культу́ры"},
+        {"w": "тради́ция", "ipa": "trɐˈdʲitsɨjə", "pos": "n", "uz": "an’ana", "ex": "Плов на сва́дьбе — на́ша *тради́ция*.", "exUz": "To‘yda osh berish — bizning an’anamiz.", "pic": "🍚", "g": "f", "pl": "тради́ции"},
+        {"w": "обы́чай", "ipa": "ɐˈbɨtɕəj", "pos": "n", "uz": "odat, urf-odat", "ex": "Э́то ста́рый узбе́кский *обы́чай*.", "exUz": "Bu eski o‘zbek odati.", "pic": "🫖", "g": "m", "pl": "обы́чаи"},
+        {"w": "наро́д", "ipa": "nɐˈrot", "pos": "n", "uz": "xalq", "ex": "Наш *наро́д* лю́бит госте́й.", "exUz": "Xalqimiz mehmonni yaxshi ko‘radi.", "pic": "👥", "g": "m", "pl": "наро́ды"},
+        {"w": "национа́льность", "ipa": "nətsɨɐˈnalʲnəstʲ", "pos": "n", "uz": "millat", "ex": "В па́спорте есть сло́во «*национа́льность*».", "exUz": "Pasportda “millat” degan so‘z bor.", "pic": "🪪", "g": "f", "pl": "национа́льности"},
+        {"w": "о́бщество", "ipa": "ˈopɕːɪstvə", "pos": "n", "uz": "jamiyat", "ex": "Ка́ждое *о́бщество* лю́бит поря́док.", "exUz": "Har bir jamiyat tartibni yaxshi ko‘radi.", "pic": "🏘️", "g": "n", "pl": "о́бщества"}
+      ],
+      "story": [["Мо́мик рису́ет дверь золоты́м карандашо́м.", "Momiq oltin qalam bilan eshik chizdi."], ["Дверь открыва́ется: шум, му́зыка, за́пах пло́ва!", "Eshik ochildi: shovqin, musiqa, palov hidi!"], ["Э́то ры́нок всех наро́дов.", "Bu — hamma xalqlar bozori."]] },
+    { "words": [
+        {"w": "рели́гия", "ipa": "rʲɪˈlʲiɡʲɪjə", "pos": "n", "uz": "din", "ex": "Исла́м — э́то *рели́гия*.", "exUz": "Islom — bu din.", "pic": "🕌", "g": "f", "pl": "рели́гии"},
+        {"w": "моли́тва", "ipa": "mɐˈlʲitvə", "pos": "n", "uz": "duo, ibodat", "ex": "Ба́бушка ти́хо чита́ет: э́то *моли́тва*.", "exUz": "Buvim sekin o‘qiyapti: bu duo.", "pic": "🤲", "g": "f", "pl": "моли́твы"},
+        {"w": "це́рковь", "ipa": "ˈtsɛrkəfʲ", "pos": "n", "uz": "cherkov", "ex": "В це́нтре стои́т ста́рая *це́рковь*.", "exUz": "Markazda eski cherkov bor.", "pic": "⛪", "g": "f", "pl": "це́ркви"},
+        {"w": "мавзоле́й", "ipa": "məvzɐˈlʲej", "pos": "n", "uz": "maqbara", "ex": "В Самарка́нде есть краси́вый *мавзоле́й*.", "exUz": "Samarqandda chiroyli maqbara bor.", "pic": "🕌", "g": "m", "pl": "мавзоле́и"},
+        {"w": "кре́пость", "ipa": "ˈkrʲepəstʲ", "pos": "n", "uz": "qal’a", "ex": "На холме́ ста́рая *кре́пость*.", "exUz": "Tepalikda eski qal’a bor.", "pic": "🏰", "g": "f", "pl": "кре́пости"}
+      ],
+      "story": [["Ка́ждый наро́д пока́зывает своё чу́до.", "Har bir xalq o‘z mo‘jizasini ko‘rsatyapti."], ["У одни́х кре́пость, у други́х мавзоле́й.", "Birida qal’a, boshqasida maqbara."], ["Оди́н стол пусто́й. Чей он?", "Bitta stol bo‘sh. U kimniki?"]] },
+    { "words": [
+        {"w": "ремесло́", "ipa": "rʲɪmʲɪsˈɫo", "pos": "n", "uz": "hunar", "ex": "Де́лать ножи́ — ста́рое *ремесло́*.", "exUz": "Pichoq yasash — qadimgi hunar.", "pic": "🔨", "g": "n", "pl": "ремёсла"},
+        {"w": "вы́шивка", "ipa": "ˈvɨʂɨfkə", "pos": "n", "uz": "kashta", "ex": "На пла́тье я́ркая *вы́шивка*.", "exUz": "Ko‘ylakda yorqin kashta bor.", "pic": "🧵", "g": "f", "pl": "вы́шивки"},
+        {"w": "ковёр", "ipa": "kɐˈvʲɵr", "pos": "n", "uz": "gilam", "ex": "На полу́ лежи́т кра́сный *ковёр*.", "exUz": "Polda qizil gilam yotibdi.", "pic": "🟥", "g": "m", "pl": "ковры́"},
+        {"w": "кера́мика", "ipa": "kʲɪˈramʲɪkə", "pos": "n", "uz": "sopol buyumlar, kulolchilik", "ex": "В музе́е краси́вая *кера́мика*.", "exUz": "Muzeyda chiroyli sopol buyumlar bor.", "pic": "🏺", "g": "f"},
+        {"w": "шёлк", "ipa": "ʂoɫk", "pos": "n", "uz": "ipak", "ex": "Э́то пла́тье лёгкое, как *шёлк*.", "exUz": "Bu ko‘ylak ipakdek yengil.", "pic": "🧣", "g": "m", "pl": "шелка́"},
+        {"w": "тюбете́йка", "ipa": "tʲʊbʲɪˈtʲejkə", "pos": "n", "uz": "do‘ppi", "ex": "Де́душке нужна́ но́вая *тюбете́йка*.", "exUz": "Bobomga yangi do‘ppi kerak.", "pic": "🧢", "g": "f", "pl": "тюбете́йки"}
+      ],
+      "story": [["Под столо́м лежи́т ста́рая тюбете́йка.", "Stol tagida eski do‘ppi yotibdi."], ["Ма́стер говори́т: «Она́ уме́ет по́мнить!»", "Usta: “U eslab qola oladi!” deydi."], ["Мо́мик надева́ет её и ви́дит чужо́й сон.", "Momiq uni kiyib, birovning tushini ko‘rdi."]] },
+    { "words": [
+        {"w": "леге́нда", "ipa": "lʲɪˈɡʲendə", "pos": "n", "uz": "afsona, rivoyat", "ex": "Есть *леге́нда* о золото́й ры́бе.", "exUz": "Oltin baliq haqida afsona bor.", "pic": "🐟", "g": "f", "pl": "леге́нды"},
+        {"w": "миф", "ipa": "mʲif", "pos": "n", "uz": "mif, asotir", "ex": "Э́то не пра́вда, э́то *миф*.", "exUz": "Bu haqiqat emas, bu mif.", "pic": "🐉", "g": "m", "pl": "ми́фы"},
+        {"w": "посло́вица", "ipa": "pɐsˈɫovʲɪtsə", "pos": "n", "uz": "maqol", "ex": "Ру́сская *посло́вица* коро́ткая и му́драя.", "exUz": "Rus maqoli qisqa va dono.", "pic": "📜", "g": "f", "pl": "посло́вицы"},
+        {"w": "зага́дка", "ipa": "zɐˈɡatkə", "pos": "n", "uz": "topishmoq", "ex": "Э́то тру́дная *зага́дка* для малыша́.", "exUz": "Bu kichkintoy uchun qiyin topishmoq.", "pic": "❓", "g": "f", "pl": "зага́дки"},
+        {"w": "ска́зка", "ipa": "ˈskaskə", "pos": "n", "uz": "ertak", "ex": "Ба́бушка чита́ет нам *ска́зка* на ночь.", "exUz": "Buvim uxlashdan oldin ertak o‘qib beradi.", "pic": "📖", "g": "f", "pl": "ска́зки"},
+        {"w": "си́мвол", "ipa": "ˈsʲimvəɫ", "pos": "n", "uz": "ramz", "ex": "Го́лубь — *си́мвол* ми́ра.", "exUz": "Kaptar — tinchlik ramzi.", "pic": "🕊️", "g": "m", "pl": "си́мволы"}
+      ],
+      "story": [["Во сне стари́к расска́зывает леге́нду.", "Tushda bir chol afsona aytyapti."], ["«Оди́н наро́д потеря́л свои́ пе́сни».", "“Bir xalq o‘z qo‘shiqlarini yo‘qotib qo‘ygan”."], ["«Их укра́л тот, кто бои́тся му́зыки».", "“Ularni musiqadan qo‘rqadigan kimsa o‘g‘irlagan”."]] },
+    { "words": [
+        {"w": "фестива́ль", "ipa": "fʲɪstʲɪˈvalʲ", "pos": "n", "uz": "festival", "ex": "Ле́том в го́роде *фестива́ль* пе́сни.", "exUz": "Yozda shaharda qo‘shiq festivali bo‘ladi.", "pic": "🎪", "g": "m", "pl": "фестива́ли"},
+        {"w": "вы́ставка", "ipa": "ˈvɨstəfkə", "pos": "n", "uz": "ko‘rgazma", "ex": "В музе́е откры́лась *вы́ставка* карти́н.", "exUz": "Muzeyda rasmlar ko‘rgazmasi ochildi.", "pic": "🖼️", "g": "f", "pl": "вы́ставки"},
+        {"w": "представле́ние", "ipa": "prʲɪtstɐvˈlʲenʲɪje", "pos": "n", "uz": "tomosha, taqdimot", "ex": "Цирк пока́зывает но́вое *представле́ние*.", "exUz": "Sirk yangi tomosha ko‘rsatyapti.", "pic": "🎪", "g": "n", "pl": "представле́ния"},
+        {"w": "пу́блика", "ipa": "ˈpublʲɪkə", "pos": "n", "uz": "tomoshabinlar, xaloyiq", "ex": "*Пу́блика* гро́мко хло́пает.", "exUz": "Tomoshabinlar qattiq qarsak chalyapti.", "pic": "👏", "g": "f"},
+        {"w": "церемо́ния", "ipa": "tsɨrʲɪˈmonʲɪjə", "pos": "n", "uz": "marosim", "ex": "Ча́йная *церемо́ния* идёт о́чень ти́хо.", "exUz": "Choy marosimi juda sokin o‘tadi.", "pic": "🍵", "g": "f", "pl": "церемо́нии"},
+        {"w": "насле́дие", "ipa": "nɐsˈlʲedʲɪje", "pos": "n", "uz": "meros", "ex": "Ста́рый го́род — на́ше *насле́дие*.", "exUz": "Eski shahar — bizning merosimiz.", "pic": "🏛️", "g": "n"}
+      ],
+      "story": [["Мо́мик просыпа́ется: идёт представле́ние.", "Momiq uyg‘ondi: tomosha ketyapti."], ["Пу́блика молчи́т, му́зыки нет.", "Tomoshabinlar jim, musiqa yo‘q."], ["На сце́не — тень с большо́й су́мкой.", "Sahnada — katta sumka ko‘targan soya."]] },
+    { "words": [
+        {"w": "национа́льный", "ipa": "nətsɨɐˈnalʲnɨj", "pos": "adj", "uz": "milliy", "ex": "Э́то наш *национа́льный* та́нец.", "exUz": "Bu bizning milliy raqsimiz.", "pic": "🥻"},
+        {"w": "традицио́нный", "ipa": "trədʲɪtsɨˈonːɨj", "pos": "adj", "uz": "an’anaviy", "ex": "У нас *традицио́нный* у́жин с семьёй.", "exUz": "Bizda oila bilan an’anaviy kechki ovqat.", "pic": "🍽️"},
+        {"w": "дре́вний", "ipa": "ˈdrʲevnʲɪj", "pos": "adj", "uz": "qadimgi", "ex": "Хива́ — *дре́вний* го́род.", "exUz": "Xiva — qadimgi shahar.", "pic": "🏯", "near": ["ста́рый"]},
+        {"w": "восто́чный", "ipa": "vɐsˈtotɕnɨj", "pos": "adj", "uz": "sharqona, sharqiy", "ex": "Мне нра́вится *восто́чный* та́нец.", "exUz": "Menga sharqona raqs yoqadi.", "pic": "💃"},
+        {"w": "му́дрый", "ipa": "ˈmudrɨj", "pos": "adj", "uz": "dono", "ex": "Де́душка — *му́дрый* челове́к.", "exUz": "Bobom — dono odam.", "pic": "🦉", "near": ["у́мный"]}
+      ],
+      "story": [["«Отда́й пе́сни!» — кричи́т Мо́мик.", "“Qo‘shiqlarni qaytar!” — deb qichqirdi Momiq."], ["Тень пла́чет: «Я не уме́ю петь».", "Soya yig‘ladi: “Men kuylashni bilmayman”."], ["«Я то́лько хоте́ла послу́шать их но́чью».", "“Ularni tunda tinglamoqchi edim, xolos”."]] },
+    { "words": [
+        {"w": "горди́ться", "ipa": "ɡɐrˈdʲitsːə", "pos": "v", "uz": "faxrlanmoq", "ex": "Мо́жно *горди́ться* свое́й семьёй.", "exUz": "Oilang bilan faxrlansang bo‘ladi.", "pic": "🦚", "pair": "загорди́ться", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "угоща́ть", "ipa": "ʊɡɐˈɕːatʲ", "pos": "v", "uz": "mehmon qilmoq", "ex": "Ба́бушка лю́бит *угоща́ть* госте́й.", "exUz": "Buvim mehmon siylashni yaxshi ko‘radi.", "pic": "🍇", "pair": "угости́ть"},
+        {"w": "приве́тствовать", "ipa": "prʲɪˈvʲetstvəvətʲ", "pos": "v", "uz": "salomlashmoq, kutib olmoq", "ex": "На́до гро́мко *приве́тствовать* госте́й.", "exUz": "Mehmonlarni baland ovozda kutib olish kerak.", "pic": "👋", "pair": "поприве́тствовать", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "соблюда́ть", "ipa": "səblʲʊˈdatʲ", "pos": "v", "uz": "rioya qilmoq", "ex": "Ва́жно *соблюда́ть* пра́вила.", "exUz": "Qoidalarga rioya qilish muhim.", "pic": "📏", "pair": "соблюсти́"},
+        {"w": "сочиня́ть", "ipa": "sətɕɪˈnʲatʲ", "pos": "v", "uz": "to‘qimoq (she’r, ertak)", "ex": "Лайло́ лю́бит *сочиня́ть* стихи́.", "exUz": "Laylo she’r to‘qishni yaxshi ko‘radi.", "pic": "✍️", "pair": "сочини́ть"},
+        {"w": "посеща́ть", "ipa": "pəsʲɪˈɕːatʲ", "pos": "v", "uz": "tashrif buyurmoq, bormoq", "ex": "Мы лю́бим *посеща́ть* музе́и.", "exUz": "Biz muzeylarga borishni yaxshi ko‘ramiz.", "pic": "🏛️", "pair": "посети́ть"}
+      ],
+      "story": [["Кот угоща́ет тень горя́чей са́мсой.", "Mushuk soyani issiq somsa bilan mehmon qildi."], ["«Пой с на́ми! Ошиба́ться мо́жно».", "“Biz bilan kuyla! Adashsa ham bo‘ladi”."], ["Тень открыва́ет су́мку. Пе́сни вылета́ют!", "Soya sumkasini ochdi. Qo‘shiqlar uchib chiqdi!"]] },
+    { "words": [
+        {"w": "са́мса", "ipa": "ˈsamsə", "pos": "n", "uz": "somsa", "ex": "Горя́чая *са́мса* па́хнет о́чень вку́сно.", "exUz": "Issiq somsaning hidi juda yoqimli.", "pic": "🥟", "g": "f", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "лепёшка", "ipa": "lʲɪˈpʲɵʂkə", "pos": "n", "uz": "non (yopgan non)", "ex": "На столе́ кру́глая *лепёшка*.", "exUz": "Dasturxonda dumaloq non bor.", "pic": "🫓", "g": "f", "pl": "лепёшки", "near": ["хлеб"]},
+        {"w": "чайхана́", "ipa": "tɕɪjxɐˈna", "pos": "n", "uz": "choyxona", "ex": "В на́шем райо́не есть ста́рая *чайхана́*.", "exUz": "Tumanimizda eski choyxona bor.", "pic": "🫖", "g": "f", "pl": "чайханы́"},
+        {"w": "гостеприи́мство", "ipa": "ɡəstʲɪprʲɪˈimstvə", "pos": "n", "uz": "mehmondo‘stlik", "ex": "Спаси́бо за ва́ше *гостеприи́мство*!", "exUz": "Mehmondo‘stligingiz uchun rahmat!", "pic": "🤗", "g": "n"},
+        {"w": "орна́мент", "ipa": "ɐrˈnamʲɪnt", "pos": "n", "uz": "naqsh", "ex": "На ковре́ си́ний *орна́мент*.", "exUz": "Gilamda ko‘k naqsh bor.", "pic": "🔷", "g": "m", "pl": "орна́менты"}
+      ],
+      "story": [["Весь ры́нок поёт. Лепёшки горя́чие!", "Butun bozor kuylayapti. Nonlar issiq!"], ["Пусто́й стол тепе́рь — стол те́ни.", "Bo‘sh stol endi — soyaning stoli."], ["На нём она́ оста́вила кни́гу без букв.", "Soya unda harfsiz kitob qoldirdi."]] },
+    { "words": [
+        {"w": "гимн", "ipa": "ɡʲimn", "pos": "n", "uz": "madhiya", "ex": "Мы стои́м, когда́ игра́ет *гимн*.", "exUz": "Madhiya yangraganda biz tik turamiz.", "pic": "🎼", "g": "m", "pl": "ги́мны"},
+        {"w": "флаг", "ipa": "fɫak", "pos": "n", "uz": "bayroq", "ex": "Над шко́лой наш *флаг*.", "exUz": "Maktab tepasida bayrog‘imiz bor.", "pic": "🇺🇿", "g": "m", "pl": "фла́ги"},
+        {"w": "герб", "ipa": "ɡʲerp", "pos": "n", "uz": "gerb", "ex": "Э́то *герб* на́шего го́рода.", "exUz": "Bu shahrimiz gerbi.", "pic": "🛡️", "g": "m", "pl": "гербы́"},
+        {"w": "ро́дина", "ipa": "ˈrodʲɪnə", "pos": "n", "uz": "vatan", "ex": "Узбекиста́н — моя́ *ро́дина*.", "exUz": "O‘zbekiston — mening vatanim.", "pic": "🏞️", "g": "f"},
+        {"w": "мир", "ipa": "mʲir", "pos": "n", "uz": "tinchlik, dunyo", "ex": "Мы хоти́м *мир* на всей Земле́.", "exUz": "Butun Yerda tinchlik bo‘lishini xohlaymiz.", "pic": "☮️", "g": "m"}
+      ],
+      "story": [["Мо́мик открыва́ет кни́гу: страни́цы пусты́е.", "Momiq kitobni ochdi: sahifalari bo‘sh."], ["Вдруг на них появля́ется одно́ сло́во.", "Birdan unda bitta so‘z paydo bo‘ldi."], ["«Чита́й!» А что чита́ть?!", "“O‘qi!” Nimani o‘qisin?!"]] }
+  ]
+}

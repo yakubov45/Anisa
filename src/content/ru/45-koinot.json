@@ -1,0 +1,87 @@
+{
+  "id": "koinot",
+  "level": "B1",
+  "order": 45,
+  "title": "Koinot",
+  "pic": "🚀",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "ко́смос", "ipa": "ˈkosməs", "pos": "n", "uz": "koinot, fazo", "ex": "*Ко́смос* о́чень большо́й и ти́хий.", "exUz": "Koinot juda katta va jimjit.", "pic": "🌌", "g": "m"},
+        {"w": "вселе́нная", "ipa": "fsʲɪˈlʲenːəjə", "pos": "n", "uz": "koinot, olam", "ex": "На́ша *вселе́нная* о́чень больша́я.", "exUz": "Olam juda katta.", "pic": "🌌", "g": "f", "pl": "вселе́нные", "near": ["ко́смос"]},
+        {"w": "гала́ктика", "ipa": "ɡɐˈɫaktʲɪkə", "pos": "n", "uz": "galaktika", "ex": "В не́бе видна́ на́ша *гала́ктика*.", "exUz": "Osmonda galaktikamiz ko‘rinib turibdi.", "pic": "🌠", "g": "f", "pl": "гала́ктики"},
+        {"w": "орби́та", "ipa": "ɐrˈbʲitə", "pos": "n", "uz": "orbita", "ex": "У ка́ждой плане́ты своя́ *орби́та*.", "exUz": "Har bir sayyoraning o‘z orbitasi bor.", "pic": "🪐", "g": "f", "pl": "орби́ты"},
+        {"w": "спу́тник", "ipa": "ˈsputnʲɪk", "pos": "n", "uz": "yo‘ldosh, sun’iy yo‘ldosh", "ex": "Луна́ — *спу́тник* Земли́.", "exUz": "Oy — Yerning yo‘ldoshi.", "pic": "🛰️", "g": "m", "pl": "спу́тники"},
+        {"w": "коме́та", "ipa": "kɐˈmʲetə", "pos": "n", "uz": "kometa", "ex": "У неё дли́нный хвост. Э́то *коме́та*.", "exUz": "Uning dumi uzun. Bu kometa.", "pic": "☄️", "g": "f", "pl": "коме́ты"}
+      ],
+      "story": [["Ка́мень но́чью рису́ет свет на стене́.", "Tosh tunda devorga nur bilan rasm chizadi."], ["Э́то ка́рта гала́ктики!", "Bu galaktika xaritasi!"], ["Кра́сная то́чка — ме́сто, где ждёт дед.", "Qizil nuqta — bobo kutayotgan joy."]] },
+    { "words": [
+        {"w": "астрона́вт", "ipa": "ɐstrɐˈnaft", "pos": "n", "uz": "astronavt", "ex": "Э́тот *астрона́вт* был на Луне́.", "exUz": "Bu astronavt Oyda bo‘lgan.", "pic": "👨‍🚀", "g": "m", "pl": "астрона́вты", "near": ["космона́вт"]},
+        {"w": "астроно́м", "ipa": "ɐstrɐˈnom", "pos": "n", "uz": "astronom", "ex": "*Астроно́м* откры́л но́вую коме́ту.", "exUz": "Astronom yangi kometani kashf qildi.", "pic": "🔭", "g": "m", "pl": "астроно́мы"},
+        {"w": "телеско́п", "ipa": "tʲɪlʲɪsˈkop", "pos": "n", "uz": "teleskop", "ex": "Че́рез *телеско́п* ви́дно далёкие звёзды.", "exUz": "Teleskopda uzoq yulduzlar ko‘rinadi.", "pic": "🔭", "g": "m", "pl": "телеско́пы"},
+        {"w": "скафа́ндр", "ipa": "skɐˈfandr", "pos": "n", "uz": "skafandr", "ex": "Космона́вт надева́ет бе́лый *скафа́ндр*.", "exUz": "Kosmonavt oq skafandr kiyyapti.", "pic": "🧑‍🚀", "g": "m", "pl": "скафа́ндры"},
+        {"w": "экипа́ж", "ipa": "ɪkʲɪˈpaʂ", "pos": "n", "uz": "ekipaj", "ex": "*Экипа́ж* гото́в к полёту.", "exUz": "Ekipaj parvozga tayyor.", "pic": "👥", "g": "m", "pl": "экипа́жи"}
+      ],
+      "story": [["Экипа́ж надева́ет скафа́ндры.", "Ekipaj skafandr kiyyapti."], ["Кот не хо́чет: «Он мне мал!»", "Mushuk xohlamayapti: “Bu menga kichkina!”"], ["Э́то скафа́ндр мы́шки. На́чали опя́ть.", "Bu sichqonchaning skafandri ekan. Boshidan boshladik."]] },
+    { "words": [
+        {"w": "полёт", "ipa": "pɐˈlʲɵt", "pos": "n", "uz": "parvoz", "ex": "*Полёт* на Марс дли́тся полго́да.", "exUz": "Marsga parvoz yarim yil davom etadi.", "pic": "✈️", "g": "m", "pl": "полёты"},
+        {"w": "старт", "ipa": "start", "pos": "n", "uz": "start, boshlanish", "ex": "Сего́дня *старт* но́вой раке́ты.", "exUz": "Bugun yangi raketaning starti.", "pic": "🏁", "g": "m", "pl": "ста́рты"},
+        {"w": "поса́дка", "ipa": "pɐˈsatkə", "pos": "n", "uz": "qo‘nish, chiqish (transportga)", "ex": "Мя́гкая *поса́дка* — э́то тру́дно.", "exUz": "Yumshoq qo‘nish — qiyin ish.", "pic": "🛬", "g": "f", "pl": "поса́дки"},
+        {"w": "вы́садка", "ipa": "ˈvɨsətkə", "pos": "n", "uz": "tushish, qo‘nib chiqish", "ex": "*Вы́садка* на плане́ту прошла́ хорошо́.", "exUz": "Sayyoraga tushish yaxshi o‘tdi.", "pic": "🪐", "g": "f", "pl": "вы́садки"},
+        {"w": "невесо́мость", "ipa": "nʲɪvʲɪˈsoməstʲ", "pos": "n", "uz": "vaznsizlik", "ex": "На ста́нции *невесо́мость*, ве́щи лета́ют.", "exUz": "Stansiyada vaznsizlik, narsalar uchib yuradi.", "pic": "🎈", "g": "f"},
+        {"w": "приземля́ться", "ipa": "prʲɪzʲɪmˈlʲatsːə", "pos": "v", "uz": "qo‘nmoq (yerga)", "ex": "Самолёт начина́ет *приземля́ться*.", "exUz": "Samolyot qo‘na boshladi.", "pic": "🛬", "pair": "приземли́ться"}
+      ],
+      "story": [["Старт! В невесо́мости лета́ет суп.", "Start! Vaznsizlikda sho‘rva uchib yuribdi."], ["Кот ло́вит его́ ша́пкой.", "Mushuk uni shapkasi bilan tutyapti."], ["Ско́ро поса́дка на стра́нную плане́ту.", "Tez orada g‘alati sayyoraga qo‘nish bor."]] },
+    { "words": [
+        {"w": "созве́здие", "ipa": "sɐzˈvʲezdʲɪje", "pos": "n", "uz": "yulduz turkumi", "ex": "Больша́я Медве́дица — э́то *созве́здие*.", "exUz": "Katta Ayiq — yulduz turkumi.", "pic": "✨", "g": "n", "pl": "созве́здия"},
+        {"w": "затме́ние", "ipa": "zɐtˈmʲenʲɪje", "pos": "n", "uz": "tutilish", "ex": "Сего́дня бу́дет со́лнечное *затме́ние*.", "exUz": "Bugun quyosh tutiladi.", "pic": "🌑", "g": "n", "pl": "затме́ния"},
+        {"w": "метеори́т", "ipa": "mʲɪtʲɪɐˈrʲit", "pos": "n", "uz": "meteorit", "ex": "В пусты́не нашли́ большо́й *метеори́т*.", "exUz": "Cho‘lda katta meteorit topildi.", "pic": "☄️", "g": "m", "pl": "метеори́ты"},
+        {"w": "астеро́ид", "ipa": "ɐstʲɪˈroɪt", "pos": "n", "uz": "asteroid", "ex": "К Земле́ лети́т ма́ленький *астеро́ид*.", "exUz": "Yer tomon kichkina asteroid uchyapti.", "pic": "🪨", "g": "m", "pl": "астеро́иды"},
+        {"w": "чёрная дыра́", "ipa": "ˈtɕɵrnəjə dɨˈra", "pos": "phr", "uz": "qora tuynuk", "ex": "*Чёрная дыра́* не выпуска́ет да́же свет.", "exUz": "Qora tuynuk hatto nurni ham chiqarmaydi.", "pic": "🕳️", "g": "f"}
+      ],
+      "story": [["На плане́те затме́ние: темно́ уже́ сто лет.", "Sayyorada quyosh tutilgan: yuz yildan beri qorong‘i."], ["Жи́тели никогда́ не ви́дели со́лнца.", "Aholi hech qachon quyoshni ko‘rmagan."], ["«А что э́то тако́е?» — спра́шивают они́.", "“U nima o‘zi?” — deb so‘rashdi ular."]] },
+    { "words": [
+        {"w": "инопланетя́нин", "ipa": "ɪnəpɫənʲɪˈtʲanʲɪn", "pos": "n", "uz": "o‘zga sayyoralik", "ex": "Зелёный *инопланетя́нин* ма́шет руко́й.", "exUz": "Yashil o‘zga sayyoralik qo‘l silkiyapti.", "pic": "👽", "g": "m", "pl": "инопланетя́не"},
+        {"w": "существо́", "ipa": "sʊɕːɪstˈvo", "pos": "n", "uz": "jonzot", "ex": "Э́то стра́нное *существо́* живёт под водо́й.", "exUz": "Bu g‘alati jonzot suv ostida yashaydi.", "pic": "👾", "g": "n", "pl": "существа́"},
+        {"w": "конта́кт", "ipa": "kɐnˈtakt", "pos": "n", "uz": "aloqa, muloqot", "ex": "Есть *конта́кт* с кораблём!", "exUz": "Kema bilan aloqa bor!", "pic": "📡", "g": "m", "pl": "конта́кты", "near": ["связь"]},
+        {"w": "ми́ссия", "ipa": "ˈmʲisʲːɪjə", "pos": "n", "uz": "missiya, vazifa", "ex": "На́ша *ми́ссия* — найти́ во́ду.", "exUz": "Missiyamiz — suv topish.", "pic": "🎯", "g": "f", "pl": "ми́ссии"},
+        {"w": "цивилиза́ция", "ipa": "tsɨvʲɪlʲɪˈzatsɨjə", "pos": "n", "uz": "sivilizatsiya", "ex": "Здесь жила́ дре́вняя *цивилиза́ция*.", "exUz": "Bu yerda qadimgi sivilizatsiya yashagan.", "pic": "🏛️", "g": "f", "pl": "цивилиза́ции"}
+      ],
+      "story": [["Инопланетя́не зна́ют де́да! «Он учи́л нас петь».", "O‘zga sayyoraliklar boboni taniydi! “U bizga qo‘shiq o‘rgatgan”."], ["«А пото́м улете́л иска́ть со́лнце для нас».", "“Keyin biz uchun quyosh izlab uchib ketdi”."], ["На́ша ми́ссия тепе́рь ясна́.", "Endi missiyamiz aniq."]] },
+    { "words": [
+        {"w": "направля́ть", "ipa": "nəprɐvˈlʲatʲ", "pos": "v", "uz": "yo‘naltirmoq", "ex": "Космона́вт уме́ет *направля́ть* кора́бль.", "exUz": "Kosmonavt kemani yo‘naltira oladi.", "pic": "🕹️", "pair": "напра́вить"},
+        {"w": "запуска́ть", "ipa": "zəpʊsˈkatʲ", "pos": "v", "uz": "uchirmoq, ishga tushirmoq", "ex": "За́втра бу́дут *запуска́ть* раке́ту.", "exUz": "Ertaga raketani uchirishadi.", "pic": "🚀", "pair": "запусти́ть"},
+        {"w": "взлета́ть", "ipa": "vzlʲɪˈtatʲ", "pos": "v", "uz": "uchib ko‘tarilmoq", "ex": "Раке́та начина́ет *взлета́ть*.", "exUz": "Raketa ko‘tarila boshladi.", "pic": "🛫", "pair": "взлете́ть"},
+        {"w": "приближа́ться", "ipa": "prʲɪblʲɪˈʐatsːə", "pos": "v", "uz": "yaqinlashmoq", "ex": "Нельзя́ *приближа́ться* к со́лнцу.", "exUz": "Quyoshga yaqinlashish mumkin emas.", "pic": "🔆", "pair": "прибли́зиться"},
+        {"w": "осва́ивать", "ipa": "ɐsˈvaɪvətʲ", "pos": "v", "uz": "o‘zlashtirmoq", "ex": "Лю́ди хотя́т *осва́ивать* Марс.", "exUz": "Odamlar Marsni o‘zlashtirmoqchi.", "pic": "🏗️", "pair": "осво́ить"},
+        {"w": "обнару́живать", "ipa": "ɐbnɐˈruʐɨvətʲ", "pos": "v", "uz": "topib olmoq, aniqlamoq", "ex": "Учёные хотя́т *обнару́живать* но́вые плане́ты.", "exUz": "Olimlar yangi sayyoralar topmoqchi.", "pic": "🔍", "pair": "обнару́жить"}
+      ],
+      "story": [["Кто закры́л со́лнце? На́до прибли́зиться.", "Quyoshni kim to‘sdi? Yaqinlashish kerak."], ["Э́то не плане́та. Э́то огро́мный зонт!", "Bu sayyora emas. Bu ulkan soyabon!"], ["Под ним кто́-то спит и гро́мко ды́шит...", "Uning tagida kimdir uxlab, qattiq nafas olyapti..."]] },
+    { "words": [
+        {"w": "косми́ческий", "ipa": "kɐsˈmʲitɕɪskʲɪj", "pos": "adj", "uz": "koinotga oid, fazoviy", "ex": "Э́то *косми́ческий* кора́бль де́да.", "exUz": "Bu boboning kosmik kemasi.", "pic": "🚀"},
+        {"w": "со́лнечная систе́ма", "ipa": "ˈsoɫnʲɪtɕnəjə sʲɪsˈtʲemə", "pos": "phr", "uz": "Quyosh tizimi", "ex": "На́ша *со́лнечная систе́ма* — э́то Со́лнце и во́семь плане́т.", "exUz": "Quyosh tizimimiz — Quyosh va sakkizta sayyora.", "pic": "🪐", "g": "f"},
+        {"w": "огро́мный", "ipa": "ɐˈɡromnɨj", "pos": "adj", "uz": "ulkan", "ex": "Со́лнце — *огро́мный* шар из га́за.", "exUz": "Quyosh — gazdan iborat ulkan shar.", "pic": "🪐", "near": ["большо́й"]},
+        {"w": "бесконе́чный", "ipa": "bʲɪskɐˈnʲetɕnɨj", "pos": "adj", "uz": "cheksiz", "ex": "Ко́смос почти́ *бесконе́чный*.", "exUz": "Koinot deyarli cheksiz.", "pic": "♾️"},
+        {"w": "земно́й", "ipa": "zʲɪmˈnoj", "pos": "adj", "uz": "Yerga oid", "ex": "Инопланетя́нину нра́вится *земно́й* хлеб.", "exUz": "O‘zga sayyoralikka Yer noni yoqadi.", "pic": "🌍"},
+        {"w": "неизве́стный", "ipa": "nʲɪɪzˈvʲesnɨj", "pos": "adj", "uz": "noma’lum", "ex": "В ко́смосе лети́т *неизве́стный* кора́бль.", "exUz": "Koinotda noma’lum kema uchyapti.", "pic": "❓"}
+      ],
+      "story": [["Огро́мный велика́н открыва́ет оди́н глаз.", "Ulkan dev bir ko‘zini ochdi."], ["«Свет меша́ет мне спать!» — говори́т он.", "“Nur uxlashimga xalaqit beryapti!” — deydi u."], ["Мо́мик даёт ему́ тёмные очки́.", "Momiq unga qora ko‘zoynak berdi."]] },
+    { "words": [
+        {"w": "кислоро́д", "ipa": "kʲɪsɫɐˈrot", "pos": "n", "uz": "kislorod", "ex": "Расте́ния даю́т нам *кислоро́д*.", "exUz": "O‘simliklar bizga kislorod beradi.", "pic": "🫧", "g": "m"},
+        {"w": "давле́ние", "ipa": "dɐvˈlʲenʲɪje", "pos": "n", "uz": "bosim", "ex": "У ба́бушки высо́кое *давле́ние*.", "exUz": "Buvimning qon bosimi baland.", "pic": "🩺", "g": "n", "pl": "давле́ния"},
+        {"w": "притяже́ние", "ipa": "prʲɪtʲɪˈʐɛnʲɪje", "pos": "n", "uz": "tortishish kuchi", "ex": "На Луне́ сла́бое *притяже́ние*.", "exUz": "Oyda tortishish kuchi zaif.", "pic": "🧲", "g": "n"},
+        {"w": "луч", "ipa": "ɫutɕ", "pos": "n", "uz": "nur", "ex": "В окно́ све́тит со́лнечный *луч*.", "exUz": "Derazadan quyosh nuri tushyapti.", "pic": "🌞", "g": "m", "pl": "лучи́"},
+        {"w": "пове́рхность", "ipa": "pɐˈvʲerxnəstʲ", "pos": "n", "uz": "yuza, sirt", "ex": "*Пове́рхность* Луны́ се́рая и суха́я.", "exUz": "Oyning yuzasi kulrang va quruq.", "pic": "🌕", "g": "f", "pl": "пове́рхности"}
+      ],
+      "story": [["Велика́н закрыва́ет зонт. Пе́рвый луч!", "Dev soyabonini yopdi. Birinchi nur!"], ["Весь го́род кричи́т и танцу́ет.", "Butun shahar baqirib, raqsga tushyapti."], ["Из толпы́ выхо́дит челове́к в шля́пе...", "Olomon orasidan shlyapali odam chiqdi..."]] },
+    { "words": [
+        {"w": "сигна́л", "ipa": "sʲɪɡˈnaɫ", "pos": "n", "uz": "signal", "ex": "Ста́нция получи́ла стра́нный *сигна́л*.", "exUz": "Stansiya g‘alati signal oldi.", "pic": "📶", "g": "m", "pl": "сигна́лы"},
+        {"w": "центр управле́ния", "ipa": "tsɛntr ʊprɐvˈlʲenʲɪjə", "pos": "phr", "uz": "boshqaruv markazi", "ex": "*Центр управле́ния* отвеча́ет экипа́жу.", "exUz": "Boshqaruv markazi ekipajga javob beryapti.", "pic": "🎛️", "g": "m"},
+        {"w": "отсчёт", "ipa": "ɐtˈɕːɵt", "pos": "n", "uz": "sanoq (teskari)", "ex": "Начина́ется *отсчёт*: три, два, оди́н!", "exUz": "Sanoq boshlandi: uch, ikki, bir!", "pic": "⏱️", "g": "m", "pl": "отсчёты"},
+        {"w": "иллюмина́тор", "ipa": "ɪɫlʲʊmʲɪˈnatər", "pos": "n", "uz": "illyuminator, kema derazasi", "ex": "Че́рез *иллюмина́тор* ви́дно Зе́млю.", "exUz": "Illyuminatordan Yer ko‘rinadi.", "pic": "🪟", "g": "m", "pl": "иллюмина́торы"},
+        {"w": "пило́т", "ipa": "pʲɪˈɫot", "pos": "n", "uz": "uchuvchi, pilot", "ex": "*Пило́т* ведёт кора́бль к звёздам.", "exUz": "Uchuvchi kemani yulduzlar tomon boshqaryapti.", "pic": "🧑‍✈️", "g": "m", "pl": "пило́ты"},
+        {"w": "груз", "ipa": "ɡrus", "pos": "n", "uz": "yuk", "ex": "Раке́та везёт ва́жный *груз*.", "exUz": "Raketa muhim yuk olib ketyapti.", "pic": "📦", "g": "m", "pl": "гру́зы"}
+      ],
+      "story": [["Э́то дед! Он не постаре́л ни на день.", "Bu bobo! U bir kunga ham qarimabdi."], ["«Быстре́е в кора́бль, начина́йте отсчёт!»", "“Tezroq kemaga, sanoqni boshlang!”"], ["«За мной лети́т чёрная дыра́!»", "“Ortimdan qora tuynuk uchib kelyapti!”"]] }
+  ]
+}

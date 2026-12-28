@@ -1,0 +1,90 @@
+{
+  "id": "shahar-yol",
+  "level": "A2",
+  "order": 19.03,
+  "title": "Shaharda yo‘l topamiz",
+  "pic": "🗺️",
+  "kind": "words",
+  "lessons": [
+    {
+      "title": "Yo‘l turlari",
+      "words": [
+        {"w": "crossroads", "ipa": "ˈkrɒsrəʊdz", "pos": "n", "uz": "chorraha", "ex": "Turn left at the *crossroads*.", "exUz": "Chorrahada chapga buril.", "pic": "➕"},
+        {"w": "roundabout", "ipa": "ˈraʊndəbaʊt", "pos": "n", "uz": "aylanma chorraha", "near": ["crossroads"], "ex": "The bus goes round the *roundabout*.", "exUz": "Avtobus aylanma chorrahani aylanib o‘tadi.", "pic": "🔄"},
+        {"w": "zebra crossing", "ipa": "ˌzebrə ˈkrɒsɪŋ", "pos": "n", "uz": "“zebra” o‘tish joyi", "near": ["crossing"], "ex": "Use the *zebra crossing*, please.", "exUz": "Iltimos, “zebra”dan o‘t.", "pic": "🦓"},
+        {"w": "lane", "ipa": "leɪn", "pos": "n", "uz": "yo‘l bo‘lagi, tasma", "ex": "This *lane* is only for buses.", "exUz": "Bu yo‘l bo‘lagi faqat avtobuslar uchun.", "scene": "Keng yo‘l oq chiziqlar bilan bo‘lingan. Har bir bo‘lagi nima?"},
+        {"w": "tunnel", "ipa": "ˈtʌnl", "pos": "n", "uz": "tunnel", "ex": "It is dark in the *tunnel*.", "exUz": "Tunnel ichi qorong‘i.", "pic": "🚇"},
+        {"w": "avenue", "ipa": "ˈævənjuː", "pos": "n", "uz": "shohko‘cha, xiyobon", "near": ["street", "road"], "ex": "There are tall trees on the *avenue*.", "exUz": "Xiyobonda baland daraxtlar bor.", "pic": "🌳"}
+      ],
+      "story": [
+        ["Bolt the robot is a guide today.", "Bugun robot Bolt gid bo‘lib ishlaydi."],
+        ["“This is the old square,” he says to ten tourists.", "“Bu eski maydon”, — deydi u o‘nta sayyohga."],
+        ["But his map is from another city!", "Lekin uning xaritasi boshqa shaharniki ekan!"]
+      ]
+    },
+    {
+      "title": "Qayerga yuramiz?",
+      "words": [
+        {"w": "straight on", "ipa": "ˌstreɪt ˈɒn", "pos": "adv", "uz": "to‘g‘riga", "ex": "Go *straight on* to the bank.", "exUz": "Bankkacha to‘g‘ri yur.", "pic": "⬆️"},
+        {"w": "go past", "ipa": "ˌɡəʊ ˈpɑːst", "pos": "v", "uz": "yonidan o‘tib ketmoq", "ex": "*Go past* the school and stop.", "exUz": "Maktab yonidan o‘tib, to‘xta.", "scene": "Do‘kon yonidan to‘xtamay o‘tding. Nima qilding?", "act": "Stul yonidan o‘tib ket"},
+        {"w": "across", "ipa": "əˈkrɒs", "pos": "prep", "uz": "narigi tomoniga", "near": ["over", "through"], "ex": "We walk *across* the bridge.", "exUz": "Ko‘prikdan narigi tomonga o‘tamiz.", "scene": "Yo‘lning bu tomonidan u tomoniga."},
+        {"w": "along", "ipa": "əˈlɒŋ", "pos": "prep", "uz": "bo‘ylab", "near": ["across"], "ex": "We walk *along* the river.", "exUz": "Daryo bo‘ylab yuramiz.", "scene": "Daryo oqyapti, sen ham yonida u bilan birga ketyapsan."},
+        {"w": "towards", "ipa": "təˈwɔːdz", "pos": "prep", "uz": "tomon, -ga qarab", "near": ["to"], "ex": "A dog runs *towards* me.", "exUz": "It men tomon yuguryapti.", "scene": "Uni uzoqdan ko‘rding. U har qadamda senga yaqinlashyapti."},
+        {"w": "nearest", "ipa": "ˈnɪərɪst", "pos": "adj", "uz": "eng yaqin", "near": ["near", "nearby"], "ex": "Where is the *nearest* pharmacy?", "exUz": "Eng yaqin dorixona qayerda?", "scene": "Biri besh qadam, biri yuz qadam narida. Birinchisi qanday?"}
+      ],
+      "story": [
+        ["“Straight on!” says Bolt. They walk along a wall.", "“To‘g‘riga!” — deydi Bolt. Ular devor bo‘ylab yurishadi."],
+        ["“Now across the bridge!” But there is no bridge.", "“Endi ko‘prikdan!” Lekin ko‘prik yo‘q."],
+        ["There is only a small boat and a sleepy man.", "Faqat kichkina qayiq va uyqusiragan odam bor."]
+      ]
+    },
+    {
+      "title": "Yo‘l harakati",
+      "words": [
+        {"w": "pedestrian", "ipa": "pəˈdestriən", "pos": "n", "uz": "piyoda", "ex": "A *pedestrian* waits for the green light.", "exUz": "Piyoda yashil chiroqni kutadi.", "pic": "🚶‍♂️"},
+        {"w": "cyclist", "ipa": "ˈsaɪklɪst", "pos": "n", "uz": "velosipedchi", "ex": "The *cyclist* wears a yellow jacket.", "exUz": "Velosipedchi sariq kurtka kiygan.", "pic": "🚴"},
+        {"w": "traffic", "ipa": "ˈtræfɪk", "pos": "n", "uz": "yo‘l harakati, transport oqimi", "ex": "There is a lot of *traffic* today.", "exUz": "Bugun yo‘lda mashina ko‘p.", "pic": "🚥"},
+        {"w": "traffic jam", "ipa": "ˈtræfɪk dʒæm", "pos": "n", "uz": "tirbandlik", "near": ["traffic"], "ex": "We sit in a *traffic jam*.", "exUz": "Tirbandlikda o‘tiribmiz.", "scene": "Mashinalar uzun qator bo‘lib, qimirlamay turibdi.", "hook": "Jam — murabbo. Mashinalar murabbodek yopishib qolgan!"},
+        {"w": "rush hour", "ipa": "ˈrʌʃ aʊə", "pos": "n", "uz": "tig‘iz payt", "ex": "The metro is full at *rush hour*.", "exUz": "Tig‘iz paytda metro to‘la bo‘ladi.", "scene": "Kechki soat olti. Hamma ishdan uyga shoshyapti."},
+        {"w": "crowd", "ipa": "kraʊd", "pos": "n", "uz": "olomon", "near": ["people"], "ex": "There is a big *crowd* at the stadium.", "exUz": "Stadionda katta olomon bor.", "pic": "👥"}
+      ],
+      "story": [
+        ["The man takes them across the river.", "Odam ularni daryoning narigi tomoniga o‘tkazadi."],
+        ["It is rush hour now. A crowd of people comes!", "Hozir tig‘iz payt. Olomon kelyapti!"],
+        ["“One, two, three... nine?” One tourist is lost!", "“Bir, ikki, uch... to‘qqiz?” Bitta sayyoh yo‘qolgan!"]
+      ]
+    },
+    {
+      "title": "Shahar manzarasi",
+      "words": [
+        {"w": "skyscraper", "ipa": "ˈskaɪskreɪpə", "pos": "n", "uz": "osmono‘par bino", "ex": "The *skyscraper* has ninety floors.", "exUz": "Osmono‘par binoda to‘qson qavat bor.", "pic": "🏙️", "hook": "Sky — osmon, scrape — qirmoq: osmonni qiradigan bino."},
+        {"w": "statue", "ipa": "ˈstætʃuː", "pos": "n", "uz": "haykal", "near": ["monument"], "ex": "The *statue* is in the square.", "exUz": "Haykal maydonda turibdi.", "pic": "🗿"},
+        {"w": "district", "ipa": "ˈdɪstrɪkt", "pos": "n", "uz": "tuman", "ex": "Our *district* has two parks.", "exUz": "Tumanimizda ikkita park bor.", "scene": "Shahar bir necha qismga bo‘linadi: Chilonzor, Yunusobod... Bular nima?"},
+        {"w": "suburb", "ipa": "ˈsʌbɜːb", "pos": "n", "uz": "shahar chekkasi", "ex": "They live in a quiet *suburb*.", "exUz": "Ular shahar chekkasidagi tinch joyda yashaydi.", "pic": "🏘️"},
+        {"w": "city hall", "ipa": "ˌsɪti ˈhɔːl", "pos": "n", "uz": "shahar hokimligi", "ex": "The *city hall* has a big clock.", "exUz": "Hokimlik binosida katta soat bor.", "pic": "🏛️"},
+        {"w": "street light", "ipa": "ˈstriːt laɪt", "pos": "n", "uz": "ko‘cha chirog‘i", "ex": "The *street light* is on.", "exUz": "Ko‘cha chirog‘i yonib turibdi.", "pic": "💡"}
+      ],
+      "story": [
+        ["Bolt goes back to the statue. No tourist.", "Bolt haykal oldiga qaytadi. Sayyoh yo‘q."],
+        ["He looks up at the skyscraper. Someone is waving!", "U osmono‘par binoga qaraydi. Kimdir qo‘l silkiyapti!"],
+        ["It is the tourist! How did she get there?", "Bu o‘sha sayyoh! U yerga qanday chiqib qoldi?"]
+      ]
+    },
+    {
+      "title": "Adashib qolsang",
+      "words": [
+        {"w": "pavement", "ipa": "ˈpeɪvmənt", "pos": "n", "uz": "piyodalar yo‘lagi, trotuar", "near": ["path"], "ex": "Walk on the *pavement*, not the road.", "exUz": "Yo‘ldan emas, trotuardan yur.", "scene": "Ko‘chaning chetida faqat piyodalar yuradigan joy. Bu nima?"},
+        {"w": "bin", "ipa": "bɪn", "pos": "n", "uz": "axlat qutisi", "ex": "Put the paper in the *bin*.", "exUz": "Qog‘ozni axlat qutisiga tashla.", "pic": "🗑️"},
+        {"w": "direction", "ipa": "dəˈrekʃn", "pos": "n", "uz": "yo‘nalish", "ex": "We are going in the wrong *direction*.", "exUz": "Noto‘g‘ri yo‘nalishda ketyapmiz.", "pic": "🧭"},
+        {"w": "distance", "ipa": "ˈdɪstəns", "pos": "n", "uz": "masofa", "ex": "The *distance* is only a hundred steps.", "exUz": "Masofa bor-yo‘g‘i yuz qadam.", "pic": "↔️"},
+        {"w": "get lost", "ipa": "ˌɡet ˈlɒst", "pos": "v", "uz": "adashib qolmoq", "ex": "I *get lost* in big cities.", "exUz": "Katta shaharlarda adashib qolaman.", "scene": "Atrofga qaraysan: hamma ko‘cha begona. Senga nima bo‘ldi?"},
+        {"w": "landmark", "ipa": "ˈlændmɑːk", "pos": "n", "uz": "mashhur joy (mo‘ljal)", "near": ["monument"], "ex": "The tower is a famous *landmark*.", "exUz": "Minora — hammaga tanish mashhur joy.", "pic": "🗼"}
+      ],
+      "story": [
+        ["The tourist comes down in the lift. She is happy!", "Sayyoh liftda tushadi. U xursand!"],
+        ["“I got lost, and I saw the whole city from the top!”", "“Adashib qolib, butun shaharni tepadan ko‘rdim!”"],
+        ["“Next time we all get lost,” say the others.", "“Keyingi safar hammamiz adashamiz”, — deydi boshqalar."]
+      ]
+    }
+  ]
+}

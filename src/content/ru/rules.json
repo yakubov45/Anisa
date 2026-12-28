@@ -146,5 +146,138 @@
       { "t": "Вот шесть бана́нов.", "uz": "Mana oltita banan.", "bad": { "2": ["бана́н.", "бана́на."] }, "ask": "Bananlar oltita. Qaysi vagon kerak?" },
       { "t": "Вот три бана́на.", "uz": "Mana uchta banan.", "bad": { "2": ["бана́н.", "бана́нов."] }, "ask": "Bananlar uchta. Qaysi vagon kerak?" }
     ]
+  },
+  {
+    "id": "koplik",
+    "title": "Narsalar ko‘p bo‘lsa, oxiri o‘zgaradi.",
+    "name": "Ko‘plik qo‘shimchasini (-ы, -и) qo‘ymaydi",
+    "why": "O‘zbekcha “-lar” o‘rniga ruschada so‘z oxiri -ы yoki -и bo‘ladi: ку́бик — ку́бики.",
+    "lesson": [
+      {"text": "Kubik — kubiklar. “-lar” o‘rniga oxiriga -и keldi: ку́бики.", "visual": {"t": "train", "lang": "ru", "tokens": ["Вот", "ку́бики."], "glow": [1], "uz": "Mana kubiklar."}},
+      {"text": "Г, к, х va ж, ч, ш, щ dan keyin doim -и: кни́ги, ключи́.", "visual": {"t": "train", "lang": "ru", "tokens": ["Вот", "кни́ги."], "glow": [1], "uz": "Mana kitoblar."}},
+      {"text": "Boshqa so‘zlarda ko‘pincha -ы: маши́ны, бана́ны.", "visual": {"t": "train", "lang": "ru", "tokens": ["Вот", "маши́ны."], "glow": [1], "uz": "Mana mashinalar."}}
+    ],
+    "items": [
+      {"t": "Вот мои́ ку́бики.", "uz": "Mana mening kubiklarim.", "bad": {"2": ["ку́бик."]}, "ask": "Kubik-lar: oxiriga -и keladi. Qaysi vagon kerak?"},
+      {"t": "Э́то но́вые кни́ги.", "uz": "Bu yangi kitoblar.", "bad": {"2": ["кни́га.", "кни́гы."]}, "ask": "Kitob-lar: г dan keyin -и keladi. Qaysi vagon kerak?"},
+      {"t": "Там больши́е маши́ны.", "uz": "U yerda katta mashinalar bor.", "bad": {"2": ["маши́на."]}, "ask": "Mashina-lar: oxiriga -ы keladi. Qaysi vagon kerak?"},
+      {"t": "Где мои́ ключи́?", "uz": "Kalitlarim qani?", "bad": {"2": ["ключ?", "ключы́?"]}, "ask": "Kalit-lar: ч dan keyin -и keladi. Qaysi vagon kerak?"},
+      {"t": "Здесь сла́дкие бана́ны.", "uz": "Bu yerda shirin bananlar bor.", "bad": {"2": ["бана́н."]}, "ask": "Banan-lar: oxiriga -ы keladi. Qaysi vagon kerak?"},
+      {"t": "У ма́мы кра́сные ро́зы.", "uz": "Oyimda qizil atirgullar bor.", "bad": {"3": ["ро́за."]}, "ask": "Atirgul-lar: oxiriga -ы keladi. Qaysi vagon kerak?"}
+    ]
+  },
+  {
+    "id": "ni",
+    "title": "“-ni” ruschada qanday bo‘ladi?",
+    "name": "“-ni” kerak joyda so‘z oxirini o‘zgartirmaydi",
+    "why": "O‘zbekcha “kitobni”: -ni qo‘shiladi. Ruschada -а o‘rniga -у keladi: кни́га — кни́гу.",
+    "lesson": [
+      {"text": "Kitobni o‘qiyman. “-ni” o‘rniga -а harfi -у ga almashadi: кни́га — кни́гу.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "чита́ю", "кни́гу."], "glow": [2], "uz": "Men kitobni o‘qiyman."}},
+      {"text": "Oxiri -я bo‘lsa, -ю bo‘ladi: ды́ня — ды́ню.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "ем", "ды́ню."], "glow": [2], "uz": "Men qovunni yeyman."}},
+      {"text": "Он uyidagi narsalar o‘zgarmaydi: я ем суп.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "ем", "суп."], "glow": [2], "uz": "Men sho‘rvani ichyapman."}}
+    ],
+    "items": [
+      {"t": "Я чита́ю кни́гу.", "uz": "Men kitobni o‘qiyman.", "bad": {"2": ["кни́га.", "кни́ге."]}, "ask": "Kitob-ni: -а o‘rniga -у keladi. Qaysi vagon kerak?"},
+      {"t": "Ма́ма гото́вит ка́шу.", "uz": "Oyim bo‘tqani pishiryapti.", "bad": {"2": ["ка́ша."]}, "ask": "Bo‘tqa-ni: -а o‘rniga -у keladi. Qaysi vagon kerak?"},
+      {"t": "Мы лю́бим му́зыку.", "uz": "Biz musiqani yaxshi ko‘ramiz.", "bad": {"2": ["му́зыка."]}, "ask": "Musiqa-ni: -а o‘rniga -у keladi. Qaysi vagon kerak?"},
+      {"t": "Я ви́жу маши́ну.", "uz": "Men mashinani ko‘ryapman.", "bad": {"2": ["маши́на."]}, "ask": "Mashina-ni: -а o‘rniga -у keladi. Qaysi vagon kerak?"},
+      {"t": "Кот ест ры́бу.", "uz": "Mushuk baliqni yeyapti.", "bad": {"2": ["ры́ба."]}, "ask": "Baliq-ni: -а o‘rniga -у keladi. Qaysi vagon kerak?"},
+      {"t": "Дай мне ло́жку.", "uz": "Menga qoshiqni ber.", "bad": {"2": ["ло́жка."]}, "ask": "Qoshiq-ni: -а o‘rniga -у keladi. Qaysi vagon kerak?"}
+    ]
+  },
+  {
+    "id": "dan",
+    "title": "“-dan” ruschada qayerda turadi?",
+    "name": "“-dan” o‘rniga из qo‘ymaydi yoki oxirini o‘zgartirmaydi",
+    "why": "O‘zbekcha “maktabdan”: -dan oxirida. Ruschada so‘z oldiga из qo‘yiladi, so‘z oxiri ham o‘zgaradi: из шко́лы.",
+    "lesson": [
+      {"text": "Maktabdan = из шко́лы. Oldiga из keladi.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "иду́", "из", "шко́лы."], "glow": [2], "uz": "Men maktabdan ketyapman."}},
+      {"text": "Она́ uyidagi so‘zda oxiri -ы yoki -и: из шко́лы, из апте́ки.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "иду́", "из", "шко́лы."], "glow": [3], "uz": "Men maktabdan ketyapman."}},
+      {"text": "Он uyidagi so‘zda oxiri -а: из го́рода.", "visual": {"t": "train", "lang": "ru", "tokens": ["Мы", "из", "Ташке́нта."], "glow": [2], "uz": "Biz Toshkentdanmiz."}}
+    ],
+    "items": [
+      {"t": "Я иду́ из шко́лы.", "uz": "Men maktabdan ketyapman.", "bad": {"3": ["шко́ла.", "шко́лу."]}, "drop": [2], "ask": "Maktab-dan. Shu joyga qaysi vagon mos?"},
+      {"t": "Мы из Ташке́нта.", "uz": "Biz Toshkentdanmiz.", "bad": {"2": ["Ташке́нт."]}, "drop": [1], "ask": "Toshkent-dan. Shu joyga qaysi vagon mos?"},
+      {"t": "Ма́ма идёт из апте́ки.", "uz": "Oyim dorixonadan kelyapti.", "bad": {"3": ["апте́ка.", "апте́ку."]}, "drop": [2], "ask": "Dorixona-dan. Shu joyga qaysi vagon mos?"},
+      {"t": "Тури́ст идёт из музе́я.", "uz": "Sayyoh muzeydan chiqyapti.", "bad": {"3": ["музе́й."]}, "drop": [2], "ask": "Muzey-dan. Shu joyga qaysi vagon mos?"},
+      {"t": "Па́па е́дет из го́рода.", "uz": "Dadam shahardan kelyapti.", "bad": {"3": ["го́род."]}, "drop": [2], "ask": "Shahar-dan. Shu joyga qaysi vagon mos?"},
+      {"t": "Кот пьёт из ча́шки.", "uz": "Mushuk piyoladan ichyapti.", "bad": {"3": ["ча́шка.", "ча́шку."]}, "drop": [2], "ask": "Piyola-dan. Shu joyga qaysi vagon mos?"}
+    ]
+  },
+  {
+    "id": "ga",
+    "title": "“-ga” ruschada qanday bo‘ladi?",
+    "name": "“-ga” bilan “-da” ni adashtiradi",
+    "why": "Maktabda — в шко́ле. Maktabga — в шко́лу. Oldida bitta в turadi, farqi so‘z oxirida: -е “qayerda”, -у “qayerga”.",
+    "lesson": [
+      {"text": "Maktabda = в шко́ле. Men o‘sha yerdaman.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "в", "шко́ле."], "glow": [2], "uz": "Men maktabdaman."}},
+      {"text": "Maktabga = в шко́лу. Men o‘sha yoqqa ketyapman!", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "иду́", "в", "шко́лу."], "glow": [3], "uz": "Men maktabga ketyapman."}},
+      {"text": "Он uyidagi so‘z “-ga”da o‘zgarmaydi: в парк.", "visual": {"t": "train", "lang": "ru", "tokens": ["Мы", "идём", "в", "парк."], "glow": [3], "uz": "Biz parkka ketyapmiz."}}
+    ],
+    "items": [
+      {"t": "Я иду́ в шко́лу.", "uz": "Men maktabga ketyapman.", "bad": {"3": ["шко́ле.", "шко́ла."]}, "drop": [2], "ask": "Maktab-ga: oxiri -у. Qaysi vagon kerak?"},
+      {"t": "Мы идём в парк.", "uz": "Biz parkka ketyapmiz.", "bad": {"3": ["па́рке."]}, "drop": [2], "ask": "Park-ga: он uyidagi so‘z o‘zgarmaydi. Qaysi vagon kerak?"},
+      {"t": "Ба́бушка идёт в апте́ку.", "uz": "Buvim dorixonaga ketyapti.", "bad": {"3": ["апте́ке.", "апте́ка."]}, "drop": [2], "ask": "Dorixona-ga: oxiri -у. Qaysi vagon kerak?"},
+      {"t": "Де́ти бегу́т на у́лицу.", "uz": "Bolalar ko‘chaga yuguryapti.", "bad": {"3": ["у́лице.", "у́лица."]}, "drop": [2], "ask": "Ko‘cha-ga: oxiri -у. Qaysi vagon kerak?"},
+      {"t": "Мы е́дем в центр.", "uz": "Biz markazga ketyapmiz.", "bad": {"3": ["це́нтре."]}, "drop": [2], "ask": "Markaz-ga: он uyidagi so‘z o‘zgarmaydi. Qaysi vagon kerak?"},
+      {"t": "Лайло́ идёт в библиоте́ку.", "uz": "Laylo kutubxonaga ketyapti.", "bad": {"3": ["библиоте́ке.", "библиоте́ка."]}, "drop": [2], "ask": "Kutubxona-ga: oxiri -у. Qaysi vagon kerak?"}
+    ]
+  },
+  {
+    "id": "bilan",
+    "title": "“Bilan” ruschada oldinda turadi.",
+    "name": "“Bilan” o‘rniga с qo‘ymaydi yoki oxirini o‘zgartirmaydi",
+    "why": "O‘zbekchada “do‘stim bilan”: “bilan” keyin keladi. Ruschada с oldinda turadi, so‘z oxiri ham o‘zgaradi: с дру́гом, с ма́мой.",
+    "lesson": [
+      {"text": "Do‘st bilan = с дру́гом. Oldiga с keladi.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "игра́ю", "с", "дру́гом."], "glow": [2], "uz": "Men do‘stim bilan o‘ynayapman."}},
+      {"text": "Он uyidagi so‘zda oxiri -ом yoki -ем: с дру́гом, с бра́том.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "игра́ю", "с", "дру́гом."], "glow": [3], "uz": "Men do‘stim bilan o‘ynayapman."}},
+      {"text": "Она́ uyidagi so‘zda oxiri -ой: с ма́мой, с сестро́й.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "гуля́ю", "с", "ма́мой."], "glow": [3], "uz": "Men oyim bilan sayr qilyapman."}}
+    ],
+    "items": [
+      {"t": "Я игра́ю с дру́гом.", "uz": "Men do‘stim bilan o‘ynayapman.", "bad": {"3": ["друг."]}, "drop": [2], "ask": "Do‘st bilan: oxiri -ом. Qaysi vagon kerak?"},
+      {"t": "Я гуля́ю с ма́мой.", "uz": "Men oyim bilan sayr qilyapman.", "bad": {"3": ["ма́ма."]}, "drop": [2], "ask": "Oyi bilan: oxiri -ой. Qaysi vagon kerak?"},
+      {"t": "Брат игра́ет с сестро́й.", "uz": "Akam singlim bilan o‘ynayapti.", "bad": {"3": ["сестра́."]}, "drop": [2], "ask": "Singil bilan: oxiri -ой. Qaysi vagon kerak?"},
+      {"t": "Я пью чай с лимо́ном.", "uz": "Men limonli choy ichyapman.", "bad": {"4": ["лимо́н."]}, "drop": [3], "ask": "Limon bilan: oxiri -ом. Qaysi vagon kerak?"},
+      {"t": "Де́душка говори́т с сосе́дом.", "uz": "Bobom qo‘shni bilan gaplashyapti.", "bad": {"3": ["сосе́д."]}, "drop": [2], "ask": "Qo‘shni bilan: oxiri -ом. Qaysi vagon kerak?"},
+      {"t": "Я иду́ в шко́лу с бра́том.", "uz": "Men maktabga akam bilan boraman.", "bad": {"5": ["брат."]}, "drop": [4], "ask": "Aka bilan: oxiri -ом. Qaysi vagon kerak?"}
+    ]
+  },
+  {
+    "id": "otgan",
+    "title": "O‘tgan zamonda kim qilganiga qaraymiz.",
+    "name": "O‘tgan zamonda он va она́ shaklini adashtiradi",
+    "why": "O‘zbekcha “o‘qidi” hammaga bitta. Ruschada он чита́л, она́ чита́ла, они́ чита́ли: qaysi uydan ekaniga qaraymiz.",
+    "lesson": [
+      {"text": "“O‘qidi”: -ть o‘rniga -л keladi. Он чита́л.", "visual": {"t": "train", "lang": "ru", "tokens": ["Он", "чита́л."], "glow": [1], "uz": "U (erkak) o‘qidi."}},
+      {"text": "Она́ bo‘lsa, oxiriga -а qo‘shiladi: она́ чита́ла.", "visual": {"t": "train", "lang": "ru", "tokens": ["Она́", "чита́ла."], "glow": [1], "uz": "U (ayol) o‘qidi."}},
+      {"text": "Ko‘pchilik bo‘lsa -и: они́ чита́ли.", "visual": {"t": "train", "lang": "ru", "tokens": ["Они́", "чита́ли."], "glow": [1], "uz": "Ular o‘qidi."}}
+    ],
+    "items": [
+      {"t": "Ма́ма чита́ла кни́гу.", "uz": "Oyim kitob o‘qidi.", "bad": {"1": ["чита́л", "чита́ть"]}, "ask": "Ма́ма — она́: oxiri -ла. Qaysi vagon kerak?"},
+      {"t": "Па́па чита́л кни́гу.", "uz": "Dadam kitob o‘qidi.", "bad": {"1": ["чита́ла", "чита́ть"]}, "ask": "Па́па — он: oxiri -л. Qaysi vagon kerak?"},
+      {"t": "Де́ти игра́ли в па́рке.", "uz": "Bolalar parkda o‘ynadi.", "bad": {"1": ["игра́л", "игра́ла"]}, "ask": "Де́ти — они́: oxiri -ли. Qaysi vagon kerak?"},
+      {"t": "Сестра́ рисова́ла дом.", "uz": "Singlim uy rasmini chizdi.", "bad": {"1": ["рисова́л", "рисова́ть"]}, "ask": "Сестра́ — она́: oxiri -ла. Qaysi vagon kerak?"},
+      {"t": "Кот спал на дива́не.", "uz": "Mushuk divanda uxladi.", "bad": {"1": ["спала́", "спать"]}, "ask": "Кот — он: oxiri -л. Qaysi vagon kerak?"},
+      {"t": "Ба́бушка гото́вила плов.", "uz": "Buvim palov pishirdi.", "bad": {"1": ["гото́вил", "гото́вить"]}, "ask": "Ба́бушка — она́: oxiri -ла. Qaysi vagon kerak?"}
+    ]
+  },
+  {
+    "id": "piyoda",
+    "title": "Piyodami yoki transportdami?",
+    "name": "идти va ехать, ходить va ездить ni adashtiradi",
+    "why": "O‘zbekchada hammasi “bormoq”. Ruschada piyoda — идти́, mashinada — е́хать. Har doim borib tursa — ходи́ть yoki е́здить.",
+    "lesson": [
+      {"text": "Hozir piyoda ketyapman: я иду́.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "иду́", "в", "шко́лу."], "glow": [1], "uz": "Men maktabga (piyoda) ketyapman."}},
+      {"text": "Hozir avtobusda ketyapman: я е́ду.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "е́ду", "на", "авто́бусе."], "glow": [1], "uz": "Men avtobusda ketyapman."}},
+      {"text": "Har kuni borsam: piyoda хожу́, transportda е́зжу.", "visual": {"t": "train", "lang": "ru", "tokens": ["Я", "ка́ждый", "день", "хожу́", "в", "шко́лу."], "glow": [3], "uz": "Men har kuni maktabga boraman."}}
+    ],
+    "items": [
+      {"t": "Я е́ду на авто́бусе.", "uz": "Men avtobusda ketyapman.", "bad": {"1": ["иду́", "хожу́"]}, "ask": "Avtobus — transport. Qaysi vagon kerak?"},
+      {"t": "Я сейча́с иду́ домо́й.", "uz": "Men hozir uyga piyoda ketyapman.", "bad": {"2": ["е́ду", "хожу́"]}, "ask": "Hozir va piyoda. Qaysi vagon kerak?"},
+      {"t": "Он ча́сто хо́дит в парк.", "uz": "U parkka tez-tez (piyoda) borib turadi.", "bad": {"2": ["идёт", "е́дет"]}, "ask": "Tez-tez va piyoda. Qaysi vagon kerak?"},
+      {"t": "Мы е́дем на по́езде.", "uz": "Biz poyezdda ketyapmiz.", "bad": {"1": ["идём", "хо́дим"]}, "ask": "Poyezd — transport. Qaysi vagon kerak?"},
+      {"t": "Ле́том мы е́здим на мо́ре.", "uz": "Yozda biz dengizga borib turamiz.", "bad": {"2": ["идём", "е́дем"]}, "ask": "Har yozda va transportda. Qaysi vagon kerak?"},
+      {"t": "Смотри́, по у́лице идёт слон!", "uz": "Qara, ko‘chada fil ketyapti!", "bad": {"3": ["е́дет", "хо́дит"]}, "ask": "Hozir va oyoqda. Qaysi vagon kerak?"}
+    ]
   }
 ]

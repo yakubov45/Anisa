@@ -1,0 +1,71 @@
+{
+  "id": "ob-havo-oylar",
+  "level": "A1",
+  "order": 20,
+  "title": "Ob-havo, oylar va fasllar",
+  "pic": "❄️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "янва́рь", "ipa": "jɪnˈvarʲ", "pos": "n", "uz": "yanvar", "ex": "*Янва́рь* — пе́рвый ме́сяц го́да.", "exUz": "Yanvar — yilning birinchi oyi.", "g": "m"},
+        {"w": "февра́ль", "ipa": "fʲɪvˈralʲ", "pos": "n", "uz": "fevral", "ex": "*Февра́ль* — коро́ткий ме́сяц.", "exUz": "Fevral — qisqa oy.", "g": "m"},
+        {"w": "март", "ipa": "mart", "pos": "n", "uz": "mart", "ex": "В саду́ цветы́. Э́то *март*!", "exUz": "Bog‘da gullar. Bu mart!", "g": "m"},
+        {"w": "апре́ль", "ipa": "ɐˈprʲelʲ", "pos": "n", "uz": "aprel", "ex": "В Ташке́нте тёплый *апре́ль*.", "exUz": "Toshkentda aprel iliq.", "g": "m"},
+        {"w": "май", "ipa": "maj", "pos": "n", "uz": "may", "ex": "По́сле апре́ля идёт *май*.", "exUz": "Apreldan keyin may keladi.", "g": "m"},
+        {"w": "ию́нь", "ipa": "ɪˈjʉnʲ", "pos": "n", "uz": "iyun", "ex": "*Ию́нь* — пе́рвый ме́сяц ле́та.", "exUz": "Iyun — yozning birinchi oyi.", "g": "m"}
+      ],
+      "story": [["У Мо́мика но́вый календа́рь.", "Momiqning yangi kalendari bor."], ["Янва́рь, февра́ль, март, апре́ль...", "Yanvar, fevral, mart, aprel..."], ["А где май? Кто взял май?", "May qani? Mayni kim oldi?"]] },
+    { "words": [
+        {"w": "ию́ль", "ipa": "ɪˈjʉlʲ", "pos": "n", "uz": "iyul", "ex": "*Ию́ль* — о́чень жа́ркий ме́сяц.", "exUz": "Iyul — juda issiq oy.", "g": "m"},
+        {"w": "а́вгуст", "ipa": "ˈavɡʊst", "pos": "n", "uz": "avgust", "ex": "В саду́ мно́го я́блок: э́то *а́вгуст*.", "exUz": "Bog‘da olma ko‘p: bu avgust.", "g": "m"},
+        {"w": "сентя́брь", "ipa": "sʲɪnˈtʲabrʲ", "pos": "n", "uz": "sentabr", "ex": "Ско́ро в шко́лу, ско́ро *сентя́брь*!", "exUz": "Tez orada maktabga, tez orada sentabr!", "g": "m"},
+        {"w": "октя́брь", "ipa": "ɐkˈtʲabrʲ", "pos": "n", "uz": "oktabr", "ex": "*Октя́брь* — э́то ме́сяц о́сени.", "exUz": "Oktabr — kuz oyi.", "g": "m"},
+        {"w": "ноя́брь", "ipa": "nɐˈjabrʲ", "pos": "n", "uz": "noyabr", "ex": "На у́лице дождь, э́то *ноя́брь*.", "exUz": "Ko‘chada yomg‘ir, bu noyabr.", "g": "m"},
+        {"w": "дека́брь", "ipa": "dʲɪˈkabrʲ", "pos": "n", "uz": "dekabr", "ex": "*Дека́брь* — после́дний ме́сяц го́да.", "exUz": "Dekabr — yilning oxirgi oyi.", "g": "m"}
+      ],
+      "story": [["На окне́ лежи́т письмо́.", "Deraza oldida xat yotibdi."], ["«Май у меня́. Дека́брь то́же».", "“May menda. Dekabr ham”."], ["«Я — де́душка Моро́з!»", "“Men — Qorboboman!”"]] },
+    { "words": [
+        {"w": "моро́з", "ipa": "mɐˈros", "pos": "n", "uz": "ayoz", "ex": "Сего́дня си́льный *моро́з*.", "exUz": "Bugun ayoz kuchli.", "pic": "🥶", "g": "m", "pl": "моро́зы"},
+        {"w": "жара́", "ipa": "ʐɐˈra", "pos": "n", "uz": "jazirama issiq", "ex": "Ле́том у нас *жара́*.", "exUz": "Yozda bizda jazirama bo‘ladi.", "pic": "🥵", "g": "f"},
+        {"w": "тума́н", "ipa": "tʊˈman", "pos": "n", "uz": "tuman", "ex": "У́тром над реко́й *тума́н*.", "exUz": "Ertalab daryo ustida tuman bor.", "pic": "🌫️", "g": "m", "pl": "тума́ны"},
+        {"w": "гроза́", "ipa": "ɡrɐˈza", "pos": "n", "uz": "momaqaldiroqli yomg‘ir", "ex": "Но́чью была́ си́льная *гроза́*.", "exUz": "Tunda kuchli momaqaldiroqli yomg‘ir bo‘ldi.", "pic": "⛈️", "g": "f", "pl": "гро́зы"},
+        {"w": "мо́лния", "ipa": "ˈmoɫnʲɪjə", "pos": "n", "uz": "chaqmoq", "ex": "В не́бе я́ркая *мо́лния*!", "exUz": "Osmonda yorqin chaqmoq!", "pic": "⚡", "g": "f", "pl": "мо́лнии"},
+        {"w": "гром", "ipa": "ɡrom", "pos": "n", "uz": "momaqaldiroq", "ex": "Соба́ка бои́тся, когда́ *гром*.", "exUz": "Kuchuk momaqaldiroqdan qo‘rqadi.", "pic": "🌩️", "g": "m", "near": ["гроза́", "мо́лния"]}
+      ],
+      "story": [["Де́душка Моро́з живёт там, где тума́н.", "Qorbobo tuman bor joyda yashaydi."], ["Гром! Мо́лния! Мо́мик идёт бы́стро.", "Momaqaldiroq! Chaqmoq! Momiq tez yuryapti."], ["Вот дом. О́кна тёмные.", "Mana uy. Derazalari qorong‘i."]] },
+    { "words": [
+        {"w": "лёд", "ipa": "lʲɵt", "pos": "n", "uz": "muz", "ex": "Осторо́жно, на доро́ге *лёд*!", "exUz": "Ehtiyot bo‘l, yo‘lda muz bor!", "pic": "🧊", "g": "m"},
+        {"w": "снежи́нка", "ipa": "snʲɪˈʐɨnkə", "pos": "n", "uz": "qor parchasi", "ex": "На руке́ ма́ленькая *снежи́нка*.", "exUz": "Qo‘lda kichkina qor parchasi bor.", "pic": "❄️", "g": "f", "pl": "снежи́нки"},
+        {"w": "снегови́к", "ipa": "snʲɪɡɐˈvʲik", "pos": "n", "uz": "qorbobo (qordan)", "ex": "Во дворе́ большо́й *снегови́к*.", "exUz": "Hovlida qordan yasalgan katta qorbobo bor.", "pic": "☃️", "g": "m", "pl": "снеговики́"},
+        {"w": "лу́жа", "ipa": "ˈɫuʐə", "pos": "n", "uz": "ko‘lmak", "ex": "По́сле дождя́ больша́я *лу́жа*.", "exUz": "Yomg‘irdan keyin katta ko‘lmak bo‘ldi.", "g": "f", "pl": "лу́жи"},
+        {"w": "тень", "ipa": "tʲenʲ", "pos": "n", "uz": "soya", "ex": "Ле́том я люблю́ *тень*.", "exUz": "Yozda men soyani yaxshi ko‘raman.", "g": "f", "pl": "те́ни"},
+        {"w": "тепло́", "ipa": "tʲɪˈpɫo", "pos": "n", "uz": "iliqlik, issiqlik", "ex": "Весно́й у нас *тепло́*.", "exUz": "Bahorda bizda iliq bo‘ladi.", "pic": "🌡️", "g": "n"}
+      ],
+      "story": [["Дверь открыва́ет снегови́к.", "Eshikni qorbobo ochdi."], ["«Здра́вствуй! Но не говори́ сло́во „тепло́“!»", "“Salom! Lekin iliq degan so‘zni aytma!”"], ["Снегови́к бои́тся лу́жи.", "Qorbobo ko‘lmakdan qo‘rqadi."]] },
+    { "words": [
+        {"w": "температу́ра", "ipa": "tʲɪmpʲɪrɐˈturə", "pos": "n", "uz": "harorat", "ex": "Кака́я сего́дня *температу́ра*?", "exUz": "Bugun harorat qancha?", "pic": "🌡️", "g": "f"},
+        {"w": "гра́дус", "ipa": "ˈɡradʊs", "pos": "n", "uz": "daraja", "ex": "На у́лице оди́н *гра́дус*.", "exUz": "Ko‘chada bir daraja.", "g": "m", "pl": "гра́дусы"},
+        {"w": "зи́мний", "ipa": "ˈzʲimnʲɪj", "pos": "adj", "uz": "qishki", "ex": "Э́то мой *зи́мний* спорт.", "exUz": "Bu mening qishki sportim.", "pic": "⛷️"},
+        {"w": "ле́тний", "ipa": "ˈlʲetnʲɪj", "pos": "adj", "uz": "yozgi", "ex": "Како́й тёплый *ле́тний* ве́чер!", "exUz": "Qanday iliq yozgi oqshom!", "pic": "🏖️"},
+        {"w": "весе́нний", "ipa": "vʲɪˈsʲenʲːɪj", "pos": "adj", "uz": "bahorgi", "ex": "Идёт *весе́нний* дождь.", "exUz": "Bahorgi yomg‘ir yog‘yapti.", "pic": "🌷"},
+        {"w": "осе́нний", "ipa": "ɐˈsʲenʲːɪj", "pos": "adj", "uz": "kuzgi", "ex": "Кра́сный лист — *осе́нний*.", "exUz": "Qizil barg — kuzgi barg.", "pic": "🍁"}
+      ],
+      "story": [["«Почему́ ты взял май?» — «Он тёплый и краси́вый!»", "“Nega mayni olding?” — “U iliq va chiroyli!”"], ["«Я зна́ю то́лько зи́мний день».", "“Men faqat qishki kunni bilaman”."], ["Мо́мик ду́мает: что де́лать?", "Momiq o‘ylayapti: nima qilish kerak?"]] },
+    { "words": [
+        {"w": "со́лнечный", "ipa": "ˈsoɫnʲɪtɕnɨj", "pos": "adj", "uz": "quyoshli", "ex": "Сего́дня *со́лнечный* день.", "exUz": "Bugun quyoshli kun.", "pic": "☀️"},
+        {"w": "о́блачный", "ipa": "ˈobɫətɕnɨj", "pos": "adj", "uz": "bulutli", "ex": "За́втра бу́дет *о́блачный* день.", "exUz": "Ertaga bulutli kun bo‘ladi.", "pic": "☁️"},
+        {"w": "дождли́вый", "ipa": "dɐʐˈdlʲivɨj", "pos": "adj", "uz": "yomg‘irli", "ex": "Како́й *дождли́вый* октя́брь!", "exUz": "Qanday yomg‘irli oktabr!", "pic": "🌧️"},
+        {"w": "я́сный", "ipa": "ˈjasnɨj", "pos": "adj", "uz": "ochiq, tiniq", "ex": "Ве́чер тёплый и *я́сный*.", "exUz": "Oqshom iliq va ochiq."},
+        {"w": "тёмный", "ipa": "ˈtʲɵmnɨj", "pos": "adj", "uz": "qorong‘i, to‘q", "ex": "В лесу́ *тёмный* ве́чер.", "exUz": "O‘rmonda qorong‘i oqshom.", "pic": "🌑"}
+      ],
+      "story": [["Мо́мик рису́ет май для снеговика́.", "Momiq qorboboga mayni chizib berdi."], ["Со́лнечный день, цветы́, река́.", "Quyoshli kun, gullar, daryo."], ["«Спаси́бо! Вот твой май».", "“Rahmat! Mana maying”."]] },
+    { "words": [
+        {"w": "календа́рь", "ipa": "kəlʲɪnˈdarʲ", "pos": "n", "uz": "kalendar", "ex": "У нас но́вый *календа́рь*.", "exUz": "Bizda yangi kalendar bor.", "pic": "📅", "g": "m", "pl": "календари́"},
+        {"w": "у́тром", "ipa": "ˈutrəm", "pos": "adv", "uz": "ertalab", "ex": "*У́тром* я пью чай.", "exUz": "Ertalab men choy ichaman.", "pic": "🌅"},
+        {"w": "днём", "ipa": "dnʲɵm", "pos": "adv", "uz": "kunduzi", "ex": "*Днём* мы в шко́ле.", "exUz": "Kunduzi biz maktabdamiz.", "pic": "🌞"},
+        {"w": "ве́чером", "ipa": "ˈvʲetɕɪrəm", "pos": "adv", "uz": "kechqurun", "ex": "*Ве́чером* мы до́ма.", "exUz": "Kechqurun biz uydamiz.", "pic": "🌆"},
+        {"w": "но́чью", "ipa": "ˈnotɕjʊ", "pos": "adv", "uz": "tunda", "ex": "*Но́чью* на не́бе луна́.", "exUz": "Tunda osmonda oy bor.", "pic": "🌙"}
+      ],
+      "story": [["У́тром май уже́ в календаре́.", "Ertalab may kalendarda turibdi."], ["Но в ма́е есть кра́сный день.", "Lekin mayda qizil kun bor."], ["Там сло́во: «Ста́нция». Что э́то?", "U yerda so‘z bor: “Stansiya”. Bu nima?"]] }
+  ]
+}

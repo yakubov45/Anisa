@@ -1,0 +1,87 @@
+{
+  "id": "soglom-hayot",
+  "level": "B1",
+  "order": 52,
+  "title": "Sog‘lom hayot",
+  "pic": "🥗",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "пита́ние", "ipa": "pʲɪˈtanʲɪje", "pos": "n", "uz": "ovqatlanish", "ex": "Пра́вильное *пита́ние* даёт си́лы.", "exUz": "To‘g‘ri ovqatlanish kuch beradi.", "pic": "🥗", "g": "n"},
+        {"w": "дие́та", "ipa": "dʲɪˈjetə", "pos": "n", "uz": "parhez", "ex": "У де́душки стро́гая *дие́та*.", "exUz": "Bobomning parhezi qattiq.", "pic": "🥦", "g": "f", "pl": "дие́ты"},
+        {"w": "кало́рия", "ipa": "kɐˈɫorʲɪjə", "pos": "n", "uz": "kaloriya", "ex": "В то́рте не одна́ *кало́рия*!", "exUz": "Tortda bitta emas, ko‘p kaloriya bor!", "pic": "🔥", "g": "f", "pl": "кало́рии"},
+        {"w": "бело́к", "ipa": "bʲɪˈɫok", "pos": "n", "uz": "oqsil", "ex": "В мя́се есть *бело́к*.", "exUz": "Go‘shtda oqsil bor.", "pic": "🍖", "g": "m", "pl": "белки́"},
+        {"w": "жир", "ipa": "ʐɨr", "pos": "n", "uz": "yog‘", "ex": "В ры́бе есть поле́зный *жир*.", "exUz": "Baliqda foydali yog‘ bor.", "pic": "🐟", "g": "m", "pl": "жиры́"},
+        {"w": "проду́кт", "ipa": "prɐˈdukt", "pos": "n", "uz": "mahsulot", "ex": "Молоко́ — поле́зный *проду́кт*.", "exUz": "Sut — foydali mahsulot.", "pic": "🥛", "g": "m", "pl": "проду́кты"}
+      ],
+      "story": [["Врач смо́трит на Ви́нтика: «Он не заря́жен».", "Shifokor Vintchaga qaradi: “Quvvati tugagan”."], ["«Что он ел?» — «То́лько конфе́ты и шу́тки».", "“U nima yegan?” — “Faqat konfet va hazil”."], ["Ро́боту то́же ну́жно пра́вильное пита́ние!", "Robotga ham to‘g‘ri ovqatlanish kerak!"]] },
+    { "words": [
+        {"w": "режи́м", "ipa": "rʲɪˈʐɨm", "pos": "n", "uz": "tartib, rejim", "ex": "У спортсме́на стро́гий *режи́м*.", "exUz": "Sportchining kun tartibi qat’iy.", "pic": "⏰", "g": "m", "pl": "режи́мы"},
+        {"w": "о́браз жи́зни", "ipa": "ˈobrəs ˈʐɨznʲɪ", "pos": "phr", "uz": "turmush tarzi", "ex": "У неё здоро́вый *о́браз жи́зни*.", "exUz": "Uning turmush tarzi sog‘lom.", "pic": "🏃", "g": "m"},
+        {"w": "трениро́вка", "ipa": "trʲɪnʲɪˈrofkə", "pos": "n", "uz": "mashg‘ulot", "ex": "Ве́чером у нас *трениро́вка*.", "exUz": "Kechqurun mashg‘ulotimiz bor.", "pic": "🏋️", "g": "f", "pl": "трениро́вки"},
+        {"w": "прогу́лка", "ipa": "prɐˈɡuɫkə", "pos": "n", "uz": "sayr", "ex": "У́тренняя *прогу́лка* поле́зна всем.", "exUz": "Ertalabki sayr hammaga foydali.", "pic": "🚶", "g": "f", "pl": "прогу́лки"},
+        {"w": "привы́чный", "ipa": "prʲɪˈvɨtɕnɨj", "pos": "adj", "uz": "odatiy", "ex": "Э́то мой *привы́чный* за́втрак.", "exUz": "Bu mening odatiy nonushtam.", "pic": "🍳"}
+      ],
+      "story": [["План лече́ния: режи́м и прогу́лка.", "Davolash rejasi: tartib va sayr."], ["Ви́нтик счита́ет шаги́: оди́н, два, ты́сяча...", "Vintcha qadam sanayapti: bir, ikki, ming..."], ["Кот идёт с ним, но на его́ плече́.", "Mushuk ham u bilan, lekin yelkasida."]] },
+    { "words": [
+        {"w": "мы́шца", "ipa": "ˈmɨʂtsə", "pos": "n", "uz": "mushak", "ex": "По́сле бе́га боли́т ка́ждая *мы́шца*.", "exUz": "Yugurgandan keyin har bir mushak og‘riydi.", "pic": "💪", "g": "f", "pl": "мы́шцы"},
+        {"w": "лёгкие", "ipa": "ˈlʲɵxkʲɪje", "pos": "n", "uz": "o‘pka", "ex": "Чи́стый во́здух лю́бят на́ши *лёгкие*.", "exUz": "O‘pkamiz toza havoni yaxshi ko‘radi.", "pic": "🫁", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "пе́чень", "ipa": "ˈpʲetɕɪnʲ", "pos": "n", "uz": "jigar", "ex": "На́ша *пе́чень* чи́стит кровь.", "exUz": "Jigarimiz qonni tozalaydi.", "pic": "🫀", "g": "f"},
+        {"w": "нерв", "ipa": "nʲerf", "pos": "n", "uz": "asab", "ex": "До́ктор прове́рил ка́ждый *нерв*.", "exUz": "Shifokor har bir asabni tekshirdi.", "pic": "⚡", "g": "m", "pl": "не́рвы"},
+        {"w": "органи́зм", "ipa": "ɐrɡɐˈnʲizm", "pos": "n", "uz": "organizm", "ex": "Вода́ нужна́ ка́ждому: наш *органи́зм* её лю́бит.", "exUz": "Suv hammaga kerak: organizmimiz uni yaxshi ko‘radi.", "pic": "🧍", "g": "m", "pl": "органи́змы"},
+        {"w": "скеле́т", "ipa": "skʲɪˈlʲet", "pos": "n", "uz": "skelet", "ex": "В кабине́те биоло́гии стои́т *скеле́т*.", "exUz": "Biologiya xonasida skelet turibdi.", "pic": "💀", "g": "m", "pl": "скеле́ты"}
+      ],
+      "story": [["У ро́бота нет мышц и пе́чени.", "Robotning mushagi ham, jigari ham yo‘q."], ["Но врач слы́шит в нём: тук, тук!", "Lekin shifokor uning ichida “duk-duk” eshitdi!"], ["У Ви́нтика есть настоя́щее се́рдце?!", "Vintchaning haqiqiy yuragi bormi?!"]] },
+    { "words": [
+        {"w": "опера́ция", "ipa": "ɐpʲɪˈratsɨjə", "pos": "n", "uz": "operatsiya", "ex": "*Опера́ция* прошла́ хорошо́.", "exUz": "Operatsiya yaxshi o‘tdi.", "pic": "🏥", "g": "f", "pl": "опера́ции"},
+        {"w": "осмо́тр", "ipa": "ɐsˈmotr", "pos": "n", "uz": "ko‘rik", "ex": "Ка́ждый год у нас *осмо́тр* у врача́.", "exUz": "Har yili shifokor ko‘rigidan o‘tamiz.", "pic": "🩺", "g": "m", "pl": "осмо́тры"},
+        {"w": "перело́м", "ipa": "pʲɪrʲɪˈɫom", "pos": "n", "uz": "suyak sinishi", "ex": "У лы́жника *перело́м* ноги́.", "exUz": "Chang‘ichining oyog‘i singan.", "pic": "🦵", "g": "m", "pl": "перело́мы"},
+        {"w": "ра́на", "ipa": "ˈranə", "pos": "n", "uz": "yara", "ex": "Ма́ленькая *ра́на* ско́ро пройдёт.", "exUz": "Kichik yara tez bitadi.", "pic": "🩹", "g": "f", "pl": "ра́ны"},
+        {"w": "бинт", "ipa": "bʲint", "pos": "n", "uz": "bint", "ex": "В апте́чке есть бе́лый *бинт*.", "exUz": "Dori qutichasida oq bint bor.", "pic": "🩹", "g": "m", "pl": "бинты́"}
+      ],
+      "story": [["Врач открыва́ет две́рцу на гру́ди.", "Shifokor ko‘krakdagi eshikchani ochdi."], ["Там не батаре́я, а ста́рый куло́н.", "U yerda batareya emas, eski kulon bor."], ["В нём фо́то: молода́я ба́бушка!", "Ichida surat: yosh buvi!"]] },
+    { "words": [
+        {"w": "аллерги́я", "ipa": "ɐɫlʲɪrˈɡʲijə", "pos": "n", "uz": "allergiya", "ex": "У меня́ *аллерги́я* на ко́шек.", "exUz": "Mushuklarga allergiyam bor.", "pic": "🤧", "g": "f", "pl": "аллерги́и"},
+        {"w": "просту́да", "ipa": "prɐsˈtudə", "pos": "n", "uz": "shamollash", "ex": "Лёгкая *просту́да* не страшна́.", "exUz": "Yengil shamollash qo‘rqinchli emas.", "pic": "🤒", "g": "f", "pl": "просту́ды"},
+        {"w": "уста́лость", "ipa": "ʊsˈtaɫəstʲ", "pos": "n", "uz": "charchoq", "ex": "По́сле похо́да прия́тная *уста́лость*.", "exUz": "Sayohatdan keyin charchoq yoqimli.", "pic": "😩", "g": "f"},
+        {"w": "стресс", "ipa": "strʲesː", "pos": "n", "uz": "stress, asabiylik", "ex": "Пе́ред экза́меном быва́ет *стресс*.", "exUz": "Imtihon oldidan stress bo‘ladi.", "pic": "😰", "g": "m", "pl": "стре́ссы"},
+        {"w": "бо́дрость", "ipa": "ˈbodrəstʲ", "pos": "n", "uz": "tetiklik", "ex": "Заря́дка даёт *бо́дрость* на весь день.", "exUz": "Badantarbiya kun bo‘yi tetiklik beradi.", "pic": "🌞", "g": "f"},
+        {"w": "иммуните́т", "ipa": "ɪmːʊnʲɪˈtʲet", "pos": "n", "uz": "immunitet", "ex": "Витами́ны берегу́т твой *иммуните́т*.", "exUz": "Vitaminlar immunitetingni asraydi.", "pic": "🛡️", "g": "m", "pl": "иммуните́ты"}
+      ],
+      "story": [["«Э́то не боле́знь, — говори́т врач. — Э́то грусть».", "“Bu kasallik emas, — deydi shifokor. — Bu sog‘inch”."], ["«Он скуча́ет по ба́бушке».", "“U buvini sog‘inibdi”."], ["Лу́чшее лека́рство — письмо́ от неё.", "Eng yaxshi dori — undan kelgan xat."]] },
+    { "words": [
+        {"w": "занима́ться", "ipa": "zənʲɪˈmatsːə", "pos": "v", "uz": "shug‘ullanmoq", "ex": "Я хочу́ *занима́ться* пла́ванием.", "exUz": "Men suzish bilan shug‘ullanmoqchiman.", "pic": "🏊", "pair": "позанима́ться", "check": "Fe’l juftligi lug‘atdagidan boshqacha, tekshiring"},
+        {"w": "худе́ть", "ipa": "xʊˈdʲetʲ", "pos": "v", "uz": "ozmoq", "ex": "Коту́ пора́ *худе́ть*.", "exUz": "Mushukka ozish vaqti keldi.", "pic": "🐈", "pair": "похуде́ть"},
+        {"w": "толсте́ть", "ipa": "tɐɫsˈtʲetʲ", "pos": "v", "uz": "semirmoq", "ex": "Пёс на́чал *толсте́ть* от пирого́в.", "exUz": "It piroglardan semira boshladi.", "pic": "🐕", "pair": "потолсте́ть"},
+        {"w": "отка́зываться", "ipa": "ɐtˈkazɨvətsːə", "pos": "v", "uz": "voz kechmoq, rad etmoq", "ex": "Тру́дно *отка́зываться* от то́рта.", "exUz": "Tortdan voz kechish qiyin.", "pic": "🍰", "pair": "отказа́ться"},
+        {"w": "избега́ть", "ipa": "ɪzbʲɪˈɡatʲ", "pos": "v", "uz": "o‘zini olib qochmoq, saqlanmoq", "ex": "На́до *избега́ть* вре́дной еды́.", "exUz": "Zararli ovqatdan saqlanish kerak.", "pic": "🙅", "pair": "избежа́ть"},
+        {"w": "укрепля́ть", "ipa": "ʊkrʲɪˈplʲatʲ", "pos": "v", "uz": "mustahkamlamoq", "ex": "Спорт помога́ет *укрепля́ть* здоро́вье.", "exUz": "Sport sog‘liqni mustahkamlashga yordam beradi.", "pic": "🧱", "pair": "укрепи́ть"}
+      ],
+      "story": [["Письмо́ идёт! А пока́ друзья́ занима́ются.", "Xat yo‘lda! Hozircha do‘stlar mashq qilyapti."], ["Мы́шка пры́гает, ёжик де́лает круги́.", "Sichqoncha sakrayapti, tipratikan aylanib yuguryapti."], ["Кот реши́л худе́ть... за́втра.", "Mushuk ozmoqchi bo‘ldi... ertaga."]] },
+    { "words": [
+        {"w": "вегетариа́нец", "ipa": "vʲɪɡʲɪtərʲɪˈanʲɪts", "pos": "n", "uz": "vegetarian, go‘sht yemaydigan", "ex": "Кро́лик — *вегетариа́нец*: он не ест мя́со.", "exUz": "Quyon — vegetarian: go‘sht yemaydi.", "pic": "🐇", "g": "m", "pl": "вегетариа́нцы"},
+        {"w": "апте́чка", "ipa": "ɐpˈtʲetɕkə", "pos": "n", "uz": "dori qutichasi", "ex": "В маши́не должна́ быть *апте́чка*.", "exUz": "Mashinada dori qutichasi bo‘lishi kerak.", "pic": "🧰", "g": "f", "pl": "апте́чки"},
+        {"w": "гигие́на", "ipa": "ɡʲɪɡʲɪˈjenə", "pos": "n", "uz": "gigiyena, ozodalik", "ex": "Мыть ру́ки — э́то *гигие́на*.", "exUz": "Qo‘l yuvish — bu gigiyena.", "pic": "🧼", "g": "f"},
+        {"w": "зре́ние", "ipa": "ˈzrʲenʲɪje", "pos": "n", "uz": "ko‘rish qobiliyati", "ex": "У орла́ о́строе *зре́ние*.", "exUz": "Burgutning ko‘zi o‘tkir.", "pic": "👁️", "g": "n"},
+        {"w": "слух", "ipa": "sɫux", "pos": "n", "uz": "eshitish qobiliyati", "ex": "У лету́чей мы́ши отли́чный *слух*.", "exUz": "Ko‘rshapalakning eshitishi a’lo.", "pic": "👂", "g": "m"}
+      ],
+      "story": [["У кота́ отли́чный слух: он слы́шит по́чту.", "Mushukning eshitishi a’lo: u pochtani eshitdi."], ["Письмо́ от ба́бушки! Мо́мик чита́ет гро́мко.", "Buvidan xat! Momiq baland ovozda o‘qidi."], ["«Мой Ви́нтик, я всегда́ по́мню тебя́».", "“Vintcham, seni doim eslayman”."]] },
+    { "words": [
+        {"w": "энерги́чный", "ipa": "ɪnʲɪrˈɡʲitɕnɨj", "pos": "adj", "uz": "serg‘ayrat", "ex": "Мой де́душка о́чень *энерги́чный*.", "exUz": "Bobom juda serg‘ayrat.", "pic": "⚡"},
+        {"w": "выно́сливый", "ipa": "vɨˈnoslʲɪvɨj", "pos": "adj", "uz": "chidamli", "ex": "Верблю́д — *выно́сливый* зверь.", "exUz": "Tuya — chidamli hayvon.", "pic": "🐫"},
+        {"w": "спорти́вный", "ipa": "spɐrˈtʲivnɨj", "pos": "adj", "uz": "sportga oid", "ex": "Мне купи́ли *спорти́вный* костю́м.", "exUz": "Menga sport kostyumi olishdi.", "pic": "🩳"},
+        {"w": "натура́льный", "ipa": "nətʊˈralʲnɨj", "pos": "adj", "uz": "tabiiy (qo‘shimchasiz)", "ex": "Э́то *натура́льный* сок без са́хара.", "exUz": "Bu shakarsiz tabiiy sharbat.", "pic": "🧃", "near": ["приро́дный"]},
+        {"w": "бо́дрый", "ipa": "ˈbodrɨj", "pos": "adj", "uz": "tetik", "ex": "У́тром я *бо́дрый* и весёлый.", "exUz": "Ertalab tetik va quvnoqman.", "pic": "🌞"},
+        {"w": "калори́йный", "ipa": "kəɫɐˈrʲijnɨj", "pos": "adj", "uz": "kaloriyasi ko‘p", "ex": "Торт вку́сный, но *калори́йный*.", "exUz": "Tort mazali, lekin kaloriyasi ko‘p.", "pic": "🎂"}
+      ],
+      "story": [["Ви́нтик откры́л глаза́! Он сно́ва энерги́чный.", "Vintcha ko‘zini ochdi! U yana serg‘ayrat."], ["Он пры́гнул — и слома́л ла́мпу.", "U sakradi-yu, chiroqni sindirib qo‘ydi."], ["Все смею́тся. Ла́мпу почи́ним!", "Hamma kulyapti. Chiroqni tuzatamiz!"]] },
+    { "words": [
+        {"w": "бала́нс", "ipa": "bɐˈɫans", "pos": "n", "uz": "muvozanat", "ex": "Ну́жен *бала́нс* ме́жду игро́й и сном.", "exUz": "O‘yin bilan uyqu orasida muvozanat kerak.", "pic": "⚖️", "g": "m", "pl": "бала́нсы"},
+        {"w": "по́льза", "ipa": "ˈpolʲzə", "pos": "n", "uz": "foyda", "ex": "От прогу́лки больша́я *по́льза*.", "exUz": "Sayrning foydasi katta.", "pic": "👍", "g": "f"},
+        {"w": "вред", "ipa": "vrʲet", "pos": "n", "uz": "zarar", "ex": "От ды́ма то́лько *вред*.", "exUz": "Tutundan faqat zarar.", "pic": "🚭", "g": "m"},
+        {"w": "закаля́ться", "ipa": "zəkɐˈlʲatsːə", "pos": "v", "uz": "chiniqmoq", "ex": "Па́па лю́бит *закаля́ться* холо́дной водо́й.", "exUz": "Dadam sovuq suvda chiniqishni yaxshi ko‘radi.", "pic": "🚿", "pair": "закали́ться"},
+        {"w": "расслабля́ться", "ipa": "rəsːɫɐˈblʲatsːə", "pos": "v", "uz": "dam olib, bo‘shashmoq", "ex": "По́сле рабо́ты поле́зно *расслабля́ться*.", "exUz": "Ishdan keyin yozilib dam olish foydali.", "pic": "🛀", "pair": "рассла́биться", "near": ["отдыха́ть"]}
+      ],
+      "story": [["В письме́ ещё одна́ строка́ внизу́.", "Xatning pastida yana bir qator bor."], ["«Мо́мик, в подва́ле ста́нции — клад».", "“Momiq, stansiya yerto‘lasida xazina bor”."], ["«Но не трать всё сра́зу!»", "“Lekin hammasini birdan sarflama!”"]] }
+  ]
+}

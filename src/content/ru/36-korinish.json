@@ -1,0 +1,58 @@
+{
+  "id": "korinish",
+  "level": "A2",
+  "order": 36,
+  "title": "Tashqi ko‘rinish",
+  "pic": "🪞",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "вне́шность", "ipa": "ˈvnʲeʂnəstʲ", "pos": "n", "uz": "tashqi ko‘rinish", "ex": "У актёра краси́вая *вне́шность*.", "exUz": "Aktyorning tashqi ko‘rinishi chiroyli.", "pic": "🪞", "g": "f"},
+        {"w": "рост", "ipa": "rost", "pos": "n", "uz": "bo‘y", "ex": "Како́й у тебя́ *рост*?", "exUz": "Bo‘ying qancha?", "pic": "📏", "g": "m"},
+        {"w": "вес", "ipa": "vʲes", "pos": "n", "uz": "vazn, og‘irlik", "ex": "У слона́ большо́й *вес*.", "exUz": "Filning vazni katta.", "pic": "⚖️", "g": "m"},
+        {"w": "во́зраст", "ipa": "ˈvozrəst", "pos": "n", "uz": "yosh (necha yoshda)", "ex": "Напиши́ и́мя и *во́зраст*.", "exUz": "Isming va yoshingni yoz.", "pic": "🎂", "g": "m", "pl": "во́зрасты"},
+        {"w": "портре́т", "ipa": "pɐrˈtrʲet", "pos": "n", "uz": "portret", "ex": "В ко́мнате есть *портре́т* де́душки.", "exUz": "Xonada bobomning portreti bor.", "pic": "🖼️", "g": "m", "pl": "портре́ты"}
+      ],
+      "story": [["Кора́бль лети́т. Кто́-то хо́дит но́чью по кораблю́.", "Kema uchyapti. Kimdir tunda kemada yuribdi."], ["Мо́мик ви́дел его́, но свет был сла́бый.", "Momiq uni ko‘rdi, lekin chiroq xira edi."], ["«На́до нарисова́ть портре́т!»", "“Portretini chizish kerak!”"]] },
+    { "words": [
+        {"w": "ни́зкий", "ipa": "ˈnʲiskʲɪj", "pos": "adj", "uz": "past, pakana", "ex": "У нас *ни́зкий* забо́р.", "exUz": "Devorimiz past."},
+        {"w": "стро́йный", "ipa": "ˈstrojnɨj", "pos": "adj", "uz": "qaddi-qomati kelishgan", "ex": "Танцо́р высо́кий и *стро́йный*.", "exUz": "Raqqos baland bo‘yli va kelishgan.", "pic": "🕺"},
+        {"w": "по́лный", "ipa": "ˈpoɫnɨj", "pos": "adj", "uz": "to‘la", "ex": "Э́тот челове́к ни́зкий и *по́лный*.", "exUz": "Bu odam past bo‘yli va to‘la.", "pic": "🧑", "near": ["то́лстый"]},
+        {"w": "худо́й", "ipa": "xʊˈdoj", "pos": "adj", "uz": "ozg‘in", "ex": "Почему́ ты тако́й *худо́й*? Ешь!", "exUz": "Nega bunchalik ozg‘insan? Ovqat ye!", "pic": "🧍"},
+        {"w": "то́лстый", "ipa": "ˈtoɫstɨj", "pos": "adj", "uz": "semiz, qalin", "ex": "У сосе́да *то́лстый* кот.", "exUz": "Qo‘shnining mushugi semiz.", "pic": "🐈", "near": ["по́лный"]}
+      ],
+      "story": [["«Он был ни́зкий», — говори́т кот.", "“U past bo‘yli edi”, — deydi mushuk."], ["«Нет, высо́кий и худо́й!» — говори́т мы́шка.", "“Yo‘q, baland va ozg‘in edi!” — deydi sichqoncha."], ["Кто из них говори́т пра́вду?", "Ularning qaysi biri rostini aytyapti?"]] },
+    { "words": [
+        {"w": "кудря́вый", "ipa": "kʊˈdrʲavɨj", "pos": "adj", "uz": "jingalak sochli", "ex": "Мой ма́ленький брат *кудря́вый*.", "exUz": "Kichkina ukam jingalak sochli.", "pic": "👨‍🦱"},
+        {"w": "прямо́й", "ipa": "prʲɪˈmoj", "pos": "adj", "uz": "to‘g‘ri, tekis", "ex": "У неё *прямо́й* нос.", "exUz": "Uning burni to‘g‘ri.", "pic": "📏"},
+        {"w": "све́тлый", "ipa": "ˈsvʲetɫɨj", "pos": "adj", "uz": "yorug‘, och rangli", "ex": "У нас *све́тлый* класс.", "exUz": "Sinfimiz yorug‘.", "pic": "🔆"},
+        {"w": "ры́жий", "ipa": "ˈrɨʐɨj", "pos": "adj", "uz": "malla, sariq sochli", "ex": "Э́тот ма́льчик — *ры́жий*.", "exUz": "Bu bola malla sochli.", "pic": "👨‍🦰"},
+        {"w": "лы́сый", "ipa": "ˈɫɨsɨj", "pos": "adj", "uz": "kal, sochsiz", "ex": "Мой дя́дя совсе́м *лы́сый*.", "exUz": "Amakimning sochi umuman yo‘q.", "pic": "👨‍🦲"}
+      ],
+      "story": [["Сле́дующей но́чью Мо́мик не спит.", "Keyingi kecha Momiq uxlamadi."], ["Он ви́дит кудря́вого, ры́жего ма́льчика!", "U jingalak, malla sochli bolani ko‘rdi!"], ["Ма́льчик ест торт и пла́чет.", "Bola tort yeb, yig‘layapti."]] },
+    { "words": [
+        {"w": "борода́", "ipa": "bərɐˈda", "pos": "n", "uz": "soqol", "ex": "У де́душки бе́лая *борода́*.", "exUz": "Bobomning soqoli oppoq.", "pic": "🧔", "g": "f", "pl": "бо́роды"},
+        {"w": "усы́", "ipa": "ʊˈsɨ", "pos": "n", "uz": "mo‘ylov", "ex": "У кота́ дли́нные *усы́*.", "exUz": "Mushukning mo‘ylovi uzun.", "pic": "🐱", "g": "pl"},
+        {"w": "бровь", "ipa": "brofʲ", "pos": "n", "uz": "qosh", "ex": "У па́пы чёрная *бровь*.", "exUz": "Dadamning qoshi qora.", "pic": "🤨", "g": "f", "pl": "бро́ви"},
+        {"w": "ресни́ца", "ipa": "rʲɪsˈnʲitsə", "pos": "n", "uz": "kiprik", "ex": "На щеке́ лежи́т *ресни́ца*.", "exUz": "Yuzida kiprik turibdi.", "pic": "👁️", "g": "f", "pl": "ресни́цы"},
+        {"w": "причёска", "ipa": "prʲɪˈtɕɵskə", "pos": "n", "uz": "soch turmagi", "ex": "У тебя́ но́вая *причёска*!", "exUz": "Soch turmaging yangi-ku!", "pic": "💇", "g": "f", "pl": "причёски"}
+      ],
+      "story": [["«Не бо́йся. Кто ты?»", "“Qo‘rqma. Kimsan?”"], ["«Я не ма́льчик. Я второ́й ро́бот».", "“Men bola emasman. Men ikkinchi robotman”."], ["Он снима́ет во́лосы, усы́ и бо́роду!", "U sochi, mo‘ylovi va soqolini yechdi!"]] },
+    { "words": [
+        {"w": "серьга́", "ipa": "sʲɪrʲˈɡa", "pos": "n", "uz": "sirg‘a, zirak", "ex": "Я нашла́ одну́ серьгу́. Вот *серьга́*.", "exUz": "Bitta sirg‘a topib oldim. Mana sirg‘a.", "g": "f", "pl": "се́рьги"},
+        {"w": "кольцо́", "ipa": "kɐlʲˈtso", "pos": "n", "uz": "uzuk", "ex": "У ма́мы краси́вое *кольцо́*.", "exUz": "Oyimning chiroyli uzugi bor.", "pic": "💍", "g": "n", "pl": "ко́льца"},
+        {"w": "брасле́т", "ipa": "brɐsˈlʲet", "pos": "n", "uz": "bilaguzuk", "ex": "На руке́ си́ний *брасле́т*.", "exUz": "Qo‘lda ko‘k bilaguzuk bor.", "pic": "📿", "g": "m", "pl": "брасле́ты"},
+        {"w": "бу́сы", "ipa": "ˈbusɨ", "pos": "n", "uz": "munchoq", "ex": "Ба́бушка но́сит кра́сные *бу́сы*.", "exUz": "Buvim qizil munchoq taqadi.", "pic": "📿", "g": "pl", "check": "Ma’lumotnoma lug‘atda yo‘q: urg‘usi, jinsi va ko‘pligini tekshiring"},
+        {"w": "цепо́чка", "ipa": "tsɨˈpotɕkə", "pos": "n", "uz": "zanjircha", "ex": "На ше́е краси́вая *цепо́чка*.", "exUz": "Bo‘ynida chiroyli zanjircha bor.", "pic": "⛓️", "g": "f", "pl": "цепо́чки"}
+      ],
+      "story": [["«Я хочу́ быть челове́ком», — говори́т ро́бот.", "“Men odam bo‘lishni xohlayman”, — deydi robot."], ["На руке́ у него́ не его́ брасле́т.", "Qo‘lidagi bilaguzuk o‘ziniki emas."], ["На брасле́те и́мя ба́бушки!", "Bilaguzukda buvining ismi yozilgan!"]] },
+    { "words": [
+        {"w": "похо́жий", "ipa": "pɐˈxoʐɨj", "pos": "adj", "uz": "o‘xshash", "ex": "Э́то друго́й, но *похо́жий* рису́нок.", "exUz": "Bu boshqa, lekin o‘xshash rasm.", "pic": "👯"},
+        {"w": "одина́ковый", "ipa": "ɐdʲɪˈnakəvɨj", "pos": "adj", "uz": "bir xil", "ex": "У нас *одина́ковый* рост.", "exUz": "Bo‘yimiz bir xil.", "pic": "🟰", "near": ["похо́жий"]},
+        {"w": "ра́зный", "ipa": "ˈraznɨj", "pos": "adj", "uz": "har xil", "ex": "У нас *ра́зный* во́зраст.", "exUz": "Yoshimiz har xil.", "pic": "🔀"},
+        {"w": "элега́нтный", "ipa": "ɪlʲɪˈɡantnɨj", "pos": "adj", "uz": "nafis, bashang", "ex": "Како́й *элега́нтный* костю́м!", "exUz": "Qanday bashang kostyum!", "pic": "🤵"},
+        {"w": "аккура́тный", "ipa": "ɐkːʊˈratnɨj", "pos": "adj", "uz": "saranjom, ozoda", "ex": "Он *аккура́тный* ма́льчик: всегда́ мо́ет ру́ки.", "exUz": "U ozoda bola: doim qo‘lini yuvadi.", "pic": "🧼"}
+      ],
+      "story": [["«Где ты взял брасле́т?»", "“Bilaguzukni qayerdan olding?”"], ["«Она́ дала́ мне. Она́ ждёт на Луне́».", "“Uni o‘zi berdi. U Oyda kutyapti”."], ["Ба́бушка на Луне́?! Кора́бль повора́чивает.", "Buvi Oydami?! Kema burildi."]] }
+  ]
+}
