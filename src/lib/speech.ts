@@ -3,6 +3,7 @@
  * Sonlar alohida fayl ("son-7"), qolgan so‘zlar o‘z bo‘lagi bo‘ladi:
  *   "7 bilan 8 birga 15 bo‘ladi." -> son-7, bilan, son-8, birga, son-15, boladi
  * Shunda minglab misol uchun ham yoziladigan fayllar soni cheklangan bo‘ladi.
+ * Katta son, kasr va o‘nli kasr ham shu bo‘laklardan yig‘iladi: 3/4 -> son-4, dan, son-3.
  */
 export interface Clip {
   id: string;
@@ -10,10 +11,21 @@ export interface Clip {
 }
 
 const SIGNS: [RegExp, string][] = [
-  [/□|\?(?= [=+−])/g, " bo‘sh joy "],
+  [/□|\?(?= [=+−·:])/g, " bo‘sh joy "],
+  // Son oldidagi minus: −3. Ikki son orasidagisi esa ayirish belgisi
+  [/(^|[^\d\s)□x]|[+−·:=<>(,] )\s*−(?=\d)/g, "$1 minus "],
   [/\+/g, " qo‘shuv "],
   [/−/g, " ayiruv "],
+  [/·/g, " ko‘paytiruv "],
+  [/ : /g, " bo‘luv "],
   [/=/g, " teng "],
+  [/</g, " kichik "],
+  [/>/g, " katta "],
+  [/%/g, " foiz "],
+  [/°/g, " daraja "],
+  [/\(/g, " qavs ichida "],
+  [/\)/g, " "],
+  [/(?<!\p{L})x(?!\p{L})/gu, " iks "],
   [/ — /g, ", "],
 ];
 
@@ -28,22 +40,37 @@ function clipId(text: string): string {
   return `${slug}-${hash(text)}`;
 }
 
+const soz = (text: string): Clip => ({ id: clipId(text), text });
+
+/** 100 gacha har son bitta fayl, kattasi yig‘iladi: 12 450 -> 12, ming, 4, yuz, 50 */
+function sonlar(n: number): Clip[] {
+  if (n <= 100) return [{ id: `son-${n}`, text: String(n) }];
+  const [ming, yuz, qoldi] = [Math.floor(n / 1000), Math.floor((n % 1000) / 100), n % 100];
+  return [
+    ...(ming ? [...sonlar(ming), soz("ming")] : []),
+    ...(yuz ? [...sonlar(yuz), soz("yuz")] : []),
+    ...(qoldi ? sonlar(qoldi) : []),
+  ];
+}
+const ulush = (surat: string, maxraj: number) => [...sonlar(maxraj), soz("dan"), ...sonlar(Number(surat))];
+
+const SON = /((?:\d+ )?\d+\/\d+|\d+,\d+|\d+)/;
+
+function son(t: string): Clip[] {
+  const kasr = t.match(/^(?:(\d+) )?(\d+)\/(\d+)$/);
+  if (kasr) return [...(kasr[1] ? [...sonlar(Number(kasr[1])), soz("butun")] : []), ...ulush(kasr[2], Number(kasr[3]))];
+  const [butun, qismi] = t.split(",");
+  return qismi ? [...sonlar(Number(butun)), soz("butun"), ...ulush(qismi, 10 ** qismi.length)] : sonlar(Number(butun));
+}
+
 export function clipsOf(text: string): Clip[] {
   let s = text;
   for (const [re, word] of SIGNS) s = s.replace(re, word);
-  const out: Clip[] = [];
-  for (const sentence of s.split(/(?<=[.!?])\s+/)) {
-    for (const part of sentence.split(/(\d+)/)) {
-      const t = part.replace(/\s+/g, " ").replace(/^[\s.,:;!?]+|[\s,:;.!]+$/g, "").trim();
-      if (!t) continue;
-      if (/^\d+$/.test(t)) {
-        const n = String(Number(t));
-        out.push({ id: `son-${n}`, text: n });
-      } else {
-        const key = t.toLowerCase();
-        out.push({ id: clipId(key), text: key });
-      }
-    }
-  }
-  return out;
+  return s.split(/(?<=[.!?])\s+/).flatMap((gap) =>
+    gap.split(SON).flatMap((bolak, i) => {
+      if (i % 2) return son(bolak);
+      const t = bolak.replace(/\s+/g, " ").replace(/^[\s.,:;!?]+|[\s,:;.!]+$/g, "").trim();
+      return t ? [soz(t.toLowerCase())] : [];
+    }),
+  );
 }

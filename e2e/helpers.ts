@@ -1,5 +1,6 @@
 import type { Page } from "@playwright/test";
 import { langByCode } from "../src/lang";
+import { topics } from "../src/lib/topics";
 
 export const KEY = "momiq-matematika";
 
@@ -21,7 +22,7 @@ export async function seed(page: Page, { grade = 1, coins = 0, passed = 0, owned
     sessions: {},
     seen: [],
   };
-  const profile = { id: "p1", name: "Chaqqon", avatar: "🦊", grade, coins, owned, worn, topics: { add10: topic, sub100: topic }, mistakes: {}, reviews: [] };
+  const profile = { id: "p1", name: "Chaqqon", avatar: "🦊", grade, coins, owned, worn, topics: Object.fromEntries(topics.map((t) => [t.id, topic])), mistakes: {}, reviews: [] };
   const state = { version: 1, profiles: [profile], activeId: "p1", sound: false };
   await page.goto("/profil");
   await page.evaluate(([k, v]) => localStorage.setItem(k, v), [KEY, JSON.stringify(state)]);
@@ -41,14 +42,26 @@ export function tilHolati(code: string, topic: string, done: number, extra: obje
 export const profileOf = (page: Page) => page.evaluate((k) => JSON.parse(localStorage.getItem(k)!).profiles[0], KEY);
 export const sessionOf = async (page: Page, topic: string, level = 1) => (await profileOf(page)).topics[topic].sessions[level];
 
-export async function type(page: Page, text: string) {
-  for (const c of text) await page.locator(`[data-key="${c}"]`).click();
+/** chapga: ustun usulida raqamlar birliklardan boshlab yoziladi */
+export async function type(page: Page, text: string, chapga = false) {
+  for (const c of chapga ? [...text].reverse() : text) await page.locator(`[data-key="${c}"]`).click();
   await page.locator("[data-tayyor]").click();
 }
+
+/** "3/10", "0,3" yoki "3" javobi nechta bo‘lak (1/bol) ekani */
+const bolakda = (value: string, bol: number) => {
+  const v = value.replace("−", "-").replace(",", ".");
+  if (!v.includes("/")) return Math.round(Number(v) * bol);
+  const [a, b] = v.split("/").map(Number);
+  return Math.round((a / b) * bol);
+};
 
 /** Birinchi urinish: savol turiga qarab javob beradi */
 export async function answerTask(page: Page, problem: any, value: string) {
   const it = problem.interact;
+  const bos = async (sel: string, n: number) => {
+    for (let i = 0; i < n; i++) await page.locator(sel).click();
+  };
   if (problem.choices) {
     await page.locator(`[data-variant="${value}"]`).click();
   } else if (it?.t === "basket") {
@@ -59,11 +72,28 @@ export async function answerTask(page: Page, problem: any, value: string) {
     for (; out % 10; out--) await page.getByLabel("1 ta olmani olish").first().click();
     for (; out > 0; out -= 10) await page.getByLabel("1 ta o‘nlikni olish").first().click();
   } else if (it?.t === "hop") {
-    let diff = Number(value) - it.start;
-    const step = async (s: number) => (await page.locator(`[data-sakra="${s}"]`).click(), (diff -= s));
-    while (Math.abs(diff) >= 10 && it.steps.includes(10)) await step(diff > 0 ? 10 : -10);
-    while (diff) await step(diff > 0 ? 1 : -1);
-  } else return type(page, value);
+    // Eng qisqa yo‘l. Perimetrda faqat katta qadam bilan yetib bo‘lmaydi: 42 = 12 + 12 + 9 + 9
+    const diff = bolakda(value, it.bol ?? 1) - it.start;
+    const yol = new Map<number, number[]>([[0, []]]);
+    for (const [joy, qadam] of yol) {
+      if (joy === diff) break;
+      for (const x of it.steps as number[]) if (Math.sign(x) === Math.sign(diff) && Math.abs(joy + x) <= Math.abs(diff) && !yol.has(joy + x)) yol.set(joy + x, [...qadam, x]);
+    }
+    if (!yol.has(diff)) throw new Error(`${problem.key}: ${value} ga sakrab bo‘lmaydi`);
+    for (const x of yol.get(diff)!) await bos(`[data-sakra="${x}"]`, 1);
+  } else if (it?.t === "boya") {
+    const n = it.yozuv === "foiz" ? (Number(value) * it.d) / 100 : bolakda(value, it.d);
+    await bos('[data-boya="1"]', n - it.n);
+  } else if (it?.t === "ulash") {
+    const quti = it.onlik ? Math.floor(it.jami / 10) : 0;
+    const har = Math.floor(quti / it.guruh);
+    await bos('[data-ulash="quti"]', har);
+    await bos('[data-ulash="och"]', quti - har * it.guruh);
+    await bos('[data-ulash="dona"]', Number(value.split("q")[0]) - har * 10);
+  } else if (it?.t === "olib") {
+    await bos('[data-olib="ol"]', it.chap);
+    if ((it.quti ?? 1) > 1) await bos('[data-olib="bol"]', 1);
+  } else return type(page, value, problem.column);
   await page.locator("[data-tayyor]").click();
 }
 

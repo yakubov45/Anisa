@@ -1,52 +1,14 @@
 import { expect, test, type Page } from "@playwright/test";
-import { next, proceed, submit, type Ctx, type Session } from "@/engine/session";
-import { levelProblems } from "@/engine/problems";
-import { topicById } from "@/lib/topics";
-import type { Problem } from "@/lib/types";
+import type { Session } from "@/engine/session";
+import { topics } from "@/lib/topics";
 import { KEY, seed } from "./helpers";
+import { holatlar } from "./holatlar";
 
 /**
  * Mashq ekranining hamma holati hamma o‘lchamda: hech narsa kesilmaydi, varaq tenglamani yopmaydi,
  * tenglama joyidan sakramaydi. Holatlarni dvigatelning o‘zi yasaydi, sahifa qayta yuklanmaydi.
  */
 const OLCHAM = [[360, 640], [360, 740], [390, 844], [768, 1024], [1280, 740]] as const;
-
-const seeded = (n: number) => () => ((n = (n * 16807) % 2147483647), (n - 1) / 2147483646);
-
-function holatlar(topicId: string, level: number): [string, Session][] {
-  const rng = seeded(level * 97 + topicId.length);
-  const ctx: Ctx = { topic: (id) => topicById(id)!, rng };
-  const problems = levelProblems(topicById(topicId)!, level, new Set(), rng);
-  // Har xil ko‘rinishdagi misollardan bittadan
-  const turlar = [...new Map(problems.map((p) => [`${p.form}${p.interact?.t}${!!p.choices}`, p])).values()];
-  const out: [string, Session][] = [];
-  const xato = (p: Problem) => ["987", "986", "985"].find((x) => p.mistakes.every((m) => m.answer !== x) && x !== p.answer)!;
-  for (const p of turlar) {
-    const nom = (s: string) => `${topicId}-${level} ${p.form} ${p.equation.join(" ")}: ${s}`;
-    const add = (s: string, x: Session) => (out.push([nom(s), x]), x);
-    const go = (s: Session, javob: string) => submit(s, javob, ctx).session;
-    const s0: Session = { topicId, level, replay: false, items: problems.map((_, i) => ({ problem: i === 4 ? p : problems[i], result: i < 4 ? (i % 2 ? "fixed" : "first") : null })), index: 4, phase: "ask", fix: null };
-    add("savol", s0);
-    add("birinchi urinishda to‘g‘ri", go(s0, p.answer));
-    for (const m of new Map(p.mistakes.map((m) => [m.type, m])).values()) {
-      const x = add(`xato ${m.type} ${m.answer}`, go(s0, m.answer));
-      add(`qadam ${m.type}`, proceed(x, ctx));
-    }
-    // Tipik xatoga o‘xshamaydi: qadamlarga bo‘linadi, keyin yordam kuchayadi
-    let s = add("birlik", go(s0, xato(p)));
-    add("birlik xato", go(s, "987"));
-    while (s.fix?.stage === "probe") s = add(`birlik ${s.fix.step}`, go(s, p.steps[s.fix.step].answer));
-    const qayta = s;
-    const egizak = add("egizak", go(qayta, p.answer));
-    add("tuzatildi", go(egizak, egizak.fix!.twin!.answer));
-    s = add("qadamlar", go(qayta, "987"));
-    for (const n of [1, 2, 3]) s = add(`qadamlar ${n}-yordam`, go(s, "987"));
-    while (s.fix?.stage === "steps") s = go(s, p.steps[s.fix.step].answer);
-    s = add("yechim", go(s, "987"));
-    s = add("osonroq", proceed(s, ctx));
-  }
-  return out;
-}
 
 /** Holatlarni birma-bir qo‘yib, sahifaning ichida o‘lchaydi. Bo‘sh ro‘yxat: hammasi joyida */
 const olch = (page: Page, holatlar: Session[], rang: boolean) =>
@@ -138,7 +100,7 @@ const olch = (page: Page, holatlar: Session[], rang: boolean) =>
     }
   }, [KEY, holatlar, rang] as const);
 
-for (const topic of ["add10", "sub100"])
+for (const { id: topic } of topics)
   for (const level of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
     test(`${topic} ${level}-daraja: hamma holat hamma o‘lchamda`, async ({ page }) => {
       await page.emulateMedia({ reducedMotion: "reduce" });

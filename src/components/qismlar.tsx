@@ -6,6 +6,7 @@ import type { Item } from "@/engine/session";
 import { useProfile } from "@/lib/store";
 import type { Visual } from "@/lib/types";
 import { rasmlar } from "@/rasmlar.generated";
+import { eni, Son } from "./Son";
 
 export const rasm = (nom: string) => `/rasmlar/${nom}.webp`;
 /** Rasm papkada bormi. Yo‘qlari kerak-rasmlar.md da, joyi bo‘sh turadi */
@@ -36,6 +37,12 @@ export const OchirIkon = () => (
 export const TasdiqIkon = () => (
   <svg {...chiziq} width={30} height={30} strokeWidth={3.4}>
     <path d="M5 12.5l4.5 4.5L19 7.5" />
+  </svg>
+);
+/** Klaviaturadagi kasr tugmasi: ikki katak, orasida chiziq */
+export const KasrIkon = () => (
+  <svg {...chiziq} width={28} height={32} viewBox="0 0 28 32">
+    <path d="M10 3h8v7h-8zM4 16h20M10 22h8v7h-8z" />
   </svg>
 );
 export const OrqagaIkon = () => (
@@ -234,45 +241,114 @@ const Qutilar = ({ n, son }: { n: number; son: number }) => (
 
 export type KatakHolat = "navbat" | "xato" | "togri" | undefined;
 
-export function Kataklar({ value, soni, holat, keng, savol }: { value: string; soni: number; holat?: KatakHolat[]; keng?: boolean; savol?: boolean }) {
+interface KataklarProps {
+  value: string;
+  soni: number;
+  holat?: KatakHolat[];
+  /** Kasr, manfiy yoki katta son: raqamlar bitta keng katakda */
+  keng?: boolean;
+  savol?: boolean;
+  /** Ustun usuli: birliklar xonasidan boshlab to‘ladi */
+  chapga?: boolean;
+  /** Qoldiqli bo‘linma: "3q2" ikki katakda */
+  juft?: boolean;
+}
+
+export function Kataklar({ value, soni, holat, keng, savol, chapga, juft }: KataklarProps) {
+  if (juft) {
+    const [b, q] = value.split("q");
+    const katak = (matn: string | undefined, i: number, navbat: boolean) => (
+      <span className="katak" data-holat={holat ? holat[i] : navbat ? "navbat" : undefined}>
+        {matn}
+      </span>
+    );
+    return (
+      <span className="kataklar" data-slot data-juft>
+        {katak(b, 0, q === undefined)}
+        <small>qoldiq</small>
+        {katak(q, 1, q !== undefined)}
+      </span>
+    );
+  }
   const n = keng ? 1 : Math.max(soni, value.length);
+  const raqam = (i: number) => value[chapga ? i - (n - value.length) : i]?.trim();
+  const navbat = keng ? 0 : chapga ? n - 1 - value.length : value.length;
   return (
     <span className="kataklar" data-slot data-soni={n}>
       {nta(n).map((i) => (
-        <span key={i} className="katak" data-keng={keng ? "" : undefined} data-holat={holat ? holat[i] : !savol && i === (keng ? 0 : value.length) ? "navbat" : undefined}>
-          {keng ? value : savol ? "?" : value[i]?.trim()}
+        <span key={i} className="katak" data-keng={keng ? "" : undefined} data-holat={holat ? holat[i] : !savol && i === navbat ? "navbat" : undefined}>
+          {keng ? <Son of={value} /> : savol ? "?" : raqam(i)}
         </span>
       ))}
     </span>
   );
 }
 
-/** parts ichidagi "□" o‘rnida kataklar turadi. xato: tilla rangda ko‘rsatiladigan bo‘laklar */
-export function Tenglama({ parts, xato = [], uzunlik, children }: { parts: string[]; xato?: number[]; uzunlik: number; children: ReactNode }) {
+interface TenglamaProps {
+  parts: string[];
+  /** Tilla rangda ko‘rsatiladigan bo‘laklar */
+  xato?: number[];
+  /** Kataklarga yoziladigan matn: qator eniga sig‘ishi shunga qarab hisoblanadi */
+  javob: string;
+  keng?: boolean;
+  juft?: boolean;
+  children: ReactNode;
+}
+
+/** "( 2 + 3 )" emas, "(2 + 3)": qavsning ichki tomonida bo‘sh joy bo‘lmaydi */
+export const oraliq = (oldin: string | undefined, p: string) => (oldin === undefined || oldin === "(" || p === ")" ? "" : " ");
+
+/** parts ichidagi "□" o‘rnida kataklar turadi. Uzun misol kichrayadi: hech qachon ikki qatorga tushmaydi */
+export function Tenglama({ parts, xato = [], javob, keng, juft, children }: TenglamaProps) {
   const joy = parts.indexOf("□");
+  const uzunlik = javob.length;
   const belgilar = parts.reduce((n, p) => n + (p === "□" ? 0 : p.length), 0) + 2 * uzunlik;
-  const matn = (from: number, to: number) =>
-    to > from && (
-      <span>
-        {parts.slice(from, to).map((p, i) => (
-          <span key={i}>
-            {i > 0 && " "}
-            <span className={xato.includes(from + i) ? "belgi-xato" : undefined}>{p}</span>
-          </span>
-        ))}
-      </span>
+  const matn = (from: number, to: number) => {
+    // Yonma-yon turgan xato bo‘laklar bitta ramkada: −(−2)
+    const guruh: number[][] = [];
+    for (let i = from; i < to; i++) {
+      if (i > from && xato.includes(i) && xato.includes(i - 1)) guruh.at(-1)!.push(i);
+      else guruh.push([i]);
+    }
+    return (
+      to > from && (
+        <span>
+          {guruh.map((g) => (
+            <span key={g[0]}>
+              {g[0] > from && oraliq(parts[g[0] - 1], parts[g[0]])}
+              <span className={xato.includes(g[0]) ? "belgi-xato" : undefined}>
+                {g.map((i) => (
+                  <span key={i}>
+                    {i > g[0] && oraliq(parts[i - 1], parts[i])}
+                    <Son of={parts[i]} />
+                  </span>
+                ))}
+              </span>
+            </span>
+          ))}
+        </span>
+      )
     );
+  };
+  // Harflar eni (shrift o‘lchamiga nisbatan) va kataklar eni (px)
+  const kengi = keng ? eni(javob) : 0;
+  // Uch xonali son uzun tenglamada eng kichik katakka sig‘adi, kattarog‘i katakni kengaytiradi
+  const kengayadi = kengi > (belgilar > 12 ? 3.2 : 2.6);
+  const katakPx = juft ? 188 : keng ? (kengayadi ? 34 : belgilar > 12 ? 96 : 110) : uzunlik * (uzunlik > 2 ? 50 : 60);
+  const em = parts.reduce((n, p) => n + (p === "□" ? 0 : eni(p) * 0.63 + 0.26), 0) + (kengayadi ? kengi * 0.72 : 0);
   return (
     <div className="tenglama" data-uzun={belgilar > 12 ? 2 : belgilar > 10 ? 1 : undefined}>
-      {joy < 0 ? (
-        matn(0, parts.length)
-      ) : (
-        <>
-          {matn(0, joy)}
-          {children}
-          {matn(joy + 1, parts.length)}
-        </>
-      )}
+      <div className="tenglama-ichi" style={{ "--em": Math.max(em, 0.5).toFixed(2), "--joy": `${katakPx + 14}px` } as CSSProperties}>
+        {joy < 0 ? (
+          matn(0, parts.length)
+        ) : (
+          <>
+            {matn(0, joy)}
+            {children}
+            {matn(joy + 1, parts.length)}
+          </>
+        )}
+      </div>
     </div>
   );
 }

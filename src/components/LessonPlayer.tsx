@@ -1,77 +1,159 @@
 "use client";
-import { useState } from "react";
-import { check } from "@/lib/number";
+/**
+ * Mini-dars ekrani (dizayn/html/MiniDars.html): har ekranda bitta fikr va bitta rasm.
+ * Bola javob beradigan ekranlar mashqdagi qismlardan yig‘iladi: katak va klaviatura bir xil ishlaydi.
+ */
+import Link from "next/link";
+import { useEffect, useState, type ReactNode } from "react";
+import { judge } from "@/engine/problems";
+import { GAP } from "@/lib/gaplar";
 import { sfx } from "@/lib/sfx";
-import type { Topic } from "@/lib/types";
-import { Keypad } from "./Keypad";
-import { Bottom, Says } from "./ui";
-import { Expr, VisualView } from "./visuals";
+import type { LessonScreen, Step, Topic } from "@/lib/types";
+import { ORQAGA } from "./Ekran";
+import { gaplar, Qadam } from "./Mashq";
+import { rasm, Tanga, Varaq, YopishIkon } from "./qismlar";
+import { Matn } from "./Son";
+import { Ovoz } from "./Speak";
+import { VisualView } from "./visuals";
 
-/** Mini-dars: har ekranda bitta fikr va bitta rasm. */
-export function LessonPlayer({ topic, onDone, doneLabel }: { topic: Topic; onDone: () => void; doneLabel: string }) {
-  const [i, setI] = useState(0);
-  const [value, setValue] = useState("");
-  const [state, setState] = useState<"ask" | "hint" | "ok">("ask");
-  const [tries, setTries] = useState(0);
-  const [early, setEarly] = useState(false);
-  const screen = topic.lesson[i];
-  const last = i === topic.lesson.length - 1;
-  const waiting = !!screen.ask && state !== "ok";
-
-  const go = (n: number) => {
-    setI(n);
-    setValue("");
-    setState("ask");
-    setTries(0);
-    setEarly(false);
-  };
-  const send = () => {
-    if (!screen.ask || !value) return;
-    const { ok } = check(value, screen.ask.answer);
-    const whole = !ok && value === screen.ask.whole;
-    setEarly(whole);
-    if (!ok && !whole) setTries(tries + 1);
-    sfx(ok ? "yay" : whole ? "pop" : "hmm");
-    setState(ok ? "ok" : "hint");
-    if (!ok) setValue("");
-  };
-  const ask = screen.ask;
-  const help = !ask ? undefined : early ? `${ask.whole} — butun misolning javobi. Hozir faqat shu qadamni hisobla.` : tries >= 3 ? `Birga sanadik: ${ask.answer}. Shu sonni yoz.` : ask.hint;
+/** Dars va "Birga yechamiz" uchun umumiy ekran: chiqish, sarlavha, tanga va bosib o‘tilgan qadamlar */
+export function DarsEkrani({ nom, mavzu, home, soni, hozir, fon, children }: { nom: string; mavzu: string; home: string; soni: number; hozir: number; fon?: string; children: ReactNode }) {
   return (
-    <>
-      <div className="flex gap-1.5" role="img" aria-label={`Dars: ${topic.lesson.length} ekrandan ${i + 1}-si`}>
-        {topic.lesson.map((_, n) => (
-          <span key={n} className={`h-3 flex-1 rounded-full ${n <= i ? "bg-lojuvard" : "bg-white"}`} />
-        ))}
+    <main className="mashq dars" data-fon={fon}>
+      <header className="mashq-tepa">
+        <Link href={home} transitionTypes={ORQAGA} className="kichik-tugma kichik-tugma--chiqish bosiladi" aria-label="Darsdan chiqish">
+          <YopishIkon />
+        </Link>
+        <div className="mashq-nom">
+          <b>{nom}</b>
+          <p>{mavzu}</p>
+        </div>
+        <div className="dars-yol" role="img" aria-label={`${soni} qadamdan ${hozir + 1}-qadam`}>
+          {Array.from({ length: soni }, (_, i) => (
+            <span key={i} data-otildi={i <= hozir ? "" : undefined} />
+          ))}
+        </div>
+        <Tanga />
+      </header>
+      {children}
+    </main>
+  );
+}
+
+/** To‘g‘ri javobdan keyin pastdan chiqadigan varaq */
+export const Togri = ({ ochiq, sarlavha, izoh, tugma, onNext }: { ochiq: boolean; sarlavha: string; izoh?: string; tugma: string; onNext: () => void }) => (
+  <Varaq ochiq={ochiq} togri>
+    <div className="varaq-bosh">
+      <div className="varaq-rasm">
+        <img src={rasm("qoplon-quvonch")} alt="" width={132} height={142} />
       </div>
-      <div className="mt-4" key={`s${i}`}>
-        <Says text={state === "ok" ? "Barakalla! To‘g‘ri topding." : screen.text} mood={state === "ok" ? "happy" : state === "hint" ? "think" : "help"} small={state === "hint" ? help : undefined} />
-      </div>
-      <div key={`v${i}`} className="flex flex-1 flex-col justify-center gap-4 py-4">
-        <VisualView key={tries > 0 && ask?.visual ? "oson" : "asl"} v={tries > 0 && ask?.visual ? ask.visual : screen.visual} />
-        {ask?.expr && <Expr parts={ask.expr} value={value} />}
-        {ask && !ask.expr && (
-          <div className="flex justify-center">
-            <span className="flex h-16 min-w-24 items-center justify-center rounded-2xl border-4 border-dashed border-lojuvard bg-white px-3 text-4xl font-bold">{value || "?"}</span>
-          </div>
+      <div className="min-w-0 flex-1">
+        <h2>{sarlavha}</h2>
+        {izoh && (
+          <p>
+            <Matn of={izoh} />
+          </p>
         )}
       </div>
-      <Bottom>
-        {waiting ? (
-          <Keypad value={value} onChange={setValue} onSubmit={send} extras={topic.keys} />
-        ) : (
-          <div className="flex gap-3">
-            {i > 0 && (
-              <button type="button" className="tugma tugma--oq" onClick={() => go(i - 1)}>
-                Oldingi
-              </button>
-            )}
-            <button type="button" data-davom className="tugma flex-1" onClick={() => (last ? onDone() : go(i + 1))}>
-              {last ? doneLabel : "Tushundim"}
-            </button>
+    </div>
+    <button type="button" data-davom className="tugma tugma--yaproq" onClick={onNext}>
+      {tugma}
+    </button>
+  </Varaq>
+);
+
+/** Sarlavhasi yozilmagan ekranda birinchi gap sarlavha bo‘ladi, qolganini qahramon aytadi */
+function bol({ title, text }: LessonScreen): { sarlavha: string; gap: string } {
+  if (title) return { sarlavha: title, gap: text };
+  const [bosh, ...qolgani] = gaplar(text);
+  return { sarlavha: bosh.replace(/[.]$/, ""), gap: qolgani.join(" ") };
+}
+
+interface DarsProps {
+  topic: Topic;
+  onDone: () => void;
+  doneLabel: string;
+  /** Chiqish manzili */
+  home: string;
+  /** Tepadagi ikkinchi qator. Berilmasa, mavzu nomi */
+  mavzu?: string;
+  fon?: string;
+}
+
+export function LessonPlayer({ topic, onDone, doneLabel, home, mavzu = topic.title, fon }: DarsProps) {
+  const [i, setI] = useState(0);
+  const [tries, setTries] = useState(0);
+  const [togri, setTogri] = useState(false);
+  const screen = topic.lesson[i];
+  const { ask } = screen;
+  const last = i === topic.lesson.length - 1;
+  useEffect(() => void window.scrollTo(0, 0), [i]);
+
+  const next = () => {
+    if (last) return onDone();
+    setI(i + 1);
+    setTries(0);
+    setTogri(false);
+  };
+  const tugma = last ? doneLabel : "Tushundim";
+  const { sarlavha, gap } = bol(screen);
+
+  let ish: ReactNode;
+  if (ask) {
+    const step: Step = { ...ask, tag: "dars", ask: screen.text, visual: (tries > 0 && ask.visual) || screen.visual };
+    ish = (
+      <div className="mashq-ish" key={i}>
+        <Qadam
+          key={tries > 0 && ask.visual ? "oson" : "asl"}
+          step={step}
+          tries={tries}
+          maslahat={GAP.dars}
+          bitdi={togri}
+          onAnswer={(v) => {
+            const { ok } = judge(step, v);
+            sfx(ok ? "yay" : "hmm");
+            if (ok) setTogri(true);
+            else setTries(tries + 1);
+          }}
+        />
+        <Togri ochiq={togri} sarlavha="Barakalla!" izoh="To‘g‘ri topding." tugma={tugma} onNext={next} />
+      </div>
+    );
+  } else
+    ish = (
+      <div className="dars-ish" key={i}>
+        <h1>
+          <Matn of={sarlavha} />
+        </h1>
+        <div className="dars-karta" data-ochiq={screen.visual.t === "blocks" || screen.visual.t === "items" ? "" : undefined}>
+          <div className="dars-rasm">
+            <VisualView v={screen.visual} />
           </div>
-        )}
-      </Bottom>
-    </>
+          {screen.label && (
+            <p className="dars-yorliq">
+              <Matn of={screen.label} />
+            </p>
+          )}
+        </div>
+        <div className="dars-past">
+          <div className="dars-gap">
+            <img src={rasm("qoplon-korsat")} alt="" width={122} height={148} />
+            <div className="dars-pufak">
+              <p data-savol>
+                <Matn of={gap || sarlavha} />
+              </p>
+              <Ovoz text={gap ? `${sarlavha}. ${gap}` : sarlavha} auto={topic.grade <= 2} kok />
+            </div>
+          </div>
+          <button type="button" data-davom className="tugma" onClick={next}>
+            {tugma}
+          </button>
+        </div>
+      </div>
+    );
+  return (
+    <DarsEkrani nom="Mini-dars" mavzu={mavzu} home={home} soni={topic.lesson.length} hozir={i} fon={fon}>
+      {ish}
+    </DarsEkrani>
   );
 }

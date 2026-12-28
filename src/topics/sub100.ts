@@ -379,12 +379,17 @@ const topic: Topic = {
     "bir-farq": "Birliklarni sanashda bittaga adashadi",
   },
   lesson: [
-    { text: "Bu 46 ta olma. Har qutida 10 ta olma bor. Bitta quti — 1 ta o‘nlik.", visual: { t: "blocks", tens: 4, ones: 6, glow: "tens" } },
-    { text: "Ayirish — olib qo‘yish. Avval birliklardan 3 ta olamiz.", visual: { t: "blocks", tens: 4, ones: 6, outOnes: 3, glow: "ones" } },
-    { text: "Endi 2 ta o‘nlikni olamiz. 46 − 23 = 23.", visual: { t: "blocks", tens: 4, ones: 3, outTens: 2, glow: "tens" } },
-    { text: "Endi 52 dan 7 ni olamiz. Birlik atigi 2 ta. Yetmaydi!", visual: { t: "blocks", tens: 5, ones: 2, glow: "ones" } },
-    { text: "1 ta o‘nlikni so‘raymiz va ochamiz. Endi 12 ta birlik bor.", visual: { t: "blocks", tens: 5, ones: 2, split: true, glow: "ones" } },
-    { text: "12 tadan 7 tasini olamiz. O‘nlik 4 ta qoldi. Javob: 45.", visual: column(52, 7, 45, undefined, true) },
+    {
+      title: "10 ta olma bitta qutiga sig‘adi",
+      text: "O‘nta bo‘ldimi? Darrov qutiga solamiz!",
+      visual: { t: "otish", dan: { t: "toplam", narsa: { item: "olma", n: 10 } }, ga: { t: "toplam", narsa: { item: "onlik", n: 1 } } },
+      label: "1 ta quti = 1 ta o‘nlik",
+    },
+    { title: "Ayirish — olib qo‘yish", text: "46 dan 23 ni olamiz. Avval birliklardan 3 ta olamiz.", visual: { t: "blocks", tens: 4, ones: 6, outOnes: 3, glow: "ones" }, label: "6 − 3 = 3" },
+    { title: "Endi 2 ta o‘nlikni olamiz", text: "2 ta o‘nlik va 3 ta birlik qoldi.", visual: { t: "blocks", tens: 4, ones: 3, outTens: 2, glow: "tens" }, label: "46 − 23 = 23" },
+    { title: "Birlik yetmasa-chi?", text: "Endi 52 dan 7 ni olamiz. Birlik atigi 2 ta. Yetmaydi!", visual: { t: "blocks", tens: 5, ones: 2, glow: "ones" }, label: "2 tadan 7 ta olib bo‘lmaydi" },
+    { title: "1 ta o‘nlikni ochamiz", text: "Qutidan 10 ta olma chiqdi. Endi 12 ta birlik bor.", visual: { t: "blocks", tens: 5, ones: 2, split: true, glow: "ones" }, label: "10 + 2 = 12" },
+    { title: "12 tadan 7 tasini olamiz", text: "5 ta birlik qoldi. O‘nlik 4 ta qoldi. Javob: 45.", visual: column(52, 7, 45, undefined, true), label: "52 − 7 = 45" },
     {
       text: "Endi o‘zing! 41 dan 3 ni ayiramiz. Qutini ochdik. Avval 11 dan 3 ni ayir.",
       visual: { t: "blocks", tens: 4, ones: 1, split: true, glow: "ones" },

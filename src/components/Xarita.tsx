@@ -7,7 +7,9 @@ import { sinfOroli, tilOroli, type Joy } from "@/lib/orollar";
 import { useProfile } from "@/lib/store";
 import { grades } from "@/lib/topics";
 import { hozirgiMavzu, hozirgiSinf, yol, yulduzSoni } from "@/lib/yol";
-import { Menyu, OrolRasm, QulfIkon, rasm, Tanga } from "./qismlar";
+import { OrolRasm, QulfIkon, rasm, Tanga } from "./qismlar";
+import { ReytingMenyu } from "./ReytingMenyu";
+import { ReytingChaqiriq } from "./ReytingTaklif";
 
 /** Kompyuterdagi yo‘l: 1–2–3–4–5-sinf (Main.html) */
 const YOL = "M250 640C300 560 330 520 400 470M660 330C720 250 730 230 790 210M960 330C1000 380 1000 420 985 470M1090 560C1150 520 1180 470 1195 420";
@@ -50,7 +52,7 @@ export function Xarita() {
             {p.grade}-sinf
           </span>
         </Link>
-        <Menyu joy="xarita" />
+        <ReytingMenyu />
         <div className="boylik">
           <div className="tanga">
             <img src={rasm("yulduz")} alt="Yulduz:" width={28} height={28} />
@@ -134,6 +136,7 @@ export function Xarita() {
           })}
         </section>
       </div>
+      <ReytingChaqiriq p={p} />
     </main>
   );
 }

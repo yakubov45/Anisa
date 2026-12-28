@@ -6,6 +6,7 @@ import { langByCode } from "@/lang";
 import * as R from "@/lang/run";
 import { emptyLang, type Game, type LangProgress, type Run } from "@/lang/types";
 import type { ShopItem } from "@/shop/items";
+import type { Rozilik } from "./reyting";
 import { load, onExternalChange, save, type AppState } from "./storage";
 import { topicById } from "./topics";
 
@@ -28,6 +29,9 @@ function subscribe(cb: () => void) {
     off();
   };
 }
+
+/** React’dan tashqarida kuzatish (reyting-mijoz.ts) */
+export const kuzat = subscribe;
 
 /** Server va birinchi chizishda null: saqlangan holat faqat brauzerda bor. */
 export const useAppState = (): AppState | null => useSyncExternalStore(subscribe, load, () => null);
@@ -86,6 +90,8 @@ export const actions = {
   },
   chooseProfile: (id: string | null) => update((s) => ({ ...s, activeId: id })),
   setGrade: (grade: number) => editProfile((p) => ({ ...p, grade })),
+  /** Reyting javobi. Server javob berguncha boshqa bola kirgan bo‘lishi mumkin, shuning uchun raqami bilan */
+  setReyting: (id: string, reyting: Rozilik | undefined) => update((s) => ({ ...s, profiles: s.profiles.map((p) => (p.id === id ? { ...p, reyting } : p)) })),
   toggleSound: () => update((s) => ({ ...s, sound: !s.sound })),
 
   finishLesson: (topicId: string) => editProfile((p) => P.finishLesson(p, topicId)),

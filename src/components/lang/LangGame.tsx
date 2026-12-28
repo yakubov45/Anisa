@@ -84,9 +84,25 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
   const next = () => langActions.next(code, topicId);
   const forward = () => langActions.forward(code, topicId);
 
+  // Qoida darsi butun ekranni egallaydi: yangi qoida yoki xatodan keyin eslash
+  const eslash = busy && task!.session!.fix?.stage === "lesson";
+  if (seg.t === "rule" || eslash) {
+    const qoida = seg.t === "rule" ? seg.rule : task!.session!.fix!.target.topic.split(":")[1];
+    return (
+      <LessonPlayer
+        key={qoida}
+        topic={ruleTopic(lang, qoida)}
+        mavzu={lang.info.name}
+        fon={code === "ru" ? "yalpiz" : "pushti"}
+        home={home}
+        doneLabel={eslash ? "Misolga qaytamiz" : "O‘yinda sinaymiz"}
+        onDone={eslash ? () => langActions.proceed(code, topicId) : forward}
+      />
+    );
+  }
+
   const body = () => {
     if (seg.t === "learn") return <Learn key={seg.words[seg.i]} lang={lang} e={lang.word(seg.words[seg.i])} no={seg.i + 1} of={seg.words.length} onNext={forward} />;
-    if (seg.t === "rule") return <LessonPlayer key={seg.rule} topic={ruleTopic(lang, seg.rule)} doneLabel="O‘yinda sinaymiz" onDone={forward} />;
     if (seg.t === "story") return <Story lang={lang} lines={seg.lines} last={run.no + 1 >= lang.topic(topicId)!.lessons.length} onNext={forward} />;
     if (seg.t === "end") return <End lang={lang} run={run} onLeave={leave} />;
     if (!seg.game)

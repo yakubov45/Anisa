@@ -1,15 +1,25 @@
 import { expect, test } from "@playwright/test";
+import type { Problem } from "../src/lib/types";
+import { topicById } from "../src/lib/topics";
 import { answerTask, breaks, overflow, profileOf, seed, sessionOf, type } from "./helpers";
 
-for (const topic of ["add10", "sub100"]) {
+/** Javob ham, tipik xato ham bo‘lmagan son */
+const bema = (p: Problem) => ["99", "98", "97"].find((x) => x !== p.answer && p.mistakes.every((m) => m.answer !== x))!;
+
+// Javobi har xil yoziladigan mavzular: oddiy son, qoldiq, vergul, ustun, kasr, minus
+for (const [topic, L] of [["add10", 1], ["sub100", 3], ["divrem", 7], ["longdiv", 7], ["decimal", 7], ["fracdiff", 7], ["negadd", 7]] as const) {
   test(`${topic}: xato tuzatilmaguncha o‘tib bo‘lmaydi`, async ({ page }) => {
-    const L = topic === "sub100" ? 3 : 1;
     const url = `/mavzu/${topic}/daraja/${L}`;
-    await seed(page, { passed: 2 });
-    await page.goto(url);
-    await page.locator("[data-tayyor]").waitFor();
-    let s = await sessionOf(page, topic, L);
+    // Taqqoslashda har noto‘g‘ri belgi tipik xato: bu yo‘lga javobi son bo‘lgan misol kerak
+    let s;
+    do {
+      await seed(page, { passed: L });
+      await page.goto(url);
+      await page.locator("[data-tayyor]").waitFor();
+      s = await sessionOf(page, topic, L);
+    } while (/[<>=]/.test(s.items[0].problem.answer));
     const p = s.items[0].problem;
+    const yoz = (q: Problem, javob = q.answer) => type(page, javob, q.column);
     const shot = (n: string) => page.waitForTimeout(1300).then(() => page.screenshot({ path: `shots/xato-${topic}-${n}.png` }));
 
     // Tipik xato
@@ -29,7 +39,7 @@ for (const topic of ["add10", "sub100"]) {
     await page.goto(`/mavzu/${topic}`);
     await page.locator(`[data-bekat="${L}"]`).click();
     await expect(page.locator("[data-savol]")).toContainText(p.mistakes[0].title);
-    await page.goto(`/mavzu/${topic}/daraja/9`);
+    await page.goto(`/mavzu/${topic}/daraja/10`);
     await expect(page.getByText("Bu daraja hali yopiq")).toBeVisible();
     await page.goto(url);
 
@@ -43,12 +53,13 @@ for (const topic of ["add10", "sub100"]) {
     // Shu misol boshidan: variantsiz
     await expect(page.getByText("Endi boshidan o‘zing yech")).toBeVisible();
     await expect(page.locator("[data-variant]")).toHaveCount(0);
-    await type(page, p.answer);
+    await yoz(p);
     await expect(page.getByText("Yana bitta shunday misol")).toBeVisible();
     await shot("4-egizak");
 
     // Egizakda ham xato: buyumlar bilan qadamlar
-    await type(page, "99");
+    const egizak = (await sessionOf(page, topic, L)).fix.twin;
+    await yoz(egizak, bema(egizak));
     s = await sessionOf(page, topic, L);
     expect(s.fix.stage).toBe("steps");
     await page.reload();
@@ -56,35 +67,32 @@ for (const topic of ["add10", "sub100"]) {
       await expect(page.locator("[data-savol]")).toHaveText(st.ask);
       expect(await overflow(page)).toEqual({ scroll: 0, out: [] });
       if (st === s.fix.target.steps[0]) {
-        await type(page, "98");
-        await expect(page.getByText(st.hint)).toBeVisible();
+        await type(page, st.answer === "98" ? "97" : "98");
+        await expect(page.locator("[data-savol]")).toHaveText(st.hint);
         await shot("5-yordam");
       }
       await type(page, st.answer);
     }
     // Yana xato: to‘liq yechim, osonroq misol, mini-dars
-    await type(page, "99");
+    await yoz(s.fix.target, bema(s.fix.target));
     expect((await sessionOf(page, topic, L)).fix.stage).toBe("solution");
     await shot("6-yechim");
     for (let i = 0; i < s.fix.target.steps.length; i++) await page.locator("[data-davom]").click();
     await expect(page.getByText("Avval osonroq misol.")).toBeVisible();
-    await type(page, "99");
+    const { easier } = (await sessionOf(page, topic, L)).fix;
+    await yoz(easier, bema(easier));
     expect((await sessionOf(page, topic, L)).fix.stage).toBe("lesson");
     await expect(page.locator("[data-keyingi]")).toHaveCount(0);
-    const asks = topic === "add10" ? ["4"] : ["8", "38"];
-    for (;;) {
-      if (await page.locator("[data-tayyor]").count()) await type(page, asks.shift()!);
-      const back = page.getByText("Misolga qaytamiz");
-      const end = (await back.count()) > 0;
+    for (const { ask } of topicById(topic)!.lesson) {
+      if (ask) await type(page, ask.answer);
       await page.locator("[data-davom]").click();
-      if (end) break;
     }
     s = await sessionOf(page, topic, L);
     expect(s.fix.stage).toBe("steps");
     for (const st of s.fix.target.steps) await type(page, st.answer);
-    await type(page, s.fix.target.answer);
+    await yoz(s.fix.target);
     s = await sessionOf(page, topic, L);
-    await type(page, s.fix.twin.answer);
+    await yoz(s.fix.twin);
     await expect(page.locator("[data-keyingi]")).toBeVisible();
     await shot("7-tuzatildi");
     await page.locator("[data-keyingi]").click();

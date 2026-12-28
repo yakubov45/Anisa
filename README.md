@@ -1,6 +1,6 @@
 # Momiq: matematika, ingliz va rus tili
 
-6–14 yoshli bolalar uchun o‘yinli sayt. Hamma narsa brauzerda saqlanadi, sun’iy intellekt yoki server kerak emas.
+6–14 yoshli bolalar uchun o‘yinli sayt. Natija, tanga va xaridlar brauzerda saqlanadi, sun’iy intellekt ishlatilmaydi. Server bazasi faqat reytingga kerak, u ulanmasa ham saytning qolgan qismi to‘liq ishlaydi.
 
 ## Ishga tushirish
 
@@ -38,7 +38,15 @@ Keyin `npm run sozlar` ni ishga tushiring: takror, bo‘sh maydon, urg‘u va lo
 
 ## Matematika mavzusi qo‘shish
 
-`src/topics/` ga yangi `.ts` fayl qo‘ying (`add10.ts` namuna). Boshqa kodga tegilmaydi.
+`src/topics/` ga yangi `.ts` fayl qo‘ying (`add10.ts` namuna). Boshqa kodga tegilmaydi. Hozir 1–5-sinf uchun 22 ta mavzu bor, har birida mini-dars, “Birga yechamiz” va 10 ta daraja.
+
+## Reyting
+
+“Kim qayerga yetdi” ro‘yxati (`/reyting`). Unda faqat o‘zi “Qo‘shilaman” degan bola ko‘rinadi: taxallusi, rasmi, sinfi, yulduzlari va uchala fanda yetgan joyi. Familiya so‘ralmaydi, xatolar yuborilmaydi, istagan payt chiqib ketsa bo‘ladi.
+
+- Baza ulanmaguncha reyting o‘chiq: menyuda ko‘rinmaydi, sahifasi ham ochilmaydi. Yoqish uchun Vercel’da Upstash Redis bazasini shu loyihaga ulab, saytni qayta chiqaring (`KV_REST_API_URL` va `KV_REST_API_TOKEN` o‘zi qo‘shiladi).
+- Kompyuterda sinash: `REYTING_XOTIRA=1 npx next dev -p 3207`. Yozuvlar xotirada turadi, to‘xtatilsa o‘chadi.
+- Qo‘pol taxallusni o‘chirish: Upstash konsolida `HGETALL reyting` bilan qatorning raqamini topib, `HDEL reyting <raqam>` yozing. So‘zni butunlay taqiqlash: `src/lib/reyting-sozlar.ts`.
 
 ## O‘zbekcha ovoz qo‘shish
 
@@ -46,7 +54,7 @@ Keyin `npm run sozlar` ni ishga tushiring: takror, bo‘sh maydon, urg‘u va lo
 
 ## Dizayn
 
-Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga xarita (bosh sahifa), orol (darslar yo‘li) va mashq ekranlari o‘tgan, qolganlari navbat bilan o‘tadi.
+Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga xarita (bosh sahifa), orol (darslar yo‘li), mini-dars va mashq ekranlari o‘tgan, qolganlari navbat bilan o‘tadi.
 
 - Rang, burchak va vaqtlar faqat `dizayn/tokens.css` da o‘zgaradi, sayt uni to‘g‘ridan-to‘g‘ri o‘qiydi.
 - Umumiy qismlar (tugma, munchoqlar, ikki uy, javob katagi, varaq): `src/components/qismlar.tsx`, ko‘rinishi `src/app/qismlar.css`.
@@ -68,4 +76,6 @@ Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga x
 - `src/components/Xarita.tsx` – bosh sahifa: matematika, ingliz va rus tili orollari
 - `src/components/Orol.tsx` – darslar yo‘li, uchala fan uchun bitta qolip (tillarniki `lang/LangPages.tsx` da)
 - `src/components/Mashq.tsx` – mashq ekrani
+- `src/components/LessonPlayer.tsx` – mini-dars ekrani
+- `src/lib/reyting*.ts`, `src/app/api/reyting` – reyting
 - `public/rasm` – tayyor 3D rasmlar, Momiq va fonlar (manbasi `MANBA.md` da)

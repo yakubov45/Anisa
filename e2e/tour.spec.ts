@@ -1,8 +1,9 @@
 import { expect, test } from "@playwright/test";
+import { topics } from "../src/lib/topics";
 import { answerTask, overflow, seed, sessionOf, type } from "./helpers";
 
 /** Ekranlar rasmi (shots/ papkasi) va 360 px da sig‘ish tekshiruvi */
-for (const topic of ["add10", "sub100"])
+for (const { id: topic } of topics)
   for (const level of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
     test(`${topic} ${level}-daraja 360 px ga sig‘adi`, async ({ page }) => {
       const errors: string[] = [];
@@ -13,12 +14,10 @@ for (const topic of ["add10", "sub100"])
       for (let i = 0; i < 4; i++) {
         await page.locator("[data-tayyor]").waitFor();
         expect(await overflow(page)).toEqual({ scroll: 0, out: [] });
-        if (i < 3) await page.screenshot({ path: `shots/${topic}-${level}-${i}.png` });
         const s = await sessionOf(page, topic, level);
         await answerTask(page, s.items[s.index].problem, s.items[s.index].problem.answer);
         await page.locator("[data-keyingi]").waitFor();
         expect(await overflow(page)).toEqual({ scroll: 0, out: [] });
-        if (i === 0 && level === 1) await page.screenshot({ path: `shots/${topic}-ok.png` });
         await page.locator("[data-keyingi]").click();
       }
       expect(errors).toEqual([]);
@@ -48,18 +47,44 @@ test("sahifalar ko‘rinishi", async ({ page }) => {
   await page.screenshot({ path: "shots/f-keng.png", fullPage: true });
 });
 
-for (const topic of ["add10", "sub100"])
-  test(`${topic} darsi ko‘rinishi`, async ({ page }) => {
+/** Yangi bola yo‘li: mini-dars → birga yechamiz → 1-daraja. Hech bir ekran pastga ham, yonga ham surilmaydi */
+for (const topic of topics)
+  test(`${topic.id}: dars va birga yechish boshidan oxirigacha`, async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 640 });
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await seed(page);
-    await page.goto(`/mavzu/${topic}/dars`);
-    for (let i = 1; i <= 8; i++) {
-      await page.waitForTimeout(i === 4 ? 4000 : 1700);
-      expect(await overflow(page)).toEqual({ scroll: 0, out: [] });
-      await page.screenshot({ path: `shots/${topic}-dars${i}.png` });
-      const go = page.locator("[data-davom]");
-      if (!(await go.count())) break;
-      await go.click();
+    await page.evaluate(() => {
+      const st = JSON.parse(localStorage.getItem("momiq-matematika")!);
+      st.profiles[0].topics = {};
+      localStorage.setItem("momiq-matematika", JSON.stringify(st));
+    });
+    const joyida = async (nom: string) => {
+      expect.soft(await overflow(page), nom).toEqual({ scroll: 0, out: [] });
+      expect.soft(await page.evaluate(() => document.documentElement.scrollHeight - innerHeight), nom).toBeLessThanOrEqual(1);
+    };
+    const davom = page.locator("[data-davom]");
+    await page.goto(`/mavzu/${topic.id}/dars`);
+    await expect(page.locator(".dars-yol span")).toHaveCount(topic.lesson.length);
+    for (const [i, { ask }] of topic.lesson.entries()) {
+      await expect(page.locator(".dars-yol span[data-otildi]")).toHaveCount(i + 1);
+      await joyida(`${i + 1}-ekran`);
+      if (ask) {
+        await expect(davom).toHaveCount(0);
+        await type(page, ask.answer);
+      }
+      await davom.click();
     }
+    await page.waitForURL("**/birga");
+    for (const [i, p] of topic.guided.entries()) {
+      for (const [k, st] of p.steps.entries()) {
+        await expect(page.locator("[data-savol]")).toHaveText(st.ask.replace(/\s+/g, " "));
+        await joyida(`${i + 1}-misol, ${k + 1}-qadam`);
+        await type(page, st.answer);
+      }
+      await davom.click();
+    }
+    await page.waitForURL("**/daraja/1");
+    await expect(page.locator("[data-savol]")).toBeVisible();
   });
 
 test("41 − 3 darsi: 8 to‘g‘ri, 38 erta yozilsa tushuntiriladi", async ({ page }) => {

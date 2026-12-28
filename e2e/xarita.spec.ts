@@ -28,6 +28,10 @@ const HOLAT: [string, string, object, object?][] = [
   ["orol birga yechish", "/orol/1", { grade: 1, topics: { add10: mavzu(0, 2) } }],
   ["orol o‘rtada", "/orol/2", { grade: 2, topics: { sub100: mavzu(3) } }],
   ["orol 10-daraja", "/orol/2", { grade: 2, coins: 12345, topics: { sub100: mavzu(9) } }],
+  ["xarita 5-sinf yangi", "/", { grade: 5, topics: {} }],
+  ["orol 3-sinf yangi", "/orol/3", { grade: 3, topics: {} }],
+  ["orol 4-sinf o‘rtada", "/orol/4", { grade: 4, topics: { bignum: mavzu(10), mulcol: mavzu(4) } }],
+  ["orol 5-sinf oxirgi mavzu", "/orol/5", { grade: 5, topics: Object.fromEntries(["fracdiff", "mixed", "fracmul", "decimal", "percent", "eq2", "neg"].map((id) => [id, mavzu(10)])) }],
   ["orol hammasi o‘tilgan", "/mavzu/sub100", { grade: 2, topics: { sub100: mavzu(10) } }],
   ["ingliz yangi", "/til/en", {}],
   ["ingliz o‘rtada", "/til/en", {}, { en: tilHolati("en", "oila", 3) }],
@@ -151,10 +155,10 @@ test("xaritadan uchala fanga kiriladi, orqaga tugmasi xaritaga qaytaradi", async
   // Asosiy tugma to‘g‘ridan to‘g‘ri navbatdagi darajaga olib boradi
   await page.locator("[data-davom]").click();
   await page.waitForURL("**/mavzu/sub100/daraja/4");
-  // Darsi yo‘q sinf bosilmaydi
+  // Hamma sinfning darsi bor: bo‘sh orol yo‘q
   await page.goto("/");
-  await expect(page.locator(".xarita-orol[data-yopiq]")).toHaveCount(3);
-  await expect(page.locator(".xarita-orol[data-yopiq] a, a.xarita-orol[data-yopiq]")).toHaveCount(0);
+  await expect(page.locator(".xarita-orol[data-yopiq]")).toHaveCount(0);
+  for (const n of [1, 2, 3, 4, 5]) await expect(page.locator(`[data-orol="${n}"]`).first()).toBeAttached();
 });
 
 test("yopiq daraja va mavzu bosilmaydi, yangi mavzu tepasidan ochiladi", async ({ page }) => {

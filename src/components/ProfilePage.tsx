@@ -1,22 +1,11 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { AVATARLAR, NOM_ENG, SINFLAR } from "@/lib/reyting";
 import { actions, useAppState } from "@/lib/store";
 import { Coin } from "./icons";
 import { Rasm } from "./Rasm";
 import { Page, Says } from "./ui";
-
-const AVATARS = [
-  ["🦊", "Tulki"],
-  ["🐼", "Panda"],
-  ["🦉", "Boyo‘g‘li"],
-  ["🐬", "Delfin"],
-  ["🦁", "Sher"],
-  ["🐢", "Toshbaqa"],
-  ["🦄", "Yakkashox"],
-  ["🤖", "Robot"],
-] as const;
-export const GRADES = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 
 export function ProfilePage() {
   const state = useAppState();
@@ -74,7 +63,7 @@ export function ProfilePage() {
           Taxallusing
           <input
             value={name}
-            maxLength={14}
+            maxLength={NOM_ENG}
             autoComplete="off"
             onChange={(e) => setName(e.target.value)}
             placeholder="Masalan, Chaqqon"
@@ -84,7 +73,7 @@ export function ProfilePage() {
         <fieldset>
           <legend className="mb-2 text-xl font-bold">Rasmingni tanla</legend>
           <div className="grid grid-cols-4 gap-2">
-            {AVATARS.map(([a, label]) => (
+            {AVATARLAR.map(([a, label]) => (
               <button key={a} type="button" aria-label={label} aria-pressed={avatar === a} className={`tugma !min-h-18 !px-0 !text-4xl ${avatar === a ? "tugma--tilla" : "tugma--oq"}`} onClick={() => setAvatar(a)}>
                 <Rasm of={a} />
               </button>
@@ -94,7 +83,7 @@ export function ProfilePage() {
         <fieldset>
           <legend className="mb-2 text-xl font-bold">Nechanchi sinfsan?</legend>
           <div className="grid grid-cols-5 gap-2">
-            {GRADES.map((g) => (
+            {SINFLAR.map((g) => (
               <button key={g} type="button" aria-pressed={grade === g} className={`tugma !px-0 !text-2xl ${grade === g ? "tugma--tilla" : "tugma--oq"}`} onClick={() => setGrade(g)}>
                 {g}
               </button>

@@ -22,7 +22,11 @@ function uiTexts(dir: string): string[] {
 
 test("jumlalar ro‘yxati", () => {
   const clips = new Map<string, { text: string; place: string }>();
+  // Bir xil jumla minglab marta uchraydi: bir marta ko‘rish yetadi
+  const korildi = new Set<string>();
   const add = (text: string, place: string) => {
+    if (korildi.has(text)) return;
+    korildi.add(text);
     for (const c of clipsOf(text)) {
       const old = clips.get(c.id);
       if (old) expect(old.text, `bir xil nom: ${c.id}`).toBe(c.text);
@@ -35,7 +39,7 @@ test("jumlalar ro‘yxati", () => {
     for (const s of p.steps) for (const t of [s.ask, s.hint]) add(t, place);
     for (const m of p.mistakes) for (const t of [m.title, m.why, m.redo.ask, m.redo.hint]) add(t, place);
   };
-  const lesson = (t: Topic) => t.lesson.forEach((s) => add(s.text, `${t.title}: dars`));
+  const lesson = (t: Topic) => t.lesson.forEach((s) => add(s.title ? `${s.title}. ${s.text}` : s.text, `${t.title}: dars`));
 
   for (const text of uiTexts("src/components").filter((t) => /\p{L}{2}/u.test(t))) add(text, "Umumiy");
   for (const g of Object.values(GAP)) add(typeof g === "string" ? g : g("1"), "Mashq");
@@ -58,4 +62,4 @@ test("jumlalar ro‘yxati", () => {
   mkdirSync("audio", { recursive: true });
   writeFileSync("audio/jumlalar.csv", "\uFEFF" + [["fayl", "matn", "qayerda", "holati"], ...rows.map(([id, c]) => [`${id}.mp3`, c.text, c.place, ready.has(id) ? "bor" : "yoziladi"])].map((r) => r.map(cell).join(",")).join("\r\n") + "\r\n");
   console.log(`Jami ${clips.size} ta jumla, tayyor ${rows.filter(([id]) => ready.has(id)).length} ta. Ro‘yxat: audio/jumlalar.csv`);
-}, 60_000);
+}, 300_000);

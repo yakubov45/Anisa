@@ -5,7 +5,6 @@ import { currentItem, type Session } from "@/engine/session";
 import type { Topic } from "@/lib/types";
 import { wagons } from "@/lang/pack";
 import { Coin } from "../icons";
-import { LessonPlayer } from "../LessonPlayer";
 import { StepView, TaskView } from "../TaskView";
 import { Bottom, Says } from "../ui";
 import { Expr, VisualView } from "../visuals";
@@ -115,8 +114,6 @@ export function Play({ s, coins, topicOf, onAnswer, onProceed: proceed, onNext }
     }
     case "easier":
       return <TaskView key={where} plain problem={f.easier!} note="Avval osonroq misol." onAnswer={onAnswer} />;
-    case "lesson":
-      return <LessonPlayer key={where} topic={topicOf(f.target.topic)} onDone={proceed} doneLabel="Misolga qaytamiz" />;
     case "retry":
       return <TaskView key={where} plain problem={f.target} note="Endi shu misolni boshidan o‘zing yech." onAnswer={onAnswer} />;
     case "twin":

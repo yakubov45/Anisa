@@ -1,3 +1,5 @@
+import type { Shakl } from "./types";
+
 /**
  * Aniq sonlar. Kasr va o‘nli kasr surat/maxraj ko‘rinishida butun sonlarda
  * saqlanadi, shuning uchun 0,1 + 0,2 kabi yaxlitlash xatosi chiqmaydi.
@@ -36,21 +38,42 @@ export function parse(text: string): Exact | null {
 
 export const same = (a: Exact, b: Exact) => a.n * b.d === b.n * a.d;
 
+const BELGI = /^[<=>]$/;
+
+/** Qiymati teng javoblar. Qoldiqli bo‘linma "3q2" ko‘rinishida, taqqoslash belgisi "<" */
 export function sameText(a: string, b: string): boolean {
-  const x = parse(a);
-  const y = parse(b);
-  return !!x && !!y && same(x, y);
+  const [x, y] = [a, b].map((s) => s.trim().split("q"));
+  if (x.length !== y.length) return false;
+  return x.every((s, i) => {
+    if (BELGI.test(s) || BELGI.test(y[i])) return s === y[i];
+    const [m, n] = [parse(s), parse(y[i])];
+    return !!m && !!n && same(m, n);
+  });
+}
+
+/** Kasrni matnga aylantiradi: 5/1 -> 5. aralash: 7/3 -> 2 1/3 */
+export function matnga({ n, d }: Exact, aralash = false): string {
+  const minus = n < 0 ? "−" : "";
+  const m = Math.abs(n);
+  if (m % d === 0) return `${minus}${m / d}`;
+  const butun = Math.floor(m / d);
+  return aralash && butun ? `${minus}${butun} ${m % d}/${d}` : `${minus}${m}/${d}`;
+}
+
+/** Ko‘rinishi talab qilingan javob: "aralash" da kasr qismi 1 dan kichik, "kasr" da butun qismi yo‘q */
+export function shakliMos(input: string, shakl: Shakl): boolean {
+  const m = input.trim().match(/^[−–-]?(?:\d+ )?(\d+)\/(\d+)$/);
+  if (shakl === "kasr") return !!m && !input.trim().includes(" ");
+  return !m || Number(m[1]) < Number(m[2]);
 }
 
 /** To‘g‘ri, lekin qisqarmagan kasr ham qabul qilinadi; reduceTo da qisqa ko‘rinishi qaytadi. */
 export function check(input: string, answer: string): { ok: boolean; reduceTo?: string } {
-  const x = parse(input);
-  const y = parse(answer);
-  if (!x || !y || !same(x, y)) return { ok: false };
-  if (input.includes("/")) {
+  if (!sameText(input, answer)) return { ok: false };
+  const x = input.includes("/") && parse(input);
+  if (x) {
     const r = reduce(x);
-    const d = Number(input.split("/")[1]);
-    if (r.d !== d) return { ok: true, reduceTo: r.d === 1 ? String(r.n) : `${r.n}/${r.d}`.replace("-", "−") };
+    if (r.d !== Number(input.split("/")[1])) return { ok: true, reduceTo: matnga(r, input.trim().includes(" ")) };
   }
   return { ok: true };
 }

@@ -3,6 +3,7 @@ import type { Rng } from "@/lib/types";
 import { LEVELS, levelProblems, twinOf } from "./problems";
 import { next, proceed, submit, type Ctx, type Item, type Session, type SessionEvent } from "./session";
 import type { LangProgress } from "@/lang/types";
+import type { Rozilik } from "@/lib/reyting";
 import type { Slot } from "@/shop/items";
 
 export interface LevelResult {
@@ -42,6 +43,8 @@ export interface Profile {
   reviews: Review[];
   /** Til bo‘limlari: "en", "ru" */
   langs?: Record<string, LangProgress>;
+  /** Reytingga qo‘shilish haqidagi javobi. Hali so‘ralmagan bo‘lsa, yo‘q */
+  reyting?: Rozilik;
 }
 
 export const COINS = { first: 3, fixed: 2, replay: 1, level: 10, threeStars: 10 };

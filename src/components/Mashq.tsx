@@ -5,7 +5,7 @@
  *   ask = savol, explain = xato, redo = qadam, probe = birlik, retry = qayta, twin = egizak, right/fixed = togri.
  */
 import Link from "next/link";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import { preload } from "react-dom";
 import { currentItem, type Session } from "@/engine/session";
 import { GAP } from "@/lib/gaplar";
@@ -14,7 +14,8 @@ import { useProfile } from "@/lib/store";
 import type { KeypadExtra, Mistake, Problem, Step, Topic, Visual } from "@/lib/types";
 import { ORQAGA } from "./Ekran";
 import { Klaviatura } from "./Keypad";
-import { Kataklar, Munchoqlar, rasm, Tanga, Tenglama, Varaq, YopishIkon, type KatakHolat } from "./qismlar";
+import { Kataklar, Munchoqlar, oraliq, rasm, Tanga, Tenglama, Varaq, YopishIkon, type KatakHolat } from "./qismlar";
+import { eni, guruhla, Matn, Son } from "./Son";
 import { Ovoz } from "./Speak";
 import { Vidjet } from "./Vidjet";
 import { Column, VisualView } from "./visuals";
@@ -25,7 +26,7 @@ const KOCHISH = 760;
 /** Varaq ochilganda qahramon kechikib chiqmasligi uchun */
 const OLDINDAN = ["olma", "onlik-quti", "qoplon-lupa", "qoplon-quvonch", "qoplon-oyla", "munchoq-kok", "munchoq-tilla"];
 
-const gaplar = (s: string) => s.match(/[^.!?]+[.!?]+/g)?.map((g) => g.trim()) ?? [s];
+export const gaplar = (s: string) => s.match(/[^.!?]+[.!?]+/g)?.map((g) => g.trim()) ?? [s];
 /** Uzun shart ko‘rgazma ustiga chiqadi, savolning o‘zi tenglama tepasida qoladi */
 const savolBol = (s: string, doim: boolean): [string, string] => {
   const g = gaplar(s);
@@ -48,18 +49,20 @@ interface MaydonProps {
   jim?: boolean;
 }
 
-function Maydon({ korgazma, savol, matn = savol, tenglama, past, maslahat, yopiq, jim }: MaydonProps) {
+export function Maydon({ korgazma, savol, matn = savol, tenglama, past, maslahat, yopiq, jim }: MaydonProps) {
   const oqi = (useProfile()?.grade ?? 1) <= 2;
   return (
     <>
-      <div className="min-w-0">
+      <div className="mashq-chap">
         <div className="korgazma" inert={yopiq}>
           {korgazma}
         </div>
         <div className="maslahat" data-yashirin={yopiq ? "" : undefined}>
           <img src={rasm("qoplon-oyla")} alt="" width={136} height={162} />
           <div>
-            <p>{maslahat}</p>
+            <p>
+              <Matn of={maslahat} />
+            </p>
             {/* Kompyuterda savol yonida tugma yo‘q, shuning uchun savolni ham shu o‘qiydi */}
             <Ovoz text={`${matn} ${maslahat}`} kok />
           </div>
@@ -67,8 +70,8 @@ function Maydon({ korgazma, savol, matn = savol, tenglama, past, maslahat, yopiq
       </div>
       <div className="mashq-ong">
         <div className="savol">
-          <h2 data-savol data-uzun={savol.length > 50 ? 2 : savol.length > 26 ? 1 : undefined}>
-            {savol}
+          <h2 data-savol data-uzun={savol.length > 50 ? 2 : savol.length > 24 ? 1 : undefined}>
+            <Matn of={savol} />
           </h2>
           <Ovoz text={matn} auto={oqi && !jim} />
         </div>
@@ -85,13 +88,53 @@ function Maydon({ korgazma, savol, matn = savol, tenglama, past, maslahat, yopiq
 const Kartada = ({ matn, belgi, children }: { matn?: string; belgi?: string; children?: ReactNode }) => (
   <div className="karta-oq">
     {belgi && <p className="shart">{belgi}</p>}
-    {matn && <p className={children ? "shart" : "masala"}>{matn}</p>}
+    {matn && (
+      <p className={children ? "shart" : "masala"} data-uzun={matn.length > 95 ? "" : undefined}>
+        <Matn of={matn} />
+      </p>
+    )}
     {children}
   </div>
 );
 /** Faqat sonlardan iborat misolda ko‘rgazma yo‘q: o‘rnida o‘ylayotgan Qoplonvoy turadi */
 const Oylayapti = () => <img src={rasm("qoplon-oyla")} alt="" width={136} height={162} className="oylayapti" />;
-const tekis = (v: Visual) => v.t === "line" || v.t === "bar";
+/** Uylar va savatlarning o‘z kartasi bor, qolgan rasm shart bilan bitta kartada turadi */
+const tekis = (v: Visual) => v.t !== "blocks" && v.t !== "items";
+
+/* ---------- Javob joyi ---------- */
+
+const BELGI = /^[<=>]$/;
+const TUGMA_BELGISI: [KeypadExtra, RegExp][] = [["minus", /−/], ["comma", /,/], ["frac", /\//], ["butun", / /], ["qoldiq", /q/]];
+/** Qadamda faqat shu javobga kerakli tugmalar turadi: oddiy son so‘ralsa, kasr chizig‘i chalg‘itmaydi */
+const kerakli = (javob: string): KeypadExtra[] => TUGMA_BELGISI.filter(([, re]) => re.test(javob)).map(([e]) => e);
+/** Butun misolda mavzuning hamma belgisi turadi (minus javobni oshkor qilmasin). Faqat qoldiq so‘ralmasa, tugmasi ham yo‘q */
+const mavzuniki = (keys: KeypadExtra[] = NONE, javob: string) => (javob.includes("q") || !keys.includes("qoldiq") ? keys : keys.filter((k) => k !== "qoldiq"));
+
+interface JavobProps {
+  parts: string[];
+  value: string;
+  /** To‘g‘ri javob: kataklarning turi va soni shundan olinadi */
+  javob: string;
+  extras?: KeypadExtra[];
+  holat?: KatakHolat[];
+  xato?: number[];
+  /** Kataklar hali bo‘sh, ichida "?" */
+  savol?: boolean;
+}
+
+/** Tenglama va ichidagi kataklar. Oddiy son raqamma-raqam, kasr va katta son bitta keng katakda yoziladi */
+export function Javob({ parts, value, javob, extras = NONE, holat, xato, savol }: JavobProps) {
+  const juft = javob.includes("q");
+  // Uzun tenglamada ham bitta katak: 249 · 4 = 800 + □ + 36 yozuvi mayda bo‘lib ketmasin
+  const uzun = parts.length > 7 && javob.length > 2;
+  const keng = !juft && !savol && !BELGI.test(javob) && (extras.length > 0 || uzun || Math.max(javob.length, value.length) > 3 || /\D/.test(javob));
+  return (
+    <Tenglama parts={parts} javob={savol ? "?" : eni(value) > eni(javob) ? value : javob} xato={xato} keng={keng} juft={juft}>
+      <Kataklar value={value} soni={savol ? 1 : javob.length} savol={savol} keng={keng} juft={juft} holat={holat} />
+    </Tenglama>
+  );
+}
+const yashil = (n: number): KatakHolat[] => Array.from({ length: n + 2 }, () => "togri");
 
 const Tekshirish = ({ value, onClick }: { value: string; onClick: () => void }) => (
   <button type="button" data-tayyor className="tugma flex-1" disabled={!value} onClick={onClick}>
@@ -113,8 +156,9 @@ interface MisolProps {
   onAnswer: (v: string) => void;
 }
 
-function Misol({ p, yordamsiz, holat, bitdi, maslahat, extras = NONE, onAnswer }: MisolProps) {
+function Misol({ p, yordamsiz, holat, bitdi, maslahat, extras: hammasi, onAnswer }: MisolProps) {
   const [value, setValue] = useState("");
+  const extras = mavzuniki(hammasi, p.answer);
   const vidjet = yordamsiz ? undefined : p.interact;
   const variantlar = yordamsiz ? undefined : p.choices;
   const masala = p.expr.length === 1;
@@ -125,27 +169,15 @@ function Misol({ p, yordamsiz, holat, bitdi, maslahat, extras = NONE, onAnswer }
   const send = () => value && !bitdi && onAnswer(value);
 
   const olish = vidjet?.t === "take" && !bitdi;
-  const kataklar = (
-    <Kataklar
-      value={bitdi ? value || p.answer : olish ? "" : value}
-      soni={olish ? 1 : p.answer.length}
-      savol={olish}
-      keng={extras.length > 0}
-      holat={bitdi ? [...p.answer, "", ""].map(() => "togri" as const) : vidjet || variantlar ? [] : undefined}
-    />
-  );
-  const uzunlik = olish ? 1 : Math.max(p.answer.length, value.length);
+  const javob = { value: bitdi ? value || p.answer : olish ? "" : value, holat: bitdi ? yashil(p.answer.length) : vidjet || variantlar ? [] : undefined };
+  const belgili = BELGI.test(p.answer);
   const umumiy = {
     savol: holat && !masala ? holat : savol,
     matn: holat && !masala ? holat : p.prompt,
     maslahat,
     yopiq: bitdi,
     jim: bitdi,
-    tenglama: p.column ? undefined : (
-      <Tenglama parts={p.expr} uzunlik={uzunlik}>
-        {kataklar}
-      </Tenglama>
-    ),
+    tenglama: p.column ? undefined : <Javob parts={p.expr} javob={p.answer} extras={extras} savol={olish} {...javob} />,
   };
   const belgi = masala ? holat : undefined;
 
@@ -175,9 +207,11 @@ function Misol({ p, yordamsiz, holat, bitdi, maslahat, extras = NONE, onAnswer }
       {...umumiy}
       korgazma={
         p.column ? (
-          <div className="grid">
-            <Column v={{ t: "column", a: Number(p.equation[0]), b: Number(p.equation[2]), op: "−" }} kataklar={kataklar} />
-          </div>
+          <Column
+            v={{ t: "column", a: Number(p.equation[0]), b: Number(p.equation[2]), op: p.equation[1] as "+" }}
+            uzunlik={Math.max(p.answer.length, value.length)}
+            kataklar={<Kataklar soni={p.answer.length} chapga {...javob} />}
+          />
         ) : v && !shart ? (
           <VisualView v={v} olmada />
         ) : !v && !shart && !belgi ? (
@@ -194,23 +228,36 @@ function Misol({ p, yordamsiz, holat, bitdi, maslahat, extras = NONE, onAnswer }
             <div className="grid grid-cols-2 gap-3">
               {variantlar.map((c) => (
                 <button key={c} type="button" data-variant={c} aria-pressed={value === c} className="raqam bosiladi" onClick={() => setValue(c)}>
-                  {c}
+                  <Son of={c} />
                 </button>
               ))}
             </div>
             <Tekshirish value={value} onClick={send} />
           </div>
         ) : (
-          <Klaviatura value={value} onChange={setValue} onSubmit={send} extras={extras} max={extras.length ? undefined : 3} faol={!bitdi} />
+          <Klaviatura
+            value={value}
+            onChange={setValue}
+            onSubmit={send}
+            extras={belgili || p.column ? NONE : extras}
+            belgi={belgili}
+            chapga={p.column}
+            max={Math.max(3, p.answer.length + (extras.length ? 2 : 0), ...p.mistakes.map((m) => m.answer.length))}
+            faol={!bitdi}
+          />
         )
       }
     />
   );
 }
 
+/** Tepadagi eslatma: qadamlar qaysi misolniki ekani ko‘rinib tursin */
+export const misolMatni = (p: Problem) => p.equation.reduce((s, x, i) => s + oraliq(p.equation[i - 1], x) + guruhla(x), "").replace("□", p.expr[0] === "x" ? "x" : "?").replace(/^(\d+ \+ )?(\d+) · x(?= [+−=])/, p.equation.length > 5 ? "$1$2x" : "$&");
+
 /* ---------- Bitta qadam ---------- */
 
-function Qadam({ step, tries, extras = NONE, onAnswer }: { step: Step; tries: number; extras?: KeypadExtra[]; onAnswer: (v: string) => void }) {
+/** maslahat: kompyuterda qahramonning gapi. bitdi: javob to‘g‘ri, kataklar yashil turadi */
+export function Qadam({ step, tries, maslahat = GAP.qadam, bitdi, onAnswer }: { step: Step; tries: number; maslahat?: string; bitdi?: boolean; onAnswer: (v: string) => void }) {
   const [value, setValue] = useState("");
   const [erta, setErta] = useState(false);
   const send = () => {
@@ -221,42 +268,58 @@ function Qadam({ step, tries, extras = NONE, onAnswer }: { step: Step; tries: nu
     if (butun) return sfx("pop");
     onAnswer(value);
   };
+  const extras = kerakli(step.answer);
   const savol = erta ? GAP.erta(step.whole!) : tries >= 3 ? GAP.birga(step.answer) : tries > 0 ? step.hint : step.ask;
   return (
     <Maydon
       korgazma={<VisualView v={step.visual} javob={step.answer} />}
       savol={savol}
-      maslahat={GAP.qadam}
-      tenglama={
-        <Tenglama parts={step.expr ?? ["□"]} uzunlik={Math.max(step.answer.length, value.length)}>
-          <Kataklar value={value} soni={step.answer.length} keng={extras.length > 0} />
-        </Tenglama>
+      maslahat={maslahat}
+      yopiq={bitdi}
+      jim={bitdi}
+      tenglama={<Javob parts={step.expr ?? ["□"]} value={bitdi ? step.answer : value} javob={step.answer} extras={extras} holat={bitdi ? yashil(step.answer.length) : undefined} />}
+      past={
+        <Klaviatura
+          value={value}
+          onChange={setValue}
+          onSubmit={send}
+          extras={extras}
+          belgi={BELGI.test(step.answer)}
+          max={Math.max(3, step.answer.length + (extras.length ? 2 : 0), step.whole?.length ?? 0)}
+          faol={!bitdi}
+        />
       }
-      past={<Klaviatura value={value} onChange={setValue} onSubmit={send} extras={extras} max={extras.length ? undefined : 3} />}
     />
   );
 }
 
 /* ---------- Xato joyi ---------- */
 
-/** Bolaning javobi raqamma-raqam: xato raqam tilla, to‘g‘risi yashil */
-function xatoJoyi(p: Problem, given: string, where?: Visual) {
-  const n = Math.max(given.length, p.answer.length);
-  const [g, r] = [given.padStart(n), p.answer.padStart(n)];
+/** Bolaning javobi raqamma-raqam: xato raqam tilla, to‘g‘risi yashil. Bo‘linmaydigan javobda (kasr, belgi) butun katak */
+function xatoJoyi(p: Problem, given: string, where: Visual | undefined, keng: boolean) {
   const teng = p.equation;
   const joy = teng.indexOf("□");
+  const belgi = where?.t === "expr" && where.parts.length === teng.length ? (where.glow ?? []) : null;
+  const belgilar = belgi?.filter((i) => i !== joy) ?? [];
+  if (p.answer.includes("q")) {
+    const [r, g] = [p.answer, given].map((s) => s.split("q"));
+    return { g: given, holat: r.map((x, i): KatakHolat => (g[i] === x ? "togri" : "xato")), belgilar };
+  }
+  const n = Math.max(given.length, p.answer.length);
+  if (keng || n > 3 || /\D/.test(p.answer + given)) return { g: given, holat: ["xato" as const], belgilar };
+  const [g, r] = [given.padStart(n), p.answer.padStart(n)];
   const nuqta = where?.t === "column" && where.glow !== undefined ? n - 1 - where.glow : null;
-  const belgi = where?.t === "expr" ? (where.glow ?? []) : null;
   const holat = [...g].map((c, i): KatakHolat => {
     const aybdor = nuqta !== null ? i === nuqta : belgi ? belgi.includes(joy) : c !== r[i];
     return aybdor ? "xato" : c === r[i] ? "togri" : undefined;
   });
-  return { g, holat, belgilar: belgi?.filter((i) => i !== joy) ?? [] };
+  return { g, holat, belgilar };
 }
 
-function Xato({ p, m, given, ket }: { p: Problem; m: Mistake; given: string; ket: boolean }) {
+function Xato({ p, m, given, ket, extras: hammasi }: { p: Problem; m: Mistake; given: string; ket: boolean; extras?: KeypadExtra[] }) {
+  const extras = mavzuniki(hammasi, p.answer);
   const qadamda = m.type.startsWith("qadam:");
-  const { g, holat, belgilar } = xatoJoyi(p, given, qadamda ? undefined : m.where);
+  const { g, holat, belgilar } = xatoJoyi(p, given, qadamda ? undefined : m.where, extras.length > 0);
   return (
     <Maydon
       // Savolda uylar qanday tursa, shunday qoladi: qutilar joyidan siljimaydi
@@ -266,11 +329,7 @@ function Xato({ p, m, given, ket }: { p: Problem; m: Mistake; given: string; ket
       matn={ket ? GAP.quti : `${m.title} ${m.why}`}
       maslahat=""
       yopiq
-      tenglama={
-        <Tenglama parts={p.equation} xato={belgilar} uzunlik={g.length}>
-          <Kataklar value={g} soni={g.length} holat={holat} />
-        </Tenglama>
-      }
+      tenglama={<Javob parts={p.equation} value={g} javob={p.answer.includes("q") ? p.answer : g} extras={extras} holat={holat} xato={belgilar} />}
       past={<Klaviatura value="" onChange={() => {}} onSubmit={() => {}} faol={false} />}
     />
   );
@@ -320,13 +379,14 @@ export function Mashq({ s, topic, coins, home, topicOf, onAnswer, onProceed, onN
   const izoh = xato ? gaplar(xato.why) : [];
 
   const qadamda = f?.stage === "redo" || f?.stage === "probe" || f?.stage === "steps" || f?.stage === "solution";
-  const kichik = qadamda ? `Misol: ${f.target.equation.join(" ").replace("□", "?")}` : item.review && !f ? "Eski tanish misol" : `${s.level}-daraja`;
+  const asli = qadamda && f.target.equation.some((x) => /\d/.test(x)) ? misolMatni(f.target) : "";
+  const kichik = asli ? (asli.length > 17 ? asli : `Misol: ${asli}`) : item.review && !f ? "Eski tanish misol" : `${s.level}-daraja`;
   const maslahat = item.problem.action ?? topic.maslahat ?? GAP.maslahat;
   const misol = { extras: topicOf(item.problem.topic).keys, maslahat, onAnswer };
 
   let ish: ReactNode;
   if (!f) ish = <Misol key={kalit} p={item.problem} bitdi={bitdi} {...misol} />;
-  else if (xato) ish = <Xato key={kalit} p={f.target} m={xato} given={f.given} ket={ket} />;
+  else if (xato) ish = <Xato key={kalit} p={f.target} m={xato} given={f.given} ket={ket} extras={misol.extras} />;
   else if (yechim)
     ish = (
       <Maydon
@@ -335,18 +395,14 @@ export function Mashq({ s, topic, coins, home, topicOf, onAnswer, onProceed, onN
         savol={yechim.ask}
         maslahat=""
         yopiq
-        tenglama={
-          <Tenglama parts={yechim.expr ?? ["□"]} uzunlik={yechim.answer.length}>
-            <Kataklar value={yechim.answer} soni={yechim.answer.length} holat={[...yechim.answer].map(() => "togri")} />
-          </Tenglama>
-        }
+        tenglama={<Javob parts={yechim.expr ?? ["□"]} value={yechim.answer} javob={yechim.answer} holat={yashil(yechim.answer.length)} />}
         past={<Klaviatura value="" onChange={() => {}} onSubmit={() => {}} faol={false} />}
       />
     );
   else if (f.stage === "easier") ish = <Misol key={kalit} p={f.easier!} yordamsiz holat={GAP.oson} {...misol} />;
   else if (f.stage === "retry") ish = <Misol key={kalit} p={f.target} yordamsiz holat={GAP.qayta} {...misol} />;
   else if (f.stage === "twin") ish = <Misol key={kalit} p={f.twin!} yordamsiz bitdi={bitdi} holat={GAP.egizak} {...misol} />;
-  else ish = <Qadam key={kalit} step={f.stage === "redo" ? f.mistake!.redo : f.target.steps[f.step]} tries={f.tries} extras={misol.extras} onAnswer={onAnswer} />;
+  else ish = <Qadam key={kalit} step={f.stage === "redo" ? f.mistake!.redo : f.target.steps[f.step]} tries={f.tries} onAnswer={onAnswer} />;
 
   const xatoVaraq = !!yechim || (!!xato && !ket);
   return (
@@ -356,7 +412,7 @@ export function Mashq({ s, topic, coins, home, topicOf, onAnswer, onProceed, onN
           <YopishIkon />
         </Link>
         <div className="mashq-nom">
-          <h1>{topic.title}</h1>
+          <h1 style={{ "--harflar": topic.title.length } as CSSProperties}>{topic.title}</h1>
           <p>{kichik}</p>
         </div>
         <Munchoqlar items={s.items} index={s.index} />
@@ -371,10 +427,18 @@ export function Mashq({ s, topic, coins, home, topicOf, onAnswer, onProceed, onN
             </div>
             <div className="min-w-0 flex-1">
               <h2>{yechim ? "Bu safar men yechaman." : "Qani, birga ko‘ramiz!"}</h2>
-              {yechim ? <p>Sen kuzatib tur.</p> : izoh.length > 1 && <p>{izoh.slice(0, -1).join(" ")}</p>}
+              {yechim ? <p>Sen kuzatib tur.</p> : izoh.length > 1 && (
+                <p>
+                  <Matn of={izoh.slice(0, -1).join(" ")} />
+                </p>
+              )}
             </div>
           </div>
-          {!yechim && <p className="ogohlantirish">{izoh.at(-1)}</p>}
+          {!yechim && izoh.length > 0 && (
+            <p className="ogohlantirish">
+              <Matn of={izoh.at(-1)!} />
+            </p>
+          )}
           <button type="button" data-davom className="tugma" onClick={() => (yechim ? (oxirgi ? onProceed() : setPanel(panel + 1)) : kochadi ? setKet(true) : onProceed())}>
             {yechim ? (oxirgi ? "Osonroq misolni yechaman" : "Keyingi qadam") : kochadi ? "Birliklar uyiga olib boraman" : "Tushundim, o‘zim qilaman"}
           </button>
@@ -388,7 +452,12 @@ export function Mashq({ s, topic, coins, home, topicOf, onAnswer, onProceed, onN
               <h2>{s.phase === "fixed" ? "Tushunding!" : MAQTOV[s.index % MAQTOV.length]}</h2>
               <p>
                 {s.phase === "fixed" ? "Xatoni o‘zing topib, o‘zing tuzatding." : "Birinchi urinishda topding."}
-                {s.reduceTo && ` Yanada qisqasi: ${s.reduceTo}`}
+                {s.reduceTo && (
+                  <>
+                    {" "}
+                    Yanada qisqasi: <Son of={s.reduceTo} />
+                  </>
+                )}
               </p>
             </div>
           </div>

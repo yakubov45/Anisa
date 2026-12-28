@@ -367,12 +367,12 @@ const topic: Topic = {
     "qoshib-yuborgan": "Noma’lumni topishda ikkala sonni qo‘shib yuboradi",
   },
   lesson: [
-    { text: "Bu savatda 2 ta olma bor.", visual: { t: "items", item: "olma", groups: [{ n: 2 }] } },
-    { text: "Yoniga yana bir savat keldi. Unda 3 ta olma bor.", visual: { t: "items", item: "olma", groups: [{ n: 2 }, { n: 3, glow: true }] } },
-    { text: "Ikki savatni bittaga solamiz. Bu — qo‘shish.", visual: baskets("olma", 2, 3, { merge: true }) },
-    { text: "Endi hammasini sanaymiz. 5 ta olma bo‘ldi!", visual: baskets("olma", 2, 3, { merge: true, count: true }) },
-    { text: "Buni shunday yozamiz. + belgisi qo‘shishni bildiradi.", visual: { t: "expr", parts: ["2", "+", "3", "=", "5"], glow: [1] } },
-    { text: "Sonlar yo‘lida ham bo‘ladi. 2 dan 3 marta sakradik. 5 ga keldik!", visual: line(2, ones(3)) },
+    { title: "Savatda nechta olma bor?", text: "Bu savatda 2 ta olma bor.", visual: { t: "items", item: "olma", groups: [{ n: 2 }] } },
+    { title: "Yana bir savat keldi", text: "Yonidagi savatda 3 ta olma bor.", visual: { t: "items", item: "olma", groups: [{ n: 2 }, { n: 3, glow: true }] } },
+    { title: "Qo‘shish — birga solish", text: "Ikki savatni bittaga solamiz. Bu — qo‘shish.", visual: baskets("olma", 2, 3, { merge: true }) },
+    { title: "Endi hammasini sanaymiz", text: "Har olmani bir marta sanaymiz. 5 ta bo‘ldi!", visual: baskets("olma", 2, 3, { merge: true, count: true }) },
+    { title: "Buni shunday yozamiz", text: "+ belgisi qo‘shishni bildiradi.", visual: { t: "expr", parts: ["2", "+", "3", "=", "5"], glow: [1] }, label: "2 ta va yana 3 ta — 5 ta" },
+    { title: "Sonlar yo‘lida ham bo‘ladi", text: "2 dan 3 marta sakradik. 5 ga keldik!", visual: line(2, ones(3)), label: "2 + 3 = 5" },
     {
       text: "Endi o‘zing sana. Hammasi nechta konfet?",
       visual: baskets("konfet", 3, 1, { tap: true }),

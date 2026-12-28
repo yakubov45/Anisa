@@ -4,7 +4,7 @@
  * phase "right" yoki "fixed" bo‘lganda ishlaydi, boshqa yo‘l yo‘q.
  */
 import type { Mistake, Problem, Rng, Step, Topic } from "@/lib/types";
-import { diagnose, judge, twinOf } from "./problems";
+import { diagnose, judge, misolId, twinOf } from "./problems";
 
 export type Stage =
   | "explain" // qayerda va nega
@@ -176,7 +176,7 @@ export function submit(s: Session, input: string, ctx: Ctx): Result {
 
     case "retry": {
       if (!ok) return done(escalate(s, { given: input }), false);
-      const used = [...f.used, f.target.equation.join(""), currentItem(s).problem.equation.join("")];
+      const used = [...f.used, misolId(f.target), misolId(currentItem(s).problem)];
       const twin = twinOf(ctx.topic(f.target.topic), f.target, f.type, used, ctx.rng);
       return done(withFix(s, { stage: "twin", twin, used }), true);
     }

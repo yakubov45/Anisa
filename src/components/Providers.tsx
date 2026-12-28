@@ -2,6 +2,7 @@
 import { MotionConfig } from "framer-motion";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
+import { reytingniKuzat } from "@/lib/reyting-mijoz";
 import { useAppState, useProfile } from "@/lib/store";
 import { RestGate } from "./Bored";
 import { Momiq, preloadMomiq } from "./Momiq";
@@ -17,6 +18,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
     document.documentElement.toggleAttribute("data-katta", (profile?.grade ?? 0) >= 5);
   }, [profile?.grade]);
   useEffect(preloadMomiq, []);
+  useEffect(reytingniKuzat, []);
   const lost = !!state && !profile && path !== "/profil";
   useEffect(() => {
     if (lost) router.replace("/profil");

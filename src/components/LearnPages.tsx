@@ -2,40 +2,36 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { progressOf } from "@/engine/profile";
-import { check } from "@/lib/number";
+import { judge } from "@/engine/problems";
 import { sfx } from "@/lib/sfx";
 import { actions, useProfile } from "@/lib/store";
 import { topicById } from "@/lib/topics";
-import { LessonPlayer } from "./LessonPlayer";
+import { DarsEkrani, LessonPlayer, Togri } from "./LessonPlayer";
 import { LevelGame } from "./LevelGame";
-import { StepView } from "./TaskView";
+import { misolMatni, Qadam } from "./Mashq";
 import { Bottom, Page, Says, TopBar } from "./ui";
-import { Expr } from "./visuals";
 
 export function LevelPage({ id, level }: { id: string; level: number }) {
   return <LevelGame key={`${id}-${level}`} topic={topicById(id)!} level={level} />;
 }
 
 export function LessonPage({ id }: { id: string }) {
-  const topic = topicById(id)!;
   const router = useRouter();
   return (
-    <Page>
-      <TopBar back={`/mavzu/${id}`} />
-      <LessonPlayer
-        topic={topic}
-        doneLabel="Birga yechamiz"
-        onDone={() => {
-          actions.finishLesson(id);
-          sfx("win");
-          router.push(`/mavzu/${id}/birga`);
-        }}
-      />
-    </Page>
+    <LessonPlayer
+      topic={topicById(id)!}
+      home={`/mavzu/${id}`}
+      doneLabel="Birga yechamiz"
+      onDone={() => {
+        actions.finishLesson(id);
+        sfx("win");
+        router.push(`/mavzu/${id}/birga`);
+      }}
+    />
   );
 }
 
-/** 3 ta misol: Momiq yo‘l ko‘rsatadi, har qadamni bola bajaradi. */
+/** 3 ta misol: qahramon yo‘l ko‘rsatadi, har qadamni bola bajaradi. Mashqdagi qadam ekranining o‘zi ishlaydi */
 export function GuidedPage({ id }: { id: string }) {
   const topic = topicById(id)!;
   const router = useRouter();
@@ -59,49 +55,33 @@ export function GuidedPage({ id }: { id: string }) {
     );
 
   const p = topic.guided[index];
-  const solved = step >= p.steps.length;
+  const oxirgi = p.steps.length - 1;
+  const solved = step > oxirgi;
   const last = index === topic.guided.length - 1;
   const answer = (v: string) => {
-    const { ok } = check(v, p.steps[step].answer);
-    sfx(ok ? (step === p.steps.length - 1 ? "yay" : "coin") : "hmm");
+    const { ok } = judge(p.steps[step], v);
+    sfx(ok ? (step === oxirgi ? "yay" : "coin") : "hmm");
     if (!ok) return setTries(tries + 1);
     setTries(0);
     setStep(step + 1);
-    if (step + 1 === p.steps.length) actions.finishGuided(id, index + 1);
+    if (step === oxirgi) actions.finishGuided(id, index + 1);
   };
   return (
-    <Page>
-      <TopBar back={`/mavzu/${id}`}>
-        <div className="flex gap-1.5" role="img" aria-label={`3 ta misoldan ${index + 1}-si`}>
-          {topic.guided.map((_, n) => (
-            <span key={n} className={`h-3.5 flex-1 rounded-full ${n < index || (n === index && solved) ? "bg-yaproq" : n === index ? "bg-siyoh" : "bg-white"}`} />
-          ))}
-        </div>
-      </TopBar>
-      {solved ? (
-        <>
-          <Says text={last ? "Uchalasini ham yechding! Endi mashqqa tayyorsan." : "Barakalla! Hamma qadamni o‘zing qilding."} mood="happy" />
-          <div className="flex flex-1 items-center justify-center py-6">
-            <Expr parts={p.equation} value={p.answer} />
-          </div>
-          <Bottom>
-            <button
-              type="button"
-              data-davom
-              className="tugma tugma--yaproq"
-              onClick={() => {
-                if (last) return router.push(`/mavzu/${id}/daraja/1`);
-                setIndex(index + 1);
-                setStep(0);
-              }}
-            >
-              {last ? "1-darajani boshlash" : "Yana bitta misol"}
-            </button>
-          </Bottom>
-        </>
-      ) : (
-        <StepView key={`${index}-${step}`} step={p.steps[step]} tries={tries} equation={p.equation} extras={topic.keys} onAnswer={answer} />
-      )}
-    </Page>
+    <DarsEkrani nom="Birga yechamiz" mavzu={p.equation.length > 1 ? `Misol: ${misolMatni(p)}` : topic.title} home={`/mavzu/${id}`} soni={topic.guided.length} hozir={index}>
+      <div className="mashq-ish">
+        <Qadam key={`${index}-${Math.min(step, oxirgi)}`} step={p.steps[Math.min(step, oxirgi)]} tries={tries} bitdi={solved} onAnswer={answer} />
+        <Togri
+          ochiq={solved}
+          sarlavha={last ? "Uchalasini ham yechding!" : "Barakalla!"}
+          izoh={last ? "Endi mashqqa tayyorsan." : "Hamma qadamni o‘zing qilding."}
+          tugma={last ? "1-darajani boshlash" : "Yana bitta misol"}
+          onNext={() => {
+            if (last) return router.push(`/mavzu/${id}/daraja/1`);
+            setIndex(index + 1);
+            setStep(0);
+          }}
+        />
+      </div>
+    </DarsEkrani>
   );
 }

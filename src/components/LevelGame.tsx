@@ -58,15 +58,12 @@ export function LevelGame({ topic, level }: { topic: Topic; level: number }) {
   };
 
   const lesson = session.phase === "fix" && session.fix?.stage === "lesson";
-  if (session.phase === "done" || lesson)
+  if (lesson) return <LessonPlayer topic={topicById(session.fix!.target.topic)!} home={home} onDone={() => actions.proceed(topic.id, level)} doneLabel="Misolga qaytamiz" />;
+  if (session.phase === "done")
     return (
       <Page>
         <TopBar back={home} />
-        {lesson ? (
-          <LessonPlayer topic={topicById(session.fix!.target.topic)!} onDone={() => actions.proceed(topic.id, level)} doneLabel="Misolga qaytamiz" />
-        ) : (
-          <Finish s={session} topic={topic} onAgain={() => actions.closeLevel(topic.id, level)} onLeave={leave} />
-        )}
+        <Finish s={session} topic={topic} onAgain={() => actions.closeLevel(topic.id, level)} onLeave={leave} />
       </Page>
     );
 
