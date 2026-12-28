@@ -3,7 +3,7 @@ import { newProfile, type Profile } from "@/engine/profile";
 import { langs } from "@/lang";
 import { emptyLang, type LangProgress } from "@/lang/types";
 import { AVATARLAR, engKopYulduz, fanlar, joyMatni, nomniTozala, nomTogri, qatorOf, taklifNom, tartibla, type Qator } from "@/lib/reyting";
-import { KALIT, ombor, redis, xotira, type Ombor } from "@/lib/reyting-ombor";
+import { holati, KALIT, ombor, redis, xotira, type Ombor } from "@/lib/reyting-ombor";
 import { bajar, ORALIQ, QATORLAR, SOATIGA, tekshir } from "@/lib/reyting-server";
 import { yomonSoz } from "@/lib/reyting-sozlar";
 import { topicById, topics } from "@/lib/topics";
@@ -272,4 +272,12 @@ test("Redis buyruqlari REST ko‘rinishida ketadi", async () => {
   ]);
   f.mockImplementation(async () => Response.json({ error: "ERR max requests limit exceeded" }, { status: 400 }));
   await expect(r.bitta("a")).rejects.toThrow("Redis HGET: 400");
+});
+
+test("sozlamasi bor, lekin javob bermaydigan baza: reyting o‘chiq turadi", async () => {
+  const buzuq = (e: Error) => ({ ...xotira(), bitta: () => Promise.reject(e) });
+  expect(await holati(null)).toEqual({ bor: false });
+  expect(await holati(xotira())).toEqual({ bor: true });
+  expect(await holati(buzuq(new Error("Redis HGET: 401")))).toEqual({ bor: false, sabab: "baza-401" });
+  expect(await holati(buzuq(new TypeError("https://maxfiy.example ochilmadi")))).toEqual({ bor: false, sabab: "aloqa" });
 });

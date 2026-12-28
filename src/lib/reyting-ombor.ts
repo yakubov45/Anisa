@@ -64,3 +64,18 @@ export function ombor(env: Muhit = process.env): Ombor | null {
   if (env.REYTING_XOTIRA === "1" && env.NODE_ENV !== "production" && !env.VERCEL) return xotira((joy.__reyting ??= new Map()));
   return null;
 }
+
+/**
+ * Sozlamalar bor-u, baza javob bermasa (o‘chirilgan, kaliti eskirgan), bolaga ishlamaydigan taklif chiqmasin.
+ * sabab: egasi uchun qisqa kod, ichida manzil ham, kalit ham yo‘q.
+ */
+export async function holati(o: Ombor | null = ombor()): Promise<{ bor: boolean; sabab?: string }> {
+  if (!o) return { bor: false };
+  try {
+    await o.bitta("tekshiruv");
+    return { bor: true };
+  } catch (e) {
+    const kod = e instanceof Error ? /^Redis \w+: (\d{3})$/.exec(e.message)?.[1] : undefined;
+    return { bor: false, sabab: kod ? `baza-${kod}` : e instanceof Error && e.name === "TimeoutError" ? "vaqt" : "aloqa" };
+  }
+}
