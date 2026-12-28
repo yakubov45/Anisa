@@ -2,7 +2,7 @@
 /** Reytingning brauzerdagi qismi: ulanganmi, qo‘shilish, chiqish va o‘zgarishni jimgina yuborish. */
 import { useSyncExternalStore } from "react";
 import type { Profile } from "@/engine/profile";
-import { nomniTozala, qatorOf, type Azo, type Qator, type RoyxatQatori } from "./reyting";
+import { nomniTozala, qatorOf, REYTING_YOQ, type Azo, type Qator, type RoyxatQatori } from "./reyting";
 import type { XatoKodi } from "./reyting-server";
 import { load } from "./storage";
 import { actions, kuzat } from "./store";
@@ -74,7 +74,7 @@ const obuna = (cb: () => void) => {
   return () => void kuzatuvchilar.delete(cb);
 };
 /** Oxirgi javob eslab qolinadi: xarita ochilganda menyu sakramaydi */
-export const useReytingBor = () => useSyncExternalStore(obuna, () => oqi().bor, () => false);
+export const useReytingBor = () => useSyncExternalStore(obuna, () => REYTING_YOQ && oqi().bor, () => false);
 
 async function borligi() {
   try {
@@ -131,6 +131,7 @@ export async function royxatniOl(profil: string, azo: Azo): Promise<RoyxatQatori
 
 /** Sayt ochilganda va yutuq o‘zgarganda bolaning qatorini yangilaydi. Javobi hech qayerda kutilmaydi */
 export function reytingniKuzat(): () => void {
+  if (!REYTING_YOQ) return () => {};
   let taymer: ReturnType<typeof setTimeout> | undefined;
   let oraliq = ORALIQ;
   let urinish = 0;

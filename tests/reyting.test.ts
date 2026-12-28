@@ -241,18 +241,21 @@ test("baza yo‘q yoki yiqilgan bo‘lsa 503, sabab tashqariga chiqmaydi", async
 
 /* ---------- Baza ---------- */
 
+const YOQ = { NEXT_PUBLIC_REYTING: "1" };
 test("reyting faqat baza o‘zgaruvchilari bilan yoqiladi", () => {
   expect(ombor({})).toBeNull();
-  expect(ombor({ KV_REST_API_URL: "https://x" })).toBeNull();
-  expect(ombor({ KV_REST_API_URL: "https://x", KV_REST_API_TOKEN: "t" })).not.toBeNull();
-  expect(ombor({ UPSTASH_REDIS_REST_URL: "https://x", UPSTASH_REDIS_REST_TOKEN: "t" })).not.toBeNull();
+  // To‘xtatilgan: baza ulangan bo‘lsa ham ishlamaydi
+  expect(ombor({ KV_REST_API_URL: "https://x", KV_REST_API_TOKEN: "t" })).toBeNull();
+  expect(ombor({ ...YOQ, KV_REST_API_URL: "https://x" })).toBeNull();
+  expect(ombor({ ...YOQ, KV_REST_API_URL: "https://x", KV_REST_API_TOKEN: "t" })).not.toBeNull();
+  expect(ombor({ ...YOQ, UPSTASH_REDIS_REST_URL: "https://x", UPSTASH_REDIS_REST_TOKEN: "t" })).not.toBeNull();
 });
 
 test("xotiradagi baza tayyor saytda hech qachon ishlamaydi", () => {
-  expect(ombor({ REYTING_XOTIRA: "1", NODE_ENV: "development" })).not.toBeNull();
-  expect(ombor({ NODE_ENV: "development" })).toBeNull();
-  expect(ombor({ REYTING_XOTIRA: "1", NODE_ENV: "production" })).toBeNull();
-  expect(ombor({ REYTING_XOTIRA: "1", NODE_ENV: "development", VERCEL: "1" })).toBeNull();
+  expect(ombor({ ...YOQ, REYTING_XOTIRA: "1", NODE_ENV: "development" })).not.toBeNull();
+  expect(ombor({ ...YOQ, NODE_ENV: "development" })).toBeNull();
+  expect(ombor({ ...YOQ, REYTING_XOTIRA: "1", NODE_ENV: "production" })).toBeNull();
+  expect(ombor({ ...YOQ, REYTING_XOTIRA: "1", NODE_ENV: "development", VERCEL: "1" })).toBeNull();
 });
 
 test("Redis buyruqlari REST ko‘rinishida ketadi", async () => {

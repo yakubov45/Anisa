@@ -853,6 +853,12 @@ button.uy:not(:disabled) .uy-tana {
   box-shadow: 0 0 0 3px var(--lojuvard);
 }
 
+.variantlar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
 /* ---------- Varaq ---------- */
 
 .varaq {
@@ -1205,6 +1211,161 @@ button.uy:not(:disabled) .uy-tana {
   }
   .varaq .tugma {
     min-height: 50px;
+  }
+}
+
+/*
+ * Brauzer paneli joy olib, ekran juda past qolganda: raqamlar ikki qatorga tushadi, bo‘shagan joy rasmga beriladi.
+ * Aks holda sanaladigan olmalar ko‘rinmas darajada kichrayib ketadi.
+ */
+@media (max-height: 629px) and (max-width: 1023px) {
+  .mashq {
+    --raqam-boy: 48px;
+    --varaq-boy: 150px;
+    --varaq-togri: 150px;
+    --uy-tana: 131px;
+    --katak-boy: 54px;
+    --patnis: 80px;
+  }
+  .mashq .tenglama {
+    min-height: 58px;
+    padding-top: 4px;
+  }
+  .variantlar[data-qisqa] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .varaq.varaq {
+    gap: 4px;
+    padding: 5px 14px 8px;
+  }
+  .varaq .tugma {
+    min-height: 44px;
+  }
+  .varaq.varaq h2 {
+    font-size: 18px;
+  }
+  .varaq p {
+    margin-top: 2px;
+    font-size: 15px;
+    line-height: 1.25;
+  }
+  .varaq .ogohlantirish {
+    padding: 6px 12px;
+    border-radius: 14px;
+  }
+  .varaq.varaq--togri .varaq-rasm,
+  .varaq--togri .varaq-rasm img {
+    width: 56px;
+  }
+  .varaq--togri .varaq-rasm img {
+    margin-left: 0;
+  }
+  .varaq .yorliq {
+    padding: 3px 12px 3px 8px;
+    font-size: 16px;
+  }
+  .klaviatura:not(.klaviatura--belgi) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px 6px;
+  }
+  .klaviatura.klaviatura--keng {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .klaviatura--keng .raqam {
+    grid-area: auto !important;
+  }
+  .klaviatura--keng[data-belgi="1"] .raqam--tasdiq {
+    grid-column: span 3 !important;
+  }
+  .klaviatura--keng[data-belgi="2"] .raqam--tasdiq {
+    grid-column: span 2 !important;
+  }
+  .klaviatura--belgi .raqam {
+    height: var(--raqam-boy);
+    font-size: 32px;
+  }
+  .korgazma {
+    margin-top: 8px;
+  }
+  .savol {
+    min-height: 48px;
+  }
+  .dars-ish h1 {
+    margin-top: 8px;
+    font-size: 21px;
+  }
+  .dars-gap > img {
+    display: none;
+  }
+  .dars-pufak {
+    border-radius: 20px;
+  }
+}
+/* Yonboshlatilgan telefon: chapda rasm, o‘ngda savol va raqamlar */
+@media (max-height: 520px) and (min-width: 560px) and (max-width: 1023px) {
+  .mashq {
+    max-width: 960px;
+  }
+  .mashq-tepa {
+    flex-wrap: nowrap;
+    padding-top: 6px;
+  }
+  .mashq-nom {
+    flex: 0 1 180px;
+  }
+  .mashq-tepa .munchoqlar,
+  .dars-yol {
+    order: 0;
+    flex: 1;
+  }
+  .munchoq {
+    width: 24px;
+    height: 24px;
+  }
+  .mashq-ish {
+    flex-direction: row;
+  }
+  .mashq-chap,
+  .mashq-ong {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 0;
+  }
+  .korgazma {
+    flex: 1;
+    height: auto;
+    margin: 8px 0 12px 16px;
+  }
+  .mashq-past {
+    padding-bottom: 12px;
+  }
+  .varaq {
+    inset: auto 0 0 auto;
+    width: 50%;
+    max-width: 480px;
+    max-height: calc(100% - 64px);
+    margin: 0;
+    overflow-y: auto;
+    border-bottom-right-radius: 0;
+  }
+  .varaq-rasm {
+    display: none;
+  }
+  .dars-ish {
+    display: grid;
+    grid-template: "rasm sarlavha" auto "rasm past" 1fr / minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .dars-ish h1 {
+    grid-area: sarlavha;
+  }
+  .dars-karta {
+    grid-area: rasm;
+    margin-block: 8px 12px;
+  }
+  .dars-past {
+    grid-area: past;
+    align-self: end;
   }
 }
 
@@ -1744,5 +1905,50 @@ button.uy:not(:disabled) .uy-tana {
   ::view-transition-new(.ekran-orqaga),
   ::view-transition-old(.ekran-orqaga) {
     --siljish: 0px;
+  }
+}
+
+/*
+ * Eski telefonlar (iOS 15, Chrome 104 va undan eski) cqi va dvh birliklarini bilmaydi.
+ * U yerda o‘lcham umuman qo‘yilmay, rasm yo ulkan bo‘lib ketardi, yo ko‘rinmasdi.
+ */
+@supports not (width: 1cqi) {
+  .olmalar {
+    --kattalik: 19px;
+  }
+  .qutilar {
+    --kattalik: 46px;
+  }
+  .qutilar[data-uchta] {
+    --kattalik: 32px;
+  }
+  .savat-uyum {
+    --kattalik: min(40px, (43vw - 40px) / var(--eng-ustun));
+  }
+  .uy-olma {
+    font-size: 14px;
+  }
+  .ifoda-ichi {
+    font-size: min(var(--harf), (86vw - var(--joy)) / var(--em));
+  }
+  .tenglama-ichi {
+    --harf: min(var(--misol), (90vw - var(--joy)) / var(--em));
+  }
+  .ustun {
+    --xona: min(44px, 74vw / var(--ustunlar));
+    --boy: min(34px, 130px / var(--qatorlar));
+  }
+  .mashq-nom h1 {
+    font-size: 15px;
+  }
+}
+@supports not (height: 1dvh) {
+  .mashq {
+    min-height: 100vh;
+  }
+  @media (max-width: 1023px) {
+    .mashq {
+      height: 100vh;
+    }
   }
 }

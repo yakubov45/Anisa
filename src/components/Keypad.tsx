@@ -114,7 +114,7 @@ export function Klaviatura(props: Yangi) {
     );
   const joylar = [joy("4", "2"), joy("4", "3"), joy("1", "4")];
   return (
-    <div className="klaviatura klaviatura--keng" role="group" aria-label="Raqamlar">
+    <div className="klaviatura klaviatura--keng" data-belgi={n} role="group" aria-label="Raqamlar">
       {RAQAMLAR.map((k, i) => raqam(k, joy(String(1 + (i % 3)), String(1 + Math.floor(i / 3)))))}
       {ochir(joy("4", "1"))}
       {extras.map((e, i) => raqam(EXTRA[e].key, joylar[i], "raqam--belgi", EXTRA[e].yozuv, EXTRA[e].name))}

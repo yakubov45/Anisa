@@ -58,6 +58,7 @@ const joy = globalThis as { __reyting?: Map<string, string> };
  * REYTING_XOTIRA=1 faqat sinov uchun: tayyor saytda va Vercel ichida hech qachon ishlamaydi.
  */
 export function ombor(env: Muhit = process.env): Ombor | null {
+  if (env.NEXT_PUBLIC_REYTING !== "1") return null;
   const url = env.KV_REST_API_URL || env.UPSTASH_REDIS_REST_URL;
   const token = env.KV_REST_API_TOKEN || env.UPSTASH_REDIS_REST_TOKEN;
   if (url && token) return redis(url, token);

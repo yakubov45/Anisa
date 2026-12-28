@@ -225,7 +225,7 @@ function Misol({ p, yordamsiz, holat, bitdi, maslahat, extras: hammasi, onAnswer
       past={
         variantlar ? (
           <div className="flex flex-col gap-4">
-            <div className="grid grid-cols-2 gap-3">
+            <div className="variantlar" data-qisqa={variantlar.every((c) => c.length < 4) ? "" : undefined}>
               {variantlar.map((c) => (
                 <button key={c} type="button" data-variant={c} aria-pressed={value === c} className="raqam bosiladi" onClick={() => setValue(c)}>
                   <Son of={c} />

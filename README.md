@@ -45,8 +45,9 @@ Keyin `npm run sozlar` ni ishga tushiring: takror, bo‘sh maydon, urg‘u va lo
 
 “Kim qayerga yetdi” ro‘yxati (`/reyting`). Unda faqat o‘zi “Qo‘shilaman” degan bola ko‘rinadi: taxallusi, rasmi, sinfi, yulduzlari va uchala fanda yetgan joyi. Familiya so‘ralmaydi, xatolar yuborilmaydi, istagan payt chiqib ketsa bo‘ladi.
 
+- **Hozir to‘xtatilgan.** Qaytarish uchun Vercel’da `NEXT_PUBLIC_REYTING=1` o‘zgaruvchisini qo‘shib, saytni qayta chiqaring. Kompyuterda ham shu o‘zgaruvchi kerak.
 - Baza ulanmaguncha reyting o‘chiq: menyuda ko‘rinmaydi, sahifasi ham ochilmaydi. Yoqish uchun Vercel’da Upstash Redis bazasini shu loyihaga ulab, saytni qayta chiqaring (`KV_REST_API_URL` va `KV_REST_API_TOKEN` o‘zi qo‘shiladi).
-- Kompyuterda sinash: `REYTING_XOTIRA=1 npx next dev -p 3207`. Yozuvlar xotirada turadi, to‘xtatilsa o‘chadi.
+- Kompyuterda sinash: `NEXT_PUBLIC_REYTING=1 REYTING_XOTIRA=1 npx next dev -p 3207`. Yozuvlar xotirada turadi, to‘xtatilsa o‘chadi.
 - Qo‘pol taxallusni o‘chirish: Upstash konsolida `HGETALL reyting` bilan qatorning raqamini topib, `HDEL reyting <raqam>` yozing. So‘zni butunlay taqiqlash: `src/lib/reyting-sozlar.ts`.
 
 ## O‘zbekcha ovoz qo‘shish

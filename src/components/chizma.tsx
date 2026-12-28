@@ -59,21 +59,22 @@ const EN_BOY = { onlik: 2.7 } as Record<string, number>;
 const SHAR = "🔵";
 const suret = (item: string) => (item === SHAR ? rasmUrl(SHAR) : rasm(item in BUYUM_RASMI ? BUYUM_RASMI[item as keyof typeof BUYUM_RASMI] : item));
 
-/** Narsalarni to‘rtburchakka eng yirik holda joylaydi: 5 talik qatorlar, sanash oson bo‘lsin */
-function Uyum({ t, x, y, en, boy, eng = 34 }: { t: (Omit<Toplam, "item"> & { item: string })[]; x: number; y: number; en: number; boy: number; eng?: number }) {
-  const g = 3;
+/** Narsalarni to‘rtburchakka eng yirik holda joylaydi: 5 talik qatorlar, sanash oson bo‘lsin. juft: qatorda ikkita beshlik */
+function Uyum({ t, x, y, en, boy, eng = 34, juft, g = 3 }: { t: (Omit<Toplam, "item"> & { item: string })[]; x: number; y: number; en: number; boy: number; eng?: number; juft?: boolean; g?: number }) {
   const joyla = (s: number) => {
     let past = 0;
     const joy: { item: string; x: number; y: number; w: number; xira: boolean }[] = [];
+    const ora = juft ? 10 : 0;
     for (const { item, n, xira = 0 } of t) {
       const w = s * (EN_BOY[item] ?? 1);
-      const sig = Math.floor((en + g) / (w + g));
+      const sig = Math.floor((en - ora + g) / (w + g));
+      if (juft && sig < 10) return null;
       if (!sig && n) return null;
-      const ustun = Math.min(sig, item === "onlik" ? 5 : n > 6 || n === 5 ? 5 : n > 4 ? 3 : n);
+      const ustun = juft ? 10 : Math.min(sig, item === "onlik" ? 5 : n > 6 || n === 5 ? 5 : n > 4 ? 3 : n);
       for (const i of nta(n)) {
         const qator = Math.floor(i / ustun);
         const shu = Math.min(ustun, n - qator * ustun);
-        joy.push({ item, w, x: x + en / 2 - (shu * (w + g) - g) / 2 + (i % ustun) * (w + g), y: past + qator * (s + g), xira: i >= n - xira });
+        joy.push({ item, w, x: x + en / 2 - ((juft ? ustun : shu) * (w + g) - g + ora) / 2 + (i % ustun) * (w + g) + (i % ustun > 4 ? ora : 0), y: past + qator * (s + g), xira: i >= n - xira });
       }
       past += Math.ceil(n / Math.max(1, ustun)) * (s + g);
     }
@@ -81,11 +82,24 @@ function Uyum({ t, x, y, en, boy, eng = 34 }: { t: (Omit<Toplam, "item"> & { ite
   };
   let s = eng;
   let j = joyla(s);
-  while (!j && s > 5) j = joyla((s -= 0.5));
+  // Joy qancha tor bo‘lmasin, hammasi chiziladi: yo‘qolib qolgan olma — noto‘g‘ri misol
+  while (!j && s > 1) j = joyla((s -= 0.5));
   return j && j.joy.map((o, i) => <image key={i} href={suret(o.item)} x={o.x} y={y + (boy - j.boyi) / 2 + o.y} width={o.w} height={s} opacity={o.xira ? 0.25 : 1} />);
 }
 
+/** Olma 20 tadan oshsa, o‘ntadan qutiga solinadi: mayda bo‘lib ketmaydi, sanash ham oson */
+const qutila = (t: Toplam[]): Toplam[] => t.flatMap((x) => (x.item === "olma" && x.n > 20 && !x.xira ? [{ item: "onlik" as const, n: Math.floor(x.n / 10) }, { item: "olma" as const, n: x.n % 10 }] : [x]));
+
 export const ToplamRasm = ({ v }: { v: Of<"toplam"> }) => {
+  // Ko‘p narsa: har qatorda 10 tadan, o‘rtasi ochiq
+  if (v.narsa.n > 20) {
+    const boy = Math.min(172, Math.ceil(v.narsa.n / 10) * 29 + 4);
+    return (
+      <Chizma boy={boy} en={290} nom={`${v.narsa.n} ta`}>
+        <Uyum t={[v.narsa]} x={0} y={2} en={290} boy={boy - 4} eng={26} juft />
+      </Chizma>
+    );
+  }
   const qator = Math.ceil(v.narsa.n / 5);
   // Bitta quti 10 ta olmaning qatoridek keng: ichidagilari sanaladi
   const eng = v.narsa.item === "onlik" && v.narsa.n === 1 ? 85 : 48;
@@ -97,12 +111,21 @@ export const ToplamRasm = ({ v }: { v: Of<"toplam"> }) => {
   );
 };
 
-/** Teng guruhlar. Qatorda ko‘pi bilan 5 ta, ortib qolgani o‘ngda punktir ichida */
+/** Teng guruhlar. 4 tadan oshsa, har qatorda 3 tadan, ortib qolgani o‘ngda punktir ichida */
 export function Guruh({ v }: { v: Of<"guruh"> }) {
   const [H, g] = [166, 7];
-  const yonda = v.yon?.reduce((n, t) => n + t.n, 0) ?? 0;
-  const yonEn = v.yon ? (yonda > 4 || v.yon.some((t) => t.item === "onlik" && t.n) ? 88 : 62) : 0;
-  const ustun = v.soni <= 4 ? v.soni : Math.ceil(v.soni / 2);
+  // Bola ulashayotganda qutilar o‘z holicha: ochilgan quti qaytib yopilib qolmaydi
+  const yon = v.yon?.some((t) => t.item === "onlik") ? v.yon : v.yon && qutila(v.yon);
+  const yonda = yon?.reduce((n, t) => n + t.n, 0) ?? 0;
+  const qutida = yon?.reduce((n, t) => n + (t.item === "onlik" ? t.n : 0), 0) ?? 0;
+  // Yonida narsa ko‘p bo‘lsa, unga ko‘proq joy: guruhlar hali bo‘sh bo‘lsa, yarmigacha
+  const bosh = v.ichida.every((t) => !t.n);
+  // Bola qutini ochilmagan holda sanaydi: ichida nechta ekani yozib qo‘yiladi
+  const izoh = yon !== v.yon && yon!.length > v.yon!.length ? 24 : 0;
+  const yonEn = yon ? (qutida > 4 || yonda > 20 ? (bosh ? 170 : qutida > 4 ? 128 : 106) : izoh ? 106 : yonda > 4 || qutida ? 88 : 62) : 0;
+  const ustun = v.soni <= 4 ? v.soni : 3;
+  // Guruh ko‘p: orasi zichlashadi, narsalar yirikroq turadi
+  const chet = v.soni > 6 ? 4 : 7;
   const qator = Math.ceil(v.soni / ustun);
   const w = Math.min(150, (W - (yonEn && yonEn + g) - g * (ustun - 1)) / ustun);
   const h = (H - g * (qator - 1)) / qator;
@@ -115,14 +138,15 @@ export function Guruh({ v }: { v: Of<"guruh"> }) {
         return (
           <g key={i}>
             <rect x={x + 2} y={y} width={w - 4} height={h} rx={14} fill="var(--fon-osmon)" {...nurli(v.glow === "ichida")} />
-            <Uyum t={v.ichida} x={x + 7} y={y + 6} en={w - 14} boy={h - 12} eng={36} />
+            <Uyum t={v.ichida} x={x + chet} y={y + chet - 1} en={w - 2 * chet} boy={h - 2 * chet + 2} eng={36} g={v.soni > 6 ? 1.5 : 3} />
           </g>
         );
       })}
-      {v.yon && (
+      {yon && (
         <>
-          <rect x={W - chap - yonEn + 2} y={2} width={yonEn - 4} height={H} rx={14} fill={v.glow === "yon" ? "var(--ogoh)" : "none"} stroke={v.glow === "yon" ? "var(--tilla)" : "var(--ikkinchi-lab)"} strokeWidth={3} strokeDasharray="7 6" />
-          <Uyum t={v.yon} x={W - chap - yonEn + 7} y={8} en={yonEn - 14} boy={H - 12} eng={36} />
+          <rect x={W - chap - yonEn + 2} y={2} width={yonEn - 4} height={H - izoh} rx={14} fill={v.glow === "yon" ? "var(--ogoh)" : "none"} stroke={v.glow === "yon" ? "var(--tilla)" : "var(--ikkinchi-lab)"} strokeWidth={3} strokeDasharray="7 6" />
+          <Uyum t={yon} x={W - chap - yonEn + 7} y={8} en={yonEn - 14} boy={H - izoh - 12} eng={36} />
+          {izoh > 0 && <Yozuv x={W - chap - yonEn / 2} y={H - 7} of="1 quti = 10" katta={17} en={yonEn - 4} rang="var(--siyoh-och)" />}
         </>
       )}
     </Chizma>

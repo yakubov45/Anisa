@@ -5,6 +5,9 @@ import { langByCode, langs } from "@/lang";
 import { topicById, topics } from "./topics";
 import { yulduzSoni } from "./yol";
 
+/** Reyting vaqtincha to‘xtatilgan. Qaytarish: NEXT_PUBLIC_REYTING=1 qo‘yib, saytni qayta chiqarish kifoya */
+export const REYTING_YOQ = process.env.NEXT_PUBLIC_REYTING === "1";
+
 /** Profil rasmlari va sinflar. Server boshqasini qabul qilmaydi */
 export const AVATARLAR = [
   ["🦊", "Tulki"],

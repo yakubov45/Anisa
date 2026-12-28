@@ -38,7 +38,7 @@ function xatolar(s: Son): Mistake[] {
   const dilda = Math.floor((o * b) / 10);
   const qayta = (n: number, marta: number, yana: string) => qadam("yana bir marta", yana, n, "Avval o‘nliklarni, keyin birliklarni hisobla.", lenta(a, b, "?"), marta < b ? [a * marta, "+", a, "=", "□"] : [a * marta, "−", a, "=", "□"]);
   return [
-    xato("qoshgan", a + b, "Ko‘paytirish o‘rniga qo‘shibmiz.", `Nuqta — ko‘paytirish belgisi. ${a} ga ${b} ni qo‘shmaymiz. ${a} dan ${b} marta olamiz.`, teng(a + b, [1]), guruh(a, b), birlik),
+    xato("qoshgan", a + b, "Ko‘paytirish o‘rniga qo‘shibmiz.", `Nuqta — ko‘paytirish belgisi. ${a} ga ${b} ni qo‘shmaymiz. ${a} dan ${b} marta olamiz.`, teng(a + b, [1]), b <= 4 && a < 60 ? guruh(a, b) : lenta(a, b, "?"), birlik),
     xato("bir-qismi", o * b, "O‘nliklar qolib ketibdi.", `${o} · ${b} = ${o * b}. Bu faqat birliklar. ${t} ni ham ${b} marta olamiz.`, teng(o * b, [0]), yuza(a, b, ["", String(o * b)], 0), onlik),
     xato("bir-qismi", t * b, "Birliklar qolib ketibdi.", `${t} · ${b} = ${t * b}. Bu faqat o‘nliklar. ${o} ni ham ${b} marta olamiz.`, teng(t * b, [0]), yuza(a, b, [String(t * b), ""], 1), birlik),
     xato("bittasi-kopaymagan", t + o * b, "O‘nliklar ham ko‘payadi.", `Har guruhda ${t} tadan bor. Guruhlar esa ${b} ta. ${t} ni bir marta emas, ${b} marta olamiz.`, teng(t + o * b, [4]), yuza(a, b, ["?", String(o * b)], 0), onlik),

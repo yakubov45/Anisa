@@ -27,7 +27,9 @@ export function holatlar(topicId: string, level: number): [string, Session][] {
       add(`qadam ${m.type}`, proceed(x, ctx));
     }
     // Tipik xatoga o‘xshamaydi: qadamlarga bo‘linadi, keyin yordam kuchayadi
-    let s = go(s0, /^[<=>]$/.test(p.answer) ? "?" : "9".repeat(Math.max(3, p.answer.length + (/\D/.test(p.answer) ? 2 : 0))));
+    let begona = "9".repeat(Math.max(3, p.answer.length + (/\D/.test(p.answer) ? 2 : 0)));
+    while (p.mistakes.some((m) => m.answer === begona)) begona += "9";
+    let s = go(s0, /^[<=>]$/.test(p.answer) ? "?" : begona);
     add("birlik", s);
     add("birlik xato", go(s, "987"));
     while (s.fix?.stage === "probe") s = add(`birlik ${s.fix.step}`, go(s, p.steps[s.fix.step].answer));

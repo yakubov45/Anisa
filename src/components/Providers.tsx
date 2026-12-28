@@ -2,6 +2,7 @@
 import { MotionConfig } from "framer-motion";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
+import { rasmlarniKuzat } from "@/lib/rasm-qayta";
 import { reytingniKuzat } from "@/lib/reyting-mijoz";
 import { useAppState, useProfile } from "@/lib/store";
 import { RestGate } from "./Bored";
@@ -19,6 +20,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
   }, [profile?.grade]);
   useEffect(preloadMomiq, []);
   useEffect(reytingniKuzat, []);
+  useEffect(rasmlarniKuzat, []);
   const lost = !!state && !profile && path !== "/profil";
   useEffect(() => {
     if (lost) router.replace("/profil");
