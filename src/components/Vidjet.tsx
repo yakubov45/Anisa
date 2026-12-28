@@ -52,7 +52,7 @@ function SavatVidjet({ it, shart, onChange, children }: Props<"basket">) {
   ));
   return children(
     <div ref={savat} className="savatlar" data-vidjet="savat">
-      <Savat n={5} shart={shart}>
+      <Savat n={it.have + it.spare} shart={shart} yigiladi>
         {bor}
         {yangi}
       </Savat>

@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { useEffect, useId, useState } from "react";
+import { BUYUM_RASMI } from "@/lib/buyum";
 import type { ItemKind, Visual } from "@/lib/types";
 import { sfx } from "@/lib/sfx";
 import { rasm, rasmBor, Uylar } from "./qismlar";
@@ -10,30 +11,35 @@ type Of<K extends Visual["t"]> = Extract<Visual, { t: K }>;
 
 /* ---------- Buyumlar ---------- */
 
-/** Fayl nomi buyum nomidan boshqacha bo‘lsa */
-const FAYL: Partial<Record<ItemKind, string>> = { shar: "shar-anor" };
-
 export function Buyum({ kind, xira, son = 0, i }: { kind: ItemKind; xira?: boolean; son?: number; i?: number }) {
-  const nom = FAYL[kind] ?? kind;
+  const nom = BUYUM_RASMI[kind];
   return (
     <span className="buyum" data-i={i}>
       <span className="buyum" data-xira={xira ? "" : undefined}>
-        {rasmBor(nom) ? <img src={rasm(nom)} alt="" width={44} height={44} draggable={false} /> : <span className="rasm-yoq" />}
+        {rasmBor(nom) ? <img src={rasm(nom)} alt="" width={44} height={44} draggable={false} data-shar={kind === "shar" ? "" : undefined} /> : <span className="rasm-yoq" />}
       </span>
       {son > 0 && <span className="buyum-son">{son}</span>}
     </span>
   );
 }
 
-/** Buyumlar turadigan idish. Savat rasmi hali yo‘q, joyi bo‘sh */
-/** n: shu savatdagi soni. katta: yonidagi savat bilan bir xil kattalik uchun eng katta soni */
-export const Savat = ({ n, katta = n, nur, shart, children }: { n: number; katta?: number; nur?: boolean; shart?: string; children?: React.ReactNode }) => (
+/** Bir qatorda nechta narsa: 4 ta — ikkitadan, 6 ta — uchtadan, 10 ta — beshtadan. Shunday sanash oson */
+const qatorda = (n: number) => (n <= 3 ? Math.max(1, n) : n === 4 ? 2 : n <= 6 || n === 9 ? 3 : n <= 8 ? 4 : 5);
+
+/** Narsalar savat ustida to‘planib turadi. katta: yonidagi savatdagi soni ham hisobga olinadi, shunda narsalar bir xil kattalikda chiqadi. yigiladi: bola solib boradi, joylar siljimaydi */
+export const Savat = ({ n, katta = n, nur, shart, yigiladi, children }: { n: number; katta?: number; nur?: boolean; shart?: string; yigiladi?: boolean; children?: React.ReactNode }) => (
   <div className="savat" data-nur={nur ? "" : undefined}>
     {shart && <p className="shart">{shart}</p>}
-    <div className="savat-ichi" style={{ "--qator": Math.min(5, Math.max(3, katta)), "--ustun": Math.min(5, n) } as React.CSSProperties}>
-      {children}
+    <div className="savat-ichi">
+      <div
+        className="savat-uyum"
+        data-yigiladi={yigiladi ? "" : undefined}
+        style={{ "--ustun": qatorda(n), "--eng-ustun": Math.max(2, qatorda(katta)), "--eng-qator": Math.ceil(katta / qatorda(katta)) } as React.CSSProperties}
+      >
+        {children}
+      </div>
     </div>
-    {rasmBor("savat") ? <img src={rasm("savat")} alt="" className="savat-rasm" /> : <span className="savat-joy" />}
+    {rasmBor("savat") ? <img src={rasm("savat")} alt="" width={384} height={144} className="savat-rasm" /> : <span className="savat-joy" />}
   </div>
 );
 

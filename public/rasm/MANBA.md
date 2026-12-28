@@ -6,6 +6,7 @@ Hamma rasm sayt ichida turadi, internetdan yuklanmaydi.
 | --- | --- | --- |
 | `belgi/` | Microsoft Fluent Emoji (3D), `@lobehub/fluent-emoji-3d` to‘plami | MIT |
 | `momiq/`, `bezak/` | O‘sha to‘plam rasmlaridan yig‘ilgan va qayta bo‘yalgan | MIT |
+| `../rasmlar/` dagi `konfet`, `nok`, `gilos`, `savat` | O‘sha to‘plamdan. Gilos bittalik qilib kesilgan, savat bandisiz va kengroq | MIT |
 | `fon/` | Kenney, "Background Elements Redux" (kenney.nl) | CC0, shartsiz |
 
 ## Fluent Emoji litsenziyasi

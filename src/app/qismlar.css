@@ -330,7 +330,7 @@
   container-type: inline-size;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 4px;
   min-width: 0;
   min-height: 150px;
   padding: 12px 10px;
@@ -341,12 +341,30 @@
   box-shadow: 0 0 0 4px var(--tilla);
 }
 .savat-ichi {
-  --kattalik: min(44px, (100cqi - 17px) / var(--qator, 5));
+  container-type: size;
   flex: 1;
-  display: grid;
-  grid-template-columns: repeat(var(--ustun, 5), var(--kattalik));
-  gap: 8px 4px;
-  place-content: center;
+  min-height: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+/* Pastdan yuqoriga to‘planadi. Kattaligi bo‘sh joyga qarab: eni ham, bo‘yi ham sig‘adi */
+.savat-uyum {
+  --kattalik: min(var(--buyum, 52px), (100cqi - (var(--eng-ustun) - 1) * 4px) / var(--eng-ustun), (100cqb - (var(--eng-qator) - 1) * 4px) / var(--eng-qator));
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  gap: 4px;
+  /* +1px: yaxlitlash sabab oxirgisi keyingi qatorga tushib ketmasin */
+  width: calc(var(--ustun) * (var(--kattalik) + 4px) - 3px);
+}
+.savat-uyum[data-yigiladi] {
+  justify-content: flex-start;
+}
+.savat .savat-uyum > * {
+  flex: none;
+  width: var(--kattalik);
+  height: var(--kattalik);
 }
 .savat-joy {
   height: 34px;
@@ -354,7 +372,11 @@
   background: var(--bosh-joy);
 }
 .savat-rasm {
-  height: 34px;
+  flex: none;
+  align-self: center;
+  width: auto;
+  max-width: 100%;
+  height: var(--savat-boy, 50px);
   object-fit: contain;
 }
 .buyum {
@@ -366,9 +388,15 @@
   aspect-ratio: 1;
 }
 .buyum img {
-  max-width: 100%;
-  max-height: 100%;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
+}
+/* Shar ipi uzun: o‘zi yirikroq ko‘rinsin, ipining oxiri kesiladi */
+.buyum img[data-shar] {
+  width: 76%;
+  object-fit: cover;
+  object-position: 50% 0;
 }
 .buyum[data-xira] {
   opacity: 0.35;
@@ -828,6 +856,7 @@ button.uy:not(:disabled) .uy-tana {
     --raqam-oraliq: 8px;
     --katak-boy: 60px;
     --quti-katta: 104px;
+    --savat-boy: 40px;
     --varaq-boy: 216px;
     --varaq-togri: 222px;
   }
@@ -896,6 +925,8 @@ button.uy:not(:disabled) .uy-tana {
     --olma: 44px;
     --quti: 116px;
     --quti-katta: 236px;
+    --buyum: 84px;
+    --savat-boy: 116px;
     --katak-boy: 82px;
     --raqam-boy: 74px;
     --raqam-harf: 31px;
