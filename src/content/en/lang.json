@@ -1,0 +1,11 @@
+{
+  "code": "en",
+  "name": "Ingliz tili",
+  "short": "ingliz",
+  "pic": "🎡",
+  "voices": ["en-US", "en-GB"],
+  "keyboard": ["q","w","e","r","t","y","u","i","o","p","a","s","d","f","g","h","j","k","l","z","x","c","v","b","n","m"],
+  "numbers": ["one","two","three","four","five","six","seven","eight","nine","ten"],
+  "helpers": ["a","an","the","is","am","are","i","you","he","she","it","we","they","me","my","your","his","her","our","their","this","that","these","there","here","and","but","or","not","in","on","at","to","of","for","with","off","have","has","can","one","two","now","new","big","late","oh","more","story","secret","ball","moon","get","no","who","what","where","from","says","was","were","will","may","let","did","had","then","out","into","by","dear","orange","gold","thirty","tv","way","dollar","each","half","end","uzbekistan","uzbek","russian","latin","mars","darwin","cola","plastic","dinosaur","diamond","helmet","midnight","noon","nobody","lot","quite","really","against","well","tree","lesson","animal","little","homework","letter","bird","game","high","song","sky","wall","floor","dark","star","after","back","sun","flower","river","coat","hand","next","ready","sweet","grass","mountain","lake","ear","strong","forest","clever","leg","sea","tooth","side","missing","joke","last","singer"],
+  "forms": { "teeth": "tooth", "came": "come", "gave": "give", "took": "take", "told": "tell", "paid": "pay", "found": "find", "wrote": "write", "saw": "see", "made": "make", "lost": "lose", "won": "win", "went": "go", "better": "good", "biggest": "big", "lower": "low", "lies": "truth", "dirtier": "dirty" }
+}

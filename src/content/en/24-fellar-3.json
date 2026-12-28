@@ -1,0 +1,79 @@
+{
+  "id": "fellar-3",
+  "level": "B1",
+  "order": 24,
+  "title": "Muhim fe’llar: odamlar orasida",
+  "pic": "🗣️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "accept", "ipa": "əkˈsept", "pos": "v", "uz": "qabul qilmoq", "ex": "I *accept* your gift, thank you.", "exUz": "Sovg‘angni qabul qilaman, rahmat.", "pic": "✅"},
+        {"w": "refuse", "ipa": "rɪˈfjuːz", "pos": "v", "uz": "rad etmoq", "ex": "They *refuse* to pay the bill.", "exUz": "Ular hisobni to‘lashni rad etishadi.", "pic": "🙅", "near": ["decline", "reject"]},
+        {"w": "admit", "ipa": "ədˈmɪt", "pos": "v", "uz": "tan olmoq", "ex": "I *admit* it was my mistake.", "exUz": "Bu mening xatoim ekanini tan olaman."},
+        {"w": "avoid", "ipa": "əˈvɔɪd", "pos": "v", "uz": "qochmoq, chetlab o‘tmoq", "ex": "*Avoid* this road, it is dangerous.", "exUz": "Bu yo‘ldan qoch, u xavfli."},
+        {"w": "afford", "ipa": "əˈfɔːd", "pos": "v", "uz": "qurbi yetmoq (moliyaviy)", "ex": "We can not *afford* this car.", "exUz": "Bu mashinaga qurbimiz yetmaydi."},
+        {"w": "allow", "ipa": "əˈlaʊ", "pos": "v", "uz": "ruxsat bermoq", "ex": "My parents *allow* me to play here.", "exUz": "Ota-onam bu yerda o‘ynashimga ruxsat beradi.", "near": ["enable"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "announce", "ipa": "əˈnaʊns", "pos": "v", "uz": "e’lon qilmoq", "ex": "They *announce* the winner today.", "exUz": "Bugun g‘olibni e’lon qilishadi.", "pic": "📣"},
+        {"w": "apologize", "ipa": "əˈpɒlədʒaɪz", "pos": "v", "uz": "uzr so‘ramoq", "ex": "I *apologize* for my mistake.", "exUz": "Xatom uchun uzr so‘rayman.", "pic": "🙇"},
+        {"w": "argue", "ipa": "ˈɑːɡjuː", "pos": "v", "uz": "bahslashmoq", "ex": "Do not *argue* with your brother.", "exUz": "Ukang bilan bahslashma."},
+        {"w": "arrange", "ipa": "əˈreɪndʒ", "pos": "v", "uz": "tashkil qilmoq, tartibga solmoq", "ex": "I will *arrange* a meeting for you.", "exUz": "Men sen uchun uchrashuv tashkil qilaman.", "near": ["establish", "organize"]},
+        {"w": "attend", "ipa": "əˈtend", "pos": "v", "uz": "qatnashmoq", "ex": "We *attend* the same school.", "exUz": "Biz bitta maktabga qatnaymiz.", "near": ["join", "participate"]},
+        {"w": "attract", "ipa": "əˈtrækt", "pos": "v", "uz": "jalb qilmoq", "ex": "Flowers *attract* bees.", "exUz": "Gullar asalarilarni jalb qiladi.", "pic": "🧲"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "belong", "ipa": "bɪˈlɒŋ", "pos": "v", "uz": "tegishli bo‘lmoq", "ex": "These books *belong* to me.", "exUz": "Bu kitoblar menga tegishli."},
+        {"w": "blame", "ipa": "bleɪm", "pos": "v", "uz": "ayblamoq", "ex": "Do not *blame* your sister.", "exUz": "Singlingni ayblama.", "pic": "👉😠"},
+        {"w": "celebrate", "ipa": "ˈselɪbreɪt", "pos": "v", "uz": "nishonlamoq", "ex": "We *celebrate* my birthday today.", "exUz": "Bugun tug‘ilgan kunimni nishonlaymiz.", "pic": "🎉"},
+        {"w": "compare", "ipa": "kəmˈpeə", "pos": "v", "uz": "taqqoslamoq", "ex": "*Compare* these two pictures.", "exUz": "Bu ikki rasmni taqqosla.", "pic": "⚖️"},
+        {"w": "compete", "ipa": "kəmˈpiːt", "pos": "v", "uz": "raqobatlashmoq", "ex": "Ten teams *compete* for the prize.", "exUz": "Sovrin uchun o‘nta jamoa raqobatlashadi.", "pic": "🏃‍♂️🏃‍♀️"},
+        {"w": "complain", "ipa": "kəmˈpleɪn", "pos": "v", "uz": "shikoyat qilmoq", "ex": "They *complain* about the food.", "exUz": "Ular ovqatdan shikoyat qilishadi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "convince", "ipa": "kənˈvɪns", "pos": "v", "uz": "ishontirmoq", "ex": "I can *convince* my father.", "exUz": "Men otamni ishontira olaman.", "near": ["assure", "persuade"]},
+        {"w": "deliver", "ipa": "dɪˈlɪvə", "pos": "v", "uz": "yetkazib bermoq", "ex": "They *deliver* pizza in ten minutes.", "exUz": "Ular pitsani o‘n daqiqada yetkazib beradi.", "pic": "🛵"},
+        {"w": "discuss", "ipa": "dɪˈskʌs", "pos": "v", "uz": "muhokama qilmoq", "ex": "Let us *discuss* this problem.", "exUz": "Keling, bu muammoni muhokama qilamiz."},
+        {"w": "encourage", "ipa": "ɪnˈkʌrɪdʒ", "pos": "v", "uz": "ruhlantirmoq, rag‘batlantirmoq", "ex": "My parents *encourage* me to read.", "exUz": "Ota-onam meni o‘qishga ruhlantiradi.", "pic": "💪😊", "near": ["inspire", "motivate", "stimulate"]},
+        {"w": "express", "ipa": "ɪkˈspres", "pos": "v", "uz": "ifodalamoq", "ex": "Songs *express* our emotions.", "exUz": "Qo‘shiqlar hissiyotimizni ifodalaydi."},
+        {"w": "forgive", "ipa": "fəˈɡɪv", "pos": "v", "uz": "kechirmoq", "ex": "Please *forgive* me, my friend.", "exUz": "Kechir meni, do‘stim."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "influence", "ipa": "ˈɪnfluəns", "pos": "v", "uz": "ta’sir qilmoq", "ex": "Friends *influence* our habits.", "exUz": "Do‘stlar odatlarimizga ta’sir qiladi."},
+        {"w": "inform", "ipa": "ɪnˈfɔːm", "pos": "v", "uz": "xabardor qilmoq", "ex": "Please *inform* your parents.", "exUz": "Iltimos, ota-onangni xabardor qil."},
+        {"w": "insist", "ipa": "ɪnˈsɪst", "pos": "v", "uz": "qat’iy talab qilmoq", "ex": "I *insist* on a clear answer.", "exUz": "Men aniq javobni qat’iy talab qilaman."},
+        {"w": "introduce", "ipa": "ˌɪntrəˈdjuːs", "pos": "v", "uz": "tanishtirmoq, joriy qilmoq", "ex": "Let me *introduce* my friend.", "exUz": "Do‘stimni tanishtirishga ijozat bering.", "pic": "🧑‍🤝‍🧑"},
+        {"w": "involve", "ipa": "ɪnˈvɒlv", "pos": "v", "uz": "jalb qilmoq, o‘z ichiga olmoq", "ex": "We *involve* all the children.", "exUz": "Biz hamma bolani jalb qilamiz.", "near": ["contain", "include", "incorporate", "integrate"]},
+        {"w": "join", "ipa": "dʒɔɪn", "pos": "v", "uz": "qo‘shilmoq", "ex": "Come and *join* our game!", "exUz": "Kel, o‘yinimizga qo‘shil!", "near": ["attend", "participate"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "mention", "ipa": "ˈmenʃn", "pos": "v", "uz": "eslatib o‘tmoq", "ex": "Do not *mention* the party to her.", "exUz": "Unga ziyofatni eslatib qo‘yma."},
+        {"w": "offer", "ipa": "ˈɒfə", "pos": "v", "uz": "taklif qilmoq", "ex": "They *offer* us free tea.", "exUz": "Ular bizga bepul choy taklif qilishadi.", "near": ["propose", "suggest"]},
+        {"w": "order", "ipa": "ˈɔːdə", "pos": "v", "uz": "buyurtma bermoq, buyurmoq", "ex": "I want to *order* a pizza.", "exUz": "Men pitsa buyurtma qilmoqchiman.", "pic": "🍽️📝"},
+        {"w": "organize", "ipa": "ˈɔːɡənaɪz", "pos": "v", "uz": "tashkil qilmoq", "ex": "We *organize* a party for Tom.", "exUz": "Biz Tom uchun ziyofat tashkil qilamiz.", "near": ["arrange", "establish"]},
+        {"w": "participate", "ipa": "pɑːˈtɪsɪpeɪt", "pos": "v", "uz": "ishtirok etmoq", "ex": "All students can *participate*.", "exUz": "Hamma o‘quvchi ishtirok etishi mumkin.", "near": ["attend", "join"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "persuade", "ipa": "pəˈsweɪd", "pos": "v", "uz": "ko‘ndirmoq", "ex": "*Persuade* him to stay with us.", "exUz": "Uni biz bilan qolishga ko‘ndir.", "near": ["assure", "convince"]},
+        {"w": "recommend", "ipa": "ˌrekəˈmend", "pos": "v", "uz": "tavsiya qilmoq", "ex": "I *recommend* this book to you.", "exUz": "Senga bu kitobni tavsiya qilaman.", "pic": "👍📖"},
+        {"w": "remind", "ipa": "rɪˈmaɪnd", "pos": "v", "uz": "eslatmoq", "ex": "*Remind* me about the meeting.", "exUz": "Menga uchrashuvni eslat.", "pic": "🔔"},
+        {"w": "reply", "ipa": "rɪˈplaɪ", "pos": "v", "uz": "javob qaytarmoq", "ex": "I *reply* to every message.", "exUz": "Men har bir xabarga javob qaytaraman.", "pic": "↩️", "near": ["answer", "react", "respond"]},
+        {"w": "report", "ipa": "rɪˈpɔːt", "pos": "v", "uz": "xabar bermoq, hisobot bermoq", "ex": "You must *report* the problem.", "exUz": "Muammo haqida xabar berishing shart.", "pic": "📋"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "respond", "ipa": "rɪˈspɒnd", "pos": "v", "uz": "munosabat bildirmoq, javob bermoq", "ex": "They *respond* very quickly.", "exUz": "Ular juda tez javob berishadi.", "near": ["answer", "react", "reply"]},
+        {"w": "serve", "ipa": "sɜːv", "pos": "v", "uz": "xizmat ko‘rsatmoq", "ex": "They *serve* breakfast at eight.", "exUz": "Nonushtani soat sakkizda berishadi (xizmat ko‘rsatishadi).", "pic": "🤵"},
+        {"w": "suggest", "ipa": "səˈdʒest", "pos": "v", "uz": "taklif qilmoq", "ex": "I *suggest* a walk in the park.", "exUz": "Men parkda sayr qilishni taklif qilaman.", "near": ["offer", "propose"]},
+        {"w": "warn", "ipa": "wɔːn", "pos": "v", "uz": "ogohlantirmoq", "ex": "I must *warn* you about the dog.", "exUz": "Seni it haqida ogohlantirishim kerak.", "pic": "⚠️"},
+        {"w": "treat", "ipa": "triːt", "pos": "v", "uz": "munosabatda bo‘lmoq, davolamoq", "ex": "*Treat* animals with love.", "exUz": "Hayvonlarga mehr bilan munosabatda bo‘l."}
+      ],
+      "story": [["The robots argue about the map.", "Robotlar xarita haqida bahslashadi."], ["“We must not blame Momiq!”", "“Momiqni ayblamasligimiz kerak!”"], ["Then they discover the truth.", "Keyin ular haqiqatni bilib olishadi."]] }
+  ]
+}

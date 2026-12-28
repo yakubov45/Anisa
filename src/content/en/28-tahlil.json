@@ -1,0 +1,66 @@
+{
+  "id": "tahlil",
+  "level": "B2",
+  "order": 28,
+  "title": "Tahlil va fikrlash",
+  "pic": "🔬",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "advantage", "ipa": "ədˈvɑːntɪdʒ", "pos": "n", "uz": "afzallik, ustunlik", "ex": "One *advantage* is the low price.", "exUz": "Bir afzalligi — past narx.", "pic": "➕"},
+        {"w": "disadvantage", "ipa": "ˌdɪsədˈvɑːntɪdʒ", "pos": "n", "uz": "kamchilik", "ex": "The *disadvantage* is the noise.", "exUz": "Kamchiligi — shovqin.", "pic": "➖"},
+        {"w": "consequence", "ipa": "ˈkɒnsɪkwəns", "pos": "n", "uz": "oqibat", "ex": "Every choice has a *consequence*.", "exUz": "Har bir tanlovning oqibati bor.", "near": ["effect", "impact", "outcome", "result"]},
+        {"w": "circumstance", "ipa": "ˈsɜːkəmstæns", "pos": "n", "uz": "vaziyat, sharoit", "ex": "It depends on the *circumstance*.", "exUz": "Bu vaziyatga bog‘liq."},
+        {"w": "factor", "ipa": "ˈfæktə", "pos": "n", "uz": "omil", "ex": "Price is an important *factor*.", "exUz": "Narx — muhim omil.", "near": ["cause", "reason"]},
+        {"w": "aspect", "ipa": "ˈæspekt", "pos": "n", "uz": "jihat, tomon", "ex": "Consider every *aspect* of the plan.", "exUz": "Rejaning har bir jihatini o‘ylab ko‘r."},
+        {"w": "approach", "ipa": "əˈprəʊtʃ", "pos": "n", "uz": "yondashuv", "ex": "We need a new *approach*.", "exUz": "Bizga yangi yondashuv kerak.", "near": ["attitude", "opinion", "perspective"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "concept", "ipa": "ˈkɒnsept", "pos": "n", "uz": "tushuncha, konsepsiya", "ex": "The *concept* is quite simple.", "exUz": "Tushuncha juda oddiy.", "pic": "💡", "near": ["idea"]},
+        {"w": "context", "ipa": "ˈkɒntekst", "pos": "n", "uz": "kontekst, matn sharoiti", "ex": "Guess the word from the *context*.", "exUz": "So‘zni kontekstdan top."},
+        {"w": "criteria", "ipa": "kraɪˈtɪəriə", "pos": "n", "uz": "mezonlar", "ex": "What are the *criteria* for the prize?", "exUz": "Sovrin uchun mezonlar qanday?"},
+        {"w": "evidence", "ipa": "ˈevɪdəns", "pos": "n", "uz": "dalil, isbot", "ex": "The police have no *evidence*.", "exUz": "Politsiyada dalil yo‘q.", "pic": "🔍"},
+        {"w": "hypothesis", "ipa": "haɪˈpɒθəsɪs", "pos": "n", "uz": "faraz, gipoteza", "ex": "The test proved our *hypothesis*.", "exUz": "Sinov farazimizni isbotladi."},
+        {"w": "assumption", "ipa": "əˈsʌmpʃn", "pos": "n", "uz": "taxmin", "ex": "Your *assumption* was wrong.", "exUz": "Taxmining noto‘g‘ri edi."},
+        {"w": "perspective", "ipa": "pəˈspektɪv", "pos": "n", "uz": "nuqtai nazar", "ex": "Look at it from my *perspective*.", "exUz": "Bunga mening nuqtai nazarimdan qara.", "near": ["approach", "attitude", "opinion"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "priority", "ipa": "praɪˈɒrəti", "pos": "n", "uz": "ustuvorlik", "ex": "Safety is our first *priority*.", "exUz": "Xavfsizlik — birinchi ustuvorligimiz.", "pic": "🥇"},
+        {"w": "controversy", "ipa": "ˈkɒntrəvɜːsi", "pos": "n", "uz": "bahs-munozara, ziddiyat", "ex": "The new law caused *controversy*.", "exUz": "Yangi qonun bahs-munozara keltirib chiqardi."},
+        {"w": "contradiction", "ipa": "ˌkɒntrəˈdɪkʃn", "pos": "n", "uz": "qarama-qarshilik, ziddiyat", "ex": "There is a *contradiction* in his story.", "exUz": "Uning hikoyasida qarama-qarshilik bor."},
+        {"w": "dilemma", "ipa": "dɪˈlemə", "pos": "n", "uz": "qiyin tanlov (dilemma)", "ex": "I have a difficult *dilemma*.", "exUz": "Oldimda qiyin tanlov bor.", "pic": "🤷"},
+        {"w": "exception", "ipa": "ɪkˈsepʃn", "pos": "n", "uz": "istisno", "ex": "Every rule has an *exception*.", "exUz": "Har bir qoidaning istisnosi bor."},
+        {"w": "impact", "ipa": "ˈɪmpækt", "pos": "n", "uz": "kuchli ta’sir", "ex": "The film had a big *impact*.", "exUz": "Film kuchli ta’sir qildi.", "pic": "💥", "near": ["consequence", "effect", "outcome", "result"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "outcome", "ipa": "ˈaʊtkʌm", "pos": "n", "uz": "yakuniy natija", "ex": "We are waiting for the *outcome*.", "exUz": "Biz yakuniy natijani kutyapmiz.", "near": ["consequence", "effect", "impact", "result"]},
+        {"w": "phenomenon", "ipa": "fəˈnɒmɪnən", "pos": "n", "uz": "hodisa", "ex": "A rainbow is a beautiful *phenomenon*.", "exUz": "Kamalak — chiroyli hodisa.", "pic": "🌠"},
+        {"w": "principle", "ipa": "ˈprɪnsəpl", "pos": "n", "uz": "tamoyil", "ex": "This is an important *principle*.", "exUz": "Bu muhim tamoyil."},
+        {"w": "proportion", "ipa": "prəˈpɔːʃn", "pos": "n", "uz": "nisbat, ulush", "ex": "A large *proportion* of people agree.", "exUz": "Odamlarning katta ulushi rozi."},
+        {"w": "significance", "ipa": "sɪɡˈnɪfɪkəns", "pos": "n", "uz": "ahamiyat", "ex": "Do you see the *significance* of this?", "exUz": "Buning ahamiyatini ko‘ryapsanmi?"},
+        {"w": "tendency", "ipa": "ˈtendənsi", "pos": "n", "uz": "moyillik, tendensiya", "ex": "He has a *tendency* to be late.", "exUz": "Uning kechikishga moyilligi bor."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "trend", "ipa": "trend", "pos": "n", "uz": "yo‘nalish, trend", "ex": "This *trend* started last year.", "exUz": "Bu yo‘nalish o‘tgan yili boshlandi.", "pic": "📈"},
+        {"w": "validity", "ipa": "vəˈlɪdəti", "pos": "n", "uz": "asoslilik, haqiqiylik", "ex": "They checked the *validity* of the data.", "exUz": "Ular ma’lumotning asosliligini tekshirishdi."},
+        {"w": "alternative", "ipa": "ɔːlˈtɜːnətɪv", "pos": "n", "uz": "muqobil variant", "ex": "Is there an *alternative* to this plan?", "exUz": "Bu rejaning muqobil varianti bormi?", "near": ["choice"]},
+        {"w": "compromise", "ipa": "ˈkɒmprəmaɪz", "pos": "n", "uz": "murosa", "ex": "At last, we found a *compromise*.", "exUz": "Nihoyat murosa topdik.", "pic": "🤝"},
+        {"w": "consensus", "ipa": "kənˈsensəs", "pos": "n", "uz": "umumiy kelishuv", "ex": "The team reached a *consensus*.", "exUz": "Jamoa umumiy kelishuvga erishdi."},
+        {"w": "insight", "ipa": "ˈɪnsaɪt", "pos": "n", "uz": "chuqur tushuncha, fahm", "ex": "The book gives a new *insight*.", "exUz": "Kitob yangi chuqur tushuncha beradi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "obstacle", "ipa": "ˈɒbstəkl", "pos": "n", "uz": "to‘siq", "ex": "Fear is the biggest *obstacle*.", "exUz": "Qo‘rquv — eng katta to‘siq.", "pic": "🚧"},
+        {"w": "potential", "ipa": "pəˈtenʃl", "pos": "n", "uz": "salohiyat", "ex": "This student has great *potential*.", "exUz": "Bu o‘quvchining salohiyati katta.", "pic": "🌱"},
+        {"w": "shortage", "ipa": "ˈʃɔːtɪdʒ", "pos": "n", "uz": "tanqislik", "ex": "There is a *shortage* of water.", "exUz": "Suv tanqisligi bor."},
+        {"w": "surplus", "ipa": "ˈsɜːpləs", "pos": "n", "uz": "ortiqchalik, zaxira", "ex": "We have a *surplus* of apples.", "exUz": "Bizda ortiqcha olma bor."},
+        {"w": "transition", "ipa": "trænˈzɪʃn", "pos": "n", "uz": "o‘tish davri, o‘zgarish", "ex": "The *transition* was slow.", "exUz": "O‘tish davri sekin kechdi."},
+        {"w": "uncertainty", "ipa": "ʌnˈsɜːtnti", "pos": "n", "uz": "noaniqlik", "ex": "I do not like *uncertainty*.", "exUz": "Menga noaniqlik yoqmaydi."}
+      ],
+      "story": [["The evidence is on the table.", "Dalil stol ustida."], ["There is one contradiction.", "Bitta qarama-qarshilik bor."], ["Who told us the wrong story?", "Bizga kim noto‘g‘ri hikoya aytdi?"]] }
+  ]
+}

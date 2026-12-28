@@ -1,0 +1,85 @@
+{
+  "id": "yana-kerakli",
+  "level": "B1",
+  "order": 20,
+  "title": "Yana kerakli so‘zlar",
+  "pic": "🧠",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "problem", "ipa": "ˈprɒbləm", "pos": "n", "uz": "muammo", "ex": "We have a small *problem*.", "exUz": "Bizda kichik muammo bor.", "pic": "🧩"},
+        {"w": "idea", "ipa": "aɪˈdɪə", "pos": "n", "uz": "g‘oya", "ex": "I have a great *idea*!", "exUz": "Menda zo‘r g‘oya bor!", "pic": "💡", "near": ["concept"]},
+        {"w": "team", "ipa": "tiːm", "pos": "n", "uz": "jamoa", "ex": "Our *team* is very strong.", "exUz": "Jamoamiz juda kuchli.", "pic": "👥"},
+        {"w": "life", "ipa": "laɪf", "pos": "n", "uz": "hayot", "ex": "*Life* is beautiful.", "exUz": "Hayot go‘zal.", "pic": "🌱"},
+        {"w": "truth", "ipa": "truːθ", "pos": "n", "uz": "haqiqat", "ex": "Always tell the *truth*.", "exUz": "Doim haqiqatni ayt."},
+        {"w": "place", "ipa": "pleɪs", "pos": "n", "uz": "joy", "ex": "This is my favorite *place*.", "exUz": "Bu mening sevimli joyim.", "pic": "📍"},
+        {"w": "plant", "ipa": "plɑːnt", "pos": "n", "uz": "o‘simlik", "ex": "This *plant* needs water.", "exUz": "Bu o‘simlikka suv kerak.", "pic": "🪴"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "future", "ipa": "ˈfjuːtʃə", "pos": "n", "uz": "kelajak", "ex": "I think about the *future*.", "exUz": "Men kelajak haqida o‘ylayman.", "pic": "🔮"},
+        {"w": "science", "ipa": "ˈsaɪəns", "pos": "n", "uz": "fan, ilm", "ex": "*Science* is very interesting.", "exUz": "Fan juda qiziqarli.", "pic": "🔬"},
+        {"w": "scientist", "ipa": "ˈsaɪəntɪst", "pos": "n", "uz": "olim", "ex": "I want to be a *scientist*.", "exUz": "Men olim bo‘lmoqchiman.", "pic": "🧑‍🔬"},
+        {"w": "machine", "ipa": "məˈʃiːn", "pos": "n", "uz": "mashina (qurilma)", "ex": "This *machine* makes juice.", "exUz": "Bu mashina sharbat tayyorlaydi.", "pic": "⚙️"},
+        {"w": "danger", "ipa": "ˈdeɪndʒə", "pos": "n", "uz": "xavf", "ex": "The bird is in *danger*.", "exUz": "Qush xavf ostida.", "pic": "☠️"},
+        {"w": "event", "ipa": "ɪˈvent", "pos": "n", "uz": "voqea, tadbir", "ex": "It is an important *event*.", "exUz": "Bu muhim voqea.", "pic": "🎪"},
+        {"w": "task", "ipa": "tɑːsk", "pos": "n", "uz": "vazifa", "ex": "This *task* is very easy.", "exUz": "Bu vazifa juda oson.", "pic": "📋"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "dream", "ipa": "driːm", "pos": "n", "uz": "orzu, tush", "ex": "My *dream* is to fly.", "exUz": "Orzuim — uchish.", "pic": "💭"},
+        {"w": "space", "ipa": "speɪs", "pos": "n", "uz": "koinot", "ex": "The rocket flies into *space*.", "exUz": "Raketa koinotga uchadi.", "pic": "🌌"},
+        {"w": "air", "ipa": "eə", "pos": "n", "uz": "havo", "ex": "The *air* in the forest is clean.", "exUz": "O‘rmonda havo toza.", "pic": "🌬️"},
+        {"w": "winner", "ipa": "ˈwɪnə", "pos": "n", "uz": "g‘olib", "ex": "The *winner* gets a prize.", "exUz": "G‘olib sovrin oladi.", "pic": "🥇"},
+        {"w": "accident", "ipa": "ˈæksɪdənt", "pos": "n", "uz": "baxtsiz hodisa", "ex": "There was an *accident* on the road.", "exUz": "Yo‘lda baxtsiz hodisa bo‘ldi.", "pic": "💥"},
+        {"w": "sign", "ipa": "saɪn", "pos": "n", "uz": "belgi", "ex": "The *sign* says “Stop”.", "exUz": "Belgida “To‘xta” deb yozilgan.", "pic": "🪧"},
+        {"w": "stage", "ipa": "steɪdʒ", "pos": "n", "uz": "sahna", "ex": "She sings on the *stage*.", "exUz": "U sahnada kuylaydi.", "pic": "🎭"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "top", "ipa": "tɒp", "pos": "n", "uz": "tepa, cho‘qqi", "ex": "We are at the *top* of the mountain.", "exUz": "Biz tog‘ning tepasidamiz.", "pic": "🏔️"},
+        {"w": "age", "ipa": "eɪdʒ", "pos": "n", "uz": "yosh (necha yosh)", "ex": "What is your *age*?", "exUz": "Yoshing nechada?"},
+        {"w": "noise", "ipa": "nɔɪz", "pos": "n", "uz": "shovqin", "ex": "What is that *noise*?", "exUz": "Bu qanday shovqin?", "pic": "🔊"},
+        {"w": "power", "ipa": "ˈpaʊə", "pos": "n", "uz": "kuch, quvvat", "ex": "The robot has no *power*.", "exUz": "Robotning quvvati yo‘q.", "pic": "🔋"},
+        {"w": "speed", "ipa": "spiːd", "pos": "n", "uz": "tezlik", "ex": "The *speed* of the train is high.", "exUz": "Poyezdning tezligi katta.", "pic": "🏎️"},
+        {"w": "text", "ipa": "tekst", "pos": "n", "uz": "matn", "ex": "Read the *text* again.", "exUz": "Matnni yana o‘qi.", "pic": "📃"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "brain", "ipa": "breɪn", "pos": "n", "uz": "miya", "ex": "The *brain* needs sleep.", "exUz": "Miyaga uyqu kerak.", "pic": "🧠"},
+        {"w": "group", "ipa": "ɡruːp", "pos": "n", "uz": "guruh", "ex": "There are ten people in our *group*.", "exUz": "Guruhimizda o‘n kishi bor.", "pic": "👨‍👩‍👧‍👦"},
+        {"w": "peace", "ipa": "piːs", "pos": "n", "uz": "tinchlik", "ex": "We all want *peace*.", "exUz": "Hammamiz tinchlik istaymiz.", "pic": "🕊️"},
+        {"w": "business", "ipa": "ˈbɪznəs", "pos": "n", "uz": "biznes", "ex": "My uncle has a small *business*.", "exUz": "Amakimning kichik biznesi bor.", "pic": "💼"},
+        {"w": "quality", "ipa": "ˈkwɒləti", "pos": "n", "uz": "sifat", "ex": "The *quality* of this coat is good.", "exUz": "Bu paltoning sifati yaxshi."},
+        {"w": "risk", "ipa": "rɪsk", "pos": "n", "uz": "tavakkal, risk", "ex": "It is a big *risk*.", "exUz": "Bu katta tavakkal.", "pic": "🎲"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "joke", "ipa": "dʒəʊk", "pos": "n", "uz": "hazil", "ex": "Tell me a funny *joke*.", "exUz": "Menga kulgili hazil aytib ber.", "pic": "🤡"},
+        {"w": "artist", "ipa": "ˈɑːtɪst", "pos": "n", "uz": "rassom", "ex": "The *artist* draws a bird.", "exUz": "Rassom qush chizyapti.", "pic": "👩‍🎨"},
+        {"w": "singer", "ipa": "ˈsɪŋə", "pos": "n", "uz": "qo‘shiqchi", "ex": "My sister is a good *singer*.", "exUz": "Opam yaxshi qo‘shiqchi.", "pic": "👩‍🎤"},
+        {"w": "writer", "ipa": "ˈraɪtə", "pos": "n", "uz": "yozuvchi", "ex": "The *writer* has a new book.", "exUz": "Yozuvchining yangi kitobi bor.", "pic": "✍️"},
+        {"w": "actor", "ipa": "ˈæktə", "pos": "n", "uz": "aktyor", "ex": "The *actor* is very famous.", "exUz": "Aktyor juda mashhur.", "pic": "🎬"},
+        {"w": "judge", "ipa": "dʒʌdʒ", "pos": "n", "uz": "hakam, sudya", "ex": "The *judge* is very fair.", "exUz": "Hakam juda adolatli.", "pic": "👩‍⚖️"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "smell", "ipa": "smel", "pos": "n", "uz": "hid", "ex": "I like the *smell* of bread.", "exUz": "Menga non hidi yoqadi.", "pic": "👃"},
+        {"w": "taste", "ipa": "teɪst", "pos": "n", "uz": "ta’m", "ex": "This *taste* is new to me.", "exUz": "Bu ta’m men uchun yangi.", "pic": "👅"},
+        {"w": "building", "ipa": "ˈbɪldɪŋ", "pos": "n", "uz": "bino", "ex": "This *building* is very old.", "exUz": "Bu bino juda eski.", "pic": "🏢"},
+        {"w": "difference", "ipa": "ˈdɪfrəns", "pos": "n", "uz": "farq", "ex": "What is the *difference*?", "exUz": "Farqi nimada?"},
+        {"w": "last", "ipa": "lɑːst", "pos": "adj", "uz": "oxirgi", "ex": "This is the *last* page.", "exUz": "Bu oxirgi sahifa.", "pic": "🔚"},
+        {"w": "clear", "ipa": "klɪə", "pos": "adj", "uz": "tushunarli, tiniq", "ex": "The rule is *clear* to me.", "exUz": "Qoida menga tushunarli.", "near": ["apparent", "evident", "obvious"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "real", "ipa": "rɪəl", "pos": "adj", "uz": "haqiqiy", "ex": "Is this a *real* diamond?", "exUz": "Bu haqiqiy olmosmi?"},
+        {"w": "true", "ipa": "truː", "pos": "adj", "uz": "rost", "ex": "Is this story *true*?", "exUz": "Bu hikoya rostmi?", "pic": "✅"},
+        {"w": "strange", "ipa": "streɪndʒ", "pos": "adj", "uz": "g‘alati", "ex": "I hear a *strange* noise.", "exUz": "G‘alati shovqin eshityapman.", "pic": "👽"},
+        {"w": "careful", "ipa": "ˈkeəfl", "pos": "adj", "uz": "ehtiyotkor", "ex": "Be *careful* with the knife!", "exUz": "Pichoq bilan ehtiyot bo‘l!", "pic": "⚠️"},
+        {"w": "successful", "ipa": "səkˈsesfl", "pos": "adj", "uz": "muvaffaqiyatli", "ex": "She is a *successful* singer.", "exUz": "U muvaffaqiyatli qo‘shiqchi.", "pic": "🏆"},
+        {"w": "large", "ipa": "lɑːdʒ", "pos": "adj", "uz": "katta", "ex": "We live in a *large* city.", "exUz": "Biz katta shaharda yashaymiz.", "pic": "🐘", "near": ["big"]}
+      ],
+      "story": [["The scientist has a strange machine.", "Olimda g‘alati mashina bor."], ["It can show your dreams!", "U orzularingni ko‘rsata oladi!"], ["But is it safe?", "Lekin u xavfsizmi?"]] }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "kichik-sozlar",
+  "level": "A1",
+  "order": 4,
+  "title": "Kichik, lekin kerakli so‘zlar",
+  "pic": "🧩",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "я", "ipa": "ja", "pos": "pron", "uz": "men", "ex": "*Я* твой друг.", "exUz": "Men sening do‘stingman.", "pic": "🙋"},
+        {"w": "ты", "ipa": "tɨ", "pos": "pron", "uz": "sen", "ex": "*Ты* мой друг.", "exUz": "Sen mening do‘stimsan.", "pic": "🫵"},
+        {"w": "он", "ipa": "on", "pos": "pron", "uz": "u (erkak)", "ex": "*Он* мой брат.", "exUz": "U mening akam.", "pic": "👦"},
+        {"w": "она́", "ipa": "ɐˈna", "pos": "pron", "uz": "u (ayol)", "ex": "*Она́* моя́ сестра́.", "exUz": "U mening opam.", "pic": "👧"},
+        {"w": "мы", "ipa": "mɨ", "pos": "pron", "uz": "biz", "ex": "*Мы* сейча́с до́ма.", "exUz": "Biz hozir uydamiz."},
+        {"w": "вы", "ipa": "vɨ", "pos": "pron", "uz": "siz", "ex": "*Вы* наш до́ктор?", "exUz": "Siz bizning shifokorimizmisiz?"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "они́", "ipa": "ɐˈnʲi", "pos": "pron", "uz": "ular", "ex": "*Они́* сейча́с в па́рке.", "exUz": "Ular hozir parkda.", "pic": "👥"},
+        {"w": "э́то", "ipa": "ˈɛtə", "pos": "pron", "uz": "bu", "ex": "*Э́то* мой дом.", "exUz": "Bu mening uyim.", "pic": "👇"},
+        {"w": "мой", "ipa": "moj", "pos": "pron", "uz": "mening", "ex": "Э́то *мой* но́вый телефо́н.", "exUz": "Bu mening yangi telefonim."},
+        {"w": "твой", "ipa": "tvoj", "pos": "pron", "uz": "sening", "ex": "Э́то *твой* дом?", "exUz": "Bu sening uyingmi?"},
+        {"w": "моя́", "ipa": "mɐˈja", "pos": "pron", "uz": "mening", "ex": "Э́то *моя́* ма́ма.", "exUz": "Bu mening oyim.", "pic": "👩"},
+        {"w": "твоя́", "ipa": "tvɐˈja", "pos": "pron", "uz": "sening", "ex": "Э́то *твоя́* ко́мната?", "exUz": "Bu sening xonangmi?"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "наш", "ipa": "naʂ", "pos": "pron", "uz": "bizning", "ex": "Э́то *наш* но́вый дом.", "exUz": "Bu bizning yangi uyimiz."},
+        {"w": "на́ша", "ipa": "ˈnaʂə", "pos": "pron", "uz": "bizning", "ex": "Э́то *на́ша* ма́ма.", "exUz": "Bu bizning oyimiz.", "pic": "👨‍👩‍👧"},
+        {"w": "ребёнок", "ipa": "rʲɪˈbʲɵnək", "pos": "n", "uz": "bola", "ex": "Наш *ребёнок* ещё ма́ленький.", "exUz": "Bolamiz hali kichkina.", "pic": "🧒", "g": "m", "pl": "де́ти"},
+        {"w": "о́чень", "ipa": "ˈotɕɪnʲ", "pos": "adv", "uz": "juda", "ex": "Он *о́чень* до́брый.", "exUz": "U juda mehribon."},
+        {"w": "мно́го", "ipa": "ˈmnoɡə", "pos": "adv", "uz": "ko‘p", "ex": "Здесь *мно́го* книг.", "exUz": "Bu yerda kitob ko‘p.", "pic": "📚"},
+        {"w": "ма́ло", "ipa": "ˈmaɫə", "pos": "adv", "uz": "oz, kam", "ex": "Здесь *ма́ло* воды́.", "exUz": "Bu yerda suv kam.", "pic": "🤏"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "здесь", "ipa": "zdʲesʲ", "pos": "adv", "uz": "bu yerda", "ex": "Моя́ ма́ма *здесь*.", "exUz": "Oyim shu yerda.", "pic": "📍"},
+        {"w": "там", "ipa": "tam", "pos": "adv", "uz": "u yerda", "ex": "Наш авто́бус *там*.", "exUz": "Avtobusimiz u yerda.", "pic": "👉"},
+        {"w": "когда́", "ipa": "kɐɡˈda", "pos": "adv", "uz": "qachon", "ex": "*Когда́* твой уро́к?", "exUz": "Darsing qachon?", "pic": "⏰"},
+        {"w": "почему́", "ipa": "pətɕɪˈmu", "pos": "adv", "uz": "nima uchun, nega", "ex": "*Почему́* ты здесь?", "exUz": "Nega bu yerdasan?", "pic": "❓"},
+        {"w": "куда́", "ipa": "kʊˈda", "pos": "adv", "uz": "qayerga", "ex": "*Куда́* ты идёшь?", "exUz": "Qayerga ketyapsan?"},
+        {"w": "ско́лько", "ipa": "ˈskolʲkə", "pos": "adv", "uz": "nechta, qancha", "ex": "*Ско́лько* здесь книг?", "exUz": "Bu yerda nechta kitob bor?", "pic": "🔢"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "потому́ что", "ipa": "pətɐˈmu ʂto", "pos": "conj", "uz": "chunki", "ex": "Я здесь, *потому́ что* жду дру́га.", "exUz": "Shu yerdaman, chunki do‘stimni kutyapman."},
+        {"w": "поэ́тому", "ipa": "pɐˈɛtəmʊ", "pos": "adv", "uz": "shuning uchun", "ex": "Он мой друг, *поэ́тому* я здесь.", "exUz": "U mening do‘stim, shuning uchun shu yerdaman."},
+        {"w": "и", "ipa": "i", "pos": "conj", "uz": "va", "ex": "Э́то ма́ма *и* па́па.", "exUz": "Bu oyi va dada.", "pic": "➕"},
+        {"w": "но", "ipa": "no", "pos": "conj", "uz": "lekin", "ex": "Он ма́ленький, *но* у́мный.", "exUz": "U kichkina, lekin aqlli."},
+        {"w": "и́ли", "ipa": "ˈilʲɪ", "pos": "conj", "uz": "yoki", "ex": "Э́то чай *и́ли* сок?", "exUz": "Bu choymi yoki sharbatmi?"},
+        {"w": "то́же", "ipa": "ˈtoʐɨ", "pos": "adv", "uz": "ham", "ex": "Я *то́же* люблю́ чай.", "exUz": "Men ham choyni yaxshi ko‘raman."}
+      ],
+      "story": [["Кто там? Э́то ты?", "Kim u yerda? Bu senmisan?"], ["Нет, э́то не я.", "Yo‘q, bu men emasman."], ["Почему́ здесь темно́?", "Nega bu yer qorong‘i?"]] }
+  ]
+}

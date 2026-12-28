@@ -1,0 +1,74 @@
+{
+  "id": "texnologiya",
+  "level": "B1",
+  "order": 23,
+  "title": "Texnologiya va atrof-muhit",
+  "pic": "🌍",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "technology", "ipa": "tekˈnɒlədʒi", "pos": "n", "uz": "texnologiya", "ex": "New *technology* helps doctors.", "exUz": "Yangi texnologiya shifokorlarga yordam beradi.", "pic": "🤖"},
+        {"w": "device", "ipa": "dɪˈvaɪs", "pos": "n", "uz": "qurilma", "ex": "This *device* is very small.", "exUz": "Bu qurilma juda kichkina.", "pic": "📱"},
+        {"w": "screen", "ipa": "skriːn", "pos": "n", "uz": "ekran", "ex": "The *screen* of my phone is dark.", "exUz": "Telefonim ekrani qorong‘i.", "pic": "🖥️"},
+        {"w": "keyboard", "ipa": "ˈkiːbɔːd", "pos": "n", "uz": "klaviatura", "ex": "My *keyboard* is black.", "exUz": "Klaviaturam qora.", "pic": "⌨️"},
+        {"w": "software", "ipa": "ˈsɒftweə", "pos": "n", "uz": "dasturiy ta’minot", "ex": "This *software* is free.", "exUz": "Bu dasturiy ta’minot bepul.", "pic": "💿"},
+        {"w": "website", "ipa": "ˈwebsaɪt", "pos": "n", "uz": "veb-sayt", "ex": "Our school has a *website*.", "exUz": "Maktabimizning veb-sayti bor.", "pic": "🌐"},
+        {"w": "network", "ipa": "ˈnetwɜːk", "pos": "n", "uz": "tarmoq", "ex": "The *network* is slow today.", "exUz": "Bugun tarmoq sekin.", "pic": "🕸️"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "connection", "ipa": "kəˈnekʃn", "pos": "n", "uz": "ulanish, aloqa", "ex": "The internet *connection* is bad.", "exUz": "Internet aloqasi yomon.", "pic": "📶"},
+        {"w": "password", "ipa": "ˈpɑːswɜːd", "pos": "n", "uz": "parol", "ex": "Never tell your *password*.", "exUz": "Parolingni hech qachon aytma.", "pic": "🔐"},
+        {"w": "account", "ipa": "əˈkaʊnt", "pos": "n", "uz": "akkaunt, hisob", "ex": "I have an *account* on this website.", "exUz": "Bu saytda akkauntim bor.", "pic": "👤"},
+        {"w": "data", "ipa": "ˈdeɪtə", "pos": "n", "uz": "ma’lumotlar", "ex": "The *data* is on my computer.", "exUz": "Ma’lumotlar kompyuterimda.", "pic": "💾"},
+        {"w": "file", "ipa": "faɪl", "pos": "n", "uz": "fayl", "ex": "Open the *file*, please.", "exUz": "Iltimos, faylni och.", "pic": "🗂️"},
+        {"w": "search", "ipa": "sɜːtʃ", "pos": "n", "uz": "qidiruv", "ex": "The *search* takes one minute.", "exUz": "Qidiruv bir daqiqa oladi.", "pic": "🔎", "near": ["look for"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "environment", "ipa": "ɪnˈvaɪrənmənt", "pos": "n", "uz": "atrof-muhit", "ex": "Plastic is bad for the *environment*.", "exUz": "Plastik atrof-muhitga zararli.", "pic": "🌳🌍"},
+        {"w": "pollution", "ipa": "pəˈluːʃn", "pos": "n", "uz": "ifloslanish", "ex": "Cars make air *pollution*.", "exUz": "Mashinalar havoni ifloslantiradi.", "pic": "🏭"},
+        {"w": "climate", "ipa": "ˈklaɪmət", "pos": "n", "uz": "iqlim", "ex": "Our *climate* is hot and dry.", "exUz": "Iqlimimiz issiq va quruq."},
+        {"w": "energy", "ipa": "ˈenədʒi", "pos": "n", "uz": "energiya", "ex": "The sun gives us *energy*.", "exUz": "Quyosh bizga energiya beradi.", "pic": "⚡"},
+        {"w": "waste", "ipa": "weɪst", "pos": "n", "uz": "chiqindi, isrof", "ex": "Put the *waste* in this box.", "exUz": "Chiqindini shu qutiga sol.", "pic": "🗑️"},
+        {"w": "recycling", "ipa": "ˌriːˈsaɪklɪŋ", "pos": "n", "uz": "qayta ishlash", "ex": "*Recycling* helps our planet.", "exUz": "Qayta ishlash sayyoramizga yordam beradi.", "pic": "♻️"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "planet", "ipa": "ˈplænɪt", "pos": "n", "uz": "sayyora", "ex": "Mars is a red *planet*.", "exUz": "Mars — qizil sayyora.", "pic": "🪐"},
+        {"w": "resource", "ipa": "rɪˈzɔːs", "pos": "n", "uz": "resurs, manba", "ex": "Water is an important *resource*.", "exUz": "Suv — muhim resurs."},
+        {"w": "disaster", "ipa": "dɪˈzɑːstə", "pos": "n", "uz": "falokat, ofat", "ex": "The storm was a *disaster*.", "exUz": "Bo‘ron falokat bo‘ldi.", "pic": "🌪️"},
+        {"w": "flood", "ipa": "flʌd", "pos": "n", "uz": "toshqin", "ex": "The *flood* came at night.", "exUz": "Toshqin tunda keldi.", "pic": "🌊🏠"},
+        {"w": "earthquake", "ipa": "ˈɜːθkweɪk", "pos": "n", "uz": "zilzila", "ex": "The *earthquake* was not strong.", "exUz": "Zilzila kuchli emas edi."},
+        {"w": "connect", "ipa": "kəˈnekt", "pos": "v", "uz": "ulamoq, bog‘lamoq", "ex": "*Connect* the phone to the computer.", "exUz": "Telefonni kompyuterga ula.", "pic": "🔌"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "download", "ipa": "ˌdaʊnˈləʊd", "pos": "v", "uz": "yuklab olmoq", "ex": "I *download* a new game.", "exUz": "Men yangi o‘yin yuklab olyapman.", "pic": "⬇️"},
+        {"w": "upload", "ipa": "ˌʌpˈləʊd", "pos": "v", "uz": "yuklamoq (internetga)", "ex": "I *upload* my photo.", "exUz": "Men suratimni yuklayapman.", "pic": "⬆️"},
+        {"w": "protect", "ipa": "prəˈtekt", "pos": "v", "uz": "himoya qilmoq", "ex": "We must *protect* the forest.", "exUz": "Biz o‘rmonni himoya qilishimiz kerak.", "pic": "🛡️", "near": ["keep", "maintain", "preserve", "retain", "save", "sustain"]},
+        {"w": "destroy", "ipa": "dɪˈstrɔɪ", "pos": "v", "uz": "vayron qilmoq", "ex": "Fire can *destroy* a house.", "exUz": "Olov uyni vayron qilishi mumkin.", "pic": "💥"},
+        {"w": "damage", "ipa": "ˈdæmɪdʒ", "pos": "v", "uz": "zarar yetkazmoq", "ex": "Storms can *damage* the roof.", "exUz": "Bo‘ron tomga zarar yetkazishi mumkin."},
+        {"w": "reduce", "ipa": "rɪˈdjuːs", "pos": "v", "uz": "kamaytirmoq", "ex": "We must *reduce* waste.", "exUz": "Biz chiqindini kamaytirishimiz kerak.", "pic": "📉", "near": ["decrease", "diminish", "minimize"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "increase", "ipa": "ɪnˈkriːs", "pos": "v", "uz": "oshirmoq, ko‘paymoq", "ex": "They want to *increase* the price.", "exUz": "Ular narxni oshirmoqchi.", "near": ["expand"]},
+        {"w": "decrease", "ipa": "dɪˈkriːs", "pos": "v", "uz": "kamaytirmoq, pasaymoq", "ex": "The temperature will *decrease* tonight.", "exUz": "Bugun kechqurun harorat pasayadi.", "near": ["diminish", "minimize", "reduce"]},
+        {"w": "control", "ipa": "kənˈtrəʊl", "pos": "v", "uz": "nazorat qilmoq", "ex": "One person can *control* the robot.", "exUz": "Robotni bir kishi boshqara oladi.", "pic": "🎛️", "near": ["dominate", "manage"]},
+        {"w": "invent", "ipa": "ɪnˈvent", "pos": "v", "uz": "ixtiro qilmoq", "ex": "I want to *invent* a new robot.", "exUz": "Men yangi robot ixtiro qilmoqchiman.", "pic": "💡"},
+        {"w": "discover", "ipa": "dɪˈskʌvə", "pos": "v", "uz": "kashf qilmoq", "ex": "We want to *discover* new stars.", "exUz": "Biz yangi yulduzlar kashf qilmoqchimiz.", "pic": "🔭"},
+        {"w": "create", "ipa": "kriˈeɪt", "pos": "v", "uz": "yaratmoq", "ex": "Artists *create* beautiful pictures.", "exUz": "Rassomlar chiroyli rasmlar yaratadi.", "pic": "🎨✨", "near": ["generate", "make", "produce"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "design", "ipa": "dɪˈzaɪn", "pos": "v", "uz": "loyihalamoq, dizayn qilmoq", "ex": "I *design* houses on the computer.", "exUz": "Men kompyuterda uylar loyihalayman.", "pic": "📐"},
+        {"w": "develop", "ipa": "dɪˈveləp", "pos": "v", "uz": "rivojlantirmoq", "ex": "They *develop* new software.", "exUz": "Ular yangi dastur ishlab chiqishadi (rivojlantirishadi)."},
+        {"w": "produce", "ipa": "prəˈdjuːs", "pos": "v", "uz": "ishlab chiqarmoq", "ex": "They *produce* cars in this city.", "exUz": "Bu shaharda mashina ishlab chiqarishadi.", "pic": "🏭📦", "near": ["create", "generate", "make"]},
+        {"w": "repair", "ipa": "rɪˈpeə", "pos": "v", "uz": "ta’mirlamoq", "ex": "He can *repair* any device.", "exUz": "U har qanday qurilmani ta’mirlay oladi.", "pic": "🛠️", "near": ["fix", "restore"]},
+        {"w": "replace", "ipa": "rɪˈpleɪs", "pos": "v", "uz": "almashtirmoq", "ex": "We must *replace* the old door.", "exUz": "Eski eshikni almashtirishimiz kerak."},
+        {"w": "remove", "ipa": "rɪˈmuːv", "pos": "v", "uz": "olib tashlamoq", "ex": "*Remove* the old file, please.", "exUz": "Iltimos, eski faylni olib tashla."}
+      ],
+      "story": [["A strange file is on the screen.", "Ekranda g‘alati fayl bor."], ["It has data about a new planet.", "Unda yangi sayyora haqida ma’lumot bor."], ["But we need a password!", "Lekin bizga parol kerak!"]] }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "harakat-1",
+  "level": "A1",
+  "order": 10,
+  "title": "Har kungi harakatlar",
+  "pic": "🏃",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "быть", "ipa": "bɨtʲ", "pos": "v", "uz": "bo‘lmoq", "ex": "Я хочу́ *быть* врачо́м.", "exUz": "Men shifokor bo‘lmoqchiman.", "pair": "побы́ть"},
+        {"w": "де́лать", "ipa": "ˈdʲeɫətʲ", "pos": "v", "uz": "qilmoq", "ex": "Я люблю́ *де́лать* уро́ки.", "exUz": "Men dars qilishni yaxshi ko‘raman.", "pic": "🛠️", "pair": "сде́лать", "act": "Biror ish qilgandek ko‘rsat"},
+        {"w": "сказа́ть", "ipa": "skɐˈzatʲ", "pos": "v", "uz": "aytmoq, demoq", "ex": "Я хочу́ *сказа́ть* «спаси́бо».", "exUz": "Men “rahmat” demoqchiman.", "pic": "💬", "pair": "говори́ть"},
+        {"w": "мочь", "ipa": "motɕ", "pos": "v", "uz": "qila olmoq", "ex": "Я хочу́ *мочь* всё!", "exUz": "Men hamma narsani qila olishni xohlayman!", "pic": "💪", "pair": "смочь"},
+        {"w": "хоте́ть", "ipa": "xɐˈtʲetʲ", "pos": "v", "uz": "xohlamoq", "ex": "*Хоте́ть* и мочь — не одно́.", "exUz": "Xohlash va qila olish — bir narsa emas.", "pair": "захоте́ть"},
+        {"w": "рабо́тать", "ipa": "rɐˈbotətʲ", "pos": "v", "uz": "ishlamoq", "ex": "Ма́ма лю́бит *рабо́тать* здесь.", "exUz": "Oyim bu yerda ishlashni yaxshi ko‘radi.", "pic": "🧑‍💻", "pair": "порабо́тать"},
+        {"w": "учи́ться", "ipa": "ʊˈtɕitsːə", "pos": "v", "uz": "o‘qimoq, o‘rganmoq", "ex": "Я люблю́ *учи́ться* в шко́ле.", "exUz": "Men maktabda o‘qishni yaxshi ko‘raman.", "pic": "🎓", "pair": "научи́ться"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "идти́", "ipa": "ɪtːˈi", "pos": "v", "uz": "(piyoda) bormoq", "ex": "Нам на́до *идти́* домо́й.", "exUz": "Biz uyga borishimiz kerak.", "pic": "🚶", "pair": "пойти́", "act": "Joyingda 5 qadam yur"},
+        {"w": "е́хать", "ipa": "ˈjexətʲ", "pos": "v", "uz": "(transportda) bormoq", "ex": "Мы хоти́м *е́хать* на авто́бусе.", "exUz": "Biz avtobusda ketmoqchimiz.", "pic": "🚗", "pair": "пое́хать", "act": "Rul ushlagandek qil"},
+        {"w": "ви́деть", "ipa": "ˈvʲidʲɪtʲ", "pos": "v", "uz": "ko‘rmoq", "ex": "Я хочу́ *ви́деть* мо́ре.", "exUz": "Men dengizni ko‘rmoqchiman.", "pic": "👁️", "pair": "уви́деть", "act": "Barmog‘ingni ko‘zingga olib bor"},
+        {"w": "смотре́ть", "ipa": "smɐtˈrʲetʲ", "pos": "v", "uz": "qaramoq, tomosha qilmoq", "ex": "Мы лю́бим *смотре́ть* фи́льмы.", "exUz": "Biz film tomosha qilishni yaxshi ko‘ramiz.", "pic": "👀", "pair": "посмотре́ть", "act": "Qo‘lingdan durbin yasa"},
+        {"w": "слы́шать", "ipa": "ˈsɫɨʂətʲ", "pos": "v", "uz": "eshitmoq", "ex": "Я хочу́ *слы́шать* твой го́лос.", "exUz": "Men ovozingni eshitmoqchiman.", "pic": "👂", "pair": "услы́шать", "act": "Qo‘lingni qulog‘ingga tut"},
+        {"w": "чита́ть", "ipa": "tɕɪˈtatʲ", "pos": "v", "uz": "o‘qimoq (kitob)", "ex": "Я люблю́ *чита́ть* кни́ги.", "exUz": "Men kitob o‘qishni yaxshi ko‘raman.", "pic": "📖", "pair": "прочита́ть", "act": "Kaftingni kitob qilib o‘qi"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "писа́ть", "ipa": "pʲɪˈsatʲ", "pos": "v", "uz": "yozmoq", "ex": "Я хочу́ *писа́ть* письмо́.", "exUz": "Men xat yozmoqchiman.", "pic": "✍️", "pair": "написа́ть", "act": "Havoda ismingni yoz"},
+        {"w": "есть", "ipa": "jestʲ", "pos": "v", "uz": "yemoq", "ex": "Я хочу́ *есть* суп.", "exUz": "Men sho‘rva ichmoqchiman (yemoqchiman).", "pic": "🍽️", "pair": "съесть", "act": "Bir luqma yegandek qil"},
+        {"w": "пить", "ipa": "pʲitʲ", "pos": "v", "uz": "ichmoq", "ex": "Я хочу́ *пить* сок.", "exUz": "Men sharbat ichmoqchiman.", "pic": "🥤", "pair": "вы́пить", "act": "Stakandan ichgandek qil"},
+        {"w": "спать", "ipa": "spatʲ", "pos": "v", "uz": "uxlamoq", "ex": "Кот лю́бит *спать* до́ма.", "exUz": "Mushuk uyda uxlashni yaxshi ko‘radi.", "pic": "😴", "pair": "поспа́ть", "act": "Kaftlaringga boshingni qo‘y"},
+        {"w": "покупа́ть", "ipa": "pəkʊˈpatʲ", "pos": "v", "uz": "sotib olmoq", "ex": "Мы хоти́м *покупа́ть* фру́кты здесь.", "exUz": "Biz mevani shu yerdan sotib olmoqchimiz.", "pic": "🛒", "pair": "купи́ть"},
+        {"w": "дава́ть", "ipa": "dɐˈvatʲ", "pos": "v", "uz": "bermoq", "ex": "Нельзя́ *дава́ть* соба́ке торт!", "exUz": "Itga tort berish mumkin emas!", "pic": "🫴", "pair": "дать", "act": "Biror narsani yoningdagiga ber"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "ду́мать", "ipa": "ˈdumətʲ", "pos": "v", "uz": "o‘ylamoq", "ex": "Мне на́до *ду́мать*.", "exUz": "Men o‘ylashim kerak.", "pic": "🤔", "pair": "поду́мать", "act": "Barmog‘ingni peshonangga qo‘y"},
+        {"w": "гуля́ть", "ipa": "ɡʊˈlʲatʲ", "pos": "v", "uz": "sayr qilmoq", "ex": "Мы лю́бим *гуля́ть* в па́рке.", "exUz": "Biz parkda sayr qilishni yaxshi ko‘ramiz.", "pic": "🌳🚶", "pair": "погуля́ть", "act": "Joyingda sekin yur"},
+        {"w": "игра́ть", "ipa": "ɪɡˈratʲ", "pos": "v", "uz": "o‘ynamoq", "ex": "Де́ти лю́бят *игра́ть* здесь.", "exUz": "Bolalar bu yerda o‘ynashni yaxshi ko‘radi.", "pic": "⚽", "pair": "поигра́ть", "act": "Koptok tepgandek qil"},
+        {"w": "бе́гать", "ipa": "ˈbʲeɡətʲ", "pos": "v", "uz": "yugurmoq", "ex": "Соба́ка лю́бит *бе́гать*.", "exUz": "It yugurishni yaxshi ko‘radi.", "pic": "🏃", "pair": "побе́гать", "act": "Joyingda yugur"},
+        {"w": "пры́гать", "ipa": "ˈprɨɡətʲ", "pos": "v", "uz": "sakramoq", "ex": "Кро́лик лю́бит *пры́гать*.", "exUz": "Quyon sakrashni yaxshi ko‘radi.", "pic": "🦘", "pair": "пры́гнуть", "act": "Bir marta sakra"},
+        {"w": "пла́вать", "ipa": "ˈpɫavətʲ", "pos": "v", "uz": "suzmoq", "ex": "Я люблю́ *пла́вать* в мо́ре.", "exUz": "Men dengizda suzishni yaxshi ko‘raman.", "pic": "🏊", "pair": "попла́вать", "act": "Qo‘llaring bilan suzgandek qil"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "петь", "ipa": "pʲetʲ", "pos": "v", "uz": "kuylamoq", "ex": "Мы лю́бим *петь* вме́сте.", "exUz": "Biz birga kuylashni yaxshi ko‘ramiz.", "pic": "🎤", "pair": "спеть", "act": "“La-la-la” deb kuyla"},
+        {"w": "танцева́ть", "ipa": "təntsɨˈvatʲ", "pos": "v", "uz": "raqsga tushmoq", "ex": "Она́ лю́бит *танцева́ть*.", "exUz": "U raqsga tushishni yaxshi ko‘radi.", "pic": "💃", "pair": "станцева́ть", "act": "5 soniya raqsga tush"},
+        {"w": "рисова́ть", "ipa": "rʲɪsɐˈvatʲ", "pos": "v", "uz": "chizmoq", "ex": "Я люблю́ *рисова́ть* дом.", "exUz": "Men uy chizishni yaxshi ko‘raman.", "pic": "🖍️", "pair": "нарисова́ть", "act": "Havoda uy chiz"},
+        {"w": "сиде́ть", "ipa": "sʲɪˈdʲetʲ", "pos": "v", "uz": "o‘tirmoq", "ex": "Я хочу́ *сиде́ть* здесь.", "exUz": "Men shu yerda o‘tirmoqchiman.", "pic": "🪑", "pair": "посиде́ть", "act": "O‘tir"},
+        {"w": "стоя́ть", "ipa": "stɐˈjatʲ", "pos": "v", "uz": "turmoq", "ex": "Здесь нельзя́ *стоя́ть*.", "exUz": "Bu yerda turish mumkin emas.", "pic": "🧍", "pair": "постоя́ть", "act": "O‘rningdan tur"},
+        {"w": "слу́шать", "ipa": "ˈsɫuʂətʲ", "pos": "v", "uz": "tinglamoq", "ex": "Я люблю́ *слу́шать* му́зыку.", "exUz": "Men musiqa tinglashni yaxshi ko‘raman.", "pic": "🎧", "pair": "послу́шать", "act": "3 soniya tingla"}
+      ],
+      "story": [["Мо́мик не хо́чет спать.", "Momiq uxlashni xohlamayapti."], ["Он хо́чет слу́шать ра́дио.", "U radio tinglamoqchi."], ["«На́до идти́ в лес!»", "“O‘rmonga borish kerak!”"]] }
+  ]
+}

@@ -1,0 +1,65 @@
+// Bu fayl skript bilan yaratiladi (scripts/gen.mjs). Qo‘lda o‘zgartirmang.
+import en_info from "./content/en/lang.json";
+import en_rules from "./content/en/rules.json";
+import en_00 from "./content/en/00-tanish.json";
+import en_01 from "./content/en/01-salomlashish.json";
+import en_02 from "./content/en/02-oila.json";
+import en_03 from "./content/en/03-kichik-sozlar.json";
+import en_04 from "./content/en/04-harakat-1.json";
+import en_05 from "./content/en/05-uy.json";
+import en_06 from "./content/en/06-sonlar-vaqt.json";
+import en_07 from "./content/en/07-ranglar.json";
+import en_08 from "./content/en/08-ovqat.json";
+import en_09 from "./content/en/09-hayvonlar.json";
+import en_10 from "./content/en/10-shahar.json";
+import en_11 from "./content/en/11-maktab.json";
+import en_12 from "./content/en/12-kiyim-xarid.json";
+import en_13 from "./content/en/13-tana-soglik.json";
+import en_14 from "./content/en/14-tabiat.json";
+import en_15 from "./content/en/15-sayohat.json";
+import en_16 from "./content/en/16-oqish-ish.json";
+import en_17 from "./content/en/17-harakat-2.json";
+import en_18 from "./content/en/18-qanday.json";
+import en_19 from "./content/en/19-qachon-qayerda.json";
+import en_20 from "./content/en/20-yana-kerakli.json";
+import en_21 from "./content/en/21-kasb-talim.json";
+import en_22 from "./content/en/22-jamiyat.json";
+import en_23 from "./content/en/23-texnologiya.json";
+import en_24 from "./content/en/24-fellar-3.json";
+import en_25 from "./content/en/25-fellar-4.json";
+import en_26 from "./content/en/26-sifat-3.json";
+import en_27 from "./content/en/27-boglovchi-3.json";
+import en_28 from "./content/en/28-tahlil.json";
+import en_29 from "./content/en/29-iqtisod.json";
+import en_30 from "./content/en/30-fan-ruhiyat.json";
+import en_31 from "./content/en/31-fellar-5.json";
+import en_32 from "./content/en/32-fellar-6.json";
+import en_33 from "./content/en/33-fellar-7.json";
+import en_34 from "./content/en/34-sifat-4.json";
+import en_35 from "./content/en/35-sifat-5.json";
+import en_36 from "./content/en/36-boglovchi-4.json";
+import ru_info from "./content/ru/lang.json";
+import ru_rules from "./content/ru/rules.json";
+import ru_00 from "./content/ru/00-tanish.json";
+import ru_01 from "./content/ru/01-harflar.json";
+import ru_02 from "./content/ru/02-salomlashish.json";
+import ru_03 from "./content/ru/03-oila.json";
+import ru_04 from "./content/ru/04-kichik-sozlar.json";
+import ru_05 from "./content/ru/05-uy.json";
+import ru_06 from "./content/ru/06-sonlar-vaqt.json";
+import ru_07 from "./content/ru/07-ranglar.json";
+import ru_08 from "./content/ru/08-ovqat.json";
+import ru_09 from "./content/ru/09-hayvonlar.json";
+import ru_10 from "./content/ru/10-harakat-1.json";
+import ru_11 from "./content/ru/11-shahar.json";
+import ru_12 from "./content/ru/12-maktab-kasb.json";
+import ru_13 from "./content/ru/13-tabiat.json";
+import ru_14 from "./content/ru/14-tana-kiyim.json";
+import ru_15 from "./content/ru/15-harakat-2.json";
+import ru_16 from "./content/ru/16-qanday-qachon.json";
+import type { LangPack } from "./lang/types";
+
+export const packs = [
+  { info: en_info, rules: en_rules, topics: [en_00, en_01, en_02, en_03, en_04, en_05, en_06, en_07, en_08, en_09, en_10, en_11, en_12, en_13, en_14, en_15, en_16, en_17, en_18, en_19, en_20, en_21, en_22, en_23, en_24, en_25, en_26, en_27, en_28, en_29, en_30, en_31, en_32, en_33, en_34, en_35, en_36] },
+  { info: ru_info, rules: ru_rules, topics: [ru_00, ru_01, ru_02, ru_03, ru_04, ru_05, ru_06, ru_07, ru_08, ru_09, ru_10, ru_11, ru_12, ru_13, ru_14, ru_15, ru_16] },
+] as unknown as LangPack[];

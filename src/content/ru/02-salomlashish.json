@@ -1,0 +1,123 @@
+{
+  "id": "salomlashish",
+  "level": "A1",
+  "order": 2,
+  "title": "Salomlashish",
+  "pic": "👋",
+  "kind": "words",
+  "lessons": [
+    {
+      "rule": "oa",
+      "words": [
+        {"w": "приве́т", "ipa": "prʲɪˈvʲet", "pos": "int", "uz": "salom", "ex": "*Приве́т*! Я Али́.", "exUz": "Salom! Men Aliman.", "pic": "👋", "hook": "“Privet”: do‘sting yugurib kelyapti — pri-vEt!"},
+        {"w": "пока́", "ipa": "pɐˈka", "pos": "int", "uz": "xayr", "ex": "*Пока́*, мой ро́бот!", "exUz": "Xayr, robotim!", "scene": "Do‘sting uyiga ketyapti. Unga nima deysan?", "hook": "“Paka” — pakana ro‘botcha qo‘l silkitdi: paka!"},
+        {"w": "и́мя", "ipa": "ˈimʲə", "pos": "n", "uz": "ism", "ex": "Моё *и́мя* — Мади́на.", "exUz": "Mening ismim Madina.", "pic": "📛", "hook": "“Imya”: ismning birinchi harfi ham i.", "g": "n", "pl": "имена́"},
+        {"w": "друг", "ipa": "druk", "pos": "n", "uz": "do‘st", "ex": "Тиму́р — мой *друг*.", "exUz": "Temur mening do‘stim.", "pic": "🧑‍🤝‍🧑", "hook": "“Druk”: do‘st do‘stni itarmaydi, qo‘llaydi.", "g": "m", "pl": "друзья́"},
+        {"w": "да", "ipa": "da", "pos": "int", "uz": "ha", "ex": "*Да*, э́то моя́ маши́на.", "exUz": "Ha, bu mening mashinam.", "pic": "✅", "hook": "Da-da-da: boshni qimirlatamiz."},
+        {"w": "нет", "ipa": "nʲet", "pos": "int", "uz": "yo‘q", "ex": "*Нет*, э́то не мой торт.", "exUz": "Yo‘q, bu mening tortim emas.", "pic": "❌", "hook": "“Nyet!” — boshni chayqaymiz."}
+      ],
+      "story": [
+        ["Приве́т! Моё и́мя — Мо́мик.", "Salom! Mening ismim Momiq."],
+        ["У меня́ ра́дио. В нём друг!", "Menda radio bor. Unda do‘stim!"],
+        ["«Приве́т, Мо́мик! Я в раке́те!»", "“Salom, Momiq! Men raketadaman!”"],
+        ["Кто э́то? Ра́дио: «Пш-ш-ш...»", "Bu kim? Radio: “Psh-sh-sh...”"]
+      ]
+    },
+    {
+      "rule": "tartib",
+      "words": [
+        {"w": "здра́вствуйте", "ipa": "ˈzdrastvʊjtʲe", "pos": "int", "uz": "assalomu alaykum", "ex": "*Здра́вствуйте*, до́ктор! Как вы?", "exUz": "Assalomu alaykum, doktor! Qalaysiz?", "scene": "Ko‘chada ustozni ko‘rding. Kattalarga qanday salom berasan?", "hook": "Birinchi “v” o‘qilmaydi: “zdrastvuyte”. V harfi ta’zim qilib egilib qoldi."},
+        {"w": "до свида́ния", "ipa": "də svʲɪˈdanʲɪjə", "pos": "phr", "uz": "xayr, ko‘rishguncha", "ex": "*До свида́ния*, до́ктор! Мы здесь.", "exUz": "Xayr, doktor! Biz shu yerdamiz.", "scene": "Shifokor xonasidan chiqyapsan. Kattalarga nima deysan?", "hook": "“Da svidaniya”: свидание — uchrashuv. Uchrashuvgacha!"},
+        {"w": "до́брое у́тро", "ipa": "ˈdobrəjə ˈutrə", "pos": "phr", "uz": "xayrli tong", "ex": "*До́брое у́тро*, мой друг!", "exUz": "Xayrli tong, do‘stim!", "pic": "🌅", "hook": "Utro: “u-u-utro” deb xo‘roz ham qichqiradi."},
+        {"w": "до́брый день", "ipa": "ˈdobrɨj dʲenʲ", "pos": "phr", "uz": "xayrli kun", "ex": "*До́брый день*, до́ктор!", "exUz": "Xayrli kun, doktor!", "pic": "☀️", "hook": "Den — kun. Quyosh dengizdan chiqdi."},
+        {"w": "до́брый ве́чер", "ipa": "ˈdobrɨj ˈvʲet͡ɕɪr", "pos": "phr", "uz": "xayrli kech", "ex": "*До́брый ве́чер*, мой друг!", "exUz": "Xayrli kech, do‘stim!", "pic": "🌆", "hook": "Vecher: “ve-cher” — kechki payt chiroqlar yonadi."},
+        {"w": "споко́йной но́чи", "ipa": "spɐˈkojnəj ˈnot͡ɕɪ", "pos": "phr", "uz": "xayrli tun", "ex": "*Споко́йной но́чи*, мой ро́бот!", "exUz": "Xayrli tun, robotim!", "pic": "🌙", "hook": "Spokoyno — tinch. Nochi — tunda. Tinch uxla!"}
+      ],
+      "story": [
+        ["До́брое у́тро! Ра́дио здесь.", "Xayrli tong! Radio shu yerda."],
+        ["«Здра́вствуйте! Э́то ста́нция».", "“Assalomu alaykum! Bu stansiya”."],
+        ["«Мо́мик, твой друг у нас».", "“Momiq, do‘sting bizda”."],
+        ["Но где э́та ста́нция?", "Lekin bu stansiya qayerda?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "спаси́бо", "ipa": "spɐˈsʲibə", "pos": "int", "uz": "rahmat", "ex": "*Спаси́бо*, э́то мой торт!", "exUz": "Rahmat, bu mening tortim!", "pic": "🎁", "hook": "“Spasiba”: oxirgi “o” “a”ga o‘xshab eshitiladi."},
+        {"w": "пожа́луйста", "ipa": "pɐˈʐaləstə", "pos": "int", "uz": "iltimos, marhamat", "ex": "Торт, *пожа́луйста*! Вот он.", "exUz": "Tort bering, iltimos! Mana u.", "pic": "🙏", "hook": "“Pajalusta”: й o‘qilmaydi, odob bilan yashirinadi."},
+        {"w": "извини́те", "ipa": "ɪzvʲɪˈnʲitʲe", "pos": "int", "uz": "kechirasiz", "ex": "*Извини́те*, э́то ваш телефо́н?", "exUz": "Kechirasiz, bu sizning telefoningizmi?", "pic": "🙇", "hook": "“Izvinite”: birovning oyog‘ini bosib oldingmi? Darrov ayt!"},
+        {"w": "хорошо́", "ipa": "xərɐˈʂo", "pos": "adv", "uz": "yaxshi", "ex": "У меня́ всё *хорошо́*.", "exUz": "Menda hammasi yaxshi.", "pic": "👍", "hook": "“Xarasho”: uchta o bor, faqat oxirgisi “o” deb o‘qiladi."},
+        {"w": "пло́хо", "ipa": "ˈploxə", "pos": "adv", "uz": "yomon", "ex": "Нет, э́то *пло́хо*.", "exUz": "Yo‘q, bu yomon.", "pic": "👎", "hook": "“Ploxa” — ploxoy kayfiyat, labing osilib qoldi."},
+        {"w": "отли́чно", "ipa": "ɐtˈlʲit͡ɕnə", "pos": "adv", "uz": "a’lo", "syn": ["супер"], "ex": "Да, всё *отли́чно*!", "exUz": "Ha, hammasi a’lo!", "pic": "🤩", "hook": "“Atlichno”: a’lo ham “a” bilan boshlanadi."}
+      ],
+      "story": [
+        ["«У вас всё хорошо́?»", "“Sizlarda hammasi yaxshimi?”"],
+        ["«Да, спаси́бо, всё отли́чно!»", "“Ha, rahmat, hammasi a’lo!”"],
+        ["«Мо́мик, торт у тебя́?» — «Извини́те, нет...»", "“Momiq, tort sendami?” — “Kechirasiz, yo‘q...”"],
+        ["Кто́-то в раке́те. И торт там!", "Raketada kimdir bor. Tort ham o‘sha yerda!"]
+      ]
+    },
+    {
+      "rule": "i-y",
+      "words": [
+        {"w": "кто", "ipa": "kto", "pos": "q", "uz": "kim", "ex": "*Кто* э́то? Мой друг.", "exUz": "Bu kim? Do‘stim.", "pic": "🕵️", "hook": "“Kto?” — eshik taqillaydi: kto-kto-kto!"},
+        {"w": "что", "ipa": "ʂto", "pos": "q", "uz": "nima", "ex": "*Что* э́то? Мой ро́бот.", "exUz": "Bu nima? Robotim.", "pic": "❓", "hook": "“Shto” deb o‘qiladi: ch yozilib, sh bo‘lib eshitiladi."},
+        {"w": "где", "ipa": "ɡdʲe", "pos": "q", "uz": "qayerda", "ex": "*Где* мой телефо́н?", "exUz": "Telefonim qayerda?", "pic": "📍", "hook": "“Gde?” — hamma yoqni qidiramiz: gde-gde?"},
+        {"w": "как", "ipa": "kak", "pos": "q", "uz": "qanday", "ex": "*Как* у тебя́ всё?", "exUz": "Ishlaring qanday?", "scene": "Do‘stingning ahvolini bilmoqchisan. Savolni qaysi so‘zdan boshlaysan?", "hook": "“Kak” — kaklik ham “kak-kak” deb hol so‘raydi."},
+        {"w": "отку́да", "ipa": "ɐtˈkudə", "pos": "q", "uz": "qayerdan", "ex": "*Отку́да* э́тот торт?", "exUz": "Bu tort qayerdan?", "scene": "Yangi bola keldi. Qaysi shahardanligini bilmoqchisan. Nima deb so‘raysan?", "hook": "“Atkuda”: ot — dan, kuda — qayer. Qayer-dan!"},
+        {"w": "сейча́с", "ipa": "sʲɪˈt͡ɕas", "pos": "adv", "uz": "hozir", "ex": "Я *сейча́с* в па́рке.", "exUz": "Men hozir parkdaman.", "pic": "⏱️", "hook": "“Sichas”: chas — soat. Aynan shu soat!"}
+      ],
+      "story": [
+        ["«Кто в раке́те?» — «Мы́шка!»", "“Raketada kim?” — “Sichqoncha!”"],
+        ["«Что у неё?» — «Торт!»", "“Unda nima bor?” — “Tort!”"],
+        ["«Отку́да она́?»", "“U qayerdan?”"],
+        ["«Из ци́рка. Но где она́ сейча́с?»", "“Sirkdan. Lekin u hozir qayerda?”"]
+      ]
+    },
+    {
+      "rule": "litso",
+      "words": [
+        {"w": "знать", "ipa": "znatʲ", "pos": "v", "uz": "bilmoq", "ex": "Я хочу́ всё *знать*!", "exUz": "Men hammasini bilishni istayman!", "pic": "🧠", "hook": "“Znat” — znatok, ya’ni bilimdon.", "act": "Boshingga barmog‘ingni tegiz: “Bilaman!”", "pair": "узна́ть"},
+        {"w": "понима́ть", "ipa": "pənʲɪˈmatʲ", "pos": "v", "uz": "tushunmoq", "ex": "Я хочу́ *понима́ть* всё.", "exUz": "Men hammasini tushunishni istayman.", "pic": "💡", "hook": "“Panimat”: gapni ushlab oldim — tushundim.", "act": "Boshingni qimirlat va “aha!” de.", "pair": "поня́ть"},
+        {"w": "говори́ть", "ipa": "ɡəvɐˈrʲitʲ", "pos": "v", "uz": "gapirmoq", "ex": "Я хочу́ *говори́ть* с тобо́й.", "exUz": "Men sen bilan gaplashishni istayman.", "pic": "🗣️", "hook": "“Gavarit”: qarg‘a ham “gav-gav” gapiradi.", "act": "Qo‘lingni mikrofon qilib, bitta gap ayt.", "pair": "сказа́ть"},
+        {"w": "спра́шивать", "ipa": "ˈspraʂɨvətʲ", "pos": "v", "uz": "so‘ramoq", "ex": "Я хочу́ *спра́шивать* и знать.", "exUz": "Men so‘rashni va bilishni istayman.", "pic": "🙋", "hook": "“Sprashivat”: “sh” bilan shivirlab so‘raymiz.", "act": "Savol bermoqchidek qo‘lingni ko‘tar.", "pair": "спроси́ть"},
+        {"w": "отвеча́ть", "ipa": "ɐtvʲɪˈt͡ɕætʲ", "pos": "v", "uz": "javob bermoq", "ex": "Я не хочу́ *отвеча́ть*.", "exUz": "Men javob berishni istamayman.", "pic": "📞", "hook": "“Atvechat”: savol kechqurun (vecher) keldi, javob ber.", "act": "Telefonni ko‘targandek qil va “да” deb javob ber.", "pair": "отве́тить"},
+        {"w": "ждать", "ipa": "ʐdatʲ", "pos": "v", "uz": "kutmoq", "ex": "Я не хочу́ *ждать*!", "exUz": "Men kutishni istamayman!", "pic": "⏳", "hook": "“Jdat”: j-j-j, asab bilan soatga qaraysan.", "act": "Soatingga qarab, oyog‘ingni taqillat.", "pair": "подожда́ть"}
+      ],
+      "story": [
+        ["«Мы́шка, мы хоти́м говори́ть с тобо́й!»", "“Sichqoncha, biz sen bilan gaplashmoqchimiz!”"],
+        ["«Я не хочу́ отвеча́ть».", "“Men javob berishni istamayman”."],
+        ["«Мы хоти́м знать, где торт!»", "“Biz tort qayerdaligini bilmoqchimiz!”"],
+        ["«Хорошо́. Торт на ста́нции. Но там темно́...»", "“Mayli. Tort stansiyada. Lekin u yer qorong‘i...”"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "вопро́с", "ipa": "vɐˈpros", "pos": "n", "uz": "savol", "ex": "У меня́ *вопро́с*.", "exUz": "Menda savol bor.", "pic": "🤔", "hook": "“Vapros”: so‘rash — pros-pros, savol tug‘ildi.", "g": "m", "pl": "вопро́сы"},
+        {"w": "отве́т", "ipa": "ɐtˈvʲet", "pos": "n", "uz": "javob", "ex": "Вот мой *отве́т*.", "exUz": "Mana mening javobim.", "pic": "💬", "hook": "“Atvet”: privet’ga atvet!", "g": "m", "pl": "отве́ты"},
+        {"w": "сло́во", "ipa": "ˈslovə", "pos": "n", "uz": "so‘z", "ex": "Э́то моё *сло́во*.", "exUz": "Bu mening so‘zim.", "pic": "🔤", "hook": "“Slova”: so‘z ham, slovo ham s bilan boshlanadi.", "g": "n", "pl": "слова́"},
+        {"w": "по́мощь", "ipa": "ˈpoməɕː", "pos": "n", "uz": "yordam", "ex": "Вот моя́ *по́мощь*.", "exUz": "Mana mening yordamim.", "pic": "🛟", "hook": "“Pomosh”: qutqaruvchi “po-po-po” deb yetib keldi.", "g": "f"},
+        {"w": "ру́сский язы́к", "ipa": "ˈruskʲɪj jɪˈzɨk", "pos": "phr", "uz": "rus tili", "ex": "Э́то *ру́сский язы́к*.", "exUz": "Bu rus tili.", "pic": "🪆", "hook": "Yazik — til. U og‘izda ham bor, darsda ham.", "g": "m"},
+        {"w": "подру́га", "ipa": "pɐˈdruɡə", "pos": "n", "uz": "dugona", "ex": "Мади́на — моя́ *подру́га*.", "exUz": "Madina mening dugonam.", "pic": "👭", "hook": "Drug — do‘st, podruga — qiz do‘st: dugona.", "g": "f", "pl": "подру́ги"}
+      ],
+      "story": [
+        ["«Мо́мик, у меня́ вопро́с».", "“Momiq, menda savol bor”."],
+        ["«Ты мой друг?»", "“Sen mening do‘stimmisan?”"],
+        ["«Да! Вот мой отве́т. Вот моя́ по́мощь».", "“Ha! Mana javobim. Mana yordamim”."],
+        ["Мы́шка — подру́га. Но кто на ста́нции?", "Sichqoncha — dugona ekan. Lekin stansiyada kim?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "сего́дня", "ipa": "sʲɪˈvodʲnʲə", "pos": "adv", "uz": "bugun", "ex": "*Сего́дня* я в па́рке.", "exUz": "Bugun men parkdaman.", "pic": "📅", "hook": "“Sivodnya”: г yozilib, v deb o‘qiladi. Yana bir josus!"},
+        {"w": "за́втра", "ipa": "ˈzaftrə", "pos": "adv", "uz": "ertaga", "ex": "*За́втра* я в ци́рке.", "exUz": "Ertaga men sirkdaman.", "scene": "Bugun yakshanba. Dushanba qachon keladi?", "hook": "“Zaftra”: zavtrak — nonushta. Ertaga nonushtada ko‘rishamiz!"},
+        {"w": "норма́льно", "ipa": "nɐrˈmalʲnə", "pos": "adv", "uz": "joyida", "ex": "У меня́ всё *норма́льно*.", "exUz": "Menda hammasi joyida.", "pic": "👌", "hook": "Normal — normal. Hammasi joyida!"}
+      ],
+      "story": [
+        ["Сего́дня мы на ста́нции.", "Bugun biz stansiyadamiz."],
+        ["«До́брый ве́чер! Кто здесь?»", "“Xayrli kech! Bu yerda kim bor?”"],
+        ["Свет! Торт! «Мо́мик, э́то всё для тебя́!»", "Chiroq yondi! Tort! “Momiq, bularning hammasi sen uchun!”"],
+        ["За́втра здесь мой друг. Но кто он?", "Ertaga do‘stim shu yerda bo‘ladi. Lekin u kim?"]
+      ]
+    }
+  ]
+}

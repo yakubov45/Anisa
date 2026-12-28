@@ -1,0 +1,44 @@
+{
+  "id": "tabiat",
+  "level": "A2",
+  "order": 13,
+  "title": "Tabiat va ob-havo",
+  "pic": "🌦️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "пого́да", "ipa": "pɐˈɡodə", "pos": "n", "uz": "ob-havo", "ex": "Сего́дня хоро́шая *пого́да*.", "exUz": "Bugun ob-havo yaxshi.", "pic": "🌦️", "g": "f"},
+        {"w": "дождь", "ipa": "doʂtʲ", "pos": "n", "uz": "yomg‘ir", "ex": "Сего́дня си́льный *дождь*.", "exUz": "Bugun kuchli yomg‘ir.", "pic": "🌧️", "g": "m", "pl": "дожди́"},
+        {"w": "снег", "ipa": "snʲek", "pos": "n", "uz": "qor", "ex": "На у́лице бе́лый *снег*.", "exUz": "Ko‘chada oppoq qor.", "pic": "❄️", "g": "m"},
+        {"w": "ве́тер", "ipa": "ˈvʲetʲɪr", "pos": "n", "uz": "shamol", "ex": "Сего́дня холо́дный *ве́тер*.", "exUz": "Bugun shamol sovuq.", "pic": "🌬️", "g": "m", "pl": "ве́тры"},
+        {"w": "со́лнце", "ipa": "ˈsontsɨ", "pos": "n", "uz": "quyosh", "ex": "Сего́дня я́ркое *со́лнце*.", "exUz": "Bugun quyosh charaqlayapti.", "pic": "☀️", "g": "n"},
+        {"w": "луна́", "ipa": "ɫʊˈna", "pos": "n", "uz": "oy (osmonda)", "ex": "Кака́я больша́я *луна́*!", "exUz": "Qanday katta oy!", "pic": "🌙", "g": "f"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "звезда́", "ipa": "zvʲɪzˈda", "pos": "n", "uz": "yulduz", "ex": "Там я́ркая *звезда́*.", "exUz": "U yerda yorqin yulduz bor.", "pic": "⭐", "g": "f", "pl": "звёзды"},
+        {"w": "не́бо", "ipa": "ˈnʲebə", "pos": "n", "uz": "osmon", "ex": "Сего́дня си́нее *не́бо*.", "exUz": "Bugun osmon ko‘k.", "pic": "🌌", "g": "n"},
+        {"w": "о́блако", "ipa": "ˈobɫəkə", "pos": "n", "uz": "bulut", "ex": "Там бе́лое *о́блако*.", "exUz": "U yerda oq bulut bor.", "pic": "☁️", "g": "n", "pl": "облака́"},
+        {"w": "река́", "ipa": "rʲɪˈka", "pos": "n", "uz": "daryo", "ex": "Э́то дли́нная *река́*.", "exUz": "Bu uzun daryo.", "pic": "🏞️", "g": "f", "pl": "ре́ки"},
+        {"w": "о́зеро", "ipa": "ˈozʲɪrə", "pos": "n", "uz": "ko‘l", "ex": "В лесу́ большо́е *о́зеро*.", "exUz": "O‘rmonda katta ko‘l bor.", "g": "n", "pl": "озёра"},
+        {"w": "мо́ре", "ipa": "ˈmorʲe", "pos": "n", "uz": "dengiz", "ex": "Я люблю́ тёплое *мо́ре*.", "exUz": "Men iliq dengizni yaxshi ko‘raman.", "pic": "🌊", "g": "n", "pl": "моря́"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "гора́", "ipa": "ɡɐˈra", "pos": "n", "uz": "tog‘", "ex": "Кака́я высо́кая *гора́*!", "exUz": "Qanday baland tog‘!", "pic": "⛰️", "g": "f", "pl": "го́ры"},
+        {"w": "лес", "ipa": "lʲes", "pos": "n", "uz": "o‘rmon", "ex": "Там тёмный *лес*.", "exUz": "U yerda qorong‘i o‘rmon bor.", "pic": "🌲", "g": "m", "pl": "леса́"},
+        {"w": "де́рево", "ipa": "ˈdʲerʲɪvə", "pos": "n", "uz": "daraxt", "ex": "Э́то ста́рое *де́рево*.", "exUz": "Bu qari daraxt.", "pic": "🌳", "g": "n", "pl": "дере́вья"},
+        {"w": "цвето́к", "ipa": "tsvʲɪˈtok", "pos": "n", "uz": "gul", "ex": "Како́й краси́вый *цвето́к*!", "exUz": "Qanday chiroyli gul!", "pic": "🌸", "g": "m", "pl": "цветы́"},
+        {"w": "трава́", "ipa": "trɐˈva", "pos": "n", "uz": "o‘t, maysa", "ex": "Там зелёная *трава́*.", "exUz": "U yerda yashil o‘t bor.", "pic": "🌱", "g": "f"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "ка́мень", "ipa": "ˈkamʲɪnʲ", "pos": "n", "uz": "tosh", "ex": "Э́то о́чень большо́й *ка́мень*.", "exUz": "Bu juda katta tosh.", "pic": "🪨", "g": "m", "pl": "ка́мни"},
+        {"w": "ого́нь", "ipa": "ɐˈɡonʲ", "pos": "n", "uz": "olov", "ex": "Осторо́жно, там *ого́нь*!", "exUz": "Ehtiyot bo‘l, u yerda olov bor!", "pic": "🔥", "g": "m"},
+        {"w": "ра́дуга", "ipa": "ˈradʊɡə", "pos": "n", "uz": "kamalak", "ex": "Кака́я краси́вая *ра́дуга*!", "exUz": "Qanday chiroyli kamalak!", "pic": "🌈", "g": "f", "pl": "ра́дуги"},
+        {"w": "земля́", "ipa": "zʲɪmˈlʲa", "pos": "n", "uz": "yer", "ex": "*Земля́* — наш дом.", "exUz": "Yer — bizning uyimiz.", "pic": "🌍", "g": "f"},
+        {"w": "о́стров", "ipa": "ˈostrəf", "pos": "n", "uz": "orol", "ex": "В мо́ре ма́ленький *о́стров*.", "exUz": "Dengizda kichkina orol bor.", "pic": "🏝️", "g": "m", "pl": "острова́"}
+      ],
+      "story": [["Но́чью сту́кнул си́льный дождь.", "Tunda kuchli yomg‘ir taqillatdi."], ["На не́бе одна́ звезда́.", "Osmonda bitta yulduz bor."], ["Э́то не звезда́. Э́то ста́нция!", "Bu yulduz emas. Bu stansiya!"]] }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "oila",
+  "level": "A1",
+  "order": 3,
+  "title": "Oila va odamlar",
+  "pic": "👨‍👩‍👧‍👦",
+  "kind": "words",
+  "lessons": [
+    {
+      "rule": "rod",
+      "words": [
+        {"w": "семья́", "ipa": "sʲɪmʲˈja", "pos": "n", "uz": "oila", "ex": "Э́то моя́ *семья́*.", "exUz": "Bu mening oilam.", "pic": "👨‍👩‍👧‍👦", "hook": "“Simya”: sem — yetti. Yetti kishilik oila!", "g": "f", "pl": "се́мьи"},
+        {"w": "ма́ма", "ipa": "ˈmamə", "pos": "n", "uz": "oyi", "ex": "Моя́ *ма́ма* — до́ктор.", "exUz": "Mening oyim shifokor.", "pic": "👩", "hook": "Mama hamma tilda mama.", "g": "f", "pl": "ма́мы"},
+        {"w": "па́па", "ipa": "ˈpapə", "pos": "n", "uz": "dada", "ex": "Мой *па́па* в такси́.", "exUz": "Dadam taksida.", "pic": "👨", "hook": "Papa oxiri “a”, lekin он: мой папа. Erkak-da!", "g": "m", "pl": "па́пы"},
+        {"w": "сестра́", "ipa": "sʲɪˈstra", "pos": "n", "uz": "opa, singil", "ex": "Мади́на — моя́ *сестра́*.", "exUz": "Madina mening singlim.", "pic": "👧", "hook": "“Sistra”: singil ham s bilan boshlanadi.", "g": "f", "pl": "сёстры"},
+        {"w": "брат", "ipa": "brat", "pos": "n", "uz": "aka, uka", "ex": "Тиму́р — мой *брат*.", "exUz": "Temur mening akam.", "pic": "👦", "hook": "“Brat” — birodar. Boshi ham bir xil: b-r.", "g": "m", "pl": "бра́тья"},
+        {"w": "малы́ш", "ipa": "mɐˈlɨʂ", "pos": "n", "uz": "kichkintoy", "ex": "Э́то наш *малы́ш*.", "exUz": "Bu bizning kichkintoyimiz.", "pic": "👶", "hook": "“Malish”: mal-mal qaraydigan kichkintoy.", "g": "m", "pl": "малыши́"}
+      ],
+      "story": [
+        ["На ста́нции больша́я семья́.", "Stansiyada katta oila."],
+        ["Вот ма́ма, па́па и малы́ш.", "Mana oyi, dada va kichkintoy."],
+        ["У малыша́ ра́дио!", "Kichkintoyda radio bor!"],
+        ["«Пш-ш-ш... Где мой брат?» Чей брат?", "“Psh-sh-sh... Akam qayerda?” Kimning akasi?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "ба́бушка", "ipa": "ˈbabʊʂkə", "pos": "n", "uz": "buvi", "ex": "Моя́ *ба́бушка* до́брая.", "exUz": "Mening buvim mehribon.", "pic": "👵", "hook": "“Babushka” — buvijonning ro‘moli.", "g": "f", "pl": "ба́бушки"},
+        {"w": "де́душка", "ipa": "ˈdʲedʊʂkə", "pos": "n", "uz": "bobo, buva", "ex": "Мой *де́душка* в па́рке.", "exUz": "Bobom parkda.", "pic": "👴", "hook": "“Dedushka”: “de, de!” deb ertak aytadi.", "g": "m", "pl": "де́душки"},
+        {"w": "тётя", "ipa": "ˈtʲɵtʲə", "pos": "n", "uz": "xola, amma", "ex": "Моя́ *тётя* — до́ктор.", "exUz": "Mening xolam shifokor.", "scene": "Onangning singlisi keldi. U senga kim bo‘ladi?", "hook": "“Tyotya”: tyo-tyo deb erkalaydi.", "g": "f", "pl": "тёти"},
+        {"w": "дя́дя", "ipa": "ˈdʲædʲə", "pos": "n", "uz": "amaki, tog‘a", "ex": "Мой *дя́дя* в раке́те.", "exUz": "Amakim raketada.", "scene": "Otangning akasi keldi. U senga kim bo‘ladi?", "hook": "“Dyadya”: dada’ga o‘xshaydi — dadaning ukasi.", "g": "m", "pl": "дя́ди"},
+        {"w": "роди́тели", "ipa": "rɐˈdʲitʲɪlʲɪ", "pos": "n", "uz": "ota-ona", "ex": "Мои́ *роди́тели* здесь.", "exUz": "Ota-onam shu yerda.", "pic": "👫", "hook": "“Raditeli”: doim ikkita, shuning uchun oxiri -и.", "g": "pl", "pl": "роди́тели"},
+        {"w": "де́ти", "ipa": "ˈdʲetʲɪ", "pos": "n", "uz": "bolalar", "ex": "Мои́ *де́ти* в шко́ле.", "exUz": "Bolalarim maktabda.", "pic": "🧒", "hook": "“Deti” — detsad, ya’ni bolalar bog‘chasi.", "g": "pl", "pl": "де́ти"}
+      ],
+      "story": [
+        ["«Я твоя́ ба́бушка!» — ра́дио говори́т.", "“Men sening buvingman!” — deydi radio."],
+        ["«Де́душка здесь, и дя́дя здесь».", "“Bobo ham, amaki ham shu yerda”."],
+        ["«А где де́ти?» — «Де́ти в раке́те!»", "“Bolalar-chi, qani?” — “Bolalar raketada!”"],
+        ["Ой! Кто за рулём?", "Voy! Rulda kim?"]
+      ]
+    },
+    {
+      "rule": "v-da",
+      "words": [
+        {"w": "сын", "ipa": "sɨn", "pos": "n", "uz": "o‘g‘il", "ex": "Али́ — мой *сын*.", "exUz": "Ali mening o‘g‘lim.", "scene": "Dadaning bolasi bor. U o‘g‘il bola. Dada uni kim deydi?", "hook": "“Sin”: ы — qattiq i. O‘g‘il qattiqqo‘l!", "g": "m", "pl": "сыновья́"},
+        {"w": "дочь", "ipa": "dot͡ɕ", "pos": "n", "uz": "qiz (farzand)", "ex": "Мади́на — моя́ *дочь*.", "exUz": "Madina mening qizim.", "scene": "Oyining bolasi bor. U qiz bola. Oyi uni kim deydi?", "hook": "“Doch”: oxirida yumshoq belgi, qizaloq yumshoqqina.", "g": "f", "pl": "до́чери"},
+        {"w": "внук", "ipa": "vnuk", "pos": "n", "uz": "nevara (o‘g‘il bola)", "ex": "Я твой *внук*, де́душка!", "exUz": "Men sizning nevarangizman, bobo!", "scene": "Buvining qizining o‘g‘li bor. U buviga kim bo‘ladi?", "hook": "“Vnuk”: “v-v-v” deb velosipedda buvisiga keldi.", "g": "m", "pl": "вну́ки"},
+        {"w": "вну́чка", "ipa": "ˈvnut͡ɕkə", "pos": "n", "uz": "nevara (qiz bola)", "ex": "Я твоя́ *вну́чка*, ба́бушка!", "exUz": "Men sizning nevarangizman, buvi!", "scene": "Buvining o‘g‘lining qizi bor. U buviga kim bo‘ladi?", "hook": "Vnuk + chka: qizcha nevara.", "g": "f", "pl": "вну́чки"},
+        {"w": "ма́льчик", "ipa": "ˈmalʲt͡ɕɪk", "pos": "n", "uz": "o‘g‘il bola", "ex": "Э́тот *ма́льчик* — мой друг.", "exUz": "Bu o‘g‘il bola — mening do‘stim.", "pic": "🙋‍♂️", "hook": "“Malchik”: malham bosgan tizzasi bilan yuguradi.", "g": "m", "pl": "ма́льчики"},
+        {"w": "де́вочка", "ipa": "ˈdʲevət͡ɕkə", "pos": "n", "uz": "qiz bola", "ex": "Э́та *де́вочка* — моя́ сестра́.", "exUz": "Bu qiz bola — mening singlim.", "pic": "🙋‍♀️", "hook": "“Devachka”: -chka erkalash dumchasi.", "g": "f", "pl": "де́вочки"}
+      ],
+      "story": [
+        ["За рулём ма́льчик и де́вочка.", "Rulda bir o‘g‘il bola va bir qiz bola."],
+        ["«Мы твои́ внук и вну́чка, ба́бушка!»", "“Biz nevaralaringizmiz, buvi!”"],
+        ["«Отку́да вы?» — «Из Ташке́нта!»", "“Qayerdansizlar?” — “Toshkentdan!”"],
+        ["Из Ташке́нта? И Мо́мик из Ташке́нта!", "Toshkentdan? Momiq ham Toshkentdan-ku!"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "мужчи́на", "ipa": "mʊˈɕːinə", "pos": "n", "uz": "erkak", "ex": "Э́тот *мужчи́на* — мой дя́дя.", "exUz": "Bu erkak — mening amakim.", "pic": "🧔", "hook": "“Mushshina”: oxiri “a”, lekin baribir он.", "g": "m", "pl": "мужчи́ны"},
+        {"w": "же́нщина", "ipa": "ˈʐenʲɕːɪnə", "pos": "n", "uz": "ayol", "ex": "Э́та *же́нщина* — моя́ тётя.", "exUz": "Bu ayol — mening xolam.", "pic": "💃", "hook": "“Jenshina”: jajji zirak taqqan ayol.", "g": "f", "pl": "же́нщины"},
+        {"w": "муж", "ipa": "muʂ", "pos": "n", "uz": "er", "ex": "Э́то мой *муж*.", "exUz": "Bu mening erim.", "pic": "🤵", "hook": "“Mush”: oxirgi ж “sh” bo‘lib eshitiladi.", "g": "m", "pl": "мужья́"},
+        {"w": "жена́", "ipa": "ʐɨˈna", "pos": "n", "uz": "xotin", "ex": "Э́то моя́ *жена́*.", "exUz": "Bu mening xotinim.", "pic": "👰", "hook": "“Jina”: jenshina so‘zining qisqasi.", "g": "f", "pl": "жёны"},
+        {"w": "челове́к", "ipa": "t͡ɕɪlɐˈvʲek", "pos": "n", "uz": "odam", "ex": "Он хоро́ший *челове́к*.", "exUz": "U yaxshi odam.", "pic": "🧍", "hook": "“Chilavek”: bitta odam. Ko‘p bo‘lsa — люди!", "g": "m", "pl": "лю́ди"},
+        {"w": "лю́ди", "ipa": "ˈlʲʉdʲɪ", "pos": "n", "uz": "odamlar", "ex": "На ста́нции *лю́ди*.", "exUz": "Stansiyada odamlar bor.", "pic": "👥", "hook": "“Lyudi”: bitta odam — человек, ko‘pi butunlay boshqa so‘z.", "g": "pl", "pl": "лю́ди"}
+      ],
+      "story": [
+        ["На ста́нции мужчи́на и же́нщина.", "Stansiyada bir erkak va bir ayol bor."],
+        ["«Мы муж и жена́. Мы хоро́шие лю́ди».", "“Biz er-xotinmiz. Biz yaxshi odamlarmiz”."],
+        ["«Где наш малы́ш?»", "“Kichkintoyimiz qani?”"],
+        ["Малы́ш здесь... но где раке́та?", "Kichkintoy shu yerda... lekin raketa qani?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "люби́ть", "ipa": "lʲʊˈbʲitʲ", "pos": "v", "uz": "sevmoq", "ex": "Как не *люби́ть* ма́му!", "exUz": "Oyini qanday sevmaslik mumkin!", "pic": "❤️", "hook": "“Lyubit”: lyu-lyu-lyu deb kuylaydi yurak.", "act": "Ikki qo‘ling bilan yurakcha yasa.", "pair": "полюби́ть"},
+        {"w": "жить", "ipa": "ʐɨtʲ", "pos": "v", "uz": "yashamoq", "ex": "Я хочу́ *жить* здесь.", "exUz": "Men shu yerda yashashni istayman.", "pic": "🏠", "hook": "“Jit”: jigarim, uyimda yashayman.", "act": "Qo‘llaringdan boshing ustida uy tomini yasa.", "pair": "прожи́ть"},
+        {"w": "помога́ть", "ipa": "pəmɐˈɡatʲ", "pos": "v", "uz": "yordam bermoq", "ex": "Я хочу́ *помога́ть* ма́ме.", "exUz": "Men oyimga yordam berishni istayman.", "pic": "🤲", "hook": "“Pamagat”: по́мощь’ning akasi.", "act": "Kimgadir yordam berayotgandek qo‘l uzat.", "pair": "помо́чь"},
+        {"w": "обнима́ть", "ipa": "ɐbnʲɪˈmatʲ", "pos": "v", "uz": "quchoqlamoq", "ex": "Я хочу́ *обнима́ть* ба́бушку.", "exUz": "Men buvimni quchoqlashni istayman.", "pic": "🤗", "hook": "“Abnimat”: “ab” deb quchog‘ini yopadi.", "act": "O‘zingni mahkam quchoqla.", "pair": "обня́ть"},
+        {"w": "гость", "ipa": "ɡosʲtʲ", "pos": "n", "uz": "mehmon", "ex": "Наш *гость* — из Самарка́нда.", "exUz": "Bizning mehmon Samarqanddan.", "pic": "🚪", "hook": "“Gost”: go‘sht qovuramiz, mehmon keldi!", "g": "m", "pl": "го́сти"},
+        {"w": "сосе́д", "ipa": "sɐˈsʲet", "pos": "n", "uz": "qo‘shni", "ex": "Мой *сосе́д* — до́ктор.", "exUz": "Qo‘shnim shifokor.", "pic": "🏘️", "hook": "“Sased”: sidet — o‘tirmoq. Yonimda o‘tiradigan.", "g": "m", "pl": "сосе́ди"}
+      ],
+      "story": [
+        ["Раке́та у сосе́да!", "Raketa qo‘shnida ekan!"],
+        ["«Я хочу́ помога́ть вам», — сосе́д говори́т.", "“Men sizlarga yordam bermoqchiman”, — deydi qo‘shni."],
+        ["«Вы на́ши го́сти!»", "“Sizlar bizning mehmonimizsiz!”"],
+        ["«А э́то... моя́ ба́бушка?!»", "“Bu esa... mening buvimmi?!”"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "молодо́й", "ipa": "məlɐˈdoj", "pos": "adj", "uz": "yosh", "ex": "Мой дя́дя *молодо́й*.", "exUz": "Amakim yosh.", "pic": "🌱", "hook": "“Maladoy”: molodets, yosh ekan!"},
+        {"w": "ста́рый", "ipa": "ˈstarɨj", "pos": "adj", "uz": "keksa, eski", "ex": "Мой ро́бот *ста́рый*.", "exUz": "Mening robotim eski.", "pic": "🌳", "hook": "“Stariy”: yulduz (star) ham juda keksa."},
+        {"w": "до́брый", "ipa": "ˈdobrɨj", "pos": "adj", "uz": "mehribon", "ex": "Мой де́душка *до́брый*.", "exUz": "Bobom mehribon.", "pic": "💝", "hook": "Dobriy den’dagi dobriy: xayrli, mehribon."},
+        {"w": "большо́й", "ipa": "bɐlʲˈʂoj", "pos": "adj", "uz": "katta", "ex": "Наш авто́бус *большо́й*.", "exUz": "Avtobusimiz katta.", "pic": "🐘", "hook": "“Balshoy”: “sho-o-oy” — og‘iz ham katta ochiladi."},
+        {"w": "ма́ленький", "ipa": "ˈmalʲɪnʲkʲɪj", "pos": "adj", "uz": "kichkina", "ex": "Мой брат *ма́ленький*.", "exUz": "Ukam kichkina.", "pic": "🐭", "hook": "“Malenkiy”: малыш kabi mal- bilan boshlanadi."},
+        {"w": "взро́слый", "ipa": "ˈvzroslɨj", "pos": "adj", "uz": "katta yoshli", "ex": "Мой брат *взро́слый*.", "exUz": "Akam katta yoshli.", "pic": "🧑‍💼", "hook": "“Vzrosliy”: “v-z-z” deb o‘sib ketibdi."}
+      ],
+      "story": [
+        ["Ба́бушка до́брая. Она́ говори́т...", "Buvi mehribon. U gapiradi..."],
+        ["«Мо́мик, ты был ма́ленький».", "“Momiq, sen kichkina eding”."],
+        ["«А сейча́с ты большо́й!»", "“Hozir esa kattasan!”"],
+        ["«Отку́да вы зна́ете?» — «У меня́ фо́то!»", "“Siz qayerdan bilasiz?” — “Menda surat bor!”"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "вме́сте", "ipa": "ˈvmʲesʲtʲe", "pos": "adv", "uz": "birga", "ex": "Мы сего́дня *вме́сте*.", "exUz": "Biz bugun birgamiz.", "pic": "🧩", "hook": "“Vmeste”: v odnom meste — bir joyda."},
+        {"w": "однокла́ссник", "ipa": "ɐdnɐˈklasʲnʲɪk", "pos": "n", "uz": "sinfdosh", "ex": "Тиму́р — мой *однокла́ссник*.", "exUz": "Temur mening sinfdoshim.", "pic": "🎒", "hook": "Odno — bitta, klass — sinf. Bitta sinfdan!", "g": "m", "pl": "однокла́ссники"},
+        {"w": "у́мный", "ipa": "ˈumnɨj", "pos": "adj", "uz": "aqlli", "ex": "Мой сын *у́мный*.", "exUz": "O‘g‘lim aqlli.", "pic": "🦉", "hook": "“Umniy”: um — aql. Boshing to‘la um!"}
+      ],
+      "story": [
+        ["На фо́то вся семья́ вме́сте.", "Suratda butun oila birga."],
+        ["Там ма́ма, па́па, ба́бушка... и Мо́мик!", "U yerda oyi, dada, buvi... va Momiq bor!"],
+        ["«Ты наш внук, Мо́мик!»", "“Sen bizning nevaramizsan, Momiq!”"],
+        ["Ра́дио: «Пш-ш-ш... Э́то ещё не всё!»", "Radio: “Psh-sh-sh... Bu hali hammasi emas!”"]
+      ]
+    }
+  ]
+}

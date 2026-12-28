@@ -1,0 +1,89 @@
+{
+  "id": "fellar-6",
+  "level": "B2",
+  "order": 32,
+  "title": "Kuchli fe’llar: E dan O gacha",
+  "pic": "🔤",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "eliminate", "ipa": "ɪˈlɪmɪneɪt", "pos": "v", "uz": "bartaraf etmoq, yo‘q qilmoq", "ex": "We must *eliminate* all mistakes.", "exUz": "Hamma xatolarni bartaraf etishimiz kerak."},
+        {"w": "emerge", "ipa": "iˈmɜːdʒ", "pos": "v", "uz": "paydo bo‘lmoq, yuzaga chiqmoq", "ex": "New ideas *emerge* every day.", "exUz": "Har kuni yangi g‘oyalar paydo bo‘ladi.", "pic": "🐣", "near": ["appear", "arise", "happen", "occur"]},
+        {"w": "emphasize", "ipa": "ˈemfəsaɪz", "pos": "v", "uz": "ta’kidlamoq", "ex": "I want to *emphasize* this idea.", "exUz": "Men shu g‘oyani ta’kidlamoqchiman.", "near": ["highlight"]},
+        {"w": "enable", "ipa": "ɪˈneɪbl", "pos": "v", "uz": "imkoniyat yaratmoq", "ex": "Phones *enable* us to talk.", "exUz": "Telefonlar gaplashishimizga imkoniyat yaratadi.", "near": ["allow"]},
+        {"w": "encounter", "ipa": "ɪnˈkaʊntə", "pos": "v", "uz": "duch kelmoq", "ex": "You may *encounter* a bear here.", "exUz": "Bu yerda ayiqqa duch kelishing mumkin."},
+        {"w": "enhance", "ipa": "ɪnˈhɑːns", "pos": "v", "uz": "kuchaytirmoq, yaxshilamoq", "ex": "Salt can *enhance* the taste.", "exUz": "Tuz ta’mni kuchaytirishi mumkin.", "near": ["boost", "improve", "reinforce", "strengthen"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "ensure", "ipa": "ɪnˈʃʊə", "pos": "v", "uz": "kafolatlamoq, ta’minlamoq", "ex": "*Ensure* that the door is closed.", "exUz": "Eshik yopiq bo‘lishini ta’minla."},
+        {"w": "establish", "ipa": "ɪˈstæblɪʃ", "pos": "v", "uz": "tashkil etmoq, o‘rnatmoq", "ex": "They want to *establish* a new school.", "exUz": "Ular yangi maktab tashkil etmoqchi.", "near": ["arrange", "organize"]},
+        {"w": "estimate", "ipa": "ˈestɪmeɪt", "pos": "v", "uz": "taxminan baholamoq", "ex": "We *estimate* the cost first.", "exUz": "Avval narxni taxminan baholaymiz.", "near": ["assess", "evaluate"]},
+        {"w": "evaluate", "ipa": "ɪˈvæljueɪt", "pos": "v", "uz": "baholamoq", "ex": "Please *evaluate* my work.", "exUz": "Iltimos, ishimni baholang.", "pic": "📋", "near": ["assess", "estimate"]},
+        {"w": "evolve", "ipa": "iˈvɒlv", "pos": "v", "uz": "rivojlanmoq, takomillashmoq", "ex": "Languages *evolve* over time.", "exUz": "Tillar vaqt o‘tishi bilan takomillashadi."},
+        {"w": "exceed", "ipa": "ɪkˈsiːd", "pos": "v", "uz": "oshib ketmoq", "ex": "The cost must not *exceed* ten dollars.", "exUz": "Narx o‘n dollardan oshmasligi kerak."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "exclude", "ipa": "ɪkˈskluːd", "pos": "v", "uz": "chiqarib tashlamoq", "ex": "Never *exclude* a friend from the game.", "exUz": "Do‘stingni hech qachon o‘yindan chiqarib tashlama."},
+        {"w": "expand", "ipa": "ɪkˈspænd", "pos": "v", "uz": "kengaytirmoq", "ex": "The company wants to *expand*.", "exUz": "Kompaniya kengaymoqchi.", "near": ["increase"]},
+        {"w": "exploit", "ipa": "ɪkˈsplɔɪt", "pos": "v", "uz": "foydalanmoq, ekspluatatsiya qilmoq", "ex": "They *exploit* the power of wind.", "exUz": "Ular shamol kuchidan foydalanadi.", "near": ["use", "utilize"]},
+        {"w": "expose", "ipa": "ɪkˈspəʊz", "pos": "v", "uz": "oshkor qilmoq, duchor qilmoq", "ex": "Journalists *expose* the truth.", "exUz": "Jurnalistlar haqiqatni oshkor qiladi.", "near": ["demonstrate", "illustrate", "indicate", "reveal", "show"]},
+        {"w": "facilitate", "ipa": "fəˈsɪlɪteɪt", "pos": "v", "uz": "osonlashtirmoq, ko‘maklashmoq", "ex": "Maps *facilitate* our trip.", "exUz": "Xaritalar safarimizni osonlashtiradi."},
+        {"w": "fluctuate", "ipa": "ˈflʌktʃueɪt", "pos": "v", "uz": "tebranmoq, o‘zgarib turmoq", "ex": "Prices *fluctuate* every week.", "exUz": "Narxlar har hafta o‘zgarib turadi.", "pic": "📉📈"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "foster", "ipa": "ˈfɒstə", "pos": "v", "uz": "rivojlantirmoq, qo‘llab-quvvatlamoq", "ex": "Good teachers *foster* confidence.", "exUz": "Yaxshi o‘qituvchilar o‘ziga ishonchni rivojlantiradi."},
+        {"w": "fulfill", "ipa": "fʊlˈfɪl", "pos": "v", "uz": "bajarmoq, amalga oshirmoq", "ex": "I will *fulfill* my promise.", "exUz": "Men va’damni bajaraman."},
+        {"w": "generate", "ipa": "ˈdʒenəreɪt", "pos": "v", "uz": "ishlab chiqarmoq, hosil qilmoq", "ex": "Wind can *generate* energy.", "exUz": "Shamol energiya hosil qilishi mumkin.", "pic": "🔋", "near": ["create", "make", "produce"]},
+        {"w": "guarantee", "ipa": "ˌɡærənˈtiː", "pos": "v", "uz": "kafolatlamoq", "ex": "We *guarantee* good quality.", "exUz": "Biz yaxshi sifatni kafolatlaymiz."},
+        {"w": "highlight", "ipa": "ˈhaɪlaɪt", "pos": "v", "uz": "alohida ta’kidlamoq", "ex": "*Highlight* the new words.", "exUz": "Yangi so‘zlarni alohida ta’kidla.", "pic": "🖍️", "near": ["emphasize"]},
+        {"w": "identify", "ipa": "aɪˈdentɪfaɪ", "pos": "v", "uz": "aniqlamoq", "ex": "Can you *identify* this bird?", "exUz": "Bu qushni aniqlay olasanmi?", "near": ["detect", "notice", "recognize"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "illustrate", "ipa": "ˈɪləstreɪt", "pos": "v", "uz": "misol bilan tushuntirmoq", "ex": "Let me *illustrate* my idea.", "exUz": "G‘oyamni misol bilan tushuntiray.", "pic": "🖼️", "near": ["demonstrate", "expose", "indicate", "reveal", "show"]},
+        {"w": "implement", "ipa": "ˈɪmplɪment", "pos": "v", "uz": "amalga oshirmoq, joriy etmoq", "ex": "We will *implement* the plan soon.", "exUz": "Rejani tez orada amalga oshiramiz."},
+        {"w": "imply", "ipa": "ɪmˈplaɪ", "pos": "v", "uz": "ishora qilmoq, nazarda tutmoq", "ex": "What do you *imply* by that?", "exUz": "Bu bilan nimaga ishora qilyapsan?"},
+        {"w": "impose", "ipa": "ɪmˈpəʊz", "pos": "v", "uz": "majburan joriy qilmoq", "ex": "They *impose* strict rules.", "exUz": "Ular qattiq qoidalarni majburan joriy qiladi."},
+        {"w": "incorporate", "ipa": "ɪnˈkɔːpəreɪt", "pos": "v", "uz": "kiritmoq, birlashtirmoq", "ex": "We *incorporate* games into lessons.", "exUz": "Biz darslarga o‘yin kiritamiz.", "near": ["contain", "include", "integrate", "involve"]},
+        {"w": "indicate", "ipa": "ˈɪndɪkeɪt", "pos": "v", "uz": "ko‘rsatmoq, dalolat bermoq", "ex": "The results *indicate* progress.", "exUz": "Natijalar siljishdan dalolat beradi.", "pic": "👉", "near": ["demonstrate", "expose", "illustrate", "reveal", "show"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "initiate", "ipa": "ɪˈnɪʃieɪt", "pos": "v", "uz": "boshlab bermoq", "ex": "They *initiate* a new project.", "exUz": "Ular yangi loyihani boshlab beradi."},
+        {"w": "inspect", "ipa": "ɪnˈspekt", "pos": "v", "uz": "tekshirmoq, ko‘zdan kechirmoq", "ex": "They *inspect* every plane.", "exUz": "Ular har bir samolyotni ko‘zdan kechiradi.", "pic": "🕵️", "near": ["check", "confirm", "investigate", "verify"]},
+        {"w": "inspire", "ipa": "ɪnˈspaɪə", "pos": "v", "uz": "ilhomlantirmoq", "ex": "Great books *inspire* us.", "exUz": "Buyuk kitoblar bizni ilhomlantiradi.", "pic": "🌟", "near": ["encourage", "motivate", "stimulate"]},
+        {"w": "integrate", "ipa": "ˈɪntɪɡreɪt", "pos": "v", "uz": "birlashtirmoq, integratsiya qilmoq", "ex": "We *integrate* art and science.", "exUz": "Biz san’at va fanni birlashtiramiz.", "near": ["contain", "include", "incorporate", "involve"]},
+        {"w": "interpret", "ipa": "ɪnˈtɜːprɪt", "pos": "v", "uz": "talqin qilmoq", "ex": "How do you *interpret* this dream?", "exUz": "Bu tushni qanday talqin qilasan?"},
+        {"w": "intervene", "ipa": "ˌɪntəˈviːn", "pos": "v", "uz": "aralashmoq", "ex": "The teacher had to *intervene*.", "exUz": "O‘qituvchi aralashishiga to‘g‘ri keldi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "investigate", "ipa": "ɪnˈvestɪɡeɪt", "pos": "v", "uz": "tergov qilmoq, tekshirmoq", "ex": "The police *investigate* the crime.", "exUz": "Politsiya jinoyatni tergov qiladi.", "pic": "🔎", "near": ["check", "confirm", "inspect", "verify"]},
+        {"w": "justify", "ipa": "ˈdʒʌstɪfaɪ", "pos": "v", "uz": "oqlamoq, asoslamoq", "ex": "You must *justify* your answer.", "exUz": "Javobingni asoslashing kerak."},
+        {"w": "launch", "ipa": "lɔːntʃ", "pos": "v", "uz": "ishga tushirmoq", "ex": "They *launch* a rocket tonight.", "exUz": "Ular bugun kechqurun raketa uchiradi (ishga tushiradi).", "pic": "🚀"},
+        {"w": "maintain", "ipa": "meɪnˈteɪn", "pos": "v", "uz": "saqlab qolmoq, qo‘llab turmoq", "ex": "We must *maintain* our friendship.", "exUz": "Do‘stligimizni saqlab qolishimiz kerak.", "near": ["keep", "preserve", "protect", "retain", "save", "sustain"]},
+        {"w": "manipulate", "ipa": "məˈnɪpjuleɪt", "pos": "v", "uz": "manipulyatsiya qilmoq, boshqarmoq", "ex": "Advertisements can *manipulate* people.", "exUz": "Reklama odamlarni boshqarishi mumkin."},
+        {"w": "minimize", "ipa": "ˈmɪnɪmaɪz", "pos": "v", "uz": "minimallashtirmoq", "ex": "We try to *minimize* the risk.", "exUz": "Biz xavfni minimallashtirishga harakat qilamiz.", "near": ["decrease", "diminish", "reduce"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "modify", "ipa": "ˈmɒdɪfaɪ", "pos": "v", "uz": "o‘zgartirish kiritmoq", "ex": "You can *modify* the design.", "exUz": "Dizaynga o‘zgartirish kiritishing mumkin.", "near": ["adjust", "alter", "change", "shift", "transform"]},
+        {"w": "monitor", "ipa": "ˈmɒnɪtə", "pos": "v", "uz": "kuzatib bormoq", "ex": "Doctors *monitor* the patient.", "exUz": "Shifokorlar bemorni kuzatib boradi.", "pic": "📟"},
+        {"w": "motivate", "ipa": "ˈməʊtɪveɪt", "pos": "v", "uz": "rag‘batlantirmoq", "ex": "Good results *motivate* me.", "exUz": "Yaxshi natijalar meni rag‘batlantiradi.", "near": ["encourage", "inspire", "stimulate"]},
+        {"w": "neglect", "ipa": "nɪˈɡlekt", "pos": "v", "uz": "e’tiborsiz qoldirmoq", "ex": "Do not *neglect* your health.", "exUz": "Sog‘lig‘ingni e’tiborsiz qoldirma.", "pic": "🥀"},
+        {"w": "negotiate", "ipa": "nɪˈɡəʊʃieɪt", "pos": "v", "uz": "muzokara olib bormoq", "ex": "They *negotiate* a better price.", "exUz": "Ular yaxshiroq narx uchun muzokara olib boradi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "obtain", "ipa": "əbˈteɪn", "pos": "v", "uz": "qo‘lga kiritmoq", "ex": "You must *obtain* a ticket.", "exUz": "Chiptani qo‘lga kiritishing kerak.", "near": ["acquire", "get", "receive", "take"]},
+        {"w": "occur", "ipa": "əˈkɜː", "pos": "v", "uz": "sodir bo‘lmoq", "ex": "Storms *occur* in spring.", "exUz": "Bo‘ronlar bahorda sodir bo‘ladi.", "near": ["appear", "arise", "emerge", "happen"]},
+        {"w": "oppose", "ipa": "əˈpəʊz", "pos": "v", "uz": "qarshi chiqmoq", "ex": "Many people *oppose* the plan.", "exUz": "Ko‘p odam rejaga qarshi chiqadi."},
+        {"w": "outline", "ipa": "ˈaʊtlaɪn", "pos": "v", "uz": "qisqacha bayon qilmoq", "ex": "*Outline* your plan in five words.", "exUz": "Rejangni besh so‘zda qisqacha bayon qil."},
+        {"w": "overlook", "ipa": "ˌəʊvəˈlʊk", "pos": "v", "uz": "e’tibordan chetda qoldirmoq", "ex": "Do not *overlook* small mistakes.", "exUz": "Kichik xatolarni e’tibordan chetda qoldirma."}
+      ],
+      "story": [["They launch the rocket at midnight.", "Raketani yarim tunda uchirishadi."], ["But the computer may overlook something.", "Lekin kompyuter nimanidir e’tibordan qochirishi mumkin."], ["Momiq must investigate!", "Momiq tekshirishi kerak!"]] }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "tana-soglik",
+  "level": "A2",
+  "order": 13,
+  "title": "Tana va sog‘liq",
+  "pic": "🩺",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "body", "ipa": "ˈbɒdi", "pos": "n", "uz": "tana", "ex": "Water is good for your *body*.", "exUz": "Suv tanang uchun foydali.", "pic": "🧍"},
+        {"w": "head", "ipa": "hed", "pos": "n", "uz": "bosh", "ex": "My hat is on my *head*.", "exUz": "Shlyapam boshimda.", "pic": "🗣️"},
+        {"w": "face", "ipa": "feɪs", "pos": "n", "uz": "yuz", "ex": "Wash your *face*, please.", "exUz": "Iltimos, yuzingni yuv.", "pic": "🙂"},
+        {"w": "eye", "ipa": "aɪ", "pos": "n", "uz": "ko‘z", "ex": "She has a blue *eye*.", "exUz": "Uning ko‘k ko‘zi bor.", "pic": "👁️"},
+        {"w": "ear", "ipa": "ɪə", "pos": "n", "uz": "quloq", "ex": "The cat has a white *ear*.", "exUz": "Mushukning oq qulog‘i bor.", "pic": "👂"},
+        {"w": "nose", "ipa": "nəʊz", "pos": "n", "uz": "burun", "ex": "My *nose* is cold.", "exUz": "Burnim sovuq.", "pic": "👃"},
+        {"w": "mouth", "ipa": "maʊθ", "pos": "n", "uz": "og‘iz", "ex": "Open your *mouth*, please.", "exUz": "Iltimos, og‘zingni och.", "pic": "👄"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "tooth", "ipa": "tuːθ", "pos": "n", "uz": "tish", "ex": "The baby has one *tooth*.", "exUz": "Chaqaloqning bitta tishi bor.", "pic": "🦷"},
+        {"w": "hand", "ipa": "hænd", "pos": "n", "uz": "qo‘l (kaft)", "ex": "Give me your *hand*.", "exUz": "Qo‘lingni ber.", "pic": "✋"},
+        {"w": "arm", "ipa": "ɑːm", "pos": "n", "uz": "qo‘l (bilak-yelka)", "ex": "My *arm* is very strong.", "exUz": "Qo‘lim juda kuchli."},
+        {"w": "leg", "ipa": "leɡ", "pos": "n", "uz": "oyoq", "ex": "His *leg* is in the water.", "exUz": "Uning oyog‘i suvda.", "pic": "🦵"},
+        {"w": "foot", "ipa": "fʊt", "pos": "n", "uz": "oyoq (tovon)", "ex": "The shoe is on my *foot*.", "exUz": "Poyabzal oyog‘imda.", "pic": "🦶"},
+        {"w": "back", "ipa": "bæk", "pos": "n", "uz": "orqa, bel", "ex": "My bag is on my *back*.", "exUz": "Sumkam orqamda."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "heart", "ipa": "hɑːt", "pos": "n", "uz": "yurak", "ex": "I have a big *heart*.", "exUz": "Mening yuragim katta.", "pic": "❤️"},
+        {"w": "stomach", "ipa": "ˈstʌmək", "pos": "n", "uz": "oshqozon, qorin", "ex": "My *stomach* is empty.", "exUz": "Qornim bo‘sh."},
+        {"w": "hair", "ipa": "heə", "pos": "n", "uz": "soch", "ex": "She has long black *hair*.", "exUz": "Uning uzun qora sochi bor.", "pic": "💇"},
+        {"w": "finger", "ipa": "ˈfɪŋɡə", "pos": "n", "uz": "barmoq", "ex": "My *finger* is very cold.", "exUz": "Barmog‘im juda sovuq.", "pic": "☝️"},
+        {"w": "neck", "ipa": "nek", "pos": "n", "uz": "bo‘yin", "ex": "The giraffe has a long *neck*.", "exUz": "Jirafaning bo‘yni uzun."},
+        {"w": "knee", "ipa": "niː", "pos": "n", "uz": "tizza", "ex": "My *knee* hurts today.", "exUz": "Bugun tizzam og‘riyapti."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "health", "ipa": "helθ", "pos": "n", "uz": "sog‘liq", "ex": "*Health* is very important.", "exUz": "Sog‘liq juda muhim.", "pic": "🍏"},
+        {"w": "pain", "ipa": "peɪn", "pos": "n", "uz": "og‘riq", "ex": "I have a *pain* in my leg.", "exUz": "Oyog‘imda og‘riq bor."},
+        {"w": "headache", "ipa": "ˈhedeɪk", "pos": "n", "uz": "bosh og‘rig‘i", "ex": "I have a bad *headache*.", "exUz": "Boshim qattiq og‘riyapti.", "pic": "🤕"},
+        {"w": "fever", "ipa": "ˈfiːvə", "pos": "n", "uz": "isitma", "ex": "The child has a *fever*.", "exUz": "Bolaning isitmasi bor.", "pic": "🤒"},
+        {"w": "cough", "ipa": "kɒf", "pos": "n", "uz": "yo‘tal", "ex": "He has a bad *cough*.", "exUz": "Uning yomon yo‘tali bor.", "pic": "😷"},
+        {"w": "medicine", "ipa": "ˈmedsn", "pos": "n", "uz": "dori", "ex": "Take this *medicine* after lunch.", "exUz": "Bu dorini tushlikdan keyin ich.", "pic": "💊"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "pharmacy", "ipa": "ˈfɑːməsi", "pos": "n", "uz": "dorixona", "ex": "The *pharmacy* is near the hospital.", "exUz": "Dorixona kasalxona yaqinida."},
+        {"w": "nurse", "ipa": "nɜːs", "pos": "n", "uz": "hamshira", "ex": "The *nurse* is very kind.", "exUz": "Hamshira juda mehribon.", "pic": "👩‍⚕️"},
+        {"w": "patient", "ipa": "ˈpeɪʃnt", "pos": "n", "uz": "bemor", "ex": "The doctor helps the *patient*.", "exUz": "Shifokor bemorga yordam beradi.", "pic": "🛌"},
+        {"w": "dentist", "ipa": "ˈdentɪst", "pos": "n", "uz": "tish shifokori", "ex": "I am at the *dentist* today.", "exUz": "Bugun tish shifokoridaman."},
+        {"w": "healthy", "ipa": "ˈhelθi", "pos": "adj", "uz": "sog‘lom", "ex": "Fruit is a *healthy* food.", "exUz": "Meva — sog‘lom ovqat.", "pic": "🥦"},
+        {"w": "sick", "ipa": "sɪk", "pos": "adj", "uz": "kasal", "ex": "My brother is *sick* today.", "exUz": "Bugun ukam kasal.", "pic": "🤢"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "tired", "ipa": "ˈtaɪəd", "pos": "adj", "uz": "charchagan", "ex": "I am very *tired* now.", "exUz": "Men hozir juda charchaganman.", "pic": "🥱"},
+        {"w": "hungry", "ipa": "ˈhʌŋɡri", "pos": "adj", "uz": "och", "ex": "The cat is *hungry*.", "exUz": "Mushuk och.", "pic": "😋"},
+        {"w": "thirsty", "ipa": "ˈθɜːsti", "pos": "adj", "uz": "chanqagan", "ex": "I am *thirsty*, give me water.", "exUz": "Chanqadim, suv ber.", "pic": "🥵"},
+        {"w": "hurt", "ipa": "hɜːt", "pos": "v", "uz": "og‘rimoq, jarohatlamoq", "ex": "Does your leg *hurt*?", "exUz": "Oyog‘ing og‘riyaptimi?"},
+        {"w": "rest", "ipa": "rest", "pos": "v", "uz": "dam olmoq", "ex": "You need to *rest* now.", "exUz": "Sen hozir dam olishing kerak.", "pic": "🛋️", "act": "Ko‘zingni yumib, 3 marta nafas ol", "near": ["sleep"]},
+        {"w": "wash", "ipa": "wɒʃ", "pos": "v", "uz": "yuvmoq", "ex": "*Wash* your hands before lunch.", "exUz": "Tushlikdan oldin qo‘lingni yuv.", "pic": "🧼", "act": "Qo‘l yuvgandek qil"}
+      ],
+      "story": [["The bear is sick today.", "Bugun ayiq kasal."], ["Momiq gives him honey.", "Momiq unga asal beradi."], ["Now the bear can sing!", "Endi ayiq kuylay oladi!"]] }
+  ]
+}

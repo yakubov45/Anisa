@@ -1,0 +1,150 @@
+[
+  {
+    "id": "tartib",
+    "title": "Kichik so‘z joyini almashtirib qo‘yibdi.",
+    "name": "не va в so‘zlarini oxiriga qo‘yadi",
+    "why": "O‘zbekchada “-ma” va “-da” so‘z oxirida turadi: bilmayman, parkda. Ruschada не va в so‘zdan oldin turadi.",
+    "lesson": [
+      { "text": "O‘zbekcha “parkda”: -da oxirida. Ruscha “в па́рке”: в oldinda!", "visual": { "t": "train", "lang": "ru", "tokens": ["Мы", "в", "па́рке."], "glow": [1], "uz": "Biz parkdamiz." } },
+      { "text": "“Bilmayman”: -ma oxirida. Ruschada не ham oldinda turadi.", "visual": { "t": "train", "lang": "ru", "tokens": ["Я", "не", "зна́ю."], "glow": [1], "uz": "Men bilmayman." } }
+    ],
+    "items": [
+      { "t": "Я не зна́ю.", "uz": "Men bilmayman.", "wrong": ["Я зна́ю не."], "ask": "не — “-ma” degani. U oldinda turadi. 2-vagon qaysi?" },
+      { "t": "Мы в па́рке.", "uz": "Biz parkdamiz.", "wrong": ["Мы па́рке в."], "ask": "в — “-da” degani. U oldinda turadi. 2-vagon qaysi?" },
+      { "t": "Ро́бот в такси́.", "uz": "Robot taksida.", "wrong": ["Ро́бот такси́ в."], "ask": "в — “-da” degani. U oldinda turadi. 2-vagon qaysi?" },
+      { "t": "Он не до́ктор.", "uz": "U shifokor emas.", "wrong": ["Он до́ктор не."], "ask": "не — “emas” degani. U oldinda turadi. 2-vagon qaysi?" },
+      { "t": "Э́то не мой торт.", "uz": "Bu mening tortim emas.", "wrong": ["Э́то мой торт не."], "ask": "не — “emas” degani. U oldinda turadi. 2-vagon qaysi?" },
+      { "t": "Я не хочу́ ждать.", "uz": "Men kutishni istamayman.", "wrong": ["Я хочу́ ждать не."], "ask": "не — “-ma” degani. U oldinda turadi. 2-vagon qaysi?" }
+    ]
+  },
+  {
+    "id": "josus",
+    "title": "Bu josus harf edi!",
+    "name": "Josus harflarni (В, Н, Р, С, У, Е) lotinchadek o‘qiydi",
+    "why": "Josus harflar lotincha harf niqobini kiyib olgan. Ko‘rinishiga ishonma, tovushini esla.",
+    "lesson": [
+      { "text": "Ba’zi ruscha harflar — josus. Lotincha harfga o‘xshaydi, lekin boshqa o‘qiladi.", "visual": { "t": "expr", "parts": ["В", "Н", "Р"], "glow": [0, 1, 2] } },
+      { "text": "В — bu v. Н — bu n. Р — bu r.", "visual": { "t": "pic", "pic": "🕵️", "text": "В = v,  Н = n,  Р = r" } }
+    ],
+    "items": [
+      { "t": "v", "uz": "В harfi qanday o‘qiladi?", "pick": ["v", "b"], "ask": "ва́та — paxta. Birinchi tovush qaysi?" },
+      { "t": "n", "uz": "Н harfi qanday o‘qiladi?", "pick": ["n", "h"], "ask": "но́та — nota. Birinchi tovush qaysi?" },
+      { "t": "r", "uz": "Р harfi qanday o‘qiladi?", "pick": ["r", "p"], "ask": "ро́бот — robot. Birinchi tovush qaysi?" },
+      { "t": "s", "uz": "С harfi qanday o‘qiladi?", "pick": ["s", "k"], "ask": "сала́т — salat. Birinchi tovush qaysi?" },
+      { "t": "u", "uz": "У harfi qanday o‘qiladi?", "pick": ["u", "y"], "ask": "у́тка — o‘rdak. Birinchi tovush qaysi?" },
+      { "t": "ye", "uz": "Е harfi so‘z boshida qanday o‘qiladi?", "pick": ["ye", "o"], "ask": "ем — yeyman. Boshida qaysi tovush bor?" }
+    ]
+  },
+  {
+    "id": "oa",
+    "title": "Urg‘usiz o niqob kiyib olibdi.",
+    "name": "Urg‘usiz о ni “o” deb o‘qiydi",
+    "why": "О harfi faqat urg‘u tushganda “o” deb o‘qiladi. Urg‘usiz bo‘lsa, “a”ga o‘xshab aytiladi: молоко́ — malako.",
+    "lesson": [
+      { "text": "Молоко́ — sut. Unda uchta о bor. Urg‘u faqat oxirgisida.", "visual": { "t": "pic", "pic": "🥛", "text": "молоко́" } },
+      { "text": "Urg‘uli о — “o”. Urg‘usiz о — “a”. Shuning uchun: malako!", "visual": { "t": "expr", "parts": ["ma", "la", "KO"], "glow": [2] } }
+    ],
+    "items": [
+      { "t": "malako", "uz": "молоко́ (sut) qanday o‘qiladi?", "pick": ["malako", "moloko"], "ask": "Urg‘u oxirgi о da. Birinchi ikki о qanday aytiladi?" },
+      { "t": "paka", "uz": "пока́ (xayr) qanday o‘qiladi?", "pick": ["paka", "poka"], "ask": "Urg‘u а da. О urg‘usiz. U qanday aytiladi?" },
+      { "t": "xarasho", "uz": "хорошо́ (yaxshi) qanday o‘qiladi?", "pick": ["xarasho", "xorosho"], "ask": "Urg‘u oxirgi о da. Birinchi ikki о qanday aytiladi?" },
+      { "t": "vada", "uz": "вода́ (suv) qanday o‘qiladi?", "pick": ["vada", "voda"], "ask": "Urg‘u а da. О urg‘usiz. U qanday aytiladi?" },
+      { "t": "akno", "uz": "окно́ (deraza) qanday o‘qiladi?", "pick": ["akno", "okno"], "ask": "Urg‘u oxirgi о da. Birinchi о qanday aytiladi?" },
+      { "t": "sabaka", "uz": "соба́ка (kuchuk) qanday o‘qiladi?", "pick": ["sabaka", "sobaka"], "ask": "Urg‘u а da. О urg‘usiz. U qanday aytiladi?" }
+    ]
+  },
+  {
+    "id": "i-y",
+    "title": "Ы bilan И almashib qolibdi.",
+    "name": "ы va и ni adashtiradi",
+    "why": "И — yumshoq: “ip”dagi i. Ы — qattiq: “qiz”dagi i, til orqaga ketadi. Bitta harf o‘zgarsa, sichqon ayiqqa aylanadi!",
+    "visual": { "t": "pic", "pic": "🐭 🐻", "text": "мы́шка  —  ми́шка" },
+    "lesson": [
+      { "text": "Мы́шка — sichqoncha. Ы qattiq, “qiz”dagi i kabi.", "visual": { "t": "pic", "pic": "🐭", "text": "мы́шка" } },
+      { "text": "Ми́шка — ayiqcha. И yumshoq, “ip”dagi i kabi.", "visual": { "t": "pic", "pic": "🐻", "text": "ми́шка" } }
+    ],
+    "items": [
+      { "t": "мы́шка", "uz": "🐭 Sichqoncha qaysi biri?", "pick": ["мы́шка", "ми́шка"], "ask": "Sichqonchada i qattiq: “qiz”dagi kabi. Qaysi so‘z?" },
+      { "t": "ми́шка", "uz": "🐻 Ayiqcha qaysi biri?", "pick": ["мы́шка", "ми́шка"], "ask": "Ayiqchada i yumshoq: “ip”dagi kabi. Qaysi so‘z?" },
+      { "t": "сыр", "uz": "🧀 Pishloq qaysi biri?", "pick": ["сыр", "сир"], "ask": "Pishloqda i qattiq: “qiz”dagi kabi. Qaysi yozuv?" },
+      { "t": "кит", "uz": "🐳 Kit qaysi biri?", "pick": ["кит", "кыт"], "ask": "Kitda i yumshoq: “ip”dagi kabi. Qaysi yozuv?" },
+      { "t": "сын", "uz": "O‘g‘il (farzand) qaysi biri?", "pick": ["сын", "син"], "ask": "Bu so‘zda i qattiq: “qiz”dagi kabi. Qaysi yozuv?" },
+      { "t": "ры́ба", "uz": "🐟 Baliq qaysi biri?", "pick": ["ры́ба", "ри́ба"], "ask": "Baliqda i qattiq: “qiz”dagi kabi. Qaysi yozuv?" }
+    ]
+  },
+  {
+    "id": "litso",
+    "title": "Harakat so‘zining oxiriga qaraymiz.",
+    "name": "Fe’lni shaxsga qarab o‘zgartirmaydi",
+    "why": "O‘zbekchada ham shunday: bilaman, bilasan, biladi. Ruschada ham oxiri o‘zgaradi: я зна́ю, ты зна́ешь, он зна́ет.",
+    "lesson": [
+      { "text": "Bilaman, bilasan, biladi: oxiri o‘zgaradi. Ruschada ham shunday!", "visual": { "t": "expr", "parts": ["bila-man", "bila-san"] } },
+      { "text": "Я bilan oxiri -ю: я зна́ю.", "visual": { "t": "train", "lang": "ru", "tokens": ["Я", "зна́ю."], "glow": [1], "uz": "Men bilaman." } },
+      { "text": "Ты bilan oxiri -ешь: ты зна́ешь.", "visual": { "t": "train", "lang": "ru", "tokens": ["Ты", "зна́ешь."], "glow": [1], "uz": "Sen bilasan." } }
+    ],
+    "items": [
+      { "t": "Я чита́ю сло́во.", "uz": "Men so‘zni o‘qiyman.", "bad": { "1": ["чита́ть"] }, "ask": "O‘qi-man: я bilan oxiri -ю. Qaysi vagon kerak?" },
+      { "t": "Ты чита́ешь сло́во.", "uz": "Sen so‘zni o‘qiysan.", "bad": { "1": ["чита́ть", "чита́ю"] }, "ask": "O‘qiy-san: ты bilan oxiri -ешь. Qaysi vagon kerak?" },
+      { "t": "Я зна́ю отве́т.", "uz": "Men javobni bilaman.", "bad": { "1": ["знать"] }, "ask": "Bila-man: я bilan oxiri -ю. Qaysi vagon kerak?" },
+      { "t": "Ты зна́ешь отве́т.", "uz": "Sen javobni bilasan.", "bad": { "1": ["знать", "зна́ю"] }, "ask": "Bila-san: ты bilan oxiri -ешь. Qaysi vagon kerak?" },
+      { "t": "Я понима́ю вопро́с.", "uz": "Men savolni tushunaman.", "bad": { "1": ["понима́ть"] }, "ask": "Tushuna-man: я bilan oxiri -ю. Qaysi vagon kerak?" },
+      { "t": "Он зна́ет моё и́мя.", "uz": "U mening ismimni biladi.", "bad": { "1": ["знать", "зна́ю"] }, "ask": "Bila-di: он bilan oxiri -ет. Qaysi vagon kerak?" }
+    ]
+  },
+  {
+    "id": "rod",
+    "title": "So‘zning rangiga qaraymiz.",
+    "name": "мой, моя, моё ni adashtiradi",
+    "why": "O‘zbekchada “mening” o‘zgarmaydi. Ruschada so‘zning uyiga qaraymiz: он — мой, она — моя, оно — моё.",
+    "lesson": [
+      { "text": "“Mening akam, mening opam”: “mening” o‘zgarmadi. Ruschada esa o‘zgaradi!", "visual": { "t": "expr", "parts": ["мой", "моя́", "моё"] } },
+      { "text": "Брат — он, ko‘k uy. Shuning uchun: мой брат.", "visual": { "t": "train", "lang": "ru", "tokens": ["мой", "брат"], "glow": [0], "uz": "mening akam" } },
+      { "text": "Ма́ма — она́, qizil uy: моя́ ма́ма. Oxiri ko‘pincha -а yoki -я.", "visual": { "t": "train", "lang": "ru", "tokens": ["моя́", "ма́ма"], "glow": [0], "uz": "mening oyim" } },
+      { "text": "И́мя, ра́дио — оно́, yashil uy: моё ра́дио.", "visual": { "t": "train", "lang": "ru", "tokens": ["моё", "ра́дио"], "glow": [0], "uz": "mening radiom" } }
+    ],
+    "items": [
+      { "t": "Э́то моя́ ма́ма.", "uz": "Bu mening oyim.", "bad": { "1": ["мой", "моё"] }, "ask": "Ма́ма — она́. Qaysi vagon kerak?" },
+      { "t": "Э́то мой брат.", "uz": "Bu mening akam.", "bad": { "1": ["моя́", "моё"] }, "ask": "Брат — он. Qaysi vagon kerak?" },
+      { "t": "Э́то моя́ сестра́.", "uz": "Bu mening singlim.", "bad": { "1": ["мой", "моё"] }, "ask": "Сестра́ — она́. Qaysi vagon kerak?" },
+      { "t": "Э́то моё ра́дио.", "uz": "Bu mening radiom.", "bad": { "1": ["мой", "моя́"] }, "ask": "Ра́дио — оно́. Qaysi vagon kerak?" },
+      { "t": "Э́то мой па́па.", "uz": "Bu mening dadam.", "bad": { "1": ["моя́", "моё"] }, "ask": "Па́па — erkak, он. Oxiri -а bo‘lsa ham! Qaysi vagon kerak?" },
+      { "t": "Вот моя́ маши́на.", "uz": "Mana mening mashinam.", "bad": { "1": ["мой", "моё"] }, "ask": "Маши́на — она́. Qaysi vagon kerak?" }
+    ]
+  },
+  {
+    "id": "v-da",
+    "title": "“-da” ruschada qayerda turadi?",
+    "name": "“-da” o‘rniga в qo‘ymaydi yoki oxirini o‘zgartirmaydi",
+    "why": "O‘zbekcha “Toshkentda”: -da oxirida. Ruschada so‘z oldiga в qo‘yiladi, so‘z oxiri ham o‘zgaradi: в Ташке́нте.",
+    "lesson": [
+      { "text": "Toshkentda = в Ташке́нте. Oldiga в keladi.", "visual": { "t": "train", "lang": "ru", "tokens": ["Я", "живу́", "в", "Ташке́нте."], "glow": [2], "uz": "Men Toshkentda yashayman." } },
+      { "text": "So‘z oxiri ham o‘zgaradi: Ташке́нт — в Ташке́нте.", "visual": { "t": "train", "lang": "ru", "tokens": ["Я", "живу́", "в", "Ташке́нте."], "glow": [3], "uz": "Men Toshkentda yashayman." } }
+    ],
+    "items": [
+      { "t": "Я живу́ в Ташке́нте.", "uz": "Men Toshkentda yashayman.", "bad": { "3": ["Ташке́нт."] }, "drop": [2], "ask": "Toshkent-da. Shu joyga qaysi vagon mos?" },
+      { "t": "Ма́ма в маши́не.", "uz": "Oyim mashinada.", "bad": { "2": ["маши́на."] }, "drop": [1], "ask": "Mashina-da. Shu joyga qaysi vagon mos?" },
+      { "t": "Мой брат в па́рке.", "uz": "Akam parkda.", "bad": { "3": ["парк."] }, "drop": [2], "ask": "Park-da. Shu joyga qaysi vagon mos?" },
+      { "t": "Ро́бот в раке́те.", "uz": "Robot raketada.", "bad": { "2": ["раке́та."] }, "drop": [1], "ask": "Raketa-da. Shu joyga qaysi vagon mos?" },
+      { "t": "Мы живём в Самарка́нде.", "uz": "Biz Samarqandda yashaymiz.", "bad": { "3": ["Самарка́нд."] }, "drop": [2], "ask": "Samarqand-da. Shu joyga qaysi vagon mos?" },
+      { "t": "До́ктор в рестора́не.", "uz": "Shifokor restoranda.", "bad": { "2": ["рестора́н."] }, "drop": [1], "ask": "Restoran-da. Shu joyga qaysi vagon mos?" }
+    ]
+  },
+  {
+    "id": "sanoq",
+    "title": "Sanaganda so‘z oxiri o‘zgaradi.",
+    "name": "Sanoqda so‘z oxirini o‘zgartirmaydi (1 яблоко, 2 яблока, 5 яблок)",
+    "why": "1 bilan — я́блоко, 2, 3, 4 bilan — я́блока, 5 dan boshlab — я́блок.",
+    "lesson": [
+      { "text": "Bitta olma — одно́ я́блоко.", "visual": { "t": "train", "lang": "ru", "tokens": ["одно́", "я́блоко"], "glow": [1], "uz": "bitta olma" } },
+      { "text": "2, 3, 4 ta olma — я́блока.", "visual": { "t": "train", "lang": "ru", "tokens": ["два", "я́блока"], "glow": [1], "uz": "ikkita olma" } },
+      { "text": "5 ta va undan ko‘p — я́блок.", "visual": { "t": "train", "lang": "ru", "tokens": ["пять", "я́блок"], "glow": [1], "uz": "beshta olma" } }
+    ],
+    "items": [
+      { "t": "Вот пять я́блок.", "uz": "Mana beshta olma.", "bad": { "2": ["я́блоко.", "я́блока."] }, "ask": "Olmalar beshta. Qaysi vagon kerak?" },
+      { "t": "Вот два я́блока.", "uz": "Mana ikkita olma.", "bad": { "2": ["я́блоко.", "я́блок."] }, "ask": "Olmalar ikkita. Qaysi vagon kerak?" },
+      { "t": "Вот одно́ я́блоко.", "uz": "Mana bitta olma.", "bad": { "2": ["я́блока.", "я́блок."] }, "ask": "Olma bitta. Qaysi vagon kerak?" },
+      { "t": "Вот шесть бана́нов.", "uz": "Mana oltita banan.", "bad": { "2": ["бана́н.", "бана́на."] }, "ask": "Bananlar oltita. Qaysi vagon kerak?" },
+      { "t": "Вот три бана́на.", "uz": "Mana uchta banan.", "bad": { "2": ["бана́н.", "бана́нов."] }, "ask": "Bananlar uchta. Qaysi vagon kerak?" }
+    ]
+  }
+]

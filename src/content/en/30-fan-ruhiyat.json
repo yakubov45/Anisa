@@ -1,0 +1,64 @@
+{
+  "id": "fan-ruhiyat",
+  "level": "B2",
+  "order": 30,
+  "title": "Jamiyat, fan va ruhiyat",
+  "pic": "🧬",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "policy", "ipa": "ˈpɒləsi", "pos": "n", "uz": "siyosat, yo‘nalish", "ex": "The school has a new *policy*.", "exUz": "Maktabning yangi siyosati bor.", "near": ["law", "legislation", "regulation", "rule"]},
+        {"w": "democracy", "ipa": "dɪˈmɒkrəsi", "pos": "n", "uz": "demokratiya", "ex": "In a *democracy*, people choose.", "exUz": "Demokratiyada xalq tanlaydi.", "pic": "🗳️"},
+        {"w": "election", "ipa": "ɪˈlekʃn", "pos": "n", "uz": "saylov", "ex": "The *election* is in autumn.", "exUz": "Saylov kuzda."},
+        {"w": "legislation", "ipa": "ˌledʒɪsˈleɪʃn", "pos": "n", "uz": "qonunchilik", "ex": "The new *legislation* protects animals.", "exUz": "Yangi qonunchilik hayvonlarni himoya qiladi.", "near": ["law", "policy", "regulation", "rule"]},
+        {"w": "regulation", "ipa": "ˌreɡjuˈleɪʃn", "pos": "n", "uz": "tartibga solish, nizom", "ex": "This *regulation* is very strict.", "exUz": "Bu nizom juda qattiq.", "near": ["law", "legislation", "policy", "rule"]},
+        {"w": "authority", "ipa": "ɔːˈθɒrəti", "pos": "n", "uz": "vakolat, hokimiyat", "ex": "Only the boss has the *authority*.", "exUz": "Vakolat faqat rahbarda."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "justice", "ipa": "ˈdʒʌstɪs", "pos": "n", "uz": "adolat", "ex": "We all want *justice*.", "exUz": "Hammamiz adolat istaymiz.", "pic": "⚖️"},
+        {"w": "equality", "ipa": "iˈkwɒləti", "pos": "n", "uz": "tenglik", "ex": "*Equality* is important in society.", "exUz": "Jamiyatda tenglik muhim.", "pic": "🟰"},
+        {"w": "diversity", "ipa": "daɪˈvɜːsəti", "pos": "n", "uz": "xilma-xillik", "ex": "We respect *diversity* in our class.", "exUz": "Sinfimizda xilma-xillikni hurmat qilamiz.", "pic": "🌈"},
+        {"w": "discrimination", "ipa": "dɪˌskrɪmɪˈneɪʃn", "pos": "n", "uz": "kamsitish", "ex": "*Discrimination* is against the law.", "exUz": "Kamsitish qonunga zid."},
+        {"w": "poverty", "ipa": "ˈpɒvəti", "pos": "n", "uz": "qashshoqlik", "ex": "They want to end *poverty*.", "exUz": "Ular qashshoqlikni tugatmoqchi."},
+        {"w": "welfare", "ipa": "ˈwelfeə", "pos": "n", "uz": "farovonlik, ijtimoiy ta’minot", "ex": "The *welfare* of children comes first.", "exUz": "Bolalar farovonligi birinchi o‘rinda."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "migration", "ipa": "maɪˈɡreɪʃn", "pos": "n", "uz": "migratsiya, ko‘chish", "ex": "Bird *migration* starts in autumn.", "exUz": "Qushlar ko‘chishi kuzda boshlanadi.", "pic": "🦢"},
+        {"w": "urbanization", "ipa": "ˌɜːbənaɪˈzeɪʃn", "pos": "n", "uz": "urbanizatsiya", "ex": "*Urbanization* changes our villages.", "exUz": "Urbanizatsiya qishloqlarimizni o‘zgartiradi.", "pic": "🏗️🏙️"},
+        {"w": "ethics", "ipa": "ˈeθɪks", "pos": "n", "uz": "axloq, etika", "ex": "Doctors study *ethics* too.", "exUz": "Shifokorlar axloqni ham o‘rganadi."},
+        {"w": "reputation", "ipa": "ˌrepjuˈteɪʃn", "pos": "n", "uz": "obro‘-e’tibor", "ex": "This school has a good *reputation*.", "exUz": "Bu maktabning obro‘si yaxshi."},
+        {"w": "stereotype", "ipa": "ˈsteriətaɪp", "pos": "n", "uz": "qolip, stereotip", "ex": "That is only a *stereotype*.", "exUz": "Bu shunchaki qolip."},
+        {"w": "volunteer", "ipa": "ˌvɒlənˈtɪə", "pos": "n", "uz": "ko‘ngilli", "ex": "She is a *volunteer* at the hospital.", "exUz": "U kasalxonada ko‘ngilli.", "pic": "🙋"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "breakthrough", "ipa": "ˈbreɪkθruː", "pos": "n", "uz": "katta kashfiyot, burilish", "ex": "It is a *breakthrough* in medicine.", "exUz": "Bu tibbiyotda katta kashfiyot."},
+        {"w": "experiment", "ipa": "ɪkˈsperɪmənt", "pos": "n", "uz": "tajriba (eksperiment)", "ex": "Our *experiment* was successful.", "exUz": "Tajribamiz muvaffaqiyatli o‘tdi.", "pic": "🧪"},
+        {"w": "genetics", "ipa": "dʒəˈnetɪks", "pos": "n", "uz": "genetika", "ex": "She studies *genetics* at university.", "exUz": "U universitetda genetikani o‘rganadi.", "pic": "🧬"},
+        {"w": "evolution", "ipa": "ˌiːvəˈluːʃn", "pos": "n", "uz": "evolyutsiya", "ex": "Darwin wrote about *evolution*.", "exUz": "Darvin evolyutsiya haqida yozgan.", "pic": "🐒🚶"},
+        {"w": "sustainability", "ipa": "səˌsteɪnəˈbɪləti", "pos": "n", "uz": "barqarorlik", "ex": "*Sustainability* protects our future.", "exUz": "Barqarorlik kelajagimizni himoya qiladi."},
+        {"w": "conservation", "ipa": "ˌkɒnsəˈveɪʃn", "pos": "n", "uz": "tabiatni muhofaza qilish", "ex": "The park works for *conservation*.", "exUz": "Park tabiatni muhofaza qilish uchun ishlaydi.", "pic": "🌳🛡️"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "emission", "ipa": "iˈmɪʃn", "pos": "n", "uz": "chiqindi gaz, emissiya", "ex": "We must reduce every *emission*.", "exUz": "Har bir chiqindi gazni kamaytirishimiz kerak.", "pic": "🚗💨"},
+        {"w": "biodiversity", "ipa": "ˌbaɪəʊdaɪˈvɜːsəti", "pos": "n", "uz": "biologik xilma-xillik", "ex": "We must protect *biodiversity*.", "exUz": "Biologik xilma-xillikni himoya qilishimiz kerak.", "pic": "🦋🐟🌿"},
+        {"w": "diagnosis", "ipa": "ˌdaɪəɡˈnəʊsɪs", "pos": "n", "uz": "tashxis", "ex": "The doctor's *diagnosis* was right.", "exUz": "Shifokorning tashxisi to‘g‘ri edi."},
+        {"w": "symptom", "ipa": "ˈsɪmptəm", "pos": "n", "uz": "alomat", "ex": "A fever is a common *symptom*.", "exUz": "Isitma — keng tarqalgan alomat.", "pic": "🤧"},
+        {"w": "treatment", "ipa": "ˈtriːtmənt", "pos": "n", "uz": "davolash", "ex": "The *treatment* takes two weeks.", "exUz": "Davolash ikki hafta davom etadi.", "pic": "💉"},
+        {"w": "well-being", "ipa": "ˌwel ˈbiːɪŋ", "pos": "n", "uz": "farovonlik, ruhiy-jismoniy sog‘liq", "ex": "Sleep is important for *well-being*.", "exUz": "Uyqu ruhiy-jismoniy sog‘liq uchun muhim.", "pic": "🧘"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "addiction", "ipa": "əˈdɪkʃn", "pos": "n", "uz": "qaramlik", "ex": "Phone *addiction* is a real problem.", "exUz": "Telefonga qaramlik — haqiqiy muammo."},
+        {"w": "perception", "ipa": "pəˈsepʃn", "pos": "n", "uz": "idrok", "ex": "Color changes our *perception*.", "exUz": "Rang idrokimizni o‘zgartiradi."},
+        {"w": "motivation", "ipa": "ˌməʊtɪˈveɪʃn", "pos": "n", "uz": "motivatsiya, rag‘bat", "ex": "A clear goal gives *motivation*.", "exUz": "Aniq maqsad rag‘bat beradi.", "pic": "🔥"},
+        {"w": "resilience", "ipa": "rɪˈzɪliəns", "pos": "n", "uz": "chidamlilik, matonat", "ex": "She showed great *resilience*.", "exUz": "U katta matonat ko‘rsatdi."},
+        {"w": "bias", "ipa": "ˈbaɪəs", "pos": "n", "uz": "xolissizlik, bir yoqlamalik", "ex": "The article shows a clear *bias*.", "exUz": "Maqolada ochiq bir yoqlamalik bor."},
+        {"w": "awareness", "ipa": "əˈweənəs", "pos": "n", "uz": "xabardorlik, ong", "ex": "We need more *awareness* of this problem.", "exUz": "Bu muammo haqida ko‘proq xabardorlik kerak."}
+      ],
+      "story": [["The experiment starts at night.", "Tajriba tunda boshlanadi."], ["A strange light appears.", "G‘alati yorug‘lik paydo bo‘ladi."], ["Is it a breakthrough?", "Bu katta kashfiyotmi?"]] }
+  ]
+}

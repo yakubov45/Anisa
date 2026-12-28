@@ -1,0 +1,43 @@
+{
+  "id": "maktab-kasb",
+  "level": "A1",
+  "order": 12,
+  "title": "Maktab va kasblar",
+  "pic": "🎒",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "кни́га", "ipa": "ˈknʲiɡə", "pos": "n", "uz": "kitob", "ex": "Э́то моя́ люби́мая *кни́га*.", "exUz": "Bu mening sevimli kitobim.", "pic": "📘", "g": "f", "pl": "кни́ги"},
+        {"w": "ру́чка", "ipa": "ˈrutɕkə", "pos": "n", "uz": "ruchka", "ex": "Моя́ *ру́чка* си́няя.", "exUz": "Ruchkam ko‘k.", "pic": "🖊️", "g": "f", "pl": "ру́чки"},
+        {"w": "каранда́ш", "ipa": "kərɐnˈdaʂ", "pos": "n", "uz": "qalam", "ex": "Мой *каранда́ш* кра́сный.", "exUz": "Qalamim qizil.", "pic": "✏️", "g": "m", "pl": "карандаши́"},
+        {"w": "тетра́дь", "ipa": "tʲɪtˈratʲ", "pos": "n", "uz": "daftar", "ex": "Где моя́ *тетра́дь*?", "exUz": "Daftarim qani?", "pic": "📓", "g": "f", "pl": "тетра́ди"},
+        {"w": "бума́га", "ipa": "bʊˈmaɡə", "pos": "n", "uz": "qog‘oz", "ex": "У меня́ есть *бума́га*.", "exUz": "Menda qog‘oz bor.", "pic": "📄", "g": "f"},
+        {"w": "рюкза́к", "ipa": "rʲʊɡˈzak", "pos": "n", "uz": "ryukzak", "ex": "Мой *рюкза́к* о́чень большо́й.", "exUz": "Ryukzagim juda katta.", "pic": "🎒", "g": "m", "pl": "рюкзаки́"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "уро́к", "ipa": "ʊˈrok", "pos": "n", "uz": "dars", "ex": "Сейча́с у нас *уро́к*.", "exUz": "Hozir darsimiz bor.", "pic": "📖", "g": "m", "pl": "уро́ки"},
+        {"w": "класс", "ipa": "kɫasː", "pos": "n", "uz": "sinf", "ex": "Наш *класс* о́чень весёлый.", "exUz": "Sinfimiz juda quvnoq.", "pic": "👩‍🏫🧒", "g": "m", "pl": "кла́ссы"},
+        {"w": "доска́", "ipa": "dɐsˈka", "pos": "n", "uz": "doska", "ex": "В кла́ссе больша́я *доска́*.", "exUz": "Sinfda katta doska bor.", "g": "f", "pl": "до́ски"},
+        {"w": "письмо́", "ipa": "pʲɪsʲˈmo", "pos": "n", "uz": "xat", "ex": "Вот *письмо́* для тебя́.", "exUz": "Mana senga xat.", "pic": "✉️", "g": "n", "pl": "пи́сьма"},
+        {"w": "язы́к", "ipa": "jɪˈzɨk", "pos": "n", "uz": "til", "ex": "Ру́сский *язы́к* краси́вый.", "exUz": "Rus tili chiroyli.", "pic": "🗣️", "g": "m", "pl": "языки́"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "игра́", "ipa": "ɪɡˈra", "pos": "n", "uz": "o‘yin", "ex": "Э́то но́вая *игра́*.", "exUz": "Bu yangi o‘yin.", "pic": "🎮", "g": "f", "pl": "и́гры"},
+        {"w": "учи́тель", "ipa": "ʊˈtɕitʲɪlʲ", "pos": "n", "uz": "o‘qituvchi", "ex": "Наш *учи́тель* о́чень до́брый.", "exUz": "O‘qituvchimiz juda mehribon.", "pic": "👨‍🏫", "g": "m", "pl": "учителя́"},
+        {"w": "учени́к", "ipa": "ʊtɕɪˈnʲik", "pos": "n", "uz": "o‘quvchi", "ex": "Он хоро́ший *учени́к*.", "exUz": "U yaxshi o‘quvchi.", "pic": "🧑‍🎓", "g": "m", "pl": "ученики́"},
+        {"w": "врач", "ipa": "vratɕ", "pos": "n", "uz": "shifokor", "ex": "Мой па́па *врач*.", "exUz": "Dadam — shifokor.", "pic": "🩺", "g": "m", "pl": "врачи́"},
+        {"w": "по́вар", "ipa": "ˈpovər", "pos": "n", "uz": "oshpaz", "ex": "Мой брат хоро́ший *по́вар*.", "exUz": "Akam yaxshi oshpaz.", "pic": "👨‍🍳", "g": "m", "pl": "повара́"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "води́тель", "ipa": "vɐˈdʲitʲɪlʲ", "pos": "n", "uz": "haydovchi", "ex": "Наш *води́тель* сейча́с здесь.", "exUz": "Haydovchimiz hozir shu yerda.", "g": "m", "pl": "води́тели"},
+        {"w": "лётчик", "ipa": "ˈlʲɵttɕɪk", "pos": "n", "uz": "uchuvchi", "ex": "Мой де́душка *лётчик*.", "exUz": "Buvam — uchuvchi.", "pic": "👨‍✈️", "g": "m", "pl": "лётчики"},
+        {"w": "официа́нт", "ipa": "ɐfʲɪtsɨˈant", "pos": "n", "uz": "ofitsiant", "ex": "Где наш *официа́нт*?", "exUz": "Ofitsiantimiz qani?", "pic": "🤵", "g": "m", "pl": "официа́нты"},
+        {"w": "космона́вт", "ipa": "kəsmɐˈnaft", "pos": "n", "uz": "kosmonavt", "ex": "Я бу́дущий *космона́вт*!", "exUz": "Men bo‘lajak kosmonavtman!", "pic": "👨‍🚀", "g": "m", "pl": "космона́вты"},
+        {"w": "певе́ц", "ipa": "pʲɪˈvʲets", "pos": "n", "uz": "qo‘shiqchi", "ex": "Он хоро́ший *певе́ц*.", "exUz": "U yaxshi qo‘shiqchi.", "pic": "🎤🧑", "g": "m", "pl": "певцы́"}
+      ],
+      "story": [["В рюкзаке́ у Мо́мика письмо́.", "Momiqning ryukzagida xat bor."], ["Там одно́ сло́во: «Лес».", "Unda bitta so‘z bor: “O‘rmon”."], ["Кто его́ написа́л?", "Uni kim yozdi?"]] }
+  ]
+}

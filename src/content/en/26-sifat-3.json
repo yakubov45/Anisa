@@ -1,0 +1,85 @@
+{
+  "id": "sifat-3",
+  "level": "B1",
+  "order": 26,
+  "title": "Xarakter va xususiyatlar",
+  "pic": "🎭",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "accurate", "ipa": "ˈækjərət", "pos": "adj", "uz": "aniq", "ex": "This clock is very *accurate*.", "exUz": "Bu soat juda aniq.", "pic": "🎯", "near": ["certain", "distinct", "explicit", "precise"]},
+        {"w": "active", "ipa": "ˈæktɪv", "pos": "adj", "uz": "faol", "ex": "My grandmother is very *active*.", "exUz": "Buvim juda faol.", "pic": "🤸"},
+        {"w": "ambitious", "ipa": "æmˈbɪʃəs", "pos": "adj", "uz": "intiluvchan, shuhratparast", "ex": "He is young and *ambitious*.", "exUz": "U yosh va intiluvchan.", "pic": "🚀"},
+        {"w": "anxious", "ipa": "ˈæŋkʃəs", "pos": "adj", "uz": "xavotirli, bezovta", "ex": "I am *anxious* before an exam.", "exUz": "Imtihondan oldin bezovta bo‘laman.", "near": ["nervous"]},
+        {"w": "available", "ipa": "əˈveɪləbl", "pos": "adj", "uz": "mavjud, bo‘sh", "ex": "This room is *available* today.", "exUz": "Bu xona bugun bo‘sh."},
+        {"w": "average", "ipa": "ˈævərɪdʒ", "pos": "adj", "uz": "o‘rtacha", "ex": "The *average* age is ten.", "exUz": "O‘rtacha yosh — o‘n."},
+        {"w": "aware", "ipa": "əˈweə", "pos": "adj", "uz": "xabardor", "ex": "I am *aware* of the problem.", "exUz": "Men muammodan xabardorman."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "calm", "ipa": "kɑːm", "pos": "adj", "uz": "xotirjam", "ex": "Stay *calm* and think.", "exUz": "Xotirjam bo‘l va o‘yla.", "pic": "😌", "near": ["quiet"]},
+        {"w": "certain", "ipa": "ˈsɜːtn", "pos": "adj", "uz": "aniq, ishonchi komil", "ex": "I am *certain* he is right.", "exUz": "Uning haqligiga ishonchim komil.", "near": ["accurate", "distinct", "explicit", "precise"]},
+        {"w": "common", "ipa": "ˈkɒmən", "pos": "adj", "uz": "keng tarqalgan, umumiy", "ex": "This is a *common* mistake.", "exUz": "Bu keng tarqalgan xato.", "near": ["conventional", "ordinary", "prevalent", "typical", "widespread"]},
+        {"w": "confident", "ipa": "ˈkɒnfɪdənt", "pos": "adj", "uz": "o‘ziga ishongan", "ex": "She is a *confident* singer.", "exUz": "U o‘ziga ishongan qo‘shiqchi.", "pic": "😎"},
+        {"w": "convenient", "ipa": "kənˈviːniənt", "pos": "adj", "uz": "qulay", "ex": "The bus is very *convenient*.", "exUz": "Avtobus juda qulay."},
+        {"w": "creative", "ipa": "kriˈeɪtɪv", "pos": "adj", "uz": "ijodkor", "ex": "My sister is very *creative*.", "exUz": "Singlim juda ijodkor.", "pic": "🎨"},
+        {"w": "curious", "ipa": "ˈkjʊəriəs", "pos": "adj", "uz": "qiziquvchan", "ex": "The kitten is very *curious*.", "exUz": "Mushukcha juda qiziquvchan.", "pic": "🧐"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "disappointed", "ipa": "ˌdɪsəˈpɔɪntɪd", "pos": "adj", "uz": "hafsalasi pir bo‘lgan", "ex": "We were *disappointed* with the film.", "exUz": "Filmdan hafsalamiz pir bo‘ldi.", "pic": "😞"},
+        {"w": "effective", "ipa": "ɪˈfektɪv", "pos": "adj", "uz": "samarali", "ex": "This medicine is *effective*.", "exUz": "Bu dori samarali."},
+        {"w": "efficient", "ipa": "ɪˈfɪʃnt", "pos": "adj", "uz": "unumli", "ex": "The new machine is *efficient*.", "exUz": "Yangi mashina unumli.", "pic": "⚙️"},
+        {"w": "embarrassed", "ipa": "ɪmˈbærəst", "pos": "adj", "uz": "hijolat tortgan", "ex": "I was *embarrassed* by my mistake.", "exUz": "Xatoimdan hijolat bo‘ldim.", "pic": "😳"},
+        {"w": "essential", "ipa": "ɪˈsenʃl", "pos": "adj", "uz": "juda zarur, muhim", "ex": "Water is *essential* for life.", "exUz": "Suv hayot uchun juda zarur.", "near": ["crucial", "fundamental", "important", "necessary", "significant", "substantial", "vital"]},
+        {"w": "fair", "ipa": "feə", "pos": "adj", "uz": "adolatli", "ex": "The game was not *fair*.", "exUz": "O‘yin adolatli bo‘lmadi.", "pic": "⚖️", "near": ["objective"]},
+        {"w": "familiar", "ipa": "fəˈmɪliə", "pos": "adj", "uz": "tanish", "ex": "This song is *familiar* to me.", "exUz": "Bu qo‘shiq menga tanish."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "flexible", "ipa": "ˈfleksəbl", "pos": "adj", "uz": "moslashuvchan", "ex": "My work hours are *flexible*.", "exUz": "Ish vaqtim moslashuvchan.", "pic": "🤸‍♀️"},
+        {"w": "formal", "ipa": "ˈfɔːml", "pos": "adj", "uz": "rasmiy", "ex": "It is a *formal* letter.", "exUz": "Bu rasmiy xat.", "pic": "🤵"},
+        {"w": "generous", "ipa": "ˈdʒenərəs", "pos": "adj", "uz": "saxiy", "ex": "My uncle is very *generous*.", "exUz": "Amakim juda saxiy.", "pic": "🎁💛"},
+        {"w": "grateful", "ipa": "ˈɡreɪtfl", "pos": "adj", "uz": "minnatdor", "ex": "I am *grateful* for your help.", "exUz": "Yordaming uchun minnatdorman.", "pic": "🙏"},
+        {"w": "honest", "ipa": "ˈɒnɪst", "pos": "adj", "uz": "halol, rostgo‘y", "ex": "An *honest* friend tells the truth.", "exUz": "Rostgo‘y do‘st haqiqatni aytadi."},
+        {"w": "independent", "ipa": "ˌɪndɪˈpendənt", "pos": "adj", "uz": "mustaqil", "ex": "Cats are very *independent*.", "exUz": "Mushuklar juda mustaqil."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "international", "ipa": "ˌɪntəˈnæʃnəl", "pos": "adj", "uz": "xalqaro", "ex": "This is an *international* airport.", "exUz": "Bu xalqaro aeroport.", "pic": "🌐"},
+        {"w": "local", "ipa": "ˈləʊkl", "pos": "adj", "uz": "mahalliy", "ex": "We buy *local* fruit.", "exUz": "Biz mahalliy meva olamiz.", "pic": "📍"},
+        {"w": "necessary", "ipa": "ˈnesəsəri", "pos": "adj", "uz": "zarur, kerakli", "ex": "A coat is *necessary* in winter.", "exUz": "Qishda palto zarur.", "near": ["crucial", "essential", "fundamental", "important", "significant", "substantial", "vital"]},
+        {"w": "nervous", "ipa": "ˈnɜːvəs", "pos": "adj", "uz": "asabiy, hayajonli", "ex": "He is *nervous* before the game.", "exUz": "U o‘yindan oldin asabiy.", "pic": "😬", "near": ["anxious"]},
+        {"w": "ordinary", "ipa": "ˈɔːdnri", "pos": "adj", "uz": "oddiy, odatiy", "ex": "It was an *ordinary* day.", "exUz": "Oddiy kun edi.", "near": ["common", "conventional", "prevalent", "typical", "widespread"]},
+        {"w": "positive", "ipa": "ˈpɒzətɪv", "pos": "adj", "uz": "ijobiy", "ex": "Try to be *positive*.", "exUz": "Ijobiy bo‘lishga harakat qil.", "pic": "➕"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "negative", "ipa": "ˈneɡətɪv", "pos": "adj", "uz": "salbiy", "ex": "The answer was *negative*.", "exUz": "Javob salbiy bo‘ldi.", "pic": "➖"},
+        {"w": "possible", "ipa": "ˈpɒsəbl", "pos": "adj", "uz": "mumkin", "ex": "It is *possible* to walk there.", "exUz": "U yerga piyoda borish mumkin."},
+        {"w": "impossible", "ipa": "ɪmˈpɒsəbl", "pos": "adj", "uz": "imkonsiz", "ex": "It is *impossible* to sleep here!", "exUz": "Bu yerda uxlash imkonsiz!", "pic": "🚫"},
+        {"w": "practical", "ipa": "ˈpræktɪkl", "pos": "adj", "uz": "amaliy", "ex": "Give me some *practical* advice.", "exUz": "Menga amaliy maslahat ber."},
+        {"w": "private", "ipa": "ˈpraɪvət", "pos": "adj", "uz": "shaxsiy, xususiy", "ex": "This is a *private* garden.", "exUz": "Bu shaxsiy bog‘.", "pic": "🔒"},
+        {"w": "public", "ipa": "ˈpʌblɪk", "pos": "adj", "uz": "jamoat, ommaviy", "ex": "The *public* library is free.", "exUz": "Jamoat kutubxonasi bepul."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "proud", "ipa": "praʊd", "pos": "adj", "uz": "faxrlangan", "ex": "I am *proud* of you.", "exUz": "Sen bilan faxrlanaman.", "pic": "🦚"},
+        {"w": "rare", "ipa": "reə", "pos": "adj", "uz": "noyob, kam uchraydigan", "ex": "This is a very *rare* bird.", "exUz": "Bu juda noyob qush.", "pic": "💎", "near": ["scarce"]},
+        {"w": "realistic", "ipa": "ˌriːəˈlɪstɪk", "pos": "adj", "uz": "realistik, hayotiy", "ex": "Your plan is not *realistic*.", "exUz": "Rejang hayotiy emas."},
+        {"w": "reasonable", "ipa": "ˈriːznəbl", "pos": "adj", "uz": "oqilona, maqbul", "ex": "The price is *reasonable*.", "exUz": "Narxi maqbul."},
+        {"w": "reliable", "ipa": "rɪˈlaɪəbl", "pos": "adj", "uz": "ishonchli", "ex": "My old car is *reliable*.", "exUz": "Eski mashinam ishonchli."},
+        {"w": "responsible", "ipa": "rɪˈspɒnsəbl", "pos": "adj", "uz": "mas’uliyatli", "ex": "She is a *responsible* student.", "exUz": "U mas’uliyatli o‘quvchi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "serious", "ipa": "ˈsɪəriəs", "pos": "adj", "uz": "jiddiy", "ex": "Why are you so *serious*?", "exUz": "Nega bunchalik jiddiysan?", "pic": "😐"},
+        {"w": "similar", "ipa": "ˈsɪmələ", "pos": "adj", "uz": "o‘xshash", "ex": "Our bags are very *similar*.", "exUz": "Sumkalarimiz juda o‘xshash.", "pic": "👯", "near": ["same"]},
+        {"w": "strict", "ipa": "strɪkt", "pos": "adj", "uz": "qattiqqo‘l", "ex": "Our teacher is kind but *strict*.", "exUz": "O‘qituvchimiz mehribon, lekin qattiqqo‘l.", "near": ["rigid"]},
+        {"w": "suitable", "ipa": "ˈsuːtəbl", "pos": "adj", "uz": "mos, munosib", "ex": "This film is *suitable* for children.", "exUz": "Bu film bolalarga mos."},
+        {"w": "typical", "ipa": "ˈtɪpɪkl", "pos": "adj", "uz": "odatiy, xos", "ex": "It is a *typical* summer day.", "exUz": "Bu odatiy yoz kuni.", "near": ["common", "conventional", "ordinary", "prevalent", "widespread"]},
+        {"w": "valuable", "ipa": "ˈvæljuəbl", "pos": "adj", "uz": "qimmatli", "ex": "This ring is very *valuable*.", "exUz": "Bu uzuk juda qimmatli.", "pic": "💍"}
+      ],
+      "story": [["The rare bird is very calm.", "Noyob qush juda xotirjam."], ["But Momiq is nervous.", "Lekin Momiq asabiylashyapti."], ["Is it possible that it can speak?", "Uning gapira olishi mumkinmi?"]] }
+  ]
+}

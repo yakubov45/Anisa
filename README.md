@@ -1,0 +1,71 @@
+# Momiq: matematika, ingliz va rus tili
+
+6–14 yoshli bolalar uchun o‘yinli sayt. Hamma narsa brauzerda saqlanadi, sun’iy intellekt yoki server kerak emas.
+
+## Ishga tushirish
+
+```bash
+npm install
+npm run dev      # http://localhost:3000, ishlab chiqish uchun
+npm run build && npm start   # tayyor sayt
+```
+
+## Foydali buyruqlar
+
+| Buyruq | Nima qiladi |
+| --- | --- |
+| `npm test` | Misollar, xatolar, so‘zlar va darslar testi |
+| `npm run test:e2e` | Brauzerdagi testlar (avval `npm run build`; kompyuterda Chrome kerak) |
+| `npm run sozlar` | So‘zlarni tekshiradi, sonini chiqaradi, shubhali tarjimalarni `content/review.csv` ga yozadi |
+| `npm run audio` | O‘zbekcha ovoz yozish uchun ro‘yxat: `audio/jumlalar.csv` |
+
+## So‘z qo‘shish
+
+`src/content/en` yoki `src/content/ru` dagi istalgan mavzu faylini oching va darsning `words` ro‘yxatiga qator qo‘shing:
+
+```json
+{"w": "river", "ipa": "ˈrɪvə", "pos": "n", "uz": "daryo", "ex": "We swim in the *river*.", "exUz": "Biz daryoda suzamiz.", "pic": "🏞️"}
+```
+
+- `ex` ichida so‘zning o‘zi *yulduzcha* orasida turadi va o‘zgarmagan shaklda bo‘ladi.
+- Ixtiyoriy: `syn` (yozganda ham qabul qilinadigan sinonim), `near` (bir savolda birga chiqmaydigan yaqin so‘zlar), `act` (fe’l uchun harakat), `hook` (kulgili bog‘lanish), `check` (tarjima shubhali bo‘lsa, sababi).
+- Ruschada urg‘u belgisi (`молоко́`), otda `g` (`m`, `f`, `n`, `pl`), fe’lda `pair` shart.
+- Yangi mavzu: shu papkaga `37-nomi.json` kabi navbatdagi raqamli fayl qo‘ying, `order` ga ham shu raqamni yozing.
+
+`pic` ga oddiy emoji yozasiz, 3D rasmini `npm run gen` (dev va build oldidan o‘zi ishlaydi) `public/rasm/belgi` ga qo‘yadi.
+
+Keyin `npm run sozlar` ni ishga tushiring: takror, bo‘sh maydon, urg‘u va lotin harfi xatolarini ko‘rsatadi. Mashqlarni kod o‘zi yasaydi.
+
+## Matematika mavzusi qo‘shish
+
+`src/topics/` ga yangi `.ts` fayl qo‘ying (`add10.ts` namuna). Boshqa kodga tegilmaydi.
+
+## O‘zbekcha ovoz qo‘shish
+
+`npm run audio` bergan ro‘yxatdagi matnni yozib, ko‘rsatilgan nom bilan `public/audio/` ga soling (masalan, `son-7.mp3`) va saytni qayta quring. Jumlaning hamma bo‘lagi tayyor bo‘lgandagina ovoz tugmasi ishlaydi. Inglizcha va ruscha so‘zlarni brauzerning o‘z ovozi o‘qiydi (`src/lang/voice.ts`).
+
+## Dizayn
+
+Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga xarita (bosh sahifa), orol (darslar yo‘li) va mashq ekranlari o‘tgan, qolganlari navbat bilan o‘tadi.
+
+- Rang, burchak va vaqtlar faqat `dizayn/tokens.css` da o‘zgaradi, sayt uni to‘g‘ridan-to‘g‘ri o‘qiydi.
+- Umumiy qismlar (tugma, munchoqlar, ikki uy, javob katagi, varaq): `src/components/qismlar.tsx`, ko‘rinishi `src/app/qismlar.css`.
+- Xarita va orol ko‘rinishi: `src/app/xarita.css`. Orollarning rasmi va xaritadagi joyi: `src/lib/orollar.ts`.
+- 1–5-sinfdan birortasiga birinchi mavzu fayli qo‘yilsa, uning oroli xaritada o‘zi ochiladi, ungacha “Tez orada” deb turadi.
+- Yangi sahifa `<Ekran>` ichiga olinadi (`src/components/Ekran.tsx`), shunda ekranlar bir xil almashadi.
+- Rasmlar `public/rasmlar` da. Yetishmaganlari `kerak-rasmlar.md` da yozilgan.
+- `e2e/holatlar.spec.ts` mashqning hamma holatini 5 ta, `e2e/xarita.spec.ts` xarita va orolni 11 ta ekran o‘lchamida tekshiradi.
+- `e2e/surish.spec.ts` olmani surib yechiladigan misolni tekshiradi: tepadagi uylarda, savolda va patnisda olmalar soni doim mos bo‘ladi (6 quti = 60 olma, 60 − 20).
+
+## Tuzilishi
+
+- `src/topics` – matematika mavzulari
+- `src/content` – ingliz va rus so‘zlari, grammatik qoidalar
+- `src/engine` – misol, xato ustida ishlash, tanga va yulduz
+- `src/lang` – til darslari, o‘yin tanlash, takrorlash kunlari
+- `src/lib/storage.ts` – saqlash (bazaga o‘tilsa, faqat shu fayl o‘zgaradi)
+- `src/shop` – do‘kon buyumlari
+- `src/components/Xarita.tsx` – bosh sahifa: matematika, ingliz va rus tili orollari
+- `src/components/Orol.tsx` – darslar yo‘li, uchala fan uchun bitta qolip (tillarniki `lang/LangPages.tsx` da)
+- `src/components/Mashq.tsx` – mashq ekrani
+- `public/rasm` – tayyor 3D rasmlar, Momiq va fonlar (manbasi `MANBA.md` da)

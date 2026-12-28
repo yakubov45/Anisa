@@ -1,0 +1,134 @@
+[
+  {
+    "id": "am-is-are",
+    "title": "Bitta kichik vagon joyida emas.",
+    "name": "am, is, are tushib qoladi yoki almashadi",
+    "why": "O‘zbekchada “Men shifokorman” deymiz. Inglizchada “-man” o‘rniga alohida vagon turadi: I am, you are, he is.",
+    "lesson": [
+      { "text": "O‘zbekchada “Men Aliman” deymiz. “-man” so‘zga yopishadi.", "visual": { "t": "train", "lang": "en", "tokens": ["I", "am", "Ali."], "glow": [1], "uz": "Men Aliman." } },
+      { "text": "Inglizchada u alohida vagon: I bilan doim am keladi.", "visual": { "t": "train", "lang": "en", "tokens": ["I", "am", "fine."], "glow": [0, 1], "uz": "Men yaxshiman." } },
+      { "text": "You, we, they bilan — are.", "visual": { "t": "train", "lang": "en", "tokens": ["You", "are", "my", "friend."], "glow": [0, 1], "uz": "Sen mening do‘stimsan." } },
+      { "text": "He, she, it bilan — is.", "visual": { "t": "train", "lang": "en", "tokens": ["He", "is", "a", "doctor."], "glow": [0, 1], "uz": "U shifokor." } }
+    ],
+    "items": [
+      { "t": "I am a doctor.", "uz": "Men shifokorman.", "bad": { "1": ["is"] }, "drop": [1], "ask": "I bilan qaysi vagon keladi?" },
+      { "t": "I am your friend.", "uz": "Men sening do‘stingman.", "bad": { "1": ["are"] }, "drop": [1], "ask": "I bilan qaysi vagon keladi?" },
+      { "t": "You are my friend.", "uz": "Sen mening do‘stimsan.", "bad": { "1": ["is"] }, "drop": [1], "ask": "You bilan qaysi vagon keladi?" },
+      { "t": "Tom is my friend.", "uz": "Tom mening do‘stim.", "bad": { "1": ["am"] }, "drop": [1], "ask": "Tom — he. He bilan qaysi vagon keladi?" },
+      { "t": "We are in the park.", "uz": "Biz parkdamiz.", "bad": { "1": ["is"] }, "drop": [1], "ask": "We bilan qaysi vagon keladi?" },
+      { "t": "The bus is here.", "uz": "Avtobus shu yerda.", "bad": { "2": ["are"] }, "drop": [2], "ask": "Avtobus bitta, u — it. Qaysi vagon kerak?" },
+      { "t": "I am from Tashkent.", "uz": "Men Toshkentdanman.", "bad": { "1": ["is"] }, "drop": [1], "ask": "I bilan qaysi vagon keladi?" }
+    ]
+  },
+  {
+    "id": "tartib",
+    "title": "Vagonlar tartibi almashib qolibdi.",
+    "name": "Gapda so‘zlar tartibi (kim, nima qiladi, nimani)",
+    "why": "O‘zbekchada harakat gap oxirida turadi: “Men pitsani sevaman”. Inglizchada u ikkinchi vagon: kim, nima qiladi, nimani.",
+    "lesson": [
+      { "text": "O‘zbekcha: “Men pitsani sevaman”. Harakat oxirida.", "visual": { "t": "train", "lang": "uz", "tokens": ["Men", "pitsani", "sevaman."], "glow": [2] } },
+      { "text": "Inglizcha: avval kim, keyin nima qiladi, keyin nimani.", "visual": { "t": "train", "lang": "en", "tokens": ["I", "love", "pizza."], "glow": [1], "uz": "Men pitsani sevaman." } }
+    ],
+    "items": [
+      { "t": "I love pizza.", "uz": "Men pitsani sevaman.", "wrong": ["I pizza love."], "ask": "Kimdan keyin nima qilishini aytamiz. 2-vagon qaysi?" },
+      { "t": "I have a robot.", "uz": "Menda robot bor.", "wrong": ["I a robot have."], "ask": "Kimdan keyin nima qilishini aytamiz. 2-vagon qaysi?" },
+      { "t": "I love my friend.", "uz": "Men do‘stimni sevaman.", "wrong": ["I my friend love."], "ask": "Kimdan keyin nima qilishini aytamiz. 2-vagon qaysi?" },
+      { "t": "We have a camera.", "uz": "Bizda kamera bor.", "wrong": ["We a camera have."], "ask": "Kimdan keyin nima qilishini aytamiz. 2-vagon qaysi?" },
+      { "t": "I love your music.", "uz": "Men musiqangni sevaman.", "wrong": ["I your music love."], "ask": "Kimdan keyin nima qilishini aytamiz. 2-vagon qaysi?" },
+      { "t": "They have a rocket.", "uz": "Ularda raketa bor.", "wrong": ["They a rocket have."], "ask": "Kimdan keyin nima qilishini aytamiz. 2-vagon qaysi?" }
+    ]
+  },
+  {
+    "id": "th",
+    "title": "th tovushini tinglaymiz.",
+    "name": "th o‘rniga s, t yoki z aytadi",
+    "why": "th uchun til uchini tishlar orasiga qo‘y va havo chiqar. Og‘zing ilondek vishillaydi, lekin til ko‘rinib turadi.",
+    "visual": { "t": "tongue" },
+    "lesson": [
+      { "text": "Til uchini tishlar orasiga qo‘y. Endi havo chiqar: th-th-th.", "visual": { "t": "tongue" } },
+      { "text": "Thank, think, three — uchalasi ham shunday boshlanadi.", "visual": { "t": "train", "lang": "en", "tokens": ["thank", "think", "three"], "glow": [0, 1, 2] } }
+    ],
+    "items": [
+      { "t": "think", "uz": "“O‘ylamoq” qaysi biri?", "pick": ["think", "sink", "tink"], "ask": "Til uchi tish orasida. Qaysi so‘z th bilan boshlanadi?", "why": "Think — o‘ylamoq. Sink esa cho‘kmoq degani! Til uchini tishlar orasiga qo‘y." },
+      { "t": "three", "uz": "“Uch” qaysi biri?", "pick": ["three", "tree", "free"], "ask": "Til uchi tish orasida. Qaysi so‘z th bilan boshlanadi?", "why": "Three — uch. Tree esa daraxt degani! Til uchini tishlar orasiga qo‘y." },
+      { "t": "thank", "uz": "“Rahmat aytmoq” qaysi biri?", "pick": ["thank", "tank", "sank"], "ask": "Til uchi tish orasida. Qaysi so‘z th bilan boshlanadi?", "why": "Thank — rahmat aytmoq. Tank esa urush mashinasi! Til uchini tishlar orasiga qo‘y." },
+      { "t": "mouth", "uz": "“Og‘iz” qaysi biri?", "pick": ["mouth", "mouse", "mout"], "ask": "Oxirida til uchi tish orasiga chiqadi. Qaysi so‘z th bilan tugaydi?", "why": "Mouth — og‘iz. Mouse esa sichqon degani! Oxirida til uchi tishlar orasida." },
+      { "t": "thin", "uz": "“Ingichka” qaysi biri?", "pick": ["thin", "tin", "sin"], "ask": "Til uchi tish orasida. Qaysi so‘z th bilan boshlanadi?", "why": "Thin — ingichka. Tin esa tunuka degani! Til uchini tishlar orasiga qo‘y." },
+      { "t": "bath", "uz": "“Vanna” qaysi biri?", "pick": ["bath", "bat", "bass"], "ask": "Oxirida til uchi tish orasiga chiqadi. Qaysi so‘z th bilan tugaydi?", "why": "Bath — vanna. Bat esa ko‘rshapalak! Oxirida til uchi tishlar orasida." }
+    ]
+  },
+  {
+    "id": "he-she-it",
+    "title": "“U” so‘ziga qaraymiz.",
+    "name": "he, she va it ni adashtiradi",
+    "why": "O‘zbekchada bitta “u” bor, inglizchada uchta: he — erkak, she — ayol, it — narsa yoki hayvon.",
+    "lesson": [
+      { "text": "O‘zbekchada hammaga “u” deymiz. Inglizchada uchta “u” bor.", "visual": { "t": "expr", "parts": ["he", "she", "it"] } },
+      { "text": "He — o‘g‘il bola yoki erkak.", "visual": { "t": "train", "lang": "en", "tokens": ["He", "is", "my", "father."], "glow": [0], "uz": "U mening otam." } },
+      { "text": "She — qiz bola yoki ayol.", "visual": { "t": "train", "lang": "en", "tokens": ["She", "is", "my", "mother."], "glow": [0], "uz": "U mening onam." } },
+      { "text": "It — narsa yoki hayvon.", "visual": { "t": "train", "lang": "en", "tokens": ["It", "is", "a", "taxi."], "glow": [0], "uz": "U taksi." } }
+    ],
+    "items": [
+      { "t": "She is my mother.", "uz": "U mening onam.", "bad": { "0": ["He", "It"] }, "ask": "Ona — ayol kishi. Qaysi vagon kerak?" },
+      { "t": "He is my father.", "uz": "U mening otam.", "bad": { "0": ["She", "It"] }, "ask": "Ota — erkak kishi. Qaysi vagon kerak?" },
+      { "t": "It is a robot.", "uz": "U robot.", "bad": { "0": ["He", "She"] }, "ask": "Robot — narsa. Qaysi vagon kerak?" },
+      { "t": "She is my sister.", "uz": "U mening singlim.", "bad": { "0": ["He", "It"] }, "ask": "Singil — qiz bola. Qaysi vagon kerak?" },
+      { "t": "He is my brother.", "uz": "U mening akam.", "bad": { "0": ["She", "It"] }, "ask": "Aka — o‘g‘il bola. Qaysi vagon kerak?" },
+      { "t": "It is my phone.", "uz": "U mening telefonim.", "bad": { "0": ["He", "She"] }, "ask": "Telefon — narsa. Qaysi vagon kerak?" }
+    ]
+  },
+  {
+    "id": "a-an",
+    "title": "Kichkina a vagoniga qaraymiz.",
+    "name": "Bitta narsa oldida a yoki an qo‘ymaydi",
+    "why": "Bitta narsa haqida gapirsak, oldiga a qo‘yamiz. So‘z a, e, i, o, u tovushi bilan boshlansa, an qo‘yamiz.",
+    "lesson": [
+      { "text": "Bitta robot bormi? Oldiga a qo‘yamiz.", "visual": { "t": "train", "lang": "en", "tokens": ["I", "have", "a", "robot."], "glow": [2], "uz": "Menda robot bor." } },
+      { "text": "Aunt a bilan boshlanadi. Aytish oson bo‘lsin deb, an qo‘yamiz.", "visual": { "t": "train", "lang": "en", "tokens": ["I", "have", "an", "aunt."], "glow": [2], "uz": "Mening xolam bor." } }
+    ],
+    "items": [
+      { "t": "I have a sister.", "uz": "Mening singlim bor.", "bad": { "2": ["an"] }, "drop": [2], "ask": "Singil bitta. Sister s bilan boshlanadi. Qaysi vagon kerak?" },
+      { "t": "I have an uncle.", "uz": "Mening amakim bor.", "bad": { "2": ["a"] }, "drop": [2], "ask": "Amaki bitta. Uncle “a” tovushi bilan boshlanadi. Qaysi vagon kerak?" },
+      { "t": "He is a doctor.", "uz": "U shifokor.", "bad": { "2": ["an"] }, "drop": [2], "ask": "Shifokor bitta. Doctor d bilan boshlanadi. Qaysi vagon kerak?" },
+      { "t": "I have an aunt.", "uz": "Mening xolam bor.", "bad": { "2": ["a"] }, "drop": [2], "ask": "Xola bitta. Aunt “a” tovushi bilan boshlanadi. Qaysi vagon kerak?" },
+      { "t": "We have a guitar.", "uz": "Bizda gitara bor.", "bad": { "2": ["an"] }, "drop": [2], "ask": "Gitara bitta. Guitar g bilan boshlanadi. Qaysi vagon kerak?" },
+      { "t": "This is a banana.", "uz": "Bu banan.", "bad": { "2": ["an"] }, "drop": [2], "ask": "Banan bitta. Banana b bilan boshlanadi. Qaysi vagon kerak?" }
+    ]
+  },
+  {
+    "id": "kop-s",
+    "title": "So‘zning oxiriga qaraymiz.",
+    "name": "Ko‘plikda oxiriga -s qo‘shmaydi",
+    "why": "O‘zbekchada “ikkita aka” deymiz, so‘z o‘zgarmaydi. Inglizchada bittadan ko‘p bo‘lsa, oxiriga -s qo‘shiladi: two brothers.",
+    "lesson": [
+      { "text": "Bitta taksi — one taxi.", "visual": { "t": "train", "lang": "en", "tokens": ["one", "taxi"], "glow": [1], "uz": "bitta taksi" } },
+      { "text": "Ikkita taksi — two taxis. Oxiriga -s qo‘shildi!", "visual": { "t": "train", "lang": "en", "tokens": ["two", "taxis"], "glow": [1], "uz": "ikkita taksi" } }
+    ],
+    "items": [
+      { "t": "I have two brothers.", "uz": "Mening ikkita akam bor.", "bad": { "3": ["brother."] }, "ask": "Akalar ikkita. Qaysi vagon kerak?" },
+      { "t": "I have three sisters.", "uz": "Mening uchta singlim bor.", "bad": { "3": ["sister."] }, "ask": "Singillar uchta. Qaysi vagon kerak?" },
+      { "t": "We have two robots.", "uz": "Bizda ikkita robot bor.", "bad": { "3": ["robot."] }, "ask": "Robotlar ikkita. Qaysi vagon kerak?" },
+      { "t": "Two bananas, please!", "uz": "Ikkita banan bering, iltimos!", "bad": { "1": ["banana,"] }, "ask": "Bananlar ikkita. Qaysi vagon kerak?" },
+      { "t": "I have five friends.", "uz": "Mening beshta do‘stim bor.", "bad": { "3": ["friend."] }, "ask": "Do‘stlar beshta. Qaysi vagon kerak?" },
+      { "t": "They have two phones.", "uz": "Ularda ikkita telefon bor.", "bad": { "3": ["phone."] }, "ask": "Telefonlar ikkita. Qaysi vagon kerak?" }
+    ]
+  },
+  {
+    "id": "fel-s",
+    "title": "Harakat so‘ziga qaraymiz.",
+    "name": "He, she, it bilan fe’lga -s qo‘shmaydi",
+    "why": "I love, you love. Lekin he, she, it bilan harakat so‘zi oxiriga -s qo‘shiladi: she loves.",
+    "lesson": [
+      { "text": "Men sevaman — I love.", "visual": { "t": "train", "lang": "en", "tokens": ["I", "love", "music."], "glow": [1], "uz": "Men musiqani sevaman." } },
+      { "text": "U sevadi — she loves. He, she, it dumcha -s ni yaxshi ko‘radi!", "visual": { "t": "train", "lang": "en", "tokens": ["She", "loves", "music."], "glow": [1], "uz": "U musiqani sevadi." } }
+    ],
+    "items": [
+      { "t": "She loves music.", "uz": "U musiqani sevadi.", "bad": { "1": ["love"] }, "ask": "Gap she haqida. Qaysi vagon kerak?" },
+      { "t": "He loves his family.", "uz": "U oilasini sevadi.", "bad": { "1": ["love"] }, "ask": "Gap he haqida. Qaysi vagon kerak?" },
+      { "t": "My sister speaks English.", "uz": "Singlim inglizcha gapiradi.", "bad": { "2": ["speak"] }, "ask": "Singlim — she. Qaysi vagon kerak?" },
+      { "t": "He lives in Tashkent.", "uz": "U Toshkentda yashaydi.", "bad": { "1": ["live"] }, "ask": "Gap he haqida. Qaysi vagon kerak?" },
+      { "t": "Tom knows my name.", "uz": "Tom ismimni biladi.", "bad": { "1": ["know"] }, "ask": "Tom — he. Qaysi vagon kerak?" },
+      { "t": "She hugs the baby.", "uz": "U chaqaloqni quchoqlaydi.", "bad": { "1": ["hug"] }, "ask": "Gap she haqida. Qaysi vagon kerak?" }
+    ]
+  }
+]

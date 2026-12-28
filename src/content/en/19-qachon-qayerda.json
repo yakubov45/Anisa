@@ -1,0 +1,72 @@
+{
+  "id": "qachon-qayerda",
+  "level": "A2",
+  "order": 19,
+  "title": "Qachon, qayerda, qanchalik",
+  "pic": "🧭",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "early", "ipa": "ˈɜːli", "pos": "adv", "uz": "erta", "ex": "I wake up *early* every day.", "exUz": "Men har kuni erta uyg‘onaman.", "pic": "🐓"},
+        {"w": "late", "ipa": "leɪt", "pos": "adv", "uz": "kech", "ex": "Do not go to bed *late*.", "exUz": "Kech uxlama.", "near": ["postpone"]},
+        {"w": "soon", "ipa": "suːn", "pos": "adv", "uz": "tez orada", "ex": "My father will come *soon*.", "exUz": "Otam tez orada keladi.", "pic": "🔜"},
+        {"w": "already", "ipa": "ɔːlˈredi", "pos": "adv", "uz": "allaqachon", "ex": "I am *already* at school.", "exUz": "Men allaqachon maktabdaman."},
+        {"w": "yet", "ipa": "jet", "pos": "adv", "uz": "hali", "ex": "Dinner is not ready *yet*.", "exUz": "Kechki ovqat hali tayyor emas."},
+        {"w": "still", "ipa": "stɪl", "pos": "adv", "uz": "hali ham", "ex": "The baby is *still* sleeping.", "exUz": "Chaqaloq hali ham uxlayapti."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "alone", "ipa": "əˈləʊn", "pos": "adv", "uz": "yolg‘iz", "ex": "I am *alone* at home.", "exUz": "Men uyda yolg‘izman.", "pic": "🧍"},
+        {"w": "almost", "ipa": "ˈɔːlməʊst", "pos": "adv", "uz": "deyarli", "ex": "It is *almost* ten.", "exUz": "Soat deyarli o‘n."},
+        {"w": "enough", "ipa": "ɪˈnʌf", "pos": "adv", "uz": "yetarli", "ex": "We have *enough* food.", "exUz": "Ovqatimiz yetarli.", "near": ["adequate", "sufficient"]},
+        {"w": "maybe", "ipa": "ˈmeɪbi", "pos": "adv", "uz": "balki", "ex": "*Maybe* she is at home.", "exUz": "Balki u uydadir.", "pic": "🤷", "near": ["perhaps", "probably"]},
+        {"w": "usually", "ipa": "ˈjuːʒuəli", "pos": "adv", "uz": "odatda", "ex": "I *usually* eat an egg.", "exUz": "Men odatda tuxum yeyman."},
+        {"w": "quickly", "ipa": "ˈkwɪkli", "pos": "adv", "uz": "tezda", "ex": "Come here *quickly*, please!", "exUz": "Bu yerga tezda kel!", "pic": "⚡", "near": ["fast"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "slowly", "ipa": "ˈsləʊli", "pos": "adv", "uz": "sekinlik bilan", "ex": "Please speak *slowly*.", "exUz": "Iltimos, sekin gapiring.", "pic": "🐌", "near": ["slow"]},
+        {"w": "carefully", "ipa": "ˈkeəfəli", "pos": "adv", "uz": "ehtiyotkorlik bilan", "ex": "Read the question *carefully*.", "exUz": "Savolni diqqat bilan o‘qi."},
+        {"w": "between", "ipa": "bɪˈtwiːn", "pos": "prep", "uz": "orasida", "ex": "The cat is *between* two boxes.", "exUz": "Mushuk ikki quti orasida."},
+        {"w": "behind", "ipa": "bɪˈhaɪnd", "pos": "prep", "uz": "orqasida", "ex": "The dog is *behind* the door.", "exUz": "It eshik orqasida."},
+        {"w": "opposite", "ipa": "ˈɒpəzɪt", "pos": "prep", "uz": "qarshisida", "ex": "The bank is *opposite* the school.", "exUz": "Bank maktab qarshisida."},
+        {"w": "through", "ipa": "θruː", "pos": "prep", "uz": "orqali", "ex": "The train goes *through* the city.", "exUz": "Poyezd shahar orqali o‘tadi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "during", "ipa": "ˈdjʊərɪŋ", "pos": "prep", "uz": "davomida", "ex": "Do not talk *during* the lesson.", "exUz": "Dars davomida gaplashma."},
+        {"w": "before", "ipa": "bɪˈfɔː", "pos": "prep", "uz": "oldin", "ex": "Wash your hands *before* dinner.", "exUz": "Ovqatdan oldin qo‘lingni yuv."},
+        {"w": "after", "ipa": "ˈɑːftə", "pos": "prep", "uz": "keyin", "ex": "We play *after* school.", "exUz": "Maktabdan keyin o‘ynaymiz."},
+        {"w": "until", "ipa": "ənˈtɪl", "pos": "prep", "uz": "-gacha", "ex": "We wait *until* five.", "exUz": "Biz beshgacha kutamiz."},
+        {"w": "if", "ipa": "ɪf", "pos": "conj", "uz": "agar", "ex": "Call me *if* you need help.", "exUz": "Agar yordam kerak bo‘lsa, menga qo‘ng‘iroq qil."},
+        {"w": "while", "ipa": "waɪl", "pos": "conj", "uz": "paytda, davomida", "ex": "I read *while* you sleep.", "exUz": "Sen uxlayotgan paytda men o‘qiyman."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "mirror", "ipa": "ˈmɪrə", "pos": "n", "uz": "ko‘zgu", "ex": "I see my face in the *mirror*.", "exUz": "Ko‘zguda yuzimni ko‘raman.", "pic": "🪞"},
+        {"w": "furniture", "ipa": "ˈfɜːnɪtʃə", "pos": "n", "uz": "mebel", "ex": "The *furniture* in the room is new.", "exUz": "Xonadagi mebel yangi."},
+        {"w": "sofa", "ipa": "ˈsəʊfə", "pos": "n", "uz": "divan", "ex": "The cat sleeps on the *sofa*.", "exUz": "Mushuk divanda uxlaydi.", "pic": "🛋️", "near": ["bed"]},
+        {"w": "floor", "ipa": "flɔː", "pos": "n", "uz": "pol, qavat", "ex": "The toy is on the *floor*.", "exUz": "O‘yinchoq polda."},
+        {"w": "wall", "ipa": "wɔːl", "pos": "n", "uz": "devor", "ex": "The picture is on the *wall*.", "exUz": "Rasm devorda.", "pic": "🧱"},
+        {"w": "roof", "ipa": "ruːf", "pos": "n", "uz": "tom", "ex": "A bird is on the *roof*.", "exUz": "Tomda qush bor."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "in front of", "ipa": "ɪn frʌnt ɒv", "pos": "prep", "uz": "oldida", "ex": "The car is *in front of* the house.", "exUz": "Mashina uy oldida."},
+        {"w": "next to", "ipa": "nekst tuː", "pos": "prep", "uz": "yonida", "ex": "Sit *next to* me, please.", "exUz": "Yonimga o‘tir, iltimos.", "near": ["near"]},
+        {"w": "over", "ipa": "ˈəʊvə", "pos": "prep", "uz": "tepasida", "ex": "The plane is *over* the city.", "exUz": "Samolyot shahar ustida.", "near": ["on"]},
+        {"w": "inside", "ipa": "ˌɪnˈsaɪd", "pos": "prep", "uz": "ichkarisida", "ex": "It is warm *inside* the house.", "exUz": "Uy ichkarisi iliq.", "near": ["in"]},
+        {"w": "outside", "ipa": "ˌaʊtˈsaɪd", "pos": "adv", "uz": "tashqarida", "ex": "The children play *outside*.", "exUz": "Bolalar tashqarida o‘ynaydi."},
+        {"w": "little", "ipa": "ˈlɪtl", "pos": "adj", "uz": "kichkina", "ex": "I have a *little* kitten.", "exUz": "Mening kichkinagina mushukcham bor.", "pic": "🤏"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "favorite", "ipa": "ˈfeɪvərɪt", "pos": "adj", "uz": "sevimli", "ex": "Red is my *favorite* color.", "exUz": "Qizil — sevimli rangim.", "pic": "💖"},
+        {"w": "tonight", "ipa": "təˈnaɪt", "pos": "adv", "uz": "bugun kechqurun", "ex": "We sing *tonight*.", "exUz": "Biz bugun kechqurun kuylaymiz.", "pic": "🌙🎶"},
+        {"w": "everyone", "ipa": "ˈevriwʌn", "pos": "pron", "uz": "hamma", "ex": "*Everyone* is here today.", "exUz": "Bugun hamma shu yerda."},
+        {"w": "something", "ipa": "ˈsʌmθɪŋ", "pos": "pron", "uz": "nimadir, bir narsa", "ex": "I have *something* for you.", "exUz": "Senga bir narsam bor."},
+        {"w": "again and again", "ipa": "əˈɡen ənd əˈɡen", "pos": "phr", "uz": "qayta-qayta", "ex": "He reads it *again and again*.", "exUz": "U buni qayta-qayta o‘qiydi.", "pic": "🔁"}
+      ],
+      "story": [["There is a door behind the mirror.", "Ko‘zgu orqasida eshik bor."], ["Momiq goes through it slowly.", "Momiq undan sekin o‘tadi."], ["It is almost day there!", "U yerda deyarli kunduz!"]] }
+  ]
+}

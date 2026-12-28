@@ -1,0 +1,55 @@
+{
+  "id": "boglovchi-3",
+  "level": "B1",
+  "order": 27,
+  "title": "Gapni bog‘laydigan so‘zlar",
+  "pic": "🔗",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "actually", "ipa": "ˈæktʃuəli", "pos": "adv", "uz": "aslida", "ex": "*Actually*, I do not like coffee.", "exUz": "Aslida menga qahva yoqmaydi.", "near": ["in fact"]},
+        {"w": "definitely", "ipa": "ˈdefɪnətli", "pos": "adv", "uz": "albatta, aniq", "ex": "I will *definitely* come.", "exUz": "Men albatta kelaman.", "near": ["of course", "okay", "yes"]},
+        {"w": "especially", "ipa": "ɪˈspeʃəli", "pos": "adv", "uz": "ayniqsa", "ex": "I love fruit, *especially* apples.", "exUz": "Mevani, ayniqsa olmani yaxshi ko‘raman."},
+        {"w": "eventually", "ipa": "ɪˈventʃuəli", "pos": "adv", "uz": "oxir-oqibat", "ex": "*Eventually*, the rain stopped.", "exUz": "Oxir-oqibat yomg‘ir to‘xtadi.", "near": ["ultimately"]},
+        {"w": "fortunately", "ipa": "ˈfɔːtʃənətli", "pos": "adv", "uz": "baxtga ko‘ra", "ex": "*Fortunately*, nobody was hurt.", "exUz": "Baxtga ko‘ra, hech kim jarohatlanmadi.", "pic": "🍀"},
+        {"w": "unfortunately", "ipa": "ʌnˈfɔːtʃənətli", "pos": "adv", "uz": "afsuski", "ex": "*Unfortunately*, the shop is closed.", "exUz": "Afsuski, do‘kon yopiq."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "immediately", "ipa": "ɪˈmiːdiətli", "pos": "adv", "uz": "darhol", "ex": "Come home *immediately*!", "exUz": "Darhol uyga kel!", "pic": "⚡"},
+        {"w": "perhaps", "ipa": "pəˈhæps", "pos": "adv", "uz": "ehtimol, balki", "ex": "*Perhaps* he is at school.", "exUz": "Ehtimol u maktabdadir.", "near": ["maybe", "probably"]},
+        {"w": "probably", "ipa": "ˈprɒbəbli", "pos": "adv", "uz": "katta ehtimol bilan", "ex": "It will *probably* rain today.", "exUz": "Bugun katta ehtimol bilan yomg‘ir yog‘adi.", "near": ["maybe", "perhaps"]},
+        {"w": "recently", "ipa": "ˈriːsntli", "pos": "adv", "uz": "yaqinda", "ex": "I was sick *recently*.", "exUz": "Men yaqinda kasal bo‘ldim."},
+        {"w": "although", "ipa": "ɔːlˈðəʊ", "pos": "conj", "uz": "garchi, -ga qaramay", "ex": "*Although* it is cold, we swim.", "exUz": "Garchi sovuq bo‘lsa ham, biz suzamiz.", "near": ["despite", "in spite of"]},
+        {"w": "besides", "ipa": "bɪˈsaɪdz", "pos": "adv", "uz": "bundan tashqari", "ex": "*Besides* English, I study Russian.", "exUz": "Ingliz tilidan tashqari rus tilini o‘rganaman.", "near": ["also", "furthermore", "in addition", "moreover", "too"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "despite", "ipa": "dɪˈspaɪt", "pos": "prep", "uz": "-ga qaramasdan", "ex": "We play *despite* the rain.", "exUz": "Yomg‘irga qaramasdan o‘ynaymiz.", "near": ["although", "in spite of"]},
+        {"w": "however", "ipa": "haʊˈevə", "pos": "adv", "uz": "biroq, ammo", "ex": "It is cheap; *however*, it is good.", "exUz": "U arzon, biroq yaxshi.", "near": ["but", "nevertheless", "nonetheless"]},
+        {"w": "instead", "ipa": "ɪnˈsted", "pos": "adv", "uz": "o‘rniga", "ex": "Drink water *instead* of cola.", "exUz": "Kola o‘rniga suv ich."},
+        {"w": "meanwhile", "ipa": "ˈmiːnwaɪl", "pos": "adv", "uz": "shu paytda, ayni paytda", "ex": "I cook; *meanwhile*, you clean.", "exUz": "Men pishiraman, shu paytda sen tozalaysan."},
+        {"w": "otherwise", "ipa": "ˈʌðəwaɪz", "pos": "adv", "uz": "aks holda", "ex": "Run, *otherwise* we will be late.", "exUz": "Yugur, aks holda kechikamiz."},
+        {"w": "therefore", "ipa": "ˈðeəfɔː", "pos": "adv", "uz": "shuning uchun, demak", "ex": "It is late; *therefore*, we go home.", "exUz": "Kech bo‘ldi, shuning uchun uyga ketamiz.", "near": ["accordingly", "as a result", "consequently", "so"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "unless", "ipa": "ənˈles", "pos": "conj", "uz": "agar ... bo‘lmasa", "ex": "We will go *unless* it rains.", "exUz": "Agar yomg‘ir yog‘masa, boramiz."},
+        {"w": "whereas", "ipa": "ˌweərˈæz", "pos": "conj", "uz": "holbuki, esa", "ex": "I am tall, *whereas* he is short.", "exUz": "Men baland bo‘yliman, u esa past bo‘yli."},
+        {"w": "give up", "ipa": "ɡɪv ʌp", "pos": "v", "uz": "taslim bo‘lmoq", "ex": "Never *give up*, my friend!", "exUz": "Hech qachon taslim bo‘lma, do‘stim!", "pic": "🏳️", "near": ["fail"]},
+        {"w": "find out", "ipa": "faɪnd aʊt", "pos": "v", "uz": "bilib olmoq", "ex": "I want to *find out* the truth.", "exUz": "Men haqiqatni bilib olmoqchiman."},
+        {"w": "grow up", "ipa": "ɡrəʊ ʌp", "pos": "v", "uz": "ulg‘aymoq", "ex": "Children *grow up* very fast.", "exUz": "Bolalar juda tez ulg‘ayadi."},
+        {"w": "look after", "ipa": "lʊk ˈɑːftə", "pos": "v", "uz": "g‘amxo‘rlik qilmoq", "ex": "I *look after* my little brother.", "exUz": "Men ukamga qarayman.", "pic": "👩‍🍼"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "run out of", "ipa": "rʌn aʊt ɒv", "pos": "v", "uz": "tugab qolmoq", "ex": "We often *run out of* milk.", "exUz": "Bizda sut tez-tez tugab qoladi."},
+        {"w": "set up", "ipa": "set ʌp", "pos": "v", "uz": "o‘rnatmoq", "ex": "We *set up* the tent here.", "exUz": "Chodirni shu yerga o‘rnatamiz.", "pic": "⛺"},
+        {"w": "come back", "ipa": "kʌm bæk", "pos": "v", "uz": "qaytib kelmoq", "ex": "Please *come back* soon!", "exUz": "Iltimos, tez qaytib kel!", "pic": "🔙", "near": ["return"]},
+        {"w": "get on", "ipa": "ɡet ɒn", "pos": "v", "uz": "(transportga) chiqmoq", "ex": "We *get on* the bus here.", "exUz": "Avtobusga shu yerda chiqamiz.", "pic": "🚌⬆️"},
+        {"w": "get off", "ipa": "ɡet ɒf", "pos": "v", "uz": "(transportdan) tushmoq", "ex": "We *get off* at the school.", "exUz": "Biz maktab yonida tushamiz.", "pic": "🚌⬇️"},
+        {"w": "go on", "ipa": "ɡəʊ ɒn", "pos": "v", "uz": "davom etmoq", "ex": "Please *go on* with the story.", "exUz": "Iltimos, hikoyani davom ettiraver.", "near": ["continue"]}
+      ],
+      "story": [["Although it is late, Momiq is not at home.", "Garchi kech bo‘lsa ham, Momiq uyda emas."], ["Fortunately, he has a map.", "Baxtga ko‘ra, unda xarita bor."], ["Unfortunately, the map is wrong!", "Afsuski, xarita noto‘g‘ri!"]] }
+  ]
+}

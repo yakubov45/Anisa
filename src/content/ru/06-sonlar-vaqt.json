@@ -1,0 +1,64 @@
+{
+  "id": "sonlar-vaqt",
+  "level": "A1",
+  "order": 6,
+  "title": "Sonlar va vaqt",
+  "pic": "⏰",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "оди́н", "ipa": "ɐˈdʲin", "pos": "num", "uz": "bir", "ex": "Там *оди́н* дом.", "exUz": "U yerda bitta uy bor.", "pic": "1️⃣"},
+        {"w": "два", "ipa": "dva", "pos": "num", "uz": "ikki", "ex": "У меня́ *два* бра́та.", "exUz": "Mening ikkita akam bor.", "pic": "2️⃣"},
+        {"w": "три", "ipa": "trʲi", "pos": "num", "uz": "uch", "ex": "Здесь *три* сту́ла.", "exUz": "Bu yerda uchta stul bor.", "pic": "3️⃣"},
+        {"w": "четы́ре", "ipa": "tɕɪˈtɨrʲe", "pos": "num", "uz": "to‘rt", "ex": "Здесь *четы́ре* окна́.", "exUz": "Bu yerda to‘rtta deraza bor.", "pic": "4️⃣"},
+        {"w": "пять", "ipa": "pʲatʲ", "pos": "num", "uz": "besh", "ex": "У меня́ *пять* книг.", "exUz": "Menda beshta kitob bor.", "pic": "5️⃣"},
+        {"w": "шесть", "ipa": "ʂɛstʲ", "pos": "num", "uz": "olti", "ex": "Здесь *шесть* я́блок.", "exUz": "Bu yerda oltita olma bor.", "pic": "6️⃣"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "семь", "ipa": "sʲemʲ", "pos": "num", "uz": "yetti", "ex": "В неде́ле *семь* дней.", "exUz": "Haftada yetti kun bor.", "pic": "7️⃣"},
+        {"w": "во́семь", "ipa": "ˈvosʲɪmʲ", "pos": "num", "uz": "sakkiz", "ex": "Сейча́с *во́семь* часо́в.", "exUz": "Hozir soat sakkiz.", "pic": "8️⃣"},
+        {"w": "де́вять", "ipa": "ˈdʲevʲɪtʲ", "pos": "num", "uz": "to‘qqiz", "ex": "Сейча́с *де́вять* часо́в.", "exUz": "Hozir soat to‘qqiz.", "pic": "9️⃣"},
+        {"w": "де́сять", "ipa": "ˈdʲesʲɪtʲ", "pos": "num", "uz": "o‘n", "ex": "У меня́ *де́сять* мину́т.", "exUz": "Menda o‘n daqiqa bor.", "pic": "🔟"},
+        {"w": "два́дцать", "ipa": "ˈdvattsətʲ", "pos": "num", "uz": "yigirma", "ex": "Здесь *два́дцать* книг.", "exUz": "Bu yerda yigirmata kitob bor."},
+        {"w": "сто", "ipa": "sto", "pos": "num", "uz": "yuz (son)", "ex": "Я зна́ю *сто* слов.", "exUz": "Men yuzta so‘z bilaman.", "pic": "💯"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "вре́мя", "ipa": "ˈvrʲemʲə", "pos": "n", "uz": "vaqt", "ex": "У меня́ есть *вре́мя*.", "exUz": "Mening vaqtim bor.", "pic": "⏳", "g": "n"},
+        {"w": "день", "ipa": "dʲenʲ", "pos": "n", "uz": "kun", "ex": "Сего́дня хоро́ший *день*.", "exUz": "Bugun yaxshi kun.", "pic": "🌞", "g": "m", "pl": "дни"},
+        {"w": "ночь", "ipa": "notɕ", "pos": "n", "uz": "tun", "ex": "Сего́дня тёмная *ночь*.", "exUz": "Bugun qorong‘i tun.", "pic": "🌃", "g": "f", "pl": "но́чи"},
+        {"w": "у́тро", "ipa": "ˈutrə", "pos": "n", "uz": "tong, ertalab", "ex": "Како́е хоро́шее *у́тро*!", "exUz": "Qanday yaxshi tong!", "pic": "🌅", "g": "n"},
+        {"w": "ве́чер", "ipa": "ˈvʲetɕɪr", "pos": "n", "uz": "oqshom", "ex": "Како́й тёплый *ве́чер*!", "exUz": "Qanday iliq oqshom!", "pic": "🌆", "g": "m", "pl": "вечера́"},
+        {"w": "вчера́", "ipa": "ftɕɪˈra", "pos": "adv", "uz": "kecha", "ex": "*Вчера́* был хоро́ший день.", "exUz": "Kecha yaxshi kun edi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "неде́ля", "ipa": "nʲɪˈdʲelʲə", "pos": "n", "uz": "hafta", "ex": "Э́то была́ хоро́шая *неде́ля*.", "exUz": "Bu yaxshi hafta bo‘ldi.", "pic": "🗓️", "g": "f", "pl": "неде́ли"},
+        {"w": "ме́сяц", "ipa": "ˈmʲesʲɪts", "pos": "n", "uz": "oy (taqvim)", "ex": "Э́то о́чень холо́дный *ме́сяц*.", "exUz": "Bu juda sovuq oy.", "pic": "📅", "g": "m", "pl": "ме́сяцы"},
+        {"w": "год", "ipa": "ɡot", "pos": "n", "uz": "yil", "ex": "Сейча́с но́вый *год*.", "exUz": "Hozir yangi yil.", "g": "m", "pl": "го́ды"},
+        {"w": "час", "ipa": "tɕas", "pos": "n", "uz": "soat (vaqt)", "ex": "Я жду уже́ *час*.", "exUz": "Men bir soatdan beri kutyapman.", "pic": "🕐", "g": "m", "pl": "часы́"},
+        {"w": "мину́та", "ipa": "mʲɪˈnutə", "pos": "n", "uz": "daqiqa", "ex": "Ещё одна́ *мину́та*, пожа́луйста!", "exUz": "Yana bir daqiqa, iltimos!", "pic": "⏱️", "g": "f", "pl": "мину́ты"},
+        {"w": "выходны́е", "ipa": "vɨxɐdˈnɨje", "pos": "n", "uz": "dam olish kunlari", "ex": "Ско́ро *выходны́е*, мо́жно отдыха́ть!", "exUz": "Tez orada dam olish kunlari!", "g": "pl"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "пра́здник", "ipa": "ˈpraznʲɪk", "pos": "n", "uz": "bayram", "ex": "Сего́дня наш *пра́здник*!", "exUz": "Bugun bizning bayramimiz!", "pic": "🎉", "g": "m", "pl": "пра́здники"},
+        {"w": "понеде́льник", "ipa": "pənʲɪˈdʲelʲnʲɪk", "pos": "n", "uz": "dushanba", "ex": "Сего́дня уже́ *понеде́льник*.", "exUz": "Bugun dushanba bo‘ldi.", "g": "m"},
+        {"w": "вто́рник", "ipa": "ˈftornʲɪk", "pos": "n", "uz": "seshanba", "ex": "За́втра бу́дет *вто́рник*.", "exUz": "Ertaga seshanba bo‘ladi.", "g": "m"},
+        {"w": "среда́", "ipa": "srʲɪˈda", "pos": "n", "uz": "chorshanba", "ex": "Сего́дня не *среда́*.", "exUz": "Bugun chorshanba emas.", "g": "f"},
+        {"w": "четве́рг", "ipa": "tɕɪtˈvʲerk", "pos": "n", "uz": "payshanba", "ex": "Вчера́ был *четве́рг*.", "exUz": "Kecha payshanba edi.", "g": "m"},
+        {"w": "пя́тница", "ipa": "ˈpʲatnʲɪtsə", "pos": "n", "uz": "juma", "ex": "Сего́дня наконе́ц *пя́тница*!", "exUz": "Bugun nihoyat juma!", "g": "f"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "суббо́та", "ipa": "sʊbːˈotə", "pos": "n", "uz": "shanba", "ex": "За́втра бу́дет *суббо́та*.", "exUz": "Ertaga shanba bo‘ladi.", "g": "f"},
+        {"w": "воскресе́нье", "ipa": "vəskrʲɪˈsʲenʲje", "pos": "n", "uz": "yakshanba", "ex": "Сего́дня *воскресе́нье*, мы до́ма.", "exUz": "Bugun yakshanba, biz uydamiz.", "g": "n"},
+        {"w": "весна́", "ipa": "vʲɪsˈna", "pos": "n", "uz": "bahor", "ex": "Сейча́с тёплая *весна́*.", "exUz": "Hozir iliq bahor.", "pic": "🌷", "g": "f"},
+        {"w": "ле́то", "ipa": "ˈlʲetə", "pos": "n", "uz": "yoz", "ex": "Я люблю́ *ле́то*.", "exUz": "Men yozni yaxshi ko‘raman.", "pic": "🏖️", "g": "n"},
+        {"w": "о́сень", "ipa": "ˈosʲɪnʲ", "pos": "n", "uz": "kuz", "ex": "Сейча́с *о́сень*, идёт дождь.", "exUz": "Hozir kuz, yomg‘ir yog‘yapti.", "pic": "🍂", "g": "f"},
+        {"w": "зима́", "ipa": "zʲɪˈma", "pos": "n", "uz": "qish", "ex": "У нас холо́дная *зима́*.", "exUz": "Bizda qish sovuq.", "pic": "⛄", "g": "f"}
+      ],
+      "story": [["Ночь. Сейча́с два часа́.", "Tun. Hozir soat ikki."], ["Ра́дио говори́т: «Оди́н, два, три...»", "Radio: “Bir, ikki, uch...” deydi."], ["За́втра бу́дет четы́ре?", "Ertaga to‘rt bo‘ladimi?"]] }
+  ]
+}

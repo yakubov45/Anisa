@@ -1,0 +1,53 @@
+{
+  "id": "tana-kiyim",
+  "level": "A2",
+  "order": 14,
+  "title": "Tana, sog‘liq va kiyim",
+  "pic": "👕",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "голова́", "ipa": "ɡəɫɐˈva", "pos": "n", "uz": "bosh", "ex": "У меня́ боли́т *голова́*.", "exUz": "Boshim og‘riyapti.", "pic": "🗣️", "g": "f", "pl": "го́ловы"},
+        {"w": "лицо́", "ipa": "lʲɪˈtso", "pos": "n", "uz": "yuz (bet)", "ex": "У неё до́брое *лицо́*.", "exUz": "Uning yuzi mehribon.", "pic": "🙂", "g": "n", "pl": "ли́ца"},
+        {"w": "глаз", "ipa": "ɡɫas", "pos": "n", "uz": "ko‘z", "ex": "У меня́ боли́т *глаз*.", "exUz": "Ko‘zim og‘riyapti.", "pic": "👁️", "g": "m", "pl": "глаза́"},
+        {"w": "у́хо", "ipa": "ˈuxə", "pos": "n", "uz": "quloq", "ex": "У меня́ боли́т *у́хо*.", "exUz": "Qulog‘im og‘riyapti.", "pic": "👂", "g": "n", "pl": "у́ши"},
+        {"w": "нос", "ipa": "nos", "pos": "n", "uz": "burun", "ex": "Мой *нос* холо́дный.", "exUz": "Burnim sovuq.", "pic": "👃", "g": "m", "pl": "носы́"},
+        {"w": "рот", "ipa": "rot", "pos": "n", "uz": "og‘iz", "ex": "Откро́й *рот*, пожа́луйста.", "exUz": "Og‘zingni och, iltimos.", "pic": "👄", "g": "m", "pl": "рты"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "зуб", "ipa": "zup", "pos": "n", "uz": "tish", "ex": "У меня́ боли́т *зуб*.", "exUz": "Tishim og‘riyapti.", "pic": "🦷", "g": "m", "pl": "зу́бы"},
+        {"w": "рука́", "ipa": "rʊˈka", "pos": "n", "uz": "qo‘l", "ex": "Вот моя́ *рука́*.", "exUz": "Mana qo‘lim.", "pic": "✋", "g": "f", "pl": "ру́ки"},
+        {"w": "нога́", "ipa": "nɐˈɡa", "pos": "n", "uz": "oyoq", "ex": "У меня́ боли́т *нога́*.", "exUz": "Oyog‘im og‘riyapti.", "pic": "🦵", "g": "f", "pl": "но́ги"},
+        {"w": "живо́т", "ipa": "ʐɨˈvot", "pos": "n", "uz": "qorin", "ex": "У меня́ боли́т *живо́т*.", "exUz": "Qornim og‘riyapti.", "g": "m", "pl": "животы́"},
+        {"w": "се́рдце", "ipa": "ˈsʲertsɨ", "pos": "n", "uz": "yurak", "ex": "У тебя́ до́брое *се́рдце*.", "exUz": "Yuraging mehribon.", "pic": "❤️", "g": "n", "pl": "сердца́"},
+        {"w": "во́лосы", "ipa": "ˈvoɫəsɨ", "pos": "n", "uz": "soch", "ex": "У неё дли́нные *во́лосы*.", "exUz": "Uning sochi uzun.", "pic": "💇", "g": "pl"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "здоро́вье", "ipa": "zdɐˈrovʲje", "pos": "n", "uz": "sog‘liq", "ex": "Моё *здоро́вье* хоро́шее.", "exUz": "Sog‘lig‘im yaxshi.", "pic": "🍏", "g": "n"},
+        {"w": "лека́рство", "ipa": "lʲɪˈkarstvə", "pos": "n", "uz": "dori", "ex": "Вот твоё *лека́рство*.", "exUz": "Mana doring.", "pic": "💊", "g": "n", "pl": "лека́рства"},
+        {"w": "оде́жда", "ipa": "ɐˈdʲeʐdə", "pos": "n", "uz": "kiyim", "ex": "Э́то но́вая *оде́жда*.", "exUz": "Bu yangi kiyim.", "pic": "👕👖", "g": "f"},
+        {"w": "о́бувь", "ipa": "ˈobʊfʲ", "pos": "n", "uz": "oyoq kiyim", "ex": "Где моя́ *о́бувь*?", "exUz": "Oyoq kiyimim qani?", "pic": "👞", "g": "f"},
+        {"w": "разме́р", "ipa": "rɐzˈmʲer", "pos": "n", "uz": "o‘lcham", "ex": "Како́й твой *разме́р*?", "exUz": "O‘lchaming qaysi?", "pic": "📐", "g": "m", "pl": "разме́ры"},
+        {"w": "ку́ртка", "ipa": "ˈkurtkə", "pos": "n", "uz": "kurtka", "ex": "Моя́ *ку́ртка* о́чень тёплая.", "exUz": "Kurtkam juda issiq.", "pic": "🧥", "g": "f", "pl": "ку́ртки"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "ша́пка", "ipa": "ˈʂapkə", "pos": "n", "uz": "bosh kiyim, shapka", "ex": "Где моя́ *ша́пка*?", "exUz": "Shapkam qani?", "pic": "🧢", "g": "f", "pl": "ша́пки"},
+        {"w": "пла́тье", "ipa": "ˈpɫatʲje", "pos": "n", "uz": "ayollar ko‘ylagi", "ex": "Како́е краси́вое *пла́тье*!", "exUz": "Qanday chiroyli ko‘ylak!", "pic": "👗", "g": "n", "pl": "пла́тья"},
+        {"w": "руба́шка", "ipa": "rʊˈbaʂkə", "pos": "n", "uz": "erkaklar ko‘ylagi", "ex": "Моя́ *руба́шка* бе́лая.", "exUz": "Ko‘ylagim oq.", "pic": "👔", "g": "f", "pl": "руба́шки"},
+        {"w": "очки́", "ipa": "ɐtɕˈkʲi", "pos": "n", "uz": "ko‘zoynak", "ex": "Где мои́ *очки́*?", "exUz": "Ko‘zoynagim qani?", "pic": "👓", "g": "pl"},
+        {"w": "зонт", "ipa": "zont", "pos": "n", "uz": "soyabon", "ex": "Возьми́ *зонт*, там дождь.", "exUz": "Soyabonni ol, u yerda yomg‘ir.", "pic": "☂️", "g": "m", "pl": "зонты́"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "цена́", "ipa": "tsɨˈna", "pos": "n", "uz": "narx", "ex": "Кака́я здесь *цена́*?", "exUz": "Bu yerda narxi qancha?", "pic": "🏷️", "g": "f", "pl": "це́ны"},
+        {"w": "ски́дка", "ipa": "ˈskʲitkə", "pos": "n", "uz": "chegirma", "ex": "Сего́дня больша́я *ски́дка*.", "exUz": "Bugun katta chegirma bor.", "g": "f", "pl": "ски́дки"},
+        {"w": "ка́рта", "ipa": "ˈkartə", "pos": "n", "uz": "karta, xarita", "ex": "Вот моя́ *ка́рта*.", "exUz": "Mana kartam.", "pic": "💳", "g": "f", "pl": "ка́рты"},
+        {"w": "чек", "ipa": "tɕek", "pos": "n", "uz": "chek", "ex": "Вот ваш *чек*.", "exUz": "Mana chekingiz.", "pic": "🧾", "g": "m", "pl": "че́ки"},
+        {"w": "счёт", "ipa": "ɕːɵt", "pos": "n", "uz": "hisob", "ex": "Да́йте *счёт*, пожа́луйста.", "exUz": "Hisobni bering, iltimos.", "g": "m", "pl": "счета́"}
+      ],
+      "story": [["На ста́нции холо́дный ве́тер.", "Stansiyada sovuq shamol."], ["Там ку́ртка и ша́пка.", "U yerda kurtka va shapka bor."], ["Чья э́то оде́жда?", "Bu kimning kiyimi?"]] }
+  ]
+}

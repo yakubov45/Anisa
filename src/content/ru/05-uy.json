@@ -1,0 +1,53 @@
+{
+  "id": "uy",
+  "level": "A1",
+  "order": 5,
+  "title": "Uy va narsalar",
+  "pic": "🏠",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "дом", "ipa": "dom", "pos": "n", "uz": "uy", "ex": "Наш *дом* о́чень большо́й.", "exUz": "Uyimiz juda katta.", "pic": "🏠", "g": "m", "pl": "дома́"},
+        {"w": "кварти́ра", "ipa": "kvɐrˈtʲirə", "pos": "n", "uz": "kvartira", "ex": "Моя́ *кварти́ра* здесь.", "exUz": "Mening kvartiram shu yerda.", "pic": "🏢", "g": "f", "pl": "кварти́ры"},
+        {"w": "ко́мната", "ipa": "ˈkomnətə", "pos": "n", "uz": "xona", "ex": "Э́то моя́ *ко́мната*.", "exUz": "Bu mening xonam.", "g": "f", "pl": "ко́мнаты"},
+        {"w": "ку́хня", "ipa": "ˈkuxnʲə", "pos": "n", "uz": "oshxona", "ex": "На́ша *ку́хня* ма́ленькая.", "exUz": "Oshxonamiz kichkina.", "pic": "🍳", "g": "f", "pl": "ку́хни"},
+        {"w": "дверь", "ipa": "dvʲerʲ", "pos": "n", "uz": "eshik", "ex": "Где здесь *дверь*?", "exUz": "Bu yerda eshik qayerda?", "pic": "🚪", "g": "f", "pl": "две́ри"},
+        {"w": "окно́", "ipa": "ɐkˈno", "pos": "n", "uz": "deraza", "ex": "Здесь большо́е *окно́*.", "exUz": "Bu yerda katta deraza bor.", "pic": "🪟", "g": "n", "pl": "о́кна"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "стол", "ipa": "stoɫ", "pos": "n", "uz": "stol", "ex": "Вот наш ста́рый *стол*.", "exUz": "Mana eski stolimiz.", "g": "m", "pl": "столы́"},
+        {"w": "стул", "ipa": "stuɫ", "pos": "n", "uz": "stul", "ex": "Э́то твой но́вый *стул*.", "exUz": "Bu sening yangi stuling.", "pic": "🪑", "g": "m", "pl": "сту́лья"},
+        {"w": "крова́ть", "ipa": "krɐˈvatʲ", "pos": "n", "uz": "karavot", "ex": "Моя́ *крова́ть* там.", "exUz": "Karavotim u yerda.", "pic": "🛏️", "g": "f", "pl": "крова́ти"},
+        {"w": "шкаф", "ipa": "ʂkaf", "pos": "n", "uz": "shkaf", "ex": "Наш *шкаф* о́чень большо́й.", "exUz": "Shkafimiz juda katta.", "g": "m", "pl": "шка́фы"},
+        {"w": "часы́", "ipa": "tɕɪˈsɨ", "pos": "n", "uz": "soat (buyum)", "ex": "Мои́ *часы́* на столе́.", "exUz": "Soatim stolda.", "pic": "🕰️", "g": "pl"},
+        {"w": "ключ", "ipa": "klʲutɕ", "pos": "n", "uz": "kalit", "ex": "Где мой *ключ*?", "exUz": "Kalitim qani?", "pic": "🔑", "g": "m", "pl": "ключи́"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "су́мка", "ipa": "ˈsumkə", "pos": "n", "uz": "sumka", "ex": "Моя́ *су́мка* на сту́ле.", "exUz": "Sumkam stul ustida.", "pic": "👜", "g": "f", "pl": "су́мки"},
+        {"w": "де́ньги", "ipa": "ˈdʲenʲɡʲɪ", "pos": "n", "uz": "pul", "ex": "Где твои́ *де́ньги*?", "exUz": "Puling qani?", "pic": "💵", "g": "pl"},
+        {"w": "ча́шка", "ipa": "ˈtɕaʂkə", "pos": "n", "uz": "piyola", "ex": "Моя́ *ча́шка* на столе́.", "exUz": "Piyolam stolda.", "pic": "☕", "g": "f", "pl": "ча́шки"},
+        {"w": "таре́лка", "ipa": "tɐˈrʲeɫkə", "pos": "n", "uz": "likopcha", "ex": "Твоя́ *таре́лка* на столе́.", "exUz": "Likopchang stolda.", "g": "f", "pl": "таре́лки"},
+        {"w": "ло́жка", "ipa": "ˈɫoʂkə", "pos": "n", "uz": "qoshiq", "ex": "Где моя́ *ло́жка*?", "exUz": "Qoshig‘im qani?", "pic": "🥄", "g": "f", "pl": "ло́жки"},
+        {"w": "ви́лка", "ipa": "ˈvʲiɫkə", "pos": "n", "uz": "sanchqi", "ex": "Где твоя́ *ви́лка*?", "exUz": "Sanchqing qani?", "g": "f", "pl": "ви́лки"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "нож", "ipa": "noʂ", "pos": "n", "uz": "pichoq", "ex": "Осторо́жно, э́то *нож*!", "exUz": "Ehtiyot bo‘l, bu pichoq!", "pic": "🔪", "g": "m", "pl": "ножи́"},
+        {"w": "мы́ло", "ipa": "ˈmɨɫə", "pos": "n", "uz": "sovun", "ex": "Вот вода́ и *мы́ло*.", "exUz": "Mana suv va sovun.", "pic": "🧼", "g": "n"},
+        {"w": "полоте́нце", "ipa": "pəɫɐˈtʲentsɨ", "pos": "n", "uz": "sochiq", "ex": "Э́то моё *полоте́нце*.", "exUz": "Bu mening sochig‘im.", "g": "n", "pl": "полоте́нца"},
+        {"w": "зе́ркало", "ipa": "ˈzʲerkəɫə", "pos": "n", "uz": "ko‘zgu", "ex": "Здесь большо́е *зе́ркало*.", "exUz": "Bu yerda katta ko‘zgu bor.", "pic": "🪞", "g": "n", "pl": "зеркала́"},
+        {"w": "телеви́зор", "ipa": "tʲɪlʲɪˈvʲizər", "pos": "n", "uz": "televizor", "ex": "Наш *телеви́зор* но́вый.", "exUz": "Televizorimiz yangi.", "pic": "📺", "g": "m", "pl": "телеви́зоры"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "холоди́льник", "ipa": "xəɫɐˈdʲilʲnʲɪk", "pos": "n", "uz": "muzlatkich", "ex": "Наш *холоди́льник* большо́й.", "exUz": "Muzlatkichimiz katta.", "pic": "🧊", "g": "m", "pl": "холоди́льники"},
+        {"w": "игру́шка", "ipa": "ɪɡˈruʂkə", "pos": "n", "uz": "o‘yinchoq", "ex": "Э́то моя́ *игру́шка*.", "exUz": "Bu mening o‘yinchog‘im.", "pic": "🧸", "g": "f", "pl": "игру́шки"},
+        {"w": "мяч", "ipa": "mʲatɕ", "pos": "n", "uz": "koptok", "ex": "Где мой но́вый *мяч*?", "exUz": "Yangi koptogim qani?", "pic": "⚽", "g": "m", "pl": "мячи́"},
+        {"w": "ку́кла", "ipa": "ˈkukɫə", "pos": "n", "uz": "qo‘g‘irchoq", "ex": "Э́то моя́ *ку́кла*.", "exUz": "Bu mening qo‘g‘irchog‘im.", "pic": "🪆", "g": "f", "pl": "ку́клы"},
+        {"w": "пода́рок", "ipa": "pɐˈdarək", "pos": "n", "uz": "sovg‘a", "ex": "Э́то *пода́рок* для ма́мы.", "exUz": "Bu oyim uchun sovg‘a.", "pic": "🎁", "g": "m", "pl": "пода́рки"}
+      ],
+      "story": [["В ко́мнате темно́.", "Xona qorong‘i."], ["На столе́ ключ и ла́мпа.", "Stolda kalit va chiroq bor."], ["Но где же дверь?", "Lekin eshik qani?"]] }
+  ]
+}

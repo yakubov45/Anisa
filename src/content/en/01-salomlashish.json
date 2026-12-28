@@ -1,0 +1,122 @@
+{
+  "id": "salomlashish",
+  "level": "A1",
+  "order": 1,
+  "title": "Salomlashish",
+  "pic": "👋",
+  "kind": "words",
+  "lessons": [
+    {
+      "rule": "am-is-are",
+      "words": [
+        {"w": "hello", "ipa": "həˈləʊ", "pos": "int", "uz": "salom", "syn": ["hi"], "ex": "*Hello*, I am Ali.", "exUz": "Salom, men Aliman.", "pic": "👋", "hook": "Telefonda “allo” deymiz-ku: hello!"},
+        {"w": "goodbye", "ipa": "ˌɡʊdˈbaɪ", "pos": "int", "uz": "xayr", "syn": ["bye"], "ex": "*Goodbye*, my friend!", "exUz": "Xayr, do‘stim!", "scene": "Mehmon ketyapti. Eshik oldida unga nima deysan?", "hook": "Boyqush “gud-bay” deb uchib ketdi."},
+        {"w": "name", "ipa": "neɪm", "pos": "n", "uz": "ism", "ex": "My *name* is Laylo.", "exUz": "Mening ismim Laylo.", "pic": "📛", "hook": "“Neym” — nima? Ismim!"},
+        {"w": "friend", "ipa": "frend", "pos": "n", "uz": "do‘st", "ex": "Tom is my *friend*.", "exUz": "Tom mening do‘stim.", "pic": "🧑‍🤝‍🧑", "hook": "Fri-END: do‘stlikning end’i, ya’ni oxiri yo‘q."},
+        {"w": "yes", "ipa": "jes", "pos": "int", "uz": "ha", "ex": "*Yes*, it is my phone.", "exUz": "Ha, bu mening telefonim.", "pic": "✅", "hook": "“Yes!” deb musht ko‘tarib sakraymiz."},
+        {"w": "no", "ipa": "nəʊ", "pos": "int", "uz": "yo‘q", "ex": "*No*, it is not my bus.", "exUz": "Yo‘q, bu mening avtobusim emas.", "pic": "❌", "hook": "Boshni chayqab: no-no-no."}
+      ],
+      "story": [
+        ["Hello! My name is Momiq.", "Salom! Mening ismim Momiq."],
+        ["I have a phone. Who is on the phone?", "Menda telefon bor. Telefonda kim?"],
+        ["“Hello, Momiq! I am your friend.”", "“Salom, Momiq! Men sening do‘stingman.”"],
+        ["“My name is...” Oh no! The phone is off!", "“Mening ismim...” Voy! Telefon o‘chib qoldi!"]
+      ]
+    },
+    {
+      "rule": "tartib",
+      "words": [
+        {"w": "good morning", "ipa": "ˌɡʊd ˈmɔːnɪŋ", "pos": "phr", "uz": "xayrli tong", "ex": "*Good morning*, my friend!", "exUz": "Xayrli tong, do‘stim!", "pic": "🌅", "hook": "Morning — “mo‘rni” ustida quyosh chiqdi."},
+        {"w": "good afternoon", "ipa": "ˌɡʊd ˌɑːftəˈnuːn", "pos": "phr", "uz": "xayrli kun", "ex": "*Good afternoon*, Tom!", "exUz": "Xayrli kun, Tom!", "scene": "Tushlikdan keyin ustozni ko‘rding. Unga nima deysan?", "hook": "After — keyin, noon — tush. Tushdan keyin!"},
+        {"w": "good evening", "ipa": "ˌɡʊd ˈiːvnɪŋ", "pos": "phr", "uz": "xayrli kech", "ex": "*Good evening*, doctor!", "exUz": "Xayrli kech, doktor!", "pic": "🌆", "hook": "Evening — “ivning”: ishdan keyingi payt."},
+        {"w": "good night", "ipa": "ˌɡʊd ˈnaɪt", "pos": "phr", "uz": "xayrli tun", "ex": "*Good night*, my robot!", "exUz": "Xayrli tun, robotim!", "pic": "🌙", "hook": "Night — “nayt”. Tunda gh harflari ham uxlaydi, o‘qilmaydi."},
+        {"w": "please", "ipa": "pliːz", "pos": "int", "uz": "iltimos", "ex": "A pizza, *please*!", "exUz": "Pitsa bering, iltimos!", "pic": "🙏", "hook": "“Pli-i-iz” deb cho‘zsang, yo‘q deyish qiyin."},
+        {"w": "thank you", "ipa": "ˈθæŋk juː", "pos": "phr", "uz": "rahmat", "syn": ["thanks"], "ex": "*Thank you*, my friend!", "exUz": "Rahmat, do‘stim!", "scene": "Do‘sting senga sovg‘a berdi. Unga nima deysan?", "hook": "Thank’da til uchi tish orasidan mo‘ralaydi."}
+      ],
+      "story": [
+        ["Good morning! Momiq has a photo.", "Xayrli tong! Momiqda bir surat bor."],
+        ["It is from the friend.", "U o‘sha do‘stdan."],
+        ["“Hello! Thank you for the pizza,” the friend says.", "“Salom! Pitsa uchun rahmat”, — deydi do‘st."],
+        ["But who is in the photo?", "Lekin suratdagi kim?"]
+      ]
+    },
+    {
+      "rule": "th",
+      "words": [
+        {"w": "sorry", "ipa": "ˈsɒri", "pos": "int", "uz": "kechirasiz", "ex": "*Sorry*, I am late.", "exUz": "Kechirasiz, kechikdim.", "pic": "🙇", "hook": "“Sori” — so‘radim: kechirim so‘radim."},
+        {"w": "excuse me", "ipa": "ɪkˈskjuːz miː", "pos": "phr", "uz": "uzr, mumkinmi", "ex": "*Excuse me*, is this your phone?", "exUz": "Uzr, bu sizning telefoningizmi?", "scene": "Notanish odamdan yo‘l so‘ramoqchisan. Gapni qanday boshlaysan?", "hook": "“Iks-kyuz mi”: eshikni taqillatgandek avval aytiladi."},
+        {"w": "fine", "ipa": "faɪn", "pos": "adj", "uz": "yaxshi", "syn": ["good", "well", "OK"], "ex": "I am *fine*, thank you.", "exUz": "Yaxshiman, rahmat.", "pic": "👌", "hook": "“Fayn” kayfiyat — hammasi joyida."},
+        {"w": "great", "ipa": "ɡreɪt", "pos": "adj", "uz": "zo‘r", "syn": ["super"], "ex": "This is a *great* film!", "exUz": "Bu zo‘r film!", "pic": "🤩", "hook": "“Greyt” deb baqirsang, bosh barmoq o‘zi ko‘tariladi."},
+        {"w": "how", "ipa": "haʊ", "pos": "q", "uz": "qanday", "ex": "*How* are you, Tom?", "exUz": "Qandaysan, Tom?", "scene": "Do‘stingning ahvolini bilmoqchisan. Savolni qaysi so‘zdan boshlaysan?", "hook": "“Hau!” deb kuchuk ham hol so‘raydi."},
+        {"w": "welcome", "ipa": "ˈwelkəm", "pos": "int", "uz": "xush kelibsiz", "ex": "*Welcome*, my friends!", "exUz": "Xush kelibsiz, do‘stlarim!", "scene": "Uyingga mehmon keldi. Eshikni ochib nima deysan?", "hook": "Wel-come: come — kel. Yaxshi kelding!"}
+      ],
+      "story": [
+        ["A robot is in the photo.", "Suratda robot bor."],
+        ["“Hello, robot! How are you?”", "“Salom, robot! Qandaysan?”"],
+        ["“I am fine, thank you,” the robot says.", "“Yaxshiman, rahmat”, — deydi robot."],
+        ["“Sorry, Momiq. I have your name.” What is this?", "“Kechir, Momiq. Sening isming menda.” Bu nimasi?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "what", "ipa": "wɒt", "pos": "q", "uz": "nima", "ex": "*What* is your name?", "exUz": "Isming nima?", "pic": "❓", "hook": "“Uot?!” — hayron bo‘lsang, ko‘zing katta ochiladi."},
+        {"w": "who", "ipa": "huː", "pos": "q", "uz": "kim", "ex": "*Who* is your friend?", "exUz": "Do‘sting kim?", "pic": "🕵️", "hook": "Boyqush kechasi “hu-u, hu-u” deydi: kim bu, kim bu?"},
+        {"w": "where", "ipa": "weə", "pos": "q", "uz": "qayerda", "ex": "*Where* is my phone?", "exUz": "Telefonim qayerda?", "pic": "📍", "hook": "“Uea” deb qo‘lingni yoyasan: qayerda?"},
+        {"w": "from", "ipa": "frɒm", "pos": "prep", "uz": "...dan (qayerdan)", "ex": "I am *from* Tashkent.", "exUz": "Men Toshkentdanman.", "scene": "Yangi bola keldi. U Samarqanddan. Qayerdan ekanini qaysi so‘z bildiradi?", "hook": "O‘zbekcha “-dan” oxirida, inglizcha from oldida turadi."},
+        {"w": "too", "ipa": "tuː", "pos": "adv", "uz": "ham", "syn": ["also"], "ex": "I am fine *too*.", "exUz": "Men ham yaxshiman.", "scene": "Do‘sting futbolni yaxshi ko‘radi. Sen ham! “Ham” so‘zi qaysi?", "hook": "Too’da ikkita o: biri menda, biri senda ham bor."},
+        {"w": "nice", "ipa": "naɪs", "pos": "adj", "uz": "yoqimli", "ex": "You are a *nice* friend.", "exUz": "Sen yoqimli do‘stsan.", "pic": "😊", "hook": "“Nays” — naysimon gul kabi yoqimli."}
+      ],
+      "story": [
+        ["Who is the robot? Where is it from?", "Robot kim? U qayerdan?"],
+        ["“I am from a hotel,” the robot says.", "“Men bir mehmonxonadanman”, — deydi robot."],
+        ["“What is your name?”", "“Isming nima?”"],
+        ["“My name is Momiq too!” Two Momiqs?!", "“Mening ismim ham Momiq!” Ikkita Momiqmi?!"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "meet", "ipa": "miːt", "pos": "v", "uz": "uchrashmoq, tanishmoq", "ex": "Nice to *meet* you!", "exUz": "Tanishganimdan xursandman!", "pic": "🤝", "hook": "“Mi-it”: ikki e — ikki do‘st uchrashdi.", "act": "Yoningdagi odam bilan qo‘l ber."},
+        {"w": "help", "ipa": "help", "pos": "v", "uz": "yordam bermoq", "ex": "Can you *help* me?", "exUz": "Menga yordam bera olasanmi?", "pic": "🛟", "hook": "“Help!” deb qutqaruv halqasini tashlaymiz.", "act": "Kimgadir yordam berayotgandek qo‘l uzat."},
+        {"w": "say", "ipa": "seɪ", "pos": "v", "uz": "aytmoq", "ex": "Please *say* your name.", "exUz": "Iltimos, ismingni ayt.", "pic": "💬", "hook": "“Sey”: og‘zingdan so‘z sizib chiqadi.", "act": "Qo‘lingni og‘zingga karnay qilib qo‘y va “hello” deb ayt."},
+        {"w": "ask", "ipa": "ɑːsk", "pos": "v", "uz": "so‘ramoq", "ex": "Please *ask* your friend.", "exUz": "Iltimos, do‘stingdan so‘ra.", "pic": "🙋", "hook": "“Ask” — askiyachi ham gapni savoldan boshlaydi.", "act": "Savol bermoqchidek qo‘lingni ko‘tar."},
+        {"w": "answer", "ipa": "ˈɑːnsə", "pos": "v", "uz": "javob bermoq", "syn": ["reply"], "ex": "Please *answer* my friend.", "exUz": "Iltimos, do‘stimga javob ber.", "pic": "📞", "hook": "“Ansa” — w yozilsa ham o‘qilmaydi, jim turadi.", "act": "Telefonni ko‘targandek qil va “yes” deb javob ber."},
+        {"w": "wait", "ipa": "weɪt", "pos": "v", "uz": "kutmoq", "ex": "Please *wait* for me!", "exUz": "Iltimos, meni kut!", "pic": "⏳", "hook": "“Ueyt”: kutish uzo-o-oq “ey” bilan cho‘ziladi.", "act": "Soatingga qarab, oyog‘ingni taqillat."}
+      ],
+      "story": [
+        ["“Nice to meet you, Momiq!”", "“Tanishganimdan xursandman, Momiq!”"],
+        ["“Can you help me?” the robot says.", "“Menga yordam bera olasanmi?” — deydi robot."],
+        ["“Yes! Where are you?”", "“Ha! Sen qayerdasan?”"],
+        ["“Wait! Who is here?” Oh no, the phone is off.", "“Shoshma! Bu yerda kim bor?” Voy, telefon o‘chdi."]
+      ]
+    },
+    {
+      "words": [
+        {"w": "speak", "ipa": "spiːk", "pos": "v", "uz": "gapirmoq", "syn": ["talk"], "ex": "I can *speak* English.", "exUz": "Men inglizcha gapira olaman.", "pic": "🗣️", "hook": "“Spi-i-ik” — mikrofon ham shunday chiyillaydi.", "act": "Qo‘lingni mikrofon qilib, bitta gap ayt."},
+        {"w": "English", "ipa": "ˈɪŋɡlɪʃ", "pos": "n", "uz": "ingliz tili", "ex": "My *English* is great!", "exUz": "Mening inglizcham zo‘r!", "pic": "🎡", "hook": "English doim bosh harf bilan yoziladi."},
+        {"w": "know", "ipa": "nəʊ", "pos": "v", "uz": "bilmoq", "ex": "I *know* your name.", "exUz": "Men ismingni bilaman.", "pic": "🧠", "hook": "Know va no bir xil o‘qiladi: k faqat biladi, gapirmaydi.", "act": "Boshingga barmog‘ingni tegiz: “Bilaman!”"},
+        {"w": "understand", "ipa": "ˌʌndəˈstænd", "pos": "v", "uz": "tushunmoq", "ex": "I *understand* your English.", "exUz": "Men inglizchangni tushunaman.", "pic": "💡", "hook": "Under — ostida, stand — turmoq. Gap ostidagi ma’noni topdim!", "act": "Boshingni qimirlat va “aha!” de."},
+        {"w": "again", "ipa": "əˈɡen", "pos": "adv", "uz": "yana", "ex": "Please say it *again*.", "exUz": "Iltimos, yana bir marta ayt.", "pic": "🔁", "hook": "“Egen” — yana, yana, egen-egen."},
+        {"w": "see", "ipa": "siː", "pos": "v", "uz": "ko‘rmoq", "ex": "I can *see* the park.", "exUz": "Men parkni ko‘ra olaman.", "pic": "👀", "hook": "See’da ikkita e — ikkita ko‘z.", "act": "Qo‘lingni durbin qilib, atrofga qara."}
+      ],
+      "story": [
+        ["“I can see a park!” the robot says.", "“Men parkni ko‘ryapman!” — deydi robot."],
+        ["“I know the park!” Momiq says.", "“Men u parkni bilaman!” — deydi Momiq."],
+        ["Momiq is in the park. Where is the robot?", "Momiq parkda. Robot qani?"],
+        ["Who is that? It is not a robot!", "Anavi kim? U robot emas!"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "today", "ipa": "təˈdeɪ", "pos": "adv", "uz": "bugun", "ex": "*Today* I am in the park.", "exUz": "Bugun men parkdaman.", "pic": "📅", "hook": "Day — kun. To-day: aynan shu kun."},
+        {"w": "tomorrow", "ipa": "təˈmɒrəʊ", "pos": "adv", "uz": "ertaga", "ex": "See you *tomorrow*, Laylo!", "exUz": "Ertaga ko‘rishguncha, Laylo!", "scene": "Bugun yakshanba. Dushanba qachon keladi?", "hook": "“Tumorou”: tuman tarqaydi, ertaga quyosh chiqadi."},
+        {"w": "later", "ipa": "ˈleɪtə", "pos": "adv", "uz": "keyinroq", "ex": "See you *later*, my friend!", "exUz": "Keyinroq ko‘rishguncha, do‘stim!", "scene": "Hozir bandsan, o‘yinni kechqurun o‘ynaysan. Hozir emas, qachon?", "hook": "“Leyta” — late kech degani, later kechroq."}
+      ],
+      "story": [
+        ["“Hello! I am Anna,” she says. “The robot is my friend too.”", "“Salom! Men Annaman, — deydi u. — Robot mening ham do‘stim.”"],
+        ["“Where is it today?”", "“Bugun u qayerda?”"],
+        ["“It is in the rocket. See you tomorrow, Momiq!”", "“U raketada. Ertaga ko‘rishguncha, Momiq!”"],
+        ["Anna has a big secret. Tom knows it...", "Annaning katta siri bor. Uni Tom biladi..."]
+      ]
+    }
+  ]
+}

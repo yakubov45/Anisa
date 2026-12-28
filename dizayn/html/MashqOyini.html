@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mashq: bosib ko'ring</title>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&amp;display=swap" rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+      }
+      a {
+        color: #2446c8;
+        text-decoration: none;
+      }
+      a:hover {
+        color: #16307f;
+      }
+      .b {
+        transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      .b:active {
+        transform: scale(0.97);
+      }
+      @media (hover: hover) and (pointer: fine) {
+        .o {
+          transition: transform 200ms ease;
+        }
+        .o:hover {
+          transform: translateY(-4px);
+        }
+        .o:active {
+          transform: scale(0.97);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .b,
+        .h,
+        .o {
+          transition: none !important;
+          animation: none !important;
+        }
+        .b:active,
+        .o:hover,
+        .o:active {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <template id="tpl"
+      ><div
+        style="
+          position: relative;
+          width: 390px;
+          height: 844px;
+          box-sizing: border-box;
+          overflow: hidden;
+          background: #e6f1ff;
+          color: #14204a;
+          font-family: &quot;M PLUS Rounded 1c&quot;, Nunito, system-ui, sans-serif;
+          font-weight: 700;
+          display: flex;
+          flex-direction: column;
+        "
+      >
+        <div style="display: flex; align-items: center; gap: 12px; padding: 16px 16px 0">
+          <a
+            class="b"
+            href="Orol.html"
+            aria-label="Darsdan chiqish"
+            style="
+              flex: none;
+              width: 48px;
+              height: 48px;
+              box-sizing: border-box;
+              padding: 0;
+              border: 0;
+              border-radius: 17px;
+              background: #ffffff;
+              box-shadow: 0 4px 0 #c3d8f5;
+              color: #4a5884;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              cursor: pointer;
+            "
+            ><svg
+              aria-hidden="true"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="display: block; flex: none"
+            >
+              <path d="M6 6l12 12M18 6L6 18"></path></svg
+          ></a>
+          <div style="flex: 1; min-width: 0; text-align: center">
+            <div style="font-size: 17px; font-weight: 800; line-height: 1.2">100 ichida qo'shish</div>
+            <div style="font-size: 14px; font-weight: 700; color: #4a5884; line-height: 1.3">4-daraja</div>
+          </div>
+          <div
+            style="
+              flex: none;
+              height: 48px;
+              box-sizing: border-box;
+              padding: 0 14px 0 8px;
+              border-radius: 17px;
+              background: #ffffff;
+              box-shadow: 0 4px 0 #c3d8f5;
+              display: flex;
+              align-items: center;
+              gap: 6px;
+              font-size: 19px;
+              font-weight: 800;
+              color: #14204a;
+            "
+          >
+            <img src="../rasmlar/tanga.webp" alt="Tanga:" width="28" height="30" style="display: block; width: 28px; height: 30px" /><span
+              >{{ tanga }}</span
+            >
+          </div>
+        </div>
+        <div style="padding: 18px 20px 0">
+          <div style="position: relative; display: flex; align-items: center; justify-content: space-between">
+            <div
+              aria-hidden="true"
+              style="
+                position: absolute;
+                left: 6px;
+                right: 6px;
+                top: 50%;
+                height: 4px;
+                margin-top: -2px;
+                border-radius: 2px;
+                background: #b4ccf0;
+              "
+            ></div>
+            <sc-for list="{{ munchoq }}" as="m" hint-placeholder-count="10"
+              ><div style="position: relative; width: 30px; height: 30px; border-radius: 50%; box-shadow: {{ m.soya }}">
+                <sc-if value="{{ m.kok }}" hint-placeholder-val="{{ true }}"
+                  ><img
+                    src="../rasmlar/munchoq-kok.webp"
+                    alt=""
+                    width="30"
+                    height="30"
+                    style="display: block; width: 30px; height: 30px" /></sc-if
+                ><sc-if value="{{ m.tilla }}" hint-placeholder-val="{{ false }}"
+                  ><img
+                    src="../rasmlar/munchoq-tilla.webp"
+                    alt=""
+                    width="30"
+                    height="30"
+                    style="display: block; width: 30px; height: 30px" /></sc-if
+                ><sc-if value="{{ m.bosh }}" hint-placeholder-val="{{ false }}"
+                  ><img src="../rasmlar/munchoq-bosh.webp" alt="" width="30" height="30" style="display: block; width: 30px; height: 30px"
+                /></sc-if></div
+            ></sc-for>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px; padding: 14px 16px 0">
+          <div style="flex: 1 1 0; min-width: 0">
+            <div style="position: relative; z-index: 1">
+              <svg aria-hidden="true" viewBox="0 0 174 31" preserveAspectRatio="none" style="display: block; width: 100%; height: 31px">
+                <path d="M3 31 23 7Q28 1 36 1H138Q146 1 151 7L171 31Z" fill="#2446C8"></path>
+              </svg>
+              <div
+                aria-hidden="true"
+                style="
+                  height: 10px;
+                  background-image: radial-gradient(circle at 50% 0, #16307f 7.9px, rgba(255, 255, 255, 0) 8.5px);
+                  background-size: 17px 9px;
+                  background-repeat: round no-repeat;
+                "
+              ></div>
+            </div>
+            <div
+              style="
+                margin: -10px 5px 0;
+                height: 191px;
+                box-sizing: border-box;
+                background: #ffffff;
+                border-radius: 0 0 22px 22px;
+                padding: 15px 10px 8px;
+                display: flex;
+                flex-direction: column;
+              "
+            >
+              <div style="font-size: 15px; font-weight: 800; color: #16307f; text-align: center; line-height: 1.2">O'nliklar uyi</div>
+              <sc-if value="{{ oddiy }}" hint-placeholder-val="{{ true }}"
+                ><div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #14204a">{{ a1 }}</div>
+                  <div style="flex: 1; display: grid; grid-template-columns: repeat(2, 54px); gap: 4px 3px; justify-content: start">
+                    <sc-for list="{{ qA }}" as="q" hint-placeholder-count="4"
+                      ><img
+                        src="../rasmlar/onlik-quti.webp"
+                        alt=""
+                        width="54"
+                        height="20"
+                        style="display: block; width: 54px; height: 20px"
+                    /></sc-for>
+                  </div>
+                </div>
+                <div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #14204a">{{ b1 }}</div>
+                  <div style="flex: 1; display: grid; grid-template-columns: repeat(2, 54px); gap: 4px 3px; justify-content: start">
+                    <sc-for list="{{ qB }}" as="q" hint-placeholder-count="3"
+                      ><img
+                        src="../rasmlar/onlik-quti.webp"
+                        alt=""
+                        width="54"
+                        height="20"
+                        style="display: block; width: 54px; height: 20px"
+                    /></sc-for>
+                  </div></div></sc-if
+              ><sc-if value="{{ kochgan }}" hint-placeholder-val="{{ false }}"
+                ><div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #14204a">{{ a1 }}</div>
+                  <div style="flex: 1; display: grid; grid-template-columns: repeat(2, 46px); gap: 4px 3px; justify-content: start">
+                    <sc-for list="{{ qA }}" as="q" hint-placeholder-count="4"
+                      ><img
+                        src="../rasmlar/onlik-quti.webp"
+                        alt=""
+                        width="46"
+                        height="17"
+                        style="display: block; width: 46px; height: 17px"
+                    /></sc-for>
+                  </div>
+                </div>
+                <div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #14204a">{{ b1 }}</div>
+                  <div style="flex: 1; display: grid; grid-template-columns: repeat(2, 46px); gap: 4px 3px; justify-content: start">
+                    <sc-for list="{{ qB }}" as="q" hint-placeholder-count="3"
+                      ><img
+                        src="../rasmlar/onlik-quti.webp"
+                        alt=""
+                        width="46"
+                        height="17"
+                        style="display: block; width: 46px; height: 17px"
+                    /></sc-for>
+                  </div>
+                </div>
+                <div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #7a4a00">{{ yangi }}</div>
+                  <div style="flex: 1; display: flex">
+                    <div
+                      style="
+                        width: 66px;
+                        height: 32px;
+                        box-sizing: border-box;
+                        border: 3px dashed #d98500;
+                        border-radius: 10px;
+                        background: #fff1cf;
+                      "
+                    ></div>
+                  </div></div
+              ></sc-if>
+            </div>
+          </div>
+          <div style="flex: 1 1 0; min-width: 0">
+            <div style="position: relative; z-index: 1">
+              <svg aria-hidden="true" viewBox="0 0 174 31" preserveAspectRatio="none" style="display: block; width: 100%; height: 31px">
+                <path d="M3 31 23 7Q28 1 36 1H138Q146 1 151 7L171 31Z" fill="#E3265F"></path>
+              </svg>
+              <div
+                aria-hidden="true"
+                style="
+                  height: 10px;
+                  background-image: radial-gradient(circle at 50% 0, #960f37 7.9px, rgba(255, 255, 255, 0) 8.5px);
+                  background-size: 17px 9px;
+                  background-repeat: round no-repeat;
+                "
+              ></div>
+            </div>
+            <div
+              style="
+                margin: -10px 5px 0;
+                height: 191px;
+                box-sizing: border-box;
+                background: #ffffff;
+                border-radius: 0 0 22px 22px;
+                padding: 15px 10px 8px;
+                display: flex;
+                flex-direction: column;
+              "
+            >
+              <div style="font-size: 15px; font-weight: 800; color: #960f37; text-align: center; line-height: 1.2">Birliklar uyi</div>
+              <sc-if value="{{ oddiy }}" hint-placeholder-val="{{ true }}"
+                ><div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #14204a">{{ a0 }}</div>
+                  <div style="flex: 1; display: grid; grid-template-columns: repeat(5, 21px); gap: 4px 3px; justify-content: start">
+                    <sc-for list="{{ oA }}" as="o" hint-placeholder-count="7"
+                      ><img src="../rasmlar/olma.webp" alt="" width="21" height="21" style="display: block; width: 21px; height: 21px"
+                    /></sc-for>
+                  </div>
+                </div>
+                <div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #14204a">{{ b0 }}</div>
+                  <div style="flex: 1; display: grid; grid-template-columns: repeat(5, 21px); gap: 4px 3px; justify-content: start">
+                    <sc-for list="{{ oB }}" as="o" hint-placeholder-count="8"
+                      ><img src="../rasmlar/olma.webp" alt="" width="21" height="21" style="display: block; width: 21px; height: 21px"
+                    /></sc-for>
+                  </div></div></sc-if
+              ><sc-if value="{{ kochgan }}" hint-placeholder-val="{{ false }}"
+                ><div style="flex: 1.35"></div>
+                <div style="flex: 1; min-height: 0; display: flex; align-items: center; gap: 7px">
+                  <div style="width: 19px; font-size: 25px; font-weight: 900; text-align: center; color: #14204a">{{ qoldi }}</div>
+                  <div style="flex: 1; display: grid; grid-template-columns: repeat(5, 21px); gap: 4px 3px; justify-content: start">
+                    <sc-for list="{{ oQ }}" as="o" hint-placeholder-count="5"
+                      ><img src="../rasmlar/olma.webp" alt="" width="21" height="21" style="display: block; width: 21px; height: 21px"
+                    /></sc-for>
+                  </div></div
+              ></sc-if>
+            </div>
+          </div>
+        </div>
+        <sc-if value="{{ kochgan }}" hint-placeholder-val="{{ false }}"
+          ><div
+            class="h"
+            style="position: absolute; z-index: 2; left: 224px; top: 204px; width: 128px; box-sizing: border-box; border-radius: 18px; background: #FFF1CF; box-shadow: 0 0 0 4px #FFB01F; padding: 8px 10px; transform-origin: 0 0; transform: {{ qutiJoy }}; transition: transform 700ms cubic-bezier(0.77, 0, 0.175, 1)"
+          >
+            <img src="../rasmlar/onlik-quti.webp" alt="" width="108" height="40" style="display: block; width: 108px; height: 40px" /></div
+        ></sc-if>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 16px 0; min-height: 48px">
+          <h1 style="margin: 0; font-size: 21px; font-weight: 800; line-height: 1.25; text-align: center">{{ savol }}</h1>
+          <button
+            type="button"
+            class="b"
+            aria-label="Ovozini eshitish"
+            style="
+              flex: none;
+              width: 44px;
+              height: 44px;
+              box-sizing: border-box;
+              padding: 0;
+              border: 0;
+              border-radius: 16px;
+              background: #ffffff;
+              box-shadow: 0 4px 0 #c3d8f5;
+              color: #2446c8;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              cursor: pointer;
+            "
+          >
+            <svg
+              aria-hidden="true"
+              width="23"
+              height="23"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="display: block; flex: none"
+            >
+              <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"></path>
+              <path d="M15.5 9a4.2 4.2 0 0 1 0 6"></path>
+              <path d="M18.2 6.4a8 8 0 0 1 0 11.2"></path>
+            </svg>
+          </button>
+        </div>
+        <div style="padding: 10px 12px 0">
+          <div style="display: flex; align-items: center; justify-content: center; gap: 10px">
+            <div style="font-size: 46px; font-weight: 900; line-height: 1; white-space: nowrap">{{ chap }}</div>
+            <div style="display: flex; gap: 6px">
+              <div
+                style="width: 54px; height: 70px; box-sizing: border-box; border: 3px solid {{ e1 }}; border-radius: 18px; background: {{ f1 }}; color: {{ c1 }}; box-shadow: 0 0 0 4px {{ h1 }}; font-size: 46px; font-weight: 900; line-height: 1; display: flex; align-items: center; justify-content: center"
+              >
+                {{ k1 }}
+              </div>
+              <sc-if value="{{ ikki }}" hint-placeholder-val="{{ true }}"
+                ><div
+                  style="width: 54px; height: 70px; box-sizing: border-box; border: 3px solid {{ e2 }}; border-radius: 18px; background: {{ f2 }}; color: {{ c2 }};  font-size: 46px; font-weight: 900; line-height: 1; display: flex; align-items: center; justify-content: center"
+                >
+                  {{ k2 }}
+                </div></sc-if
+              >
+            </div>
+          </div>
+        </div>
+        <div style="position: absolute; left: 16px; right: 16px; bottom: 26px">
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 8px">
+            <button
+              type="button"
+              class="b"
+              onClick="{{ r1 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              1</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r2 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              2</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r3 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              3</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r4 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              4</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r5 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              5</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r6 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              6</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r7 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              7</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r8 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              8</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r9 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              9</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ ochir }}"
+              aria-label="O'chirish"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              <svg
+                aria-hidden="true"
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="display: block; flex: none"
+              >
+                <path d="M9 6h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-6-6 6-6z"></path>
+                <path d="M12.5 10l4 4M16.5 10l-4 4"></path>
+              </svg></button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ r0 }}"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #ffffff;
+                box-shadow: 0 4px 0 #bcd2f2;
+                color: #14204a;
+                font-family: inherit;
+                font-size: 27px;
+                font-weight: 800;
+                line-height: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              0</button
+            ><button
+              type="button"
+              class="b"
+              onClick="{{ tekshir }}"
+              aria-label="Tekshirish"
+              style="
+                height: 60px;
+                padding: 0;
+                border: 0;
+                border-radius: 19px;
+                background: #2446c8;
+                box-shadow: 0 4px 0 #16307f;
+                color: #ffffff;
+                font-family: inherit;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+              "
+            >
+              <svg
+                aria-hidden="true"
+                width="30"
+                height="30"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                style="display: block; flex: none"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div
+          class="h"
+          style="position: absolute; left: 0; right: 0; bottom: 0; height: 340px; box-sizing: border-box; background: #FFFFFF; border-radius: 34px 34px 0 0; padding: 22px 20px 26px; display: flex; flex-direction: column; visibility: {{ xV }}; transform: {{ xT }}; transition: transform {{ xD }} cubic-bezier(0.32, 0.72, 0, 1), visibility 0s linear {{ xK }}"
+        >
+          <div style="display: flex; gap: 12px">
+            <div style="flex: none; width: 126px; margin: -10px 0 0 -10px">
+              <img
+                src="../rasmlar/qoplon-lupa.webp"
+                alt="Qoplonvoy lupa bilan xatoni qidiryapti"
+                width="132"
+                height="150"
+                style="display: block; width: 132px; height: 150px"
+              />
+            </div>
+            <div style="flex: 1; min-width: 0">
+              <h2 style="margin: 0; font-size: 23px; font-weight: 900; line-height: 1.2">Qani, birga ko'ramiz!</h2>
+              <p style="margin: 8px 0 0; font-size: 17px; font-weight: 700; line-height: 1.4">{{ izoh1 }}</p>
+            </div>
+          </div>
+          <div
+            style="
+              margin-top: 14px;
+              background: #fff1cf;
+              border-radius: 20px;
+              padding: 13px 16px;
+              font-size: 18px;
+              font-weight: 800;
+              line-height: 1.35;
+            "
+          >
+            {{ izoh2 }}
+          </div>
+          <div style="margin-top: auto">
+            <button
+              type="button"
+              class="b"
+              onClick="{{ kochir }}"
+              style="
+                width: 100%;
+                height: 60px;
+                box-sizing: border-box;
+                border: 0;
+                border-radius: 22px;
+                background: #2446c8;
+                box-shadow: 0 5px 0 #16307f;
+                color: #ffffff;
+                font-family: inherit;
+                font-size: 20px;
+                font-weight: 800;
+                line-height: 1.1;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                cursor: pointer;
+                padding: 0 16px;
+              "
+            >
+              O'nliklar uyiga olib boraman
+            </button>
+          </div>
+        </div>
+        <div
+          class="h"
+          style="position: absolute; left: 0; right: 0; bottom: 0; height: 306px; box-sizing: border-box; background: #DDF5E3; border-radius: 34px 34px 0 0; padding: 22px 20px 26px; display: flex; flex-direction: column; visibility: {{ tV }}; transform: {{ tT }}; transition: transform {{ tD }} cubic-bezier(0.32, 0.72, 0, 1), visibility 0s linear {{ tK }}"
+        >
+          <div style="display: flex; gap: 14px">
+            <div style="flex: none; width: 122px; margin: -44px 0 0 -4px">
+              <img
+                src="../rasmlar/qoplon-quvonch.webp"
+                alt="Qoplonvoy quvonyapti"
+                width="132"
+                height="142"
+                style="display: block; width: 132px; height: 142px"
+              />
+            </div>
+            <div style="flex: 1; min-width: 0">
+              <h2 style="margin: 0; font-size: 26px; font-weight: 900; line-height: 1.15; color: #0f5229">{{ maqtov }}</h2>
+              <p style="margin: 6px 0 0; font-size: 17px; font-weight: 700; line-height: 1.4">{{ maqtov2 }}</p>
+            </div>
+          </div>
+          <div style="margin-top: 12px; display: flex; align-items: center; gap: 10px">
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                background: #ffffff;
+                border-radius: 18px;
+                padding: 8px 16px 8px 10px;
+                font-size: 18px;
+                font-weight: 800;
+              "
+            >
+              <img src="../rasmlar/tanga.webp" alt="" width="28" height="30" style="display: block; width: 28px; height: 30px" /><span
+                >{{ mukofot }}</span
+              >
+            </div>
+            <sc-if value="{{ tuzatdi }}" hint-placeholder-val="{{ false }}"
+              ><div
+                style="
+                  display: flex;
+                  align-items: center;
+                  gap: 8px;
+                  background: #ffffff;
+                  border-radius: 18px;
+                  padding: 8px 16px 8px 10px;
+                  font-size: 18px;
+                  font-weight: 800;
+                "
+              >
+                <img
+                  src="../rasmlar/munchoq-tilla.webp"
+                  alt=""
+                  width="31"
+                  height="30"
+                  style="display: block; width: 31px; height: 30px"
+                />Tilla munchoq
+              </div></sc-if
+            >
+          </div>
+          <div style="margin-top: auto">
+            <button
+              type="button"
+              class="b"
+              onClick="{{ qayta }}"
+              style="
+                width: 100%;
+                height: 60px;
+                box-sizing: border-box;
+                border: 0;
+                border-radius: 22px;
+                background: #197a41;
+                box-shadow: 0 5px 0 #0f5229;
+                color: #ffffff;
+                font-family: inherit;
+                font-size: 20px;
+                font-weight: 800;
+                line-height: 1.1;
+                white-space: nowrap;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                cursor: pointer;
+                padding: 0 16px;
+              "
+            >
+              Keyingi misol
+            </button>
+          </div>
+        </div>
+      </div></template
+    >
+    <div id="root"></div>
+    <script>
+      // Namunani brauzerda ishlatish uchun kichik yordamchi. Loyihaga ko'chirilmaydi.
+      class DCLogic {
+        constructor(p) {
+          this.props = p || {};
+          this.state = {};
+        }
+        setState(u, cb) {
+          const n = typeof u === "function" ? u(this.state, this.props) : u;
+          this.state = Object.assign({}, this.state, n);
+          __render();
+          cb && cb();
+        }
+        forceUpdate() {
+          __render();
+        }
+      }
+    </script>
+    <script>
+      // Ekran mantiqi
+      class Component extends DCLogic {
+        constructor(props) {
+          super(props);
+          this.state = { bosqich: "savol", n: 0, j: "", gap: "", togri: false, kochdi: false, xatoEdi: false };
+        }
+        componentWillUnmount() {
+          clearTimeout(this.vaqt);
+        }
+        sonlar() {
+          return this.state.n === 0 ? [47, 38] : [36, 47];
+        }
+        yoz(d) {
+          const s = this.state;
+          if (s.togri || s.bosqich === "xato" || s.bosqich === "kochyapti") return;
+          const max = s.bosqich === "qadam" ? 1 : 2;
+          if (s.j.length < max) this.setState({ j: s.j + d, gap: "" });
+        }
+        tekshir() {
+          const s = this.state;
+          if (s.togri || !s.j) return;
+          const [a, b] = this.sonlar();
+          const jami = a + b,
+            bir = (a % 10) + (b % 10),
+            on = Math.floor(a / 10) + Math.floor(b / 10);
+          if (s.bosqich === "birlik") {
+            if (s.j === String(bir)) this.setState({ bosqich: "xato", j: String(on) + String(bir - 10), sanadi: true });
+            else this.setState({ j: "", gap: "Olmalarni bittalab sana" });
+            return;
+          }
+          if (s.bosqich === "qadam") {
+            if (s.j === String(on + 1)) this.setState({ bosqich: "qayta", j: "", gap: "Zo'r! Endi boshidan o'zing yech", kochdi: false });
+            else this.setState({ j: "", gap: "Yangi qutini ham qo'shib sana" });
+            return;
+          }
+          if (s.j === String(jami)) {
+            if (s.bosqich === "savol") this.setState({ togri: true });
+            else if (s.bosqich === "qayta" && s.n === 0) this.setState({ bosqich: "egizak", n: 1, j: "", gap: "" });
+            else this.setState({ togri: true });
+            return;
+          }
+          if (s.j === String(on * 10 + bir - 10)) this.setState({ bosqich: "xato", xatoEdi: true, sanadi: false });
+          else this.setState({ bosqich: "birlik", xatoEdi: true, j: "", gap: "" });
+        }
+        kochir() {
+          this.setState({ bosqich: "kochyapti", kochdi: true });
+          const sekin = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+          clearTimeout(this.vaqt);
+          this.vaqt = setTimeout(() => this.setState({ bosqich: "qadam", j: "", gap: "" }), sekin ? 760 : 0);
+        }
+        renderVals() {
+          const s = this.state,
+            [a, b] = this.sonlar();
+          const a1 = Math.floor(a / 10),
+            a0 = a % 10,
+            b1 = Math.floor(b / 10),
+            b0 = b % 10,
+            bir = a0 + b0;
+          const bor = (k) => Array.from({ length: k }, (_, i) => ({ i }));
+          const xato = s.bosqich === "xato",
+            kochyapti = s.bosqich === "kochyapti",
+            qadam = s.bosqich === "qadam",
+            birlik = s.bosqich === "birlik";
+          const kochgan = xato || kochyapti || qadam;
+          const j = s.j;
+          const matn = {
+            savol: "Hammasi nechta olma?",
+            birlik: "Avval olmalarni sanaymiz",
+            xato: "Yozganingga qara",
+            kochyapti: "Yangi quti kelyapti!",
+            qadam: "Endi qutilarni o'zing sana",
+            qayta: "Zo'r! Endi boshidan o'zing yech",
+            egizak: "Yana bitta shunday misol",
+          }[s.bosqich];
+          const tuz = (faol) => (faol ? "#2446C8" : "#A9C3EC");
+          const r = s.togri ? "#197A41" : null;
+          const raq = {};
+          for (let d = 0; d < 10; d++) raq["r" + d] = () => this.yoz(String(d));
+          const t4 = s.togri ? (s.xatoEdi ? "tilla" : "kok") : "bosh";
+          const tur = ["kok", "kok", "tilla", t4, "bosh", "bosh", "bosh", "bosh", "bosh", "bosh"];
+          const varaq = (p, ochiq) => ({
+            [p + "T"]: ochiq ? "translateY(0%)" : "translateY(125%)",
+            [p + "V"]: ochiq ? "visible" : "hidden",
+            [p + "D"]: ochiq ? "400ms" : "250ms",
+            [p + "K"]: ochiq ? "0s" : "250ms",
+          });
+          return {
+            ...raq,
+            ...varaq("x", xato),
+            ...varaq("t", s.togri),
+            a1,
+            a0,
+            b1,
+            b0,
+            qoldi: bir - 10,
+            yangi: s.kochdi ? "1" : "?",
+            qA: bor(a1),
+            qB: bor(b1),
+            oA: bor(a0),
+            oB: bor(b0),
+            oQ: bor(bir - 10),
+            oddiy: !kochgan,
+            kochgan,
+            qutiJoy: s.kochdi ? "translate(-166px, 96px) scale(0.5)" : "translate(0px, 0px) scale(1)",
+            munchoq: tur.map((x, i) => ({
+              kok: x === "kok",
+              tilla: x === "tilla",
+              bosh: x === "bosh",
+              soya: i === 3 && !s.togri ? "0 0 0 3px #E6F1FF, 0 0 0 6px #2446C8" : "none",
+            })),
+            savol: s.gap || matn,
+            chap: qadam || kochyapti ? a1 + " + " + b1 + " + 1 =" : birlik ? a0 + " + " + b0 + " =" : a + " + " + b + " =",
+            ikki: !(qadam || kochyapti),
+            k1: kochyapti ? "" : j[0] || "",
+            k2: j[1] || "",
+            e1: r || (xato ? "#D98500" : tuz(j.length === 0)),
+            e2: r || (xato ? "#197A41" : tuz(j.length === 1)),
+            f1: s.togri ? "#DDF5E3" : xato ? "#FFF1CF" : "#FFFFFF",
+            f2: s.togri || xato ? "#DDF5E3" : "#FFFFFF",
+            c1: r || "#14204A",
+            c2: s.togri || xato ? "#197A41" : "#14204A",
+            h1: xato ? "#FFB01F" : "transparent",
+            izoh1: s.sanadi
+              ? "Barakalla, " + bir + " ta olma! 10 tasi bitta qutiga sig'adi."
+              : a0 + " bilan " + b0 + " birga " + bir + " bo'ladi. " + (bir - 10) + " ni to'g'ri yozding!",
+            izoh2: s.sanadi ? "Bu 1 ta o'nlik. Uyiga olib boramiz!" : "1 ta o'nlik esa yo'lda qolib ketibdi.",
+            maqtov: s.xatoEdi ? "Tushunding!" : "Barakalla!",
+            maqtov2: s.xatoEdi ? "Xatoni o'zing topib, o'zing tuzatding." : "Birinchi urinishda topding.",
+            mukofot: s.xatoEdi ? "+2 tanga" : "+3 tanga",
+            tuzatdi: s.xatoEdi,
+            tanga: s.togri ? (s.xatoEdi ? 61 : 62) : 59,
+            ochir: () => {
+              if ((!s.togri && !kochgan) || qadam) this.setState({ j: s.j.slice(0, -1) });
+            },
+            tekshir: () => this.tekshir(),
+            kochir: () => this.kochir(),
+            qayta: () =>
+              this.setState({ bosqich: "savol", n: 0, j: "", gap: "", togri: false, kochdi: false, xatoEdi: false, sanadi: false }),
+          };
+        }
+      }
+    </script>
+    <script>
+      const T = document.getElementById("tpl").content,
+        R = document.getElementById("root");
+      const get = (s, p) => {
+        p = p.trim();
+        if (p === "true") return true;
+        if (p === "false") return false;
+        if (/^-?[0-9.]+$/.test(p)) return +p;
+        return p.split(".").reduce((a, k) => (a == null ? undefined : a[k]), s);
+      };
+      const inst = new Component({});
+      inst.state = inst.state || {};
+      function walk(n, s, out) {
+        if (n.nodeType === 3) {
+          out.appendChild(
+            document.createTextNode(
+              n.data.replace(/\{\{([^}]+)\}\}/g, (m, p) => {
+                const v = get(s, p);
+                if (v === undefined) console.log("HOLE?", p);
+                return v == null ? "" : v;
+              }),
+            ),
+          );
+          return;
+        }
+        if (n.nodeType !== 1) return;
+        const t = n.tagName.toLowerCase();
+        if (t === "sc-if") {
+          const m = /^\{\{(.+)\}\}$/.exec(n.getAttribute("value").trim());
+          if (get(s, m[1])) n.childNodes.forEach((c) => walk(c, s, out));
+          return;
+        }
+        if (t === "sc-for") {
+          const m = /^\{\{(.+)\}\}$/.exec(n.getAttribute("list").trim());
+          const l = get(s, m[1]) || [];
+          l.forEach((it, i) => {
+            const sc = Object.create(s);
+            sc[n.getAttribute("as")] = it;
+            sc.$index = i;
+            n.childNodes.forEach((c) => walk(c, sc, out));
+          });
+          return;
+        }
+        const e =
+          n.namespaceURI && n.namespaceURI.includes("svg")
+            ? document.createElementNS(n.namespaceURI, n.tagName)
+            : document.createElement(n.tagName);
+        for (const a of n.attributes) {
+          const w = /^\s*\{\{(.+)\}\}\s*$/.exec(a.value);
+          if (/^on[a-z]/i.test(a.name) && w) {
+            const f = get(s, w[1]);
+            if (typeof f !== "function") console.log("HANDLER?", w[1]);
+            else e.addEventListener(a.name.slice(2).toLowerCase(), f);
+            continue;
+          }
+          if (w) {
+            const v = get(s, w[1]);
+            if (v === undefined) console.log("HOLE?", w[1]);
+            if (v === false || v == null) continue;
+            e.setAttribute(a.name, v === true ? "" : v);
+            continue;
+          }
+          e.setAttribute(
+            a.name,
+            a.value.replace(/\{\{([^}]+)\}\}/g, (m, p) => {
+              const v = get(s, p);
+              if (v === undefined) console.log("HOLE?", p);
+              return v == null ? "" : v;
+            }),
+          );
+        }
+        n.childNodes.forEach((c) => walk(c, s, e));
+        out.appendChild(e);
+      }
+      function __render() {
+        const v = inst.renderVals();
+        const f = document.createDocumentFragment();
+        T.childNodes.forEach((c) => walk(c, v, f));
+        R.replaceChildren(f);
+      }
+      __render();
+      inst.componentDidMount && inst.componentDidMount();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Xarita, kompyuter</title>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&amp;display=swap" rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+      }
+      a {
+        color: #2446c8;
+        text-decoration: none;
+      }
+      a:hover {
+        color: #16307f;
+      }
+      .b {
+        transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+      }
+      .b:active {
+        transform: scale(0.97);
+      }
+      @media (hover: hover) and (pointer: fine) {
+        .o {
+          transition: transform 200ms ease;
+        }
+        .o:hover {
+          transform: translateY(-4px);
+        }
+        .o:active {
+          transform: scale(0.97);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .b,
+        .h,
+        .o {
+          transition: none !important;
+          animation: none !important;
+        }
+        .b:active,
+        .o:hover,
+        .o:active {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        position: relative;
+        width: 100%;
+        min-height: 900px;
+        box-sizing: border-box;
+        overflow: hidden;
+        background: #5bc8d3;
+        color: #14204a;
+        font-family: &quot;M PLUS Rounded 1c&quot;, Nunito, system-ui, sans-serif;
+        font-weight: 700;
+      "
+    >
+      <svg aria-hidden="true" width="100%" height="100%" style="position: absolute; inset: 0; display: block">
+        <defs>
+          <pattern id="tolqin" width="190" height="120" patternUnits="userSpaceOnUse">
+            <path d="M14 30q9-9 18 0t18 0 18 0" fill="none" stroke="#8ADEE5" stroke-width="5" stroke-linecap="round"></path>
+            <path d="M110 88q9-9 18 0t18 0" fill="none" stroke="#8ADEE5" stroke-width="5" stroke-linecap="round"></path>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#tolqin)"></rect>
+      </svg>
+      <header
+        style="
+          position: relative;
+          z-index: 2;
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          justify-content: space-between;
+          gap: 14px 20px;
+          padding: 22px 28px 0;
+        "
+      >
+        <div
+          style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #ffffff;
+            border-radius: 22px;
+            box-shadow: 0 4px 0 #3fa9b6;
+            padding: 6px 20px 6px 6px;
+          "
+        >
+          <div
+            style="
+              width: 48px;
+              height: 48px;
+              border-radius: 16px;
+              background: #ffeaf0;
+              overflow: hidden;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+            "
+          >
+            <img src="../rasmlar/qoplon-bosh.webp" alt="" width="44" height="41" style="display: block; width: 44px; height: 41px" />
+          </div>
+          <div>
+            <div style="font-size: 18px; font-weight: 900; line-height: 1.15">Laylo</div>
+            <div style="font-size: 14px; font-weight: 700; color: #4a5884; line-height: 1.2">2-sinf</div>
+          </div>
+        </div>
+        <nav
+          aria-label="Asosiy menyu"
+          style="display: flex; gap: 6px; background: #ffffff; border-radius: 22px; box-shadow: 0 4px 0 #3fa9b6; padding: 6px"
+        >
+          <a
+            class="b"
+            href="Main.html"
+            aria-current="page"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 8px;
+              height: 48px;
+              padding: 0 20px;
+              border-radius: 17px;
+              background: #2446c8;
+              color: #ffffff;
+              font-size: 18px;
+              font-weight: 800;
+            "
+            ><svg
+              aria-hidden="true"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="display: block; flex: none"
+            >
+              <path d="M3.5 6.5l5.5-2 6 2 5.5-2v13l-5.5 2-6-2-5.5 2v-13z"></path>
+              <path d="M9 4.5v13M15 6.5v13"></path></svg
+            >Xarita</a
+          >
+          <a
+            class="b"
+            href="Dokon.html"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 8px;
+              height: 48px;
+              padding: 0 20px;
+              border-radius: 17px;
+              color: #14204a;
+              font-size: 18px;
+              font-weight: 800;
+            "
+            ><svg
+              aria-hidden="true"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="display: block; flex: none"
+            >
+              <path d="M5 9h14l-1 10.5H6L5 9z"></path>
+              <path d="M8.5 9V7.5a3.5 3.5 0 0 1 7 0V9"></path></svg
+            >Do'kon</a
+          >
+          <a
+            class="b"
+            href="OtaOnalar.html"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 8px;
+              height: 48px;
+              padding: 0 20px;
+              border-radius: 17px;
+              color: #14204a;
+              font-size: 18px;
+              font-weight: 800;
+            "
+            ><svg
+              aria-hidden="true"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="display: block; flex: none"
+            >
+              <path d="M12 11.5a3.6 3.6 0 1 0 0-7.2 3.6 3.6 0 0 0 0 7.2z"></path>
+              <path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"></path></svg
+            >Ota-onalar</a
+          >
+        </nav>
+        <div style="display: flex; gap: 10px">
+          <div
+            style="
+              flex: none;
+              height: 48px;
+              box-sizing: border-box;
+              padding: 0 14px 0 9px;
+              border-radius: 17px;
+              background: #ffffff;
+              box-shadow: 0 4px 0 #3fa9b6;
+              display: flex;
+              align-items: center;
+              gap: 6px;
+              font-size: 19px;
+              font-weight: 800;
+            "
+          >
+            <img src="../rasmlar/yulduz.webp" alt="Yulduz:" width="28" height="28" style="display: block; width: 28px; height: 28px" /><span
+              >41</span
+            >
+          </div>
+          <div
+            style="
+              flex: none;
+              height: 48px;
+              box-sizing: border-box;
+              padding: 0 14px 0 8px;
+              border-radius: 17px;
+              background: #ffffff;
+              box-shadow: 0 4px 0 #3fa9b6;
+              display: flex;
+              align-items: center;
+              gap: 6px;
+              font-size: 19px;
+              font-weight: 800;
+              color: #14204a;
+            "
+          >
+            <img src="../rasmlar/tanga.webp" alt="Tanga:" width="28" height="30" style="display: block; width: 28px; height: 30px" /><span
+              >59</span
+            >
+          </div>
+        </div>
+      </header>
+      <div style="position: relative; overflow-x: auto">
+        <div style="position: relative; width: 100%; min-width: 1160px; max-width: 1600px; margin: 0 auto; aspect-ratio: 1440 / 800">
+          <svg aria-hidden="true" viewBox="0 0 1440 800" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+            <path
+              d="M 250 640 C 300 560 330 520 400 470 M 660 330 C 720 250 730 230 790 210 M 960 330 C 1000 380 1000 420 985 470 M 1090 560 C 1150 520 1180 470 1195 420"
+              fill="none"
+              stroke="#FFFFFF"
+              stroke-width="11"
+              stroke-linecap="round"
+              stroke-dasharray="0.1 25"
+            ></path>
+          </svg>
+          <a class="b o" href="Orol.html" style="position: absolute; left: 1.94%; top: 52.5%; width: 20.83%; display: block; color: #14204a"
+            ><div style="position: relative">
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -9%; right: -9%; top: 47%; height: 60%; border-radius: 50%; background: #73d3dc"
+              ></div>
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -3%; right: -3%; top: 51%; height: 52%; border-radius: 50%; background: #a5e8ec"
+              ></div>
+              <img
+                src="../rasmlar/orol-bog.webp"
+                alt="Mevali bog' oroli"
+                style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 798 / 820"
+              />
+            </div>
+            <div style="position: relative; display: flex; justify-content: center; margin-top: -5%">
+              <div
+                style="
+                  background: #ffffff;
+                  color: #14204a;
+                  border-radius: 18px;
+                  box-shadow: 0 4px 0 #b9e3e8;
+                  padding: 7px 18px 9px;
+                  text-align: center;
+                  white-space: nowrap;
+                "
+              >
+                <div style="font-size: 22px; font-weight: 900; line-height: 1.15">1-sinf</div>
+                <div style="font-size: 15px; font-weight: 700; color: #4a5884; line-height: 1.25">Mevali bog'</div>
+              </div>
+            </div></a
+          >
+          <a class="b o" href="Orol.html" style="position: absolute; left: 51.04%; top: 1%; width: 20%; display: block; color: #14204a"
+            ><div style="position: relative">
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -9%; right: -9%; top: 47%; height: 60%; border-radius: 50%; background: #73d3dc"
+              ></div>
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -3%; right: -3%; top: 51%; height: 52%; border-radius: 50%; background: #a5e8ec"
+              ></div>
+              <img
+                src="../rasmlar/orol-tog.webp"
+                alt="Tog'lar oroli"
+                style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 798 / 820"
+              />
+            </div>
+            <div style="position: relative; display: flex; justify-content: center; margin-top: -5%">
+              <div
+                style="
+                  background: #ffffff;
+                  color: #14204a;
+                  border-radius: 18px;
+                  box-shadow: 0 4px 0 #b9e3e8;
+                  padding: 7px 18px 9px;
+                  text-align: center;
+                  white-space: nowrap;
+                "
+              >
+                <div style="font-size: 22px; font-weight: 900; line-height: 1.15">3-sinf</div>
+                <div style="font-size: 15px; font-weight: 700; color: #4a5884; line-height: 1.25">Tog'lar</div>
+              </div>
+            </div></a
+          >
+          <a
+            class="b o"
+            href="Orol.html"
+            style="position: absolute; left: 77.22%; top: 7.25%; width: 20.28%; display: block; color: #14204a"
+            ><div style="position: relative">
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -9%; right: -9%; top: 47%; height: 60%; border-radius: 50%; background: #73d3dc"
+              ></div>
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -3%; right: -3%; top: 51%; height: 52%; border-radius: 50%; background: #a5e8ec"
+              ></div>
+              <img
+                src="../rasmlar/orol-koinot.webp"
+                alt="Koinot oroli"
+                style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 798 / 820"
+              />
+            </div>
+            <div style="position: relative; display: flex; justify-content: center; margin-top: -5%">
+              <div
+                style="
+                  background: #ffffff;
+                  color: #14204a;
+                  border-radius: 18px;
+                  box-shadow: 0 4px 0 #b9e3e8;
+                  padding: 7px 18px 9px;
+                  text-align: center;
+                  white-space: nowrap;
+                "
+              >
+                <div style="font-size: 22px; font-weight: 900; line-height: 1.15">5-sinf</div>
+                <div style="font-size: 15px; font-weight: 700; color: #4a5884; line-height: 1.25">Koinot</div>
+              </div>
+            </div></a
+          >
+          <a
+            class="b o"
+            href="BalonOyini.html"
+            style="position: absolute; left: 31.6%; top: 62.5%; width: 16.11%; display: block; color: #14204a"
+            ><div style="position: relative">
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -9%; right: -9%; top: 47%; height: 60%; border-radius: 50%; background: #73d3dc"
+              ></div>
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -3%; right: -3%; top: 51%; height: 52%; border-radius: 50%; background: #a5e8ec"
+              ></div>
+              <img
+                src="../rasmlar/orol-ingliz.webp"
+                alt="Ingliz tili oroli: mayoq va sirli xat"
+                style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 798 / 820"
+              />
+            </div>
+            <div style="position: relative; display: flex; justify-content: center; margin-top: -5%">
+              <div
+                style="
+                  background: #ffffff;
+                  color: #14204a;
+                  border-radius: 18px;
+                  box-shadow: 0 4px 0 #b9e3e8;
+                  padding: 7px 18px 9px;
+                  text-align: center;
+                  white-space: nowrap;
+                "
+              >
+                <div style="font-size: 20px; font-weight: 900; line-height: 1.15">Ingliz tili</div>
+                <div style="font-size: 14px; font-weight: 700; color: #4a5884; line-height: 1.25">A1 dan B1 gacha</div>
+              </div>
+            </div></a
+          >
+          <a
+            class="b o"
+            href="Orol.html"
+            style="position: absolute; left: 55.56%; top: 49.38%; width: 20.56%; display: block; color: #14204a"
+            ><div style="position: relative">
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -9%; right: -9%; top: 47%; height: 60%; border-radius: 50%; background: #73d3dc"
+              ></div>
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -3%; right: -3%; top: 51%; height: 52%; border-radius: 50%; background: #a5e8ec"
+              ></div>
+              <img
+                src="../rasmlar/orol-shahar.webp"
+                alt="Shahar oroli: gumbaz va minoralar"
+                style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 798 / 820"
+              />
+            </div>
+            <div style="position: relative; display: flex; justify-content: center; margin-top: -5%">
+              <div
+                style="
+                  background: #ffffff;
+                  color: #14204a;
+                  border-radius: 18px;
+                  box-shadow: 0 4px 0 #b9e3e8;
+                  padding: 7px 18px 9px;
+                  text-align: center;
+                  white-space: nowrap;
+                "
+              >
+                <div style="font-size: 22px; font-weight: 900; line-height: 1.15">4-sinf</div>
+                <div style="font-size: 15px; font-weight: 700; color: #4a5884; line-height: 1.25">Shahar</div>
+              </div>
+            </div></a
+          >
+          <a
+            class="b o"
+            href="JosusHarf.html"
+            style="position: absolute; left: 80.42%; top: 60.75%; width: 16.53%; display: block; color: #14204a"
+            ><div style="position: relative">
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -9%; right: -9%; top: 47%; height: 60%; border-radius: 50%; background: #73d3dc"
+              ></div>
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -3%; right: -3%; top: 51%; height: 52%; border-radius: 50%; background: #a5e8ec"
+              ></div>
+              <img
+                src="../rasmlar/orol-rus.webp"
+                alt="Rus tili oroli: radio antenna"
+                style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 798 / 820"
+              />
+            </div>
+            <div style="position: relative; display: flex; justify-content: center; margin-top: -5%">
+              <div
+                style="
+                  background: #ffffff;
+                  color: #14204a;
+                  border-radius: 18px;
+                  box-shadow: 0 4px 0 #b9e3e8;
+                  padding: 7px 18px 9px;
+                  text-align: center;
+                  white-space: nowrap;
+                "
+              >
+                <div style="font-size: 20px; font-weight: 900; line-height: 1.15">Rus tili</div>
+                <div style="font-size: 14px; font-weight: 700; color: #4a5884; line-height: 1.25">A1 dan B1 gacha</div>
+              </div>
+            </div></a
+          >
+          <a class="b o" href="Orol.html" style="position: absolute; left: 18.19%; top: 3%; width: 28.06%; display: block; color: #14204a"
+            ><div style="position: relative">
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -9%; right: -9%; top: 47%; height: 60%; border-radius: 50%; background: #73d3dc"
+              ></div>
+              <div
+                aria-hidden="true"
+                style="position: absolute; left: -3%; right: -3%; top: 51%; height: 52%; border-radius: 50%; background: #a5e8ec"
+              ></div>
+              <img
+                src="../rasmlar/orol-bozor.webp"
+                alt="Bozor oroli: rastalar, tarvuz va qovunlar"
+                style="position: relative; display: block; width: 100%; height: auto; aspect-ratio: 798 / 820"
+              />
+            </div>
+            <div style="position: relative; display: flex; justify-content: center; margin-top: -5%">
+              <div
+                style="
+                  background: #2446c8;
+                  color: #ffffff;
+                  border-radius: 18px;
+                  box-shadow: 0 4px 0 #16307f;
+                  padding: 7px 18px 9px;
+                  text-align: center;
+                  white-space: nowrap;
+                "
+              >
+                <div style="font-size: 26px; font-weight: 900; line-height: 1.15">2-sinf</div>
+                <div style="font-size: 18px; font-weight: 700; color: #dce6ff; line-height: 1.25">Bozor</div>
+              </div>
+            </div></a
+          >
+          <div style="position: absolute; left: 2.2%; top: 4.5%; width: 17.6%">
+            <div style="background: #ffffff; border-radius: 26px; box-shadow: 0 5px 0 #3fa9b6; padding: 18px 20px 20px">
+              <div style="font-size: 22px; font-weight: 900; line-height: 1.2">Bozorda ish ko'p!</div>
+              <div style="font-size: 17px; font-weight: 700; color: #4a5884; line-height: 1.35; margin: 4px 0 16px">
+                <div>100 ichida qo'shish</div>
+                <div style="white-space: nowrap">4-daraja</div>
+              </div>
+              <a
+                class="b"
+                href="MashqOyini.html"
+                style="
+                  width: 100%;
+                  height: 56px;
+                  box-sizing: border-box;
+                  border: 0;
+                  border-radius: 22px;
+                  background: #ffb01f;
+                  box-shadow: 0 5px 0 #d98500;
+                  color: #14204a;
+                  font-family: inherit;
+                  font-size: 20px;
+                  font-weight: 800;
+                  line-height: 1.1;
+                  white-space: nowrap;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 10px;
+                  cursor: pointer;
+                  padding: 0 16px;
+                "
+                >Davom etish</a
+              >
+            </div>
+          </div>
+          <div style="position: absolute; left: 18%; top: 25%; width: 11.4%">
+            <img
+              src="../rasmlar/qoplon-salom.webp"
+              alt="Qoplonvoy qo'l silkityapti"
+              style="display: block; width: 100%; height: auto; aspect-ratio: 733 / 820"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

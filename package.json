@@ -1,0 +1,37 @@
+{
+  "name": "momiq-matematika",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "gen": "node scripts/gen.mjs",
+    "predev": "npm run gen",
+    "dev": "next dev",
+    "prebuild": "npm run gen",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run gen",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "audio": "npm run gen && vitest run --config vitest.audio.config.mts scripts/jumlalar.ts",
+    "sozlar": "npm run gen && vitest run --config vitest.audio.config.mts scripts/sozlar.ts"
+  },
+  "dependencies": {
+    "@fontsource/m-plus-rounded-1c": "^6.0.0",
+    "framer-motion": "^15.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@lobehub/fluent-emoji-3d": "^1.1.0",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

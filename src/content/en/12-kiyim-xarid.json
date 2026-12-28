@@ -1,0 +1,65 @@
+{
+  "id": "kiyim-xarid",
+  "level": "A2",
+  "order": 12,
+  "title": "Kiyim va xarid",
+  "pic": "🛍️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "price", "ipa": "praɪs", "pos": "n", "uz": "narx", "ex": "The *price* is on the box.", "exUz": "Narxi quti ustida.", "pic": "🏷️"},
+        {"w": "discount", "ipa": "ˈdɪskaʊnt", "pos": "n", "uz": "chegirma", "ex": "Is there a *discount* today?", "exUz": "Bugun chegirma bormi?"},
+        {"w": "sale", "ipa": "seɪl", "pos": "n", "uz": "chegirmali savdo", "ex": "There is a big *sale* today.", "exUz": "Bugun katta chegirmali savdo."},
+        {"w": "receipt", "ipa": "rɪˈsiːt", "pos": "n", "uz": "chek", "ex": "Here is your *receipt*.", "exUz": "Mana chekingiz.", "pic": "🧾"},
+        {"w": "cash", "ipa": "kæʃ", "pos": "n", "uz": "naqd pul", "ex": "I pay with *cash*.", "exUz": "Men naqd pul bilan to‘layman.", "pic": "💵", "near": ["money"]},
+        {"w": "card", "ipa": "kɑːd", "pos": "n", "uz": "karta", "ex": "Can I pay with a *card*?", "exUz": "Karta bilan to‘lasam bo‘ladimi?", "pic": "💳"},
+        {"w": "bill", "ipa": "bɪl", "pos": "n", "uz": "hisob, to‘lov qog‘ozi", "ex": "The *bill*, please!", "exUz": "Hisobni keltiring, iltimos!"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "cost", "ipa": "kɒst", "pos": "n", "uz": "qiymat, narx", "ex": "The *cost* is ten dollars.", "exUz": "Narxi o‘n dollar."},
+        {"w": "market", "ipa": "ˈmɑːkɪt", "pos": "n", "uz": "bozor", "ex": "We buy fruit at the *market*.", "exUz": "Biz mevani bozordan olamiz.", "pic": "🧺"},
+        {"w": "customer", "ipa": "ˈkʌstəmə", "pos": "n", "uz": "mijoz, xaridor", "ex": "The *customer* wants a new coat.", "exUz": "Mijoz yangi palto xohlaydi."},
+        {"w": "size", "ipa": "saɪz", "pos": "n", "uz": "o‘lcham", "ex": "What *size* is this shirt?", "exUz": "Bu ko‘ylak o‘lchami qancha?", "pic": "📐"},
+        {"w": "gift", "ipa": "ɡɪft", "pos": "n", "uz": "sovg‘a", "ex": "I have a *gift* for you.", "exUz": "Senga sovg‘am bor.", "pic": "🎁", "near": ["present"]},
+        {"w": "present", "ipa": "ˈpreznt", "pos": "n", "uz": "sovg‘a, hozirgi", "ex": "This *present* is from my father.", "exUz": "Bu sovg‘a otamdan.", "near": ["gift"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "wallet", "ipa": "ˈwɒlɪt", "pos": "n", "uz": "hamyon", "ex": "My *wallet* is in my pocket.", "exUz": "Hamyonim cho‘ntagimda.", "pic": "👛"},
+        {"w": "pocket", "ipa": "ˈpɒkɪt", "pos": "n", "uz": "cho‘ntak", "ex": "There is a key in my *pocket*.", "exUz": "Cho‘ntagimda kalit bor."},
+        {"w": "jacket", "ipa": "ˈdʒækɪt", "pos": "n", "uz": "kurtka", "ex": "Take your *jacket*, it is cold.", "exUz": "Kurtkangni ol, sovuq."},
+        {"w": "coat", "ipa": "kəʊt", "pos": "n", "uz": "palto", "ex": "Her *coat* is long and warm.", "exUz": "Uning paltosi uzun va issiq.", "pic": "🧥"},
+        {"w": "dress", "ipa": "dres", "pos": "n", "uz": "ayollar ko‘ylagi", "ex": "She has a beautiful *dress*.", "exUz": "Uning chiroyli ko‘ylagi bor.", "pic": "👗"},
+        {"w": "trousers", "ipa": "ˈtraʊzəz", "pos": "n", "uz": "shim", "ex": "These *trousers* are too long.", "exUz": "Bu shim juda uzun.", "pic": "👖"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "hat", "ipa": "hæt", "pos": "n", "uz": "shlyapa, bosh kiyim", "ex": "My *hat* is on the chair.", "exUz": "Shlyapam stul ustida.", "pic": "👒"},
+        {"w": "glasses", "ipa": "ˈɡlɑːsɪz", "pos": "n", "uz": "ko‘zoynak", "ex": "I read with my *glasses*.", "exUz": "Men ko‘zoynak bilan o‘qiyman.", "pic": "👓"},
+        {"w": "umbrella", "ipa": "ʌmˈbrelə", "pos": "n", "uz": "soyabon", "ex": "It is raining, take an *umbrella*.", "exUz": "Yomg‘ir yog‘yapti, soyabon ol.", "pic": "☂️"},
+        {"w": "sock", "ipa": "sɒk", "pos": "n", "uz": "paypoq", "ex": "Where is my other *sock*?", "exUz": "Boshqa paypog‘im qani?", "pic": "🧦"},
+        {"w": "boots", "ipa": "buːts", "pos": "n", "uz": "etik", "ex": "My *boots* are warm.", "exUz": "Etigim issiq.", "pic": "🥾"},
+        {"w": "gloves", "ipa": "ɡlʌvz", "pos": "n", "uz": "qo‘lqop", "ex": "I wear *gloves* in winter.", "exUz": "Qishda qo‘lqop kiyaman.", "pic": "🧤"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "scarf", "ipa": "skɑːf", "pos": "n", "uz": "sharf", "ex": "This *scarf* is very long.", "exUz": "Bu sharf juda uzun.", "pic": "🧣"},
+        {"w": "skirt", "ipa": "skɜːt", "pos": "n", "uz": "yubka", "ex": "Her *skirt* is blue.", "exUz": "Uning yubkasi ko‘k."},
+        {"w": "ring", "ipa": "rɪŋ", "pos": "n", "uz": "uzuk", "ex": "My mother has a gold *ring*.", "exUz": "Onamning oltin uzugi bor.", "pic": "💍"},
+        {"w": "button", "ipa": "ˈbʌtn", "pos": "n", "uz": "tugma", "ex": "One *button* is missing.", "exUz": "Bitta tugma yo‘q.", "pic": "🔘"},
+        {"w": "wear", "ipa": "weə", "pos": "v", "uz": "kiymoq", "ex": "I *wear* a hat in summer.", "exUz": "Yozda shlyapa kiyaman.", "act": "Shlyapa kiygandek qil"},
+        {"w": "sell", "ipa": "sel", "pos": "v", "uz": "sotmoq", "ex": "They *sell* fresh fruit here.", "exUz": "Bu yerda yangi mevalar sotishadi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "spend", "ipa": "spend", "pos": "v", "uz": "sarflamoq (pul/vaqt)", "ex": "Do not *spend* all your money.", "exUz": "Hamma pulingni sarflama.", "pic": "💸"},
+        {"w": "save", "ipa": "seɪv", "pos": "v", "uz": "tejamoq, saqlab qolmoq", "ex": "I *save* money for a bike.", "exUz": "Men velosiped uchun pul yig‘aman (tejayman).", "pic": "🐷", "near": ["keep", "maintain", "preserve", "protect", "retain", "sustain"]},
+        {"w": "borrow", "ipa": "ˈbɒrəʊ", "pos": "v", "uz": "qarzga olmoq", "ex": "Can I *borrow* your pen?", "exUz": "Ruchkangni olib tursam bo‘ladimi?"},
+        {"w": "lend", "ipa": "lend", "pos": "v", "uz": "qarzga bermoq", "ex": "Please *lend* me your book.", "exUz": "Iltimos, kitobingni berib tur."},
+        {"w": "expensive", "ipa": "ɪkˈspensɪv", "pos": "adj", "uz": "qimmat", "ex": "This phone is very *expensive*.", "exUz": "Bu telefon juda qimmat.", "pic": "💎"},
+        {"w": "cheap", "ipa": "tʃiːp", "pos": "adj", "uz": "arzon", "ex": "These shoes are *cheap*.", "exUz": "Bu poyabzal arzon.", "pic": "🪙"}
+      ],
+      "story": [["Momiq is at the market.", "Momiq bozorda."], ["One old hat is very expensive.", "Bitta eski shlyapa juda qimmat."], ["There is a map in the hat!", "Shlyapa ichida xarita bor!"]] }
+  ]
+}

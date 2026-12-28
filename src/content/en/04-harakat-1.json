@@ -1,0 +1,98 @@
+{
+  "id": "harakat-1",
+  "level": "A1",
+  "order": 4,
+  "title": "Har kungi harakatlar",
+  "pic": "🏃",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "be", "ipa": "biː", "pos": "v", "uz": "bo‘lmoq", "ex": "I want to *be* a doctor.", "exUz": "Men shifokor bo‘lmoqchiman."},
+        {"w": "have", "ipa": "hæv", "pos": "v", "uz": "ega bo‘lmoq, bor bo‘lmoq", "ex": "I *have* a little brother.", "exUz": "Mening kichkina ukam bor."},
+        {"w": "do", "ipa": "duː", "pos": "v", "uz": "qilmoq", "ex": "I *do* my homework.", "exUz": "Men uy vazifamni qilaman.", "act": "Qo‘llaring bilan “bajardim” deb ko‘rsat"},
+        {"w": "make", "ipa": "meɪk", "pos": "v", "uz": "yasamoq, tayyorlamoq", "ex": "I *make* a paper plane.", "exUz": "Men qog‘oz samolyot yasayman.", "pic": "🛠️", "act": "Qog‘ozdan biror narsa yasa", "near": ["create", "generate", "produce"]},
+        {"w": "go", "ipa": "ɡəʊ", "pos": "v", "uz": "bormoq", "ex": "We *go* to the park.", "exUz": "Biz parkka boramiz.", "pic": "🚶", "act": "Eshik tomonga ikki qadam yur"},
+        {"w": "come", "ipa": "kʌm", "pos": "v", "uz": "kelmoq", "ex": "Please *come* to my house.", "exUz": "Iltimos, uyimga kel.", "pic": "🫴", "act": "Qo‘ling bilan “kel” deb chaqir"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "get", "ipa": "ɡet", "pos": "v", "uz": "olmoq", "ex": "I *get* a letter from Anna.", "exUz": "Men Annadan xat olaman.", "act": "Havodan bir narsani ushlab ol", "near": ["acquire", "buy", "obtain", "receive", "take"]},
+        {"w": "give", "ipa": "ɡɪv", "pos": "v", "uz": "bermoq", "ex": "Please *give* me the pen.", "exUz": "Iltimos, menga ruchkani ber.", "pic": "🎁", "act": "Biror narsani yoningdagiga ber"},
+        {"w": "take", "ipa": "teɪk", "pos": "v", "uz": "olmoq, olib ketmoq", "ex": "*Take* your bag, please.", "exUz": "Iltimos, sumkangni ol.", "act": "Yoningdagi narsani qo‘lingga ol", "near": ["acquire", "get", "obtain", "receive"]},
+        {"w": "look", "ipa": "lʊk", "pos": "v", "uz": "qaramoq", "ex": "*Look* at the big moon!", "exUz": "Katta oyga qara!", "pic": "👀", "act": "Derazaga qara", "near": ["see", "watch"]},
+        {"w": "watch", "ipa": "wɒtʃ", "pos": "v", "uz": "tomosha qilmoq", "ex": "We *watch* a film.", "exUz": "Biz film tomosha qilamiz.", "pic": "📺", "act": "Qo‘lingdan durbin yasab qara", "near": ["look", "see"]},
+        {"w": "hear", "ipa": "hɪə", "pos": "v", "uz": "eshitmoq", "ex": "I *hear* a bird.", "exUz": "Men qushni eshityapman.", "pic": "👂", "act": "Qo‘lingni qulog‘ingga tut", "near": ["listen"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "listen", "ipa": "ˈlɪsn", "pos": "v", "uz": "tinglamoq", "ex": "*Listen* to the music.", "exUz": "Musiqani tingla.", "pic": "🎧", "act": "Ko‘zingni yumib, 3 soniya tingla", "near": ["hear"]},
+        {"w": "talk", "ipa": "tɔːk", "pos": "v", "uz": "suhbatlashmoq", "ex": "They *talk* about school.", "exUz": "Ular maktab haqida suhbatlashadi.", "pic": "💬", "act": "Qo‘lingni og‘izdek ochib-yop", "near": ["say", "speak", "tell"]},
+        {"w": "tell", "ipa": "tel", "pos": "v", "uz": "aytib bermoq", "ex": "*Tell* me your name.", "exUz": "Menga ismingni ayt.", "act": "Ismingni baland ovozda ayt", "near": ["say", "speak", "talk"]},
+        {"w": "think", "ipa": "θɪŋk", "pos": "v", "uz": "o‘ylamoq", "ex": "I *think* it is good.", "exUz": "Menimcha, bu yaxshi.", "pic": "🤔", "act": "Barmog‘ingni peshonangga qo‘yib o‘yla"},
+        {"w": "want", "ipa": "wɒnt", "pos": "v", "uz": "xohlamoq", "ex": "I *want* a new ball.", "exUz": "Men yangi koptok xohlayman.", "act": "Qo‘llaringni oldinga cho‘z"},
+        {"w": "need", "ipa": "niːd", "pos": "v", "uz": "muhtoj bo‘lmoq, kerak bo‘lmoq", "ex": "I *need* your help.", "exUz": "Menga sening yordaming kerak."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "like", "ipa": "laɪk", "pos": "v", "uz": "yoqtirmoq", "ex": "I *like* red apples.", "exUz": "Menga qizil olmalar yoqadi.", "pic": "👍", "act": "Bosh barmog‘ingni ko‘tar"},
+        {"w": "study", "ipa": "ˈstʌdi", "pos": "v", "uz": "o‘qimoq, o‘rganmoq", "ex": "We *study* English at school.", "exUz": "Biz maktabda ingliz tilini o‘rganamiz.", "pic": "📚", "act": "Kitob ochgandek qil", "near": ["learn", "read"]},
+        {"w": "learn", "ipa": "lɜːn", "pos": "v", "uz": "o‘rganmoq", "ex": "I *learn* new words.", "exUz": "Men yangi so‘zlarni o‘rganaman.", "near": ["read", "study"]},
+        {"w": "read", "ipa": "riːd", "pos": "v", "uz": "o‘qimoq (kitob)", "ex": "I *read* a book.", "exUz": "Men kitob o‘qiyman.", "pic": "📖", "act": "Kaftingni kitob qilib o‘qi", "near": ["learn", "study"]},
+        {"w": "write", "ipa": "raɪt", "pos": "v", "uz": "yozmoq", "ex": "I *write* my name.", "exUz": "Men ismimni yozaman.", "pic": "✍️", "act": "Havoda ismingni yoz"},
+        {"w": "eat", "ipa": "iːt", "pos": "v", "uz": "yemoq", "ex": "We *eat* bread and eggs.", "exUz": "Biz non va tuxum yeymiz.", "pic": "🍽️", "act": "Bir luqma yegandek qil"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "drink", "ipa": "drɪŋk", "pos": "v", "uz": "ichmoq", "ex": "I *drink* cold water.", "exUz": "Men sovuq suv ichaman.", "pic": "🥤", "act": "Stakandan ichgandek qil"},
+        {"w": "sleep", "ipa": "sliːp", "pos": "v", "uz": "uxlamoq", "ex": "The baby can *sleep* here.", "exUz": "Chaqaloq shu yerda uxlashi mumkin.", "pic": "😴", "act": "Kaftlaringga boshingni qo‘y", "near": ["rest"]},
+        {"w": "walk", "ipa": "wɔːk", "pos": "v", "uz": "piyoda yurmoq", "ex": "We *walk* in the park.", "exUz": "Biz parkda piyoda yuramiz.", "pic": "🚶‍♀️", "act": "Joyingda 5 qadam yur"},
+        {"w": "run", "ipa": "rʌn", "pos": "v", "uz": "yugurmoq", "ex": "They *run* very fast.", "exUz": "Ular juda tez yugurishadi.", "pic": "🏃", "act": "Joyingda yugur"},
+        {"w": "sit", "ipa": "sɪt", "pos": "v", "uz": "o‘tirmoq", "ex": "*Sit* on the chair, please.", "exUz": "Iltimos, stulga o‘tir.", "pic": "🪑", "act": "O‘tir"},
+        {"w": "stand", "ipa": "stænd", "pos": "v", "uz": "turmoq", "ex": "*Stand* near the door.", "exUz": "Eshik yonida tur.", "pic": "🧍", "act": "O‘rningdan tur", "near": ["get up", "wake up"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "open", "ipa": "ˈəʊpən", "pos": "v", "uz": "ochmoq", "ex": "*Open* the window, please.", "exUz": "Iltimos, derazani och.", "pic": "📂", "act": "Qo‘llaringni eshikdek och"},
+        {"w": "close", "ipa": "kləʊz", "pos": "v", "uz": "yopmoq", "ex": "*Close* the door, please.", "exUz": "Iltimos, eshikni yop.", "pic": "📕", "act": "Kaftlaringni kitobdek yop"},
+        {"w": "start", "ipa": "stɑːt", "pos": "v", "uz": "boshlamoq", "ex": "We *start* the game now.", "exUz": "O‘yinni hozir boshlaymiz.", "pic": "🏁", "act": "“Boshladik!” deb qo‘l silkit", "near": ["begin"]},
+        {"w": "stop", "ipa": "stɒp", "pos": "v", "uz": "to‘xtamoq", "ex": "*Stop* the car, please!", "exUz": "Iltimos, mashinani to‘xtat!", "pic": "🛑", "act": "Kaftingni oldinga tut"},
+        {"w": "buy", "ipa": "baɪ", "pos": "v", "uz": "sotib olmoq", "ex": "We *buy* milk in the shop.", "exUz": "Biz do‘kondan sut sotib olamiz.", "pic": "🛒", "act": "Pul uzatgandek qil", "near": ["get"]},
+        {"w": "pay", "ipa": "peɪ", "pos": "v", "uz": "to‘lamoq", "ex": "I *pay* for the bread.", "exUz": "Men non uchun to‘layman.", "pic": "💳", "act": "Tanga sanagandek qil"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "play", "ipa": "pleɪ", "pos": "v", "uz": "o‘ynamoq", "ex": "The children *play* a game.", "exUz": "Bolalar o‘yin o‘ynaydi.", "pic": "⚽", "act": "Koptok tepgandek qil"},
+        {"w": "use", "ipa": "juːz", "pos": "v", "uz": "foydalanmoq", "ex": "I *use* a red pen.", "exUz": "Men qizil ruchkadan foydalanaman.", "near": ["exploit", "utilize"]},
+        {"w": "find", "ipa": "faɪnd", "pos": "v", "uz": "topmoq", "ex": "I can *find* my key.", "exUz": "Men kalitimni topa olaman.", "pic": "🔍", "act": "Xonadan qizil narsa top"},
+        {"w": "call", "ipa": "kɔːl", "pos": "v", "uz": "qo‘ng‘iroq qilmoq, chaqirmoq", "ex": "I *call* my mother.", "exUz": "Men onamga qo‘ng‘iroq qilaman.", "pic": "📞", "act": "Qo‘lingni telefon qilib tut"},
+        {"w": "can", "ipa": "kæn", "pos": "v", "uz": "qila olmoq", "ex": "I *can* read this book.", "exUz": "Men bu kitobni o‘qiy olaman.", "pic": "💪"},
+        {"w": "jump", "ipa": "dʒʌmp", "pos": "v", "uz": "sakramoq", "ex": "I can *jump* very high.", "exUz": "Men juda baland sakray olaman.", "pic": "🦘", "act": "Bir marta sakra"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "swim", "ipa": "swɪm", "pos": "v", "uz": "suzmoq", "ex": "Fish can *swim* very fast.", "exUz": "Baliqlar juda tez suza oladi.", "pic": "🏊", "act": "Qo‘llaring bilan suzgandek qil"},
+        {"w": "sing", "ipa": "sɪŋ", "pos": "v", "uz": "kuylamoq", "ex": "We *sing* a new song.", "exUz": "Biz yangi qo‘shiq kuylaymiz.", "pic": "🎤", "act": "“La-la-la” deb kuyla"},
+        {"w": "dance", "ipa": "dɑːns", "pos": "v", "uz": "raqsga tushmoq", "ex": "The girls *dance* very well.", "exUz": "Qizlar juda yaxshi raqsga tushadi.", "pic": "💃", "act": "5 soniya raqsga tush"},
+        {"w": "draw", "ipa": "drɔː", "pos": "v", "uz": "chizmoq", "ex": "I *draw* a big house.", "exUz": "Men katta uy chizaman.", "pic": "🖍️", "act": "Havoda uy chiz"},
+        {"w": "fly", "ipa": "flaɪ", "pos": "v", "uz": "uchmoq", "ex": "Birds *fly* in the sky.", "exUz": "Qushlar osmonda uchadi.", "pic": "🕊️", "act": "Qanot qoqqandek qil"},
+        {"w": "climb", "ipa": "klaɪm", "pos": "v", "uz": "tirmashib chiqmoq", "ex": "Cats can *climb* a tree.", "exUz": "Mushuklar daraxtga chiqa oladi.", "pic": "🧗", "act": "Narvonga chiqqandek qil"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "ride", "ipa": "raɪd", "pos": "v", "uz": "minmoq", "ex": "I *ride* my bike.", "exUz": "Men velosipedimni minaman.", "pic": "🚴", "act": "Velosiped mingandek qil"},
+        {"w": "throw", "ipa": "θrəʊ", "pos": "v", "uz": "otmoq, irg‘itmoq", "ex": "*Throw* the ball to me!", "exUz": "Koptokni menga ot!", "pic": "🤾", "act": "Koptok otgandek qil"},
+        {"w": "catch", "ipa": "kætʃ", "pos": "v", "uz": "tutib olmoq", "ex": "I can *catch* the ball.", "exUz": "Men koptokni tuta olaman.", "pic": "🧤", "act": "Havodan koptok tut"},
+        {"w": "kick", "ipa": "kɪk", "pos": "v", "uz": "tepmoq", "ex": "*Kick* the ball to Tom!", "exUz": "Koptokni Tomga tep!", "pic": "🦵", "act": "Koptok tepgandek qil"},
+        {"w": "push", "ipa": "pʊʃ", "pos": "v", "uz": "itarmoq", "ex": "*Push* the door, please.", "exUz": "Iltimos, eshikni itar.", "act": "Devorni itar"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "pull", "ipa": "pʊl", "pos": "v", "uz": "tortmoq", "ex": "*Pull* the door, please.", "exUz": "Iltimos, eshikni tort.", "act": "Arqon tortgandek qil"},
+        {"w": "show", "ipa": "ʃəʊ", "pos": "v", "uz": "ko‘rsatmoq", "ex": "*Show* me your picture.", "exUz": "Menga rasmingni ko‘rsat.", "pic": "🫴🖼️", "act": "Burningni ko‘rsat", "near": ["demonstrate", "expose", "illustrate", "indicate", "reveal"]},
+        {"w": "count", "ipa": "kaʊnt", "pos": "v", "uz": "sanamoq", "ex": "I can *count* to ten.", "exUz": "Men o‘ngacha sanay olaman.", "pic": "🧮", "act": "Barmoqlaringni sana"},
+        {"w": "wake up", "ipa": "weɪk ʌp", "pos": "v", "uz": "uyg‘onmoq", "ex": "I *wake up* at seven.", "exUz": "Men yettida uyg‘onaman.", "pic": "⏰", "act": "Uyg‘onib kerish", "near": ["get up", "stand"]},
+        {"w": "touch", "ipa": "tʌtʃ", "pos": "v", "uz": "tegmoq", "ex": "Do not *touch* the hot tea!", "exUz": "Issiq choyga tegma!", "pic": "👆", "act": "Burningga teg"}
+      ],
+      "story": [["Momiq can run and jump.", "Momiq yugura oladi va sakray oladi."], ["But he can not sleep.", "Lekin u uxlay olmaydi."], ["Listen! Do you hear it?", "Tingla! Eshityapsanmi?"]] }
+  ]
+}

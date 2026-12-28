@@ -1,0 +1,63 @@
+{
+  "id": "uy",
+  "level": "A1",
+  "order": 5,
+  "title": "Mening uyim",
+  "pic": "🏠",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "home", "ipa": "həʊm", "pos": "n", "uz": "uy (maskan)", "ex": "We are at *home* now.", "exUz": "Biz hozir uydamiz.", "pic": "🏡", "near": ["house"]},
+        {"w": "house", "ipa": "haʊs", "pos": "n", "uz": "uy (bino)", "ex": "Our *house* is very old.", "exUz": "Bizning uyimiz juda eski.", "pic": "🏠", "near": ["home"]},
+        {"w": "room", "ipa": "ruːm", "pos": "n", "uz": "xona", "ex": "My *room* is small.", "exUz": "Mening xonam kichkina."},
+        {"w": "kitchen", "ipa": "ˈkɪtʃɪn", "pos": "n", "uz": "oshxona", "ex": "My mother is in the *kitchen*.", "exUz": "Onam oshxonada.", "pic": "🍳"},
+        {"w": "bedroom", "ipa": "ˈbedruːm", "pos": "n", "uz": "yotoqxona", "ex": "The *bedroom* is warm.", "exUz": "Yotoqxona iliq.", "pic": "🛌"},
+        {"w": "bathroom", "ipa": "ˈbɑːθruːm", "pos": "n", "uz": "hammom", "ex": "The *bathroom* is near my room.", "exUz": "Hammom xonam yonida.", "pic": "🛁"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "door", "ipa": "dɔː", "pos": "n", "uz": "eshik", "ex": "Please open the *door*.", "exUz": "Iltimos, eshikni och.", "pic": "🚪"},
+        {"w": "window", "ipa": "ˈwɪndəʊ", "pos": "n", "uz": "deraza", "ex": "The *window* is open.", "exUz": "Deraza ochiq.", "pic": "🪟"},
+        {"w": "table", "ipa": "ˈteɪbl", "pos": "n", "uz": "stol", "ex": "The *table* is very long.", "exUz": "Stol juda uzun."},
+        {"w": "chair", "ipa": "tʃeə", "pos": "n", "uz": "stul", "ex": "This *chair* is for you.", "exUz": "Bu stul sen uchun.", "pic": "🪑"},
+        {"w": "bed", "ipa": "bed", "pos": "n", "uz": "karavot", "ex": "My *bed* is near the window.", "exUz": "Karavotim deraza yonida.", "pic": "🛏️", "near": ["sofa"]},
+        {"w": "book", "ipa": "bʊk", "pos": "n", "uz": "kitob", "ex": "This *book* is about cats.", "exUz": "Bu kitob mushuklar haqida.", "pic": "📘"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "pen", "ipa": "pen", "pos": "n", "uz": "ruchka", "ex": "My *pen* is blue.", "exUz": "Mening ruchkam ko‘k.", "pic": "🖊️"},
+        {"w": "paper", "ipa": "ˈpeɪpə", "pos": "n", "uz": "qog‘oz", "ex": "I need some *paper*.", "exUz": "Menga biroz qog‘oz kerak.", "pic": "📄"},
+        {"w": "bag", "ipa": "bæɡ", "pos": "n", "uz": "sumka", "ex": "My *bag* is on the chair.", "exUz": "Sumkam stul ustida.", "pic": "👜"},
+        {"w": "money", "ipa": "ˈmʌni", "pos": "n", "uz": "pul", "ex": "I do not have *money*.", "exUz": "Menda pul yo‘q.", "pic": "💵", "near": ["cash"]},
+        {"w": "key", "ipa": "kiː", "pos": "n", "uz": "kalit", "ex": "The *key* is in my bag.", "exUz": "Kalit sumkamda.", "pic": "🔑"},
+        {"w": "lamp", "ipa": "læmp", "pos": "n", "uz": "chiroq", "ex": "The *lamp* is on the table.", "exUz": "Chiroq stol ustida.", "pic": "💡"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "clock", "ipa": "klɒk", "pos": "n", "uz": "devor soati", "ex": "The *clock* is on the wall.", "exUz": "Soat devorda turibdi.", "pic": "🕰️"},
+        {"w": "box", "ipa": "bɒks", "pos": "n", "uz": "quti", "ex": "There is a cat in the *box*.", "exUz": "Quti ichida mushuk bor.", "pic": "📦"},
+        {"w": "cup", "ipa": "kʌp", "pos": "n", "uz": "piyola, finjon", "ex": "This *cup* is for tea.", "exUz": "Bu piyola choy uchun.", "pic": "☕"},
+        {"w": "plate", "ipa": "pleɪt", "pos": "n", "uz": "likopcha", "ex": "The *plate* is white.", "exUz": "Likopcha oq."},
+        {"w": "spoon", "ipa": "spuːn", "pos": "n", "uz": "qoshiq", "ex": "I eat soup with a *spoon*.", "exUz": "Men sho‘rvani qoshiq bilan ichaman.", "pic": "🥄"},
+        {"w": "knife", "ipa": "naɪf", "pos": "n", "uz": "pichoq", "ex": "Do not touch the *knife*!", "exUz": "Pichoqqa tegma!", "pic": "🔪"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "bottle", "ipa": "ˈbɒtl", "pos": "n", "uz": "shisha idish", "ex": "The *bottle* is on the table.", "exUz": "Shisha idish stol ustida.", "pic": "🍼"},
+        {"w": "towel", "ipa": "ˈtaʊəl", "pos": "n", "uz": "sochiq", "ex": "My *towel* is yellow.", "exUz": "Mening sochig‘im sariq."},
+        {"w": "soap", "ipa": "səʊp", "pos": "n", "uz": "sovun", "ex": "I need *soap* and water.", "exUz": "Menga sovun va suv kerak.", "pic": "🧼"},
+        {"w": "toothbrush", "ipa": "ˈtuːθbrʌʃ", "pos": "n", "uz": "tish cho‘tkasi", "ex": "My *toothbrush* is green.", "exUz": "Mening tish cho‘tkam yashil.", "pic": "🪥"},
+        {"w": "picture", "ipa": "ˈpɪktʃə", "pos": "n", "uz": "rasm", "ex": "This *picture* is beautiful.", "exUz": "Bu rasm chiroyli.", "pic": "🖼️"},
+        {"w": "fridge", "ipa": "frɪdʒ", "pos": "n", "uz": "muzlatkich", "ex": "The milk is in the *fridge*.", "exUz": "Sut muzlatkichda.", "pic": "🧊"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "shelf", "ipa": "ʃelf", "pos": "n", "uz": "javon", "ex": "The books are on the *shelf*.", "exUz": "Kitoblar javonda."},
+        {"w": "carpet", "ipa": "ˈkɑːpɪt", "pos": "n", "uz": "gilam", "ex": "The *carpet* is on the floor.", "exUz": "Gilam polda."},
+        {"w": "flat", "ipa": "flæt", "pos": "n", "uz": "kvartira", "ex": "Our *flat* has two rooms.", "exUz": "Kvartiramizda ikkita xona bor.", "pic": "🏢"},
+        {"w": "stairs", "ipa": "steəz", "pos": "n", "uz": "zina", "ex": "I run up the *stairs*.", "exUz": "Men zinadan yugurib chiqaman.", "pic": "🪜"},
+        {"w": "pillow", "ipa": "ˈpɪləʊ", "pos": "n", "uz": "yostiq", "ex": "My *pillow* is white.", "exUz": "Mening yostig‘im oq."}
+      ],
+      "story": [["It is night. The house is dark.", "Tun. Uy qorong‘i."], ["Momiq is in the kitchen.", "Momiq oshxonada."], ["Who is at the window?", "Derazada kim bor?"]] }
+  ]
+}

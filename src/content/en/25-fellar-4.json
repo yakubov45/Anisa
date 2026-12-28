@@ -1,0 +1,80 @@
+{
+  "id": "fellar-4",
+  "level": "B1",
+  "order": 25,
+  "title": "Muhim fe’llar: fikr va natija",
+  "pic": "💡",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "achieve", "ipa": "əˈtʃiːv", "pos": "v", "uz": "erishmoq", "ex": "You can *achieve* your goal.", "exUz": "Sen maqsadingga erisha olasan.", "pic": "🏔️"},
+        {"w": "appear", "ipa": "əˈpɪə", "pos": "v", "uz": "paydo bo‘lmoq, ko‘rinmoq", "ex": "Stars *appear* in the evening.", "exUz": "Yulduzlar kechqurun paydo bo‘ladi.", "pic": "🌟", "near": ["arise", "emerge", "happen", "occur"]},
+        {"w": "disappear", "ipa": "ˌdɪsəˈpɪə", "pos": "v", "uz": "g‘oyib bo‘lmoq", "ex": "The stars *disappear* in the morning.", "exUz": "Yulduzlar ertalab g‘oyib bo‘ladi.", "pic": "👻"},
+        {"w": "apply", "ipa": "əˈplaɪ", "pos": "v", "uz": "ariza topshirmoq, qo‘llamoq", "ex": "I want to *apply* for this job.", "exUz": "Men bu ishga ariza topshirmoqchiman."},
+        {"w": "concentrate", "ipa": "ˈkɒnsntreɪt", "pos": "v", "uz": "diqqatni jamlamoq", "ex": "I can not *concentrate* here.", "exUz": "Bu yerda diqqatimni jamlay olmayapman."},
+        {"w": "confirm", "ipa": "kənˈfɜːm", "pos": "v", "uz": "tasdiqlamoq", "ex": "Please *confirm* your order.", "exUz": "Iltimos, buyurtmangizni tasdiqlang.", "near": ["check", "inspect", "investigate", "verify"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "consider", "ipa": "kənˈsɪdə", "pos": "v", "uz": "hisobga olmoq, o‘ylab ko‘rmoq", "ex": "Please *consider* my idea.", "exUz": "Iltimos, g‘oyamni o‘ylab ko‘ring."},
+        {"w": "consist", "ipa": "kənˈsɪst", "pos": "v", "uz": "iborat bo‘lmoq", "ex": "All teams *consist* of five people.", "exUz": "Hamma jamoa besh kishidan iborat."},
+        {"w": "contain", "ipa": "kənˈteɪn", "pos": "v", "uz": "o‘z ichiga olmoq", "ex": "These boxes *contain* old books.", "exUz": "Bu qutilar ichida eski kitoblar bor.", "near": ["include", "incorporate", "integrate", "involve"]},
+        {"w": "deal", "ipa": "diːl", "pos": "v", "uz": "shug‘ullanmoq, hal qilmoq", "ex": "I can *deal* with this problem.", "exUz": "Men bu muammoni hal qila olaman.", "near": ["address", "resolve", "solve", "tackle"]},
+        {"w": "depend", "ipa": "dɪˈpend", "pos": "v", "uz": "bog‘liq bo‘lmoq", "ex": "Children *depend* on their parents.", "exUz": "Bolalar ota-onasiga bog‘liq.", "near": ["rely"]},
+        {"w": "divide", "ipa": "dɪˈvaɪd", "pos": "v", "uz": "bo‘lmoq (taqsimlamoq)", "ex": "*Divide* the cake into six.", "exUz": "Tortni oltiga bo‘l.", "pic": "➗", "near": ["distinguish", "separate"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "doubt", "ipa": "daʊt", "pos": "v", "uz": "shubhalanmoq", "ex": "I *doubt* this story is true.", "exUz": "Bu hikoya rostligiga shubham bor."},
+        {"w": "earn", "ipa": "ɜːn", "pos": "v", "uz": "ishlab topmoq (pul)", "ex": "They *earn* good money.", "exUz": "Ular yaxshi pul ishlab topishadi.", "pic": "💰"},
+        {"w": "exist", "ipa": "ɪɡˈzɪst", "pos": "v", "uz": "mavjud bo‘lmoq", "ex": "Dinosaurs do not *exist* now.", "exUz": "Hozir dinozavrlar mavjud emas.", "pic": "🦖"},
+        {"w": "expect", "ipa": "ɪkˈspekt", "pos": "v", "uz": "kutmoq (umid qilmoq)", "ex": "I *expect* a letter today.", "exUz": "Men bugun xat kutyapman."},
+        {"w": "fail", "ipa": "feɪl", "pos": "v", "uz": "muvaffaqiyatsizlikka uchramoq", "ex": "Do not worry if you *fail*.", "exUz": "Muvaffaqiyatsizlikka uchrasang, xavotirlanma.", "near": ["give up"]},
+        {"w": "guess", "ipa": "ɡes", "pos": "v", "uz": "taxmin qilmoq", "ex": "*Guess* what is in the box!", "exUz": "Qutida nima borligini top (taxmin qil)!", "pic": "🎲"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "happen", "ipa": "ˈhæpən", "pos": "v", "uz": "sodir bo‘lmoq", "ex": "Accidents *happen* every day.", "exUz": "Baxtsiz hodisalar har kuni sodir bo‘ladi.", "near": ["appear", "arise", "emerge", "occur"]},
+        {"w": "imagine", "ipa": "ɪˈmædʒɪn", "pos": "v", "uz": "tasavvur qilmoq", "ex": "*Imagine* a house on the moon.", "exUz": "Oydagi uyni tasavvur qil.", "pic": "💭🦄"},
+        {"w": "improve", "ipa": "ɪmˈpruːv", "pos": "v", "uz": "yaxshilamoq", "ex": "I want to *improve* my English.", "exUz": "Ingliz tilimni yaxshilamoqchiman.", "pic": "📈", "near": ["boost", "enhance", "reinforce", "strengthen"]},
+        {"w": "include", "ipa": "ɪnˈkluːd", "pos": "v", "uz": "o‘z ichiga olmoq", "ex": "The prices *include* breakfast.", "exUz": "Narx ichiga nonushta kiradi.", "near": ["contain", "incorporate", "integrate", "involve"]},
+        {"w": "manage", "ipa": "ˈmænɪdʒ", "pos": "v", "uz": "boshqarmoq, uddalamoq", "ex": "She can *manage* a big team.", "exUz": "U katta jamoani boshqara oladi.", "near": ["control", "dominate"]},
+        {"w": "notice", "ipa": "ˈnəʊtɪs", "pos": "v", "uz": "payqamoq", "ex": "Did you *notice* the new sign?", "exUz": "Yangi belgini payqadingmi?", "pic": "👀❗", "near": ["detect", "identify", "recognize"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "overcome", "ipa": "ˌəʊvəˈkʌm", "pos": "v", "uz": "yengib o‘tmoq", "ex": "We can *overcome* our fear.", "exUz": "Biz qo‘rquvimizni yenga olamiz."},
+        {"w": "own", "ipa": "əʊn", "pos": "v", "uz": "egalik qilmoq", "ex": "They *own* two small shops.", "exUz": "Ular ikkita kichik do‘konga egalik qiladi."},
+        {"w": "perform", "ipa": "pəˈfɔːm", "pos": "v", "uz": "ijro etmoq, bajarmoq", "ex": "We *perform* on the big stage.", "exUz": "Biz katta sahnada ijro etamiz.", "pic": "🎭"},
+        {"w": "predict", "ipa": "prɪˈdɪkt", "pos": "v", "uz": "bashorat qilmoq", "ex": "We can *predict* the weather.", "exUz": "Biz ob-havoni bashorat qila olamiz.", "pic": "🔮"},
+        {"w": "prevent", "ipa": "prɪˈvent", "pos": "v", "uz": "oldini olmoq", "ex": "Good rules *prevent* accidents.", "exUz": "Yaxshi qoidalar baxtsiz hodisaning oldini oladi."},
+        {"w": "prove", "ipa": "pruːv", "pos": "v", "uz": "isbotlamoq", "ex": "I can *prove* that it is true.", "exUz": "Buning rostligini isbotlay olaman."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "provide", "ipa": "prəˈvaɪd", "pos": "v", "uz": "ta’minlamoq", "ex": "Schools *provide* free books.", "exUz": "Maktablar bepul kitob bilan ta’minlaydi."},
+        {"w": "publish", "ipa": "ˈpʌblɪʃ", "pos": "v", "uz": "nashr qilmoq", "ex": "They *publish* books for children.", "exUz": "Ular bolalar uchun kitob nashr qiladi.", "pic": "📖🖨️"},
+        {"w": "reach", "ipa": "riːtʃ", "pos": "v", "uz": "yetib bormoq, erishmoq", "ex": "We *reach* the top at noon.", "exUz": "Tushda cho‘qqiga yetib boramiz.", "pic": "🏔️🚩"},
+        {"w": "realize", "ipa": "ˈrɪəlaɪz", "pos": "v", "uz": "anglab yetmoq", "ex": "Now I *realize* my mistake.", "exUz": "Endi xatoimni anglab yetdim.", "pic": "💡"},
+        {"w": "recognize", "ipa": "ˈrekəɡnaɪz", "pos": "v", "uz": "tanimoq, tan olmoq", "ex": "Do you *recognize* this place?", "exUz": "Bu joyni taniyapsanmi?", "near": ["detect", "identify", "notice"]},
+        {"w": "recover", "ipa": "rɪˈkʌvə", "pos": "v", "uz": "sog‘aymoq, tiklanmoq", "ex": "You need time to *recover*.", "exUz": "Sog‘ayish uchun senga vaqt kerak."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "register", "ipa": "ˈredʒɪstə", "pos": "v", "uz": "ro‘yxatdan o‘tmoq", "ex": "*Register* on the website first.", "exUz": "Avval veb-saytda ro‘yxatdan o‘t.", "pic": "📝"},
+        {"w": "regret", "ipa": "rɪˈɡret", "pos": "v", "uz": "afsuslanmoq", "ex": "I *regret* my angry words.", "exUz": "Jahl bilan aytgan so‘zlarimdan afsusdaman."},
+        {"w": "require", "ipa": "rɪˈkwaɪə", "pos": "v", "uz": "talab qilmoq", "ex": "These plants *require* much water.", "exUz": "Bu o‘simliklar ko‘p suv talab qiladi."},
+        {"w": "reserve", "ipa": "rɪˈzɜːv", "pos": "v", "uz": "band qilmoq", "ex": "I want to *reserve* a table.", "exUz": "Men stol band qilmoqchiman."},
+        {"w": "separate", "ipa": "ˈsepəreɪt", "pos": "v", "uz": "ajratmoq", "ex": "*Separate* the red balls from the blue.", "exUz": "Qizil koptoklarni ko‘kidan ajrat.", "near": ["distinguish", "divide"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "solve", "ipa": "sɒlv", "pos": "v", "uz": "hal qilmoq, yechmoq", "ex": "I can *solve* this puzzle.", "exUz": "Men bu boshqotirmani yecha olaman.", "pic": "🧩", "near": ["address", "deal", "resolve", "tackle"]},
+        {"w": "succeed", "ipa": "səkˈsiːd", "pos": "v", "uz": "muvaffaqiyatga erishmoq", "ex": "Work hard and you will *succeed*.", "exUz": "Ko‘p mehnat qil, muvaffaqiyatga erishasan.", "pic": "🥇"},
+        {"w": "suffer", "ipa": "ˈsʌfə", "pos": "v", "uz": "azob chekmoq", "ex": "Many animals *suffer* in winter.", "exUz": "Qishda ko‘p hayvonlar azob chekadi."},
+        {"w": "survive", "ipa": "səˈvaɪv", "pos": "v", "uz": "omon qolmoq", "ex": "Camels can *survive* in the desert.", "exUz": "Tuyalar cho‘lda omon qola oladi.", "pic": "🏕️"},
+        {"w": "translate", "ipa": "trænzˈleɪt", "pos": "v", "uz": "tarjima qilmoq", "ex": "*Translate* this word, please.", "exUz": "Iltimos, bu so‘zni tarjima qil.", "pic": "🔤➡️🔤"}
+      ],
+      "story": [["Momiq can not solve the puzzle.", "Momiq boshqotirmani yecha olmayapti."], ["“Imagine you are a star,” says the owl.", "“O‘zingni yulduz deb tasavvur qil”, — deydi boyqush."], ["Now he can see the answer!", "Endi u javobni ko‘ryapti!"]] }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "tabiat",
+  "level": "A2",
+  "order": 14,
+  "title": "Tabiat va ob-havo",
+  "pic": "🌦️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "weather", "ipa": "ˈweðə", "pos": "n", "uz": "ob-havo", "ex": "The *weather* is good today.", "exUz": "Bugun ob-havo yaxshi.", "pic": "🌦️"},
+        {"w": "cloud", "ipa": "klaʊd", "pos": "n", "uz": "bulut", "ex": "There is a white *cloud*.", "exUz": "Oq bulut bor.", "pic": "☁️"},
+        {"w": "rain", "ipa": "reɪn", "pos": "n", "uz": "yomg‘ir", "ex": "The *rain* is very strong.", "exUz": "Yomg‘ir juda kuchli.", "pic": "🌧️"},
+        {"w": "snow", "ipa": "snəʊ", "pos": "n", "uz": "qor", "ex": "The *snow* is cold and white.", "exUz": "Qor sovuq va oq.", "pic": "❄️"},
+        {"w": "wind", "ipa": "wɪnd", "pos": "n", "uz": "shamol", "ex": "The *wind* is cold today.", "exUz": "Bugun shamol sovuq.", "pic": "🌬️"},
+        {"w": "storm", "ipa": "stɔːm", "pos": "n", "uz": "bo‘ron", "ex": "The *storm* is very loud.", "exUz": "Bo‘ron juda shovqinli.", "pic": "⛈️"},
+        {"w": "ice", "ipa": "aɪs", "pos": "n", "uz": "muz", "ex": "There is *ice* on the lake.", "exUz": "Ko‘lda muz bor.", "pic": "🧊"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "temperature", "ipa": "ˈtemprətʃə", "pos": "n", "uz": "harorat", "ex": "The *temperature* is thirty today.", "exUz": "Bugun harorat o‘ttiz.", "pic": "🌡️"},
+        {"w": "sun", "ipa": "sʌn", "pos": "n", "uz": "quyosh", "ex": "The *sun* is hot today.", "exUz": "Bugun quyosh issiq.", "pic": "☀️"},
+        {"w": "moon", "ipa": "muːn", "pos": "n", "uz": "oy (osmon jismi)", "ex": "The *moon* is round tonight.", "exUz": "Bugun oy yumaloq.", "pic": "🌙"},
+        {"w": "star", "ipa": "stɑː", "pos": "n", "uz": "yulduz", "ex": "I can see a bright *star*.", "exUz": "Men yorqin yulduzni ko‘ryapman.", "pic": "⭐"},
+        {"w": "sky", "ipa": "skaɪ", "pos": "n", "uz": "osmon", "ex": "The *sky* is blue today.", "exUz": "Bugun osmon ko‘k.", "pic": "🌌"},
+        {"w": "nature", "ipa": "ˈneɪtʃə", "pos": "n", "uz": "tabiat", "ex": "We love *nature* very much.", "exUz": "Biz tabiatni juda yaxshi ko‘ramiz.", "pic": "🏞️"},
+        {"w": "tree", "ipa": "triː", "pos": "n", "uz": "daraxt", "ex": "This *tree* is very old.", "exUz": "Bu daraxt juda qari.", "pic": "🌳"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "flower", "ipa": "ˈflaʊə", "pos": "n", "uz": "gul", "ex": "This *flower* is for my mother.", "exUz": "Bu gul onam uchun.", "pic": "🌸"},
+        {"w": "grass", "ipa": "ɡrɑːs", "pos": "n", "uz": "o‘t, maysa", "ex": "The *grass* is green in spring.", "exUz": "Bahorda maysa yashil.", "pic": "🌱"},
+        {"w": "forest", "ipa": "ˈfɒrɪst", "pos": "n", "uz": "o‘rmon", "ex": "The bear lives in the *forest*.", "exUz": "Ayiq o‘rmonda yashaydi.", "pic": "🌲"},
+        {"w": "mountain", "ipa": "ˈmaʊntɪn", "pos": "n", "uz": "tog‘", "ex": "The *mountain* is very high.", "exUz": "Tog‘ juda baland.", "pic": "⛰️"},
+        {"w": "river", "ipa": "ˈrɪvə", "pos": "n", "uz": "daryo", "ex": "We swim in the *river*.", "exUz": "Biz daryoda suzamiz.", "pic": "🏞️🌊"},
+        {"w": "lake", "ipa": "leɪk", "pos": "n", "uz": "ko‘l", "ex": "The *lake* is cold in spring.", "exUz": "Bahorda ko‘l sovuq."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "sea", "ipa": "siː", "pos": "n", "uz": "dengiz", "ex": "The *sea* is warm in summer.", "exUz": "Yozda dengiz iliq.", "pic": "🌊"},
+        {"w": "ocean", "ipa": "ˈəʊʃn", "pos": "n", "uz": "okean", "ex": "The *ocean* is very deep.", "exUz": "Okean juda chuqur.", "pic": "🐳🌊"},
+        {"w": "beach", "ipa": "biːtʃ", "pos": "n", "uz": "sohil, plyaj", "ex": "We play on the *beach*.", "exUz": "Biz plyajda o‘ynaymiz.", "pic": "🏖️"},
+        {"w": "island", "ipa": "ˈaɪlənd", "pos": "n", "uz": "orol", "ex": "There is a small *island* there.", "exUz": "U yerda kichkina orol bor.", "pic": "🏝️"},
+        {"w": "animal", "ipa": "ˈænɪml", "pos": "n", "uz": "hayvon", "ex": "What is your favorite *animal*?", "exUz": "Sevimli hayvoning qaysi?", "pic": "🐾"},
+        {"w": "bird", "ipa": "bɜːd", "pos": "n", "uz": "qush", "ex": "A *bird* sings in the tree.", "exUz": "Daraxtda qush sayrayapti.", "pic": "🐦"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "leaf", "ipa": "liːf", "pos": "n", "uz": "barg", "ex": "A yellow *leaf* is on the grass.", "exUz": "Maysa ustida sariq barg bor.", "pic": "🍁"},
+        {"w": "stone", "ipa": "stəʊn", "pos": "n", "uz": "tosh", "ex": "This *stone* is very heavy.", "exUz": "Bu tosh juda og‘ir.", "pic": "🪨"},
+        {"w": "sand", "ipa": "sænd", "pos": "n", "uz": "qum", "ex": "The *sand* is very hot.", "exUz": "Qum juda issiq.", "pic": "⏳🏖️"},
+        {"w": "desert", "ipa": "ˈdezət", "pos": "n", "uz": "cho‘l, sahro", "ex": "There is no water in the *desert*.", "exUz": "Cho‘lda suv yo‘q.", "pic": "🏜️"},
+        {"w": "rainbow", "ipa": "ˈreɪnbəʊ", "pos": "n", "uz": "kamalak", "ex": "Look at the *rainbow*!", "exUz": "Kamalakka qara!", "pic": "🌈"},
+        {"w": "fire", "ipa": "ˈfaɪə", "pos": "n", "uz": "olov", "ex": "The *fire* is very hot.", "exUz": "Olov juda issiq.", "pic": "🔥"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "earth", "ipa": "ɜːθ", "pos": "n", "uz": "Yer", "ex": "The *Earth* is our home.", "exUz": "Yer — bizning uyimiz.", "pic": "🌍"},
+        {"w": "grow", "ipa": "ɡrəʊ", "pos": "v", "uz": "o‘smoq", "ex": "Flowers *grow* in our garden.", "exUz": "Bog‘imizda gullar o‘sadi.", "pic": "🌱", "act": "Cho‘kkalab, asta “o‘s”"},
+        {"w": "dark", "ipa": "dɑːk", "pos": "adj", "uz": "qorong‘i", "ex": "It is *dark* in the forest.", "exUz": "O‘rmonda qorong‘i.", "pic": "🌑"},
+        {"w": "bright", "ipa": "braɪt", "pos": "adj", "uz": "yorqin", "ex": "The moon is *bright* tonight.", "exUz": "Bugun oy yorqin.", "pic": "🌟"},
+        {"w": "strong", "ipa": "strɒŋ", "pos": "adj", "uz": "kuchli", "ex": "The wind is very *strong*.", "exUz": "Shamol juda kuchli.", "pic": "💪"},
+        {"w": "weak", "ipa": "wiːk", "pos": "adj", "uz": "kuchsiz", "ex": "The little bird is *weak*.", "exUz": "Kichkina qush kuchsiz."}
+      ],
+      "story": [["The map shows an island.", "Xarita orolni ko‘rsatadi."], ["The storm is near.", "Bo‘ron yaqin."], ["Is there a boat?", "Qayiq bormi?"]] }
+  ]
+}

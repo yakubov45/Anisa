@@ -1,0 +1,48 @@
+{
+  "id": "iqtisod",
+  "level": "B2",
+  "order": 29,
+  "title": "Biznes va iqtisod",
+  "pic": "📊",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "economy", "ipa": "ɪˈkɒnəmi", "pos": "n", "uz": "iqtisodiyot", "ex": "The *economy* is growing fast.", "exUz": "Iqtisodiyot tez o‘syapti.", "pic": "📈"},
+        {"w": "investment", "ipa": "ɪnˈvestmənt", "pos": "n", "uz": "sarmoya, investitsiya", "ex": "Education is a good *investment*.", "exUz": "Ta’lim — yaxshi sarmoya."},
+        {"w": "profit", "ipa": "ˈprɒfɪt", "pos": "n", "uz": "foyda", "ex": "The shop makes a small *profit*.", "exUz": "Do‘kon ozgina foyda ko‘radi.", "pic": "💰"},
+        {"w": "revenue", "ipa": "ˈrevənjuː", "pos": "n", "uz": "daromad, tushum", "ex": "The company's *revenue* increased.", "exUz": "Kompaniyaning daromadi oshdi."},
+        {"w": "budget", "ipa": "ˈbʌdʒɪt", "pos": "n", "uz": "byudjet", "ex": "Our family *budget* is small.", "exUz": "Oilaviy byudjetimiz kichik.", "pic": "🧮"},
+        {"w": "expense", "ipa": "ɪkˈspens", "pos": "n", "uz": "xarajat", "ex": "Food is our biggest *expense*.", "exUz": "Ovqat — eng katta xarajatimiz.", "pic": "🧾"},
+        {"w": "debt", "ipa": "det", "pos": "n", "uz": "qarz", "ex": "He paid his *debt* last week.", "exUz": "U qarzini o‘tgan hafta to‘ladi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "loan", "ipa": "ləʊn", "pos": "n", "uz": "kredit, qarz", "ex": "The bank gave us a *loan*.", "exUz": "Bank bizga kredit berdi.", "pic": "🏦"},
+        {"w": "inflation", "ipa": "ɪnˈfleɪʃn", "pos": "n", "uz": "inflyatsiya", "ex": "*Inflation* makes food expensive.", "exUz": "Inflyatsiya ovqatni qimmatlashtiradi.", "pic": "🎈💵"},
+        {"w": "competition", "ipa": "ˌkɒmpəˈtɪʃn", "pos": "n", "uz": "raqobat", "ex": "There is strong *competition* here.", "exUz": "Bu yerda raqobat kuchli.", "pic": "🏁"},
+        {"w": "strategy", "ipa": "ˈstrætədʒi", "pos": "n", "uz": "strategiya", "ex": "Our team has a new *strategy*.", "exUz": "Jamoamizning yangi strategiyasi bor.", "pic": "♟️"},
+        {"w": "negotiation", "ipa": "nɪˌɡəʊʃiˈeɪʃn", "pos": "n", "uz": "muzokara", "ex": "The *negotiation* took five hours.", "exUz": "Muzokara besh soat davom etdi."},
+        {"w": "contract", "ipa": "ˈkɒntrækt", "pos": "n", "uz": "shartnoma", "ex": "Read the *contract* carefully.", "exUz": "Shartnomani diqqat bilan o‘qi.", "pic": "✍️📄"},
+        {"w": "partnership", "ipa": "ˈpɑːtnəʃɪp", "pos": "n", "uz": "hamkorlik", "ex": "Our *partnership* is successful.", "exUz": "Hamkorligimiz muvaffaqiyatli."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "corporation", "ipa": "ˌkɔːpəˈreɪʃn", "pos": "n", "uz": "korporatsiya", "ex": "She works for a big *corporation*.", "exUz": "U katta korporatsiyada ishlaydi.", "pic": "🏢"},
+        {"w": "entrepreneur", "ipa": "ˌɒntrəprəˈnɜː", "pos": "n", "uz": "tadbirkor", "ex": "The young *entrepreneur* sells toys.", "exUz": "Yosh tadbirkor o‘yinchoq sotadi."},
+        {"w": "consumer", "ipa": "kənˈsjuːmə", "pos": "n", "uz": "iste’molchi", "ex": "The *consumer* wants low prices.", "exUz": "Iste’molchi past narx xohlaydi.", "pic": "🛒"},
+        {"w": "demand", "ipa": "dɪˈmɑːnd", "pos": "n", "uz": "talab", "ex": "There is a big *demand* for phones.", "exUz": "Telefonga talab katta."},
+        {"w": "supply", "ipa": "səˈplaɪ", "pos": "n", "uz": "taklif, ta’minot", "ex": "The *supply* of water is small.", "exUz": "Suv ta’minoti kam."},
+        {"w": "productivity", "ipa": "ˌprɒdʌkˈtɪvəti", "pos": "n", "uz": "mehnat unumdorligi", "ex": "Good sleep improves *productivity*.", "exUz": "Yaxshi uyqu mehnat unumdorligini oshiradi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "efficiency", "ipa": "ɪˈfɪʃnsi", "pos": "n", "uz": "samaradorlik", "ex": "The robot works with *efficiency*.", "exUz": "Robot samaradorlik bilan ishlaydi."},
+        {"w": "innovation", "ipa": "ˌɪnəˈveɪʃn", "pos": "n", "uz": "innovatsiya, yangilik", "ex": "This phone is a real *innovation*.", "exUz": "Bu telefon — haqiqiy yangilik.", "pic": "💡🚀"},
+        {"w": "unemployment", "ipa": "ˌʌnɪmˈplɔɪmənt", "pos": "n", "uz": "ishsizlik", "ex": "*Unemployment* is a serious problem.", "exUz": "Ishsizlik — jiddiy muammo."},
+        {"w": "workforce", "ipa": "ˈwɜːkfɔːs", "pos": "n", "uz": "ishchi kuchi", "ex": "The *workforce* is young.", "exUz": "Ishchi kuchi yosh.", "pic": "👷👷‍♀️", "near": ["employee"]},
+        {"w": "asset", "ipa": "ˈæset", "pos": "n", "uz": "aktiv, boylik", "ex": "Knowledge is your best *asset*.", "exUz": "Bilim — eng yaxshi boyliging."},
+        {"w": "liability", "ipa": "ˌlaɪəˈbɪləti", "pos": "n", "uz": "majburiyat, javobgarlik", "ex": "The company accepts its *liability*.", "exUz": "Kompaniya javobgarligini tan oladi."}
+      ],
+      "story": [["The young entrepreneur has a budget of one dollar.", "Yosh tadbirkorning byudjeti bir dollar."], ["But her strategy is very clever.", "Lekin strategiyasi juda aqlli."], ["What will she sell?", "U nima sotadi?"]] }
+  ]
+}

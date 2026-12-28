@@ -1,0 +1,74 @@
+{
+  "id": "sifat-5",
+  "level": "B2",
+  "order": 35,
+  "title": "Aniq ta’riflar: L dan W gacha",
+  "pic": "🧐",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "legitimate", "ipa": "lɪˈdʒɪtɪmət", "pos": "adj", "uz": "qonuniy, asosli", "ex": "You have a *legitimate* question.", "exUz": "Savoling asosli."},
+        {"w": "lucrative", "ipa": "ˈluːkrətɪv", "pos": "adj", "uz": "serdaromad", "ex": "It is a *lucrative* business.", "exUz": "Bu serdaromad biznes.", "pic": "🤑"},
+        {"w": "mandatory", "ipa": "ˈmændətəri", "pos": "adj", "uz": "majburiy", "ex": "A helmet is *mandatory* here.", "exUz": "Bu yerda dubulg‘a majburiy.", "near": ["compulsory"]},
+        {"w": "mutual", "ipa": "ˈmjuːtʃuəl", "pos": "adj", "uz": "o‘zaro", "ex": "We have *mutual* respect.", "exUz": "Bizda o‘zaro hurmat bor."},
+        {"w": "notable", "ipa": "ˈnəʊtəbl", "pos": "adj", "uz": "e’tiborga loyiq", "ex": "It was a *notable* event.", "exUz": "Bu e’tiborga loyiq voqea edi.", "near": ["famous", "prominent"]},
+        {"w": "objective", "ipa": "əbˈdʒektɪv", "pos": "adj", "uz": "xolis, obyektiv", "ex": "A good judge is *objective*.", "exUz": "Yaxshi hakam xolis bo‘ladi.", "near": ["fair"]},
+        {"w": "obsolete", "ipa": "ˈɒbsəliːt", "pos": "adj", "uz": "eskirgan, urfdan qolgan", "ex": "This old phone is *obsolete*.", "exUz": "Bu eski telefon urfdan qolgan.", "pic": "📼"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "obvious", "ipa": "ˈɒbviəs", "pos": "adj", "uz": "yaqqol, ayon", "ex": "The answer is *obvious*.", "exUz": "Javob ayon.", "near": ["apparent", "clear", "evident"]},
+        {"w": "optimal", "ipa": "ˈɒptɪməl", "pos": "adj", "uz": "eng maqbul", "ex": "This is the *optimal* temperature.", "exUz": "Bu eng maqbul harorat."},
+        {"w": "plausible", "ipa": "ˈplɔːzəbl", "pos": "adj", "uz": "haqiqatga yaqin, ishonarli", "ex": "Your story is quite *plausible*.", "exUz": "Hikoyang haqiqatga yaqin."},
+        {"w": "precise", "ipa": "prɪˈsaɪs", "pos": "adj", "uz": "o‘ta aniq", "ex": "Give me the *precise* time.", "exUz": "Menga o‘ta aniq vaqtni ayt.", "pic": "📏", "near": ["accurate", "certain", "distinct", "explicit"]},
+        {"w": "preliminary", "ipa": "prɪˈlɪmɪnəri", "pos": "adj", "uz": "dastlabki, oldindan", "ex": "These are *preliminary* results.", "exUz": "Bular dastlabki natijalar."},
+        {"w": "prestigious", "ipa": "preˈstɪdʒəs", "pos": "adj", "uz": "nufuzli", "ex": "It is a *prestigious* university.", "exUz": "Bu nufuzli universitet.", "pic": "🏅"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "prevalent", "ipa": "ˈprevələnt", "pos": "adj", "uz": "keng tarqalgan", "ex": "Colds are *prevalent* in winter.", "exUz": "Shamollash qishda keng tarqalgan.", "near": ["common", "conventional", "ordinary", "typical", "widespread"]},
+        {"w": "profound", "ipa": "prəˈfaʊnd", "pos": "adj", "uz": "chuqur, teran", "ex": "The book had a *profound* effect.", "exUz": "Kitob chuqur ta’sir qildi."},
+        {"w": "prominent", "ipa": "ˈprɒmɪnənt", "pos": "adj", "uz": "taniqli, ko‘zga ko‘ringan", "ex": "She is a *prominent* scientist.", "exUz": "U taniqli olima.", "near": ["famous", "notable"]},
+        {"w": "rational", "ipa": "ˈræʃnəl", "pos": "adj", "uz": "oqilona, mantiqiy", "ex": "Let us make a *rational* decision.", "exUz": "Keling, oqilona qaror qilaylik."},
+        {"w": "relevant", "ipa": "ˈreləvənt", "pos": "adj", "uz": "dolzarb, tegishli", "ex": "Your question is very *relevant*.", "exUz": "Savoling juda dolzarb."},
+        {"w": "reluctant", "ipa": "rɪˈlʌktənt", "pos": "adj", "uz": "istamagan, ikkilangan", "ex": "He was *reluctant* to speak.", "exUz": "U gapirishni istamadi (ikkilandi)."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "remarkable", "ipa": "rɪˈmɑːkəbl", "pos": "adj", "uz": "ajoyib, hayratlanarli", "ex": "You made *remarkable* progress!", "exUz": "Sen ajoyib natijaga erishding!", "pic": "🤩"},
+        {"w": "remote", "ipa": "rɪˈməʊt", "pos": "adj", "uz": "olis, masofaviy", "ex": "They live in a *remote* village.", "exUz": "Ular olis qishloqda yashaydi.", "pic": "🏔️🏠"},
+        {"w": "rigid", "ipa": "ˈrɪdʒɪd", "pos": "adj", "uz": "qattiq, o‘zgarmas", "ex": "The rules are too *rigid*.", "exUz": "Qoidalar haddan tashqari qattiq.", "near": ["strict"]},
+        {"w": "scarce", "ipa": "skeəs", "pos": "adj", "uz": "tanqis, kamyob", "ex": "Water is *scarce* in the desert.", "exUz": "Cho‘lda suv tanqis.", "near": ["rare"]},
+        {"w": "significant", "ipa": "sɪɡˈnɪfɪkənt", "pos": "adj", "uz": "sezilarli, muhim", "ex": "There is a *significant* difference.", "exUz": "Sezilarli farq bor.", "near": ["crucial", "essential", "fundamental", "important", "necessary", "substantial", "vital"]},
+        {"w": "simultaneous", "ipa": "ˌsɪmlˈteɪniəs", "pos": "adj", "uz": "bir vaqtning o‘zida sodir bo‘luvchi", "ex": "There were two *simultaneous* events.", "exUz": "Bir vaqtning o‘zida ikki voqea bo‘ldi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "sophisticated", "ipa": "səˈfɪstɪkeɪtɪd", "pos": "adj", "uz": "murakkab, ilg‘or", "ex": "It is a *sophisticated* machine.", "exUz": "Bu murakkab mashina."},
+        {"w": "spontaneous", "ipa": "spɒnˈteɪniəs", "pos": "adj", "uz": "o‘z-o‘zidan, kutilmagan", "ex": "It was a *spontaneous* trip.", "exUz": "Bu kutilmagan safar edi."},
+        {"w": "substantial", "ipa": "səbˈstænʃl", "pos": "adj", "uz": "salmoqli, katta", "ex": "We need a *substantial* change.", "exUz": "Bizga salmoqli o‘zgarish kerak.", "near": ["crucial", "essential", "fundamental", "important", "necessary", "significant", "vital"]},
+        {"w": "subtle", "ipa": "ˈsʌtl", "pos": "adj", "uz": "nozik, sezilar-sezilmas", "ex": "There is a *subtle* difference.", "exUz": "Sezilar-sezilmas farq bor."},
+        {"w": "sufficient", "ipa": "səˈfɪʃnt", "pos": "adj", "uz": "yetarli", "ex": "Is this money *sufficient*?", "exUz": "Bu pul yetarlimi?", "near": ["adequate", "enough"]},
+        {"w": "sustainable", "ipa": "səˈsteɪnəbl", "pos": "adj", "uz": "barqaror", "ex": "We need *sustainable* energy.", "exUz": "Bizga barqaror energiya kerak.", "pic": "♻️"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "temporary", "ipa": "ˈtemprəri", "pos": "adj", "uz": "vaqtinchalik", "ex": "This is a *temporary* job.", "exUz": "Bu vaqtinchalik ish.", "pic": "⏳"},
+        {"w": "thorough", "ipa": "ˈθʌrə", "pos": "adj", "uz": "puxta, batafsil", "ex": "The doctor was very *thorough*.", "exUz": "Shifokor juda puxta edi."},
+        {"w": "transparent", "ipa": "trænsˈpærənt", "pos": "adj", "uz": "shaffof", "ex": "The bottle is *transparent*.", "exUz": "Shisha idish shaffof.", "pic": "🫙"},
+        {"w": "ultimate", "ipa": "ˈʌltɪmət", "pos": "adj", "uz": "yakuniy, eng oliy", "ex": "Our *ultimate* goal is peace.", "exUz": "Yakuniy maqsadimiz — tinchlik."},
+        {"w": "unprecedented", "ipa": "ʌnˈpresɪdentɪd", "pos": "adj", "uz": "misli ko‘rilmagan", "ex": "It was an *unprecedented* storm.", "exUz": "Bu misli ko‘rilmagan bo‘ron edi."},
+        {"w": "urgent", "ipa": "ˈɜːdʒənt", "pos": "adj", "uz": "shoshilinch", "ex": "I have an *urgent* message.", "exUz": "Shoshilinch xabarim bor.", "pic": "🚨"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "valid", "ipa": "ˈvælɪd", "pos": "adj", "uz": "asosli, amal qiluvchi", "ex": "Your ticket is still *valid*.", "exUz": "Chiptang hali amal qiladi."},
+        {"w": "versatile", "ipa": "ˈvɜːsətaɪl", "pos": "adj", "uz": "ko‘p qirrali", "ex": "She is a *versatile* actor.", "exUz": "U ko‘p qirrali aktrisa."},
+        {"w": "viable", "ipa": "ˈvaɪəbl", "pos": "adj", "uz": "hayotiy, amalga oshadigan", "ex": "Is this a *viable* plan?", "exUz": "Bu amalga oshadigan rejami?"},
+        {"w": "vital", "ipa": "ˈvaɪtl", "pos": "adj", "uz": "hayotiy muhim", "ex": "Air is *vital* for life.", "exUz": "Havo hayot uchun muhim.", "pic": "❤️", "near": ["crucial", "essential", "fundamental", "important", "necessary", "significant", "substantial"]},
+        {"w": "vulnerable", "ipa": "ˈvʌlnərəbl", "pos": "adj", "uz": "zaif, himoyasiz", "ex": "Small birds are *vulnerable*.", "exUz": "Kichik qushlar himoyasiz.", "pic": "🐣"},
+        {"w": "widespread", "ipa": "ˈwaɪdspred", "pos": "adj", "uz": "keng yoyilgan", "ex": "There is *widespread* support for this.", "exUz": "Buni qo‘llash keng yoyilgan.", "near": ["common", "conventional", "ordinary", "prevalent", "typical"]}
+      ],
+      "story": [["An urgent message comes from a remote island.", "Olis oroldan shoshilinch xabar keladi."], ["The precise time is not clear.", "Aniq vaqt noma’lum."], ["But the danger is obvious!", "Lekin xavf ayon!"]] }
+  ]
+}

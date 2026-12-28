@@ -1,0 +1,65 @@
+{
+  "id": "ranglar",
+  "level": "A1",
+  "order": 7,
+  "title": "Ranglar va qandayligi",
+  "pic": "🎨",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "color", "ipa": "ˈkʌlə", "pos": "n", "uz": "rang", "ex": "What *color* is your bag?", "exUz": "Sumkang qanaqa rangda?", "pic": "🎨"},
+        {"w": "white", "ipa": "waɪt", "pos": "adj", "uz": "oq", "ex": "The snow is *white*.", "exUz": "Qor oq.", "pic": "⬜"},
+        {"w": "black", "ipa": "blæk", "pos": "adj", "uz": "qora", "ex": "I have a *black* cat.", "exUz": "Mening qora mushugim bor.", "pic": "⬛"},
+        {"w": "red", "ipa": "red", "pos": "adj", "uz": "qizil", "ex": "She has a *red* apple.", "exUz": "Unda qizil olma bor.", "pic": "🟥"},
+        {"w": "blue", "ipa": "bluː", "pos": "adj", "uz": "ko‘k", "ex": "The sky is *blue*.", "exUz": "Osmon ko‘k.", "pic": "🟦"},
+        {"w": "green", "ipa": "ɡriːn", "pos": "adj", "uz": "yashil", "ex": "The tree is *green*.", "exUz": "Daraxt yashil.", "pic": "🟩"},
+        {"w": "yellow", "ipa": "ˈjeləʊ", "pos": "adj", "uz": "sariq", "ex": "The sun is *yellow*.", "exUz": "Quyosh sariq.", "pic": "🟨"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "brown", "ipa": "braʊn", "pos": "adj", "uz": "jigarrang", "ex": "The bear is *brown*.", "exUz": "Ayiq jigarrang.", "pic": "🟫"},
+        {"w": "grey", "ipa": "ɡreɪ", "pos": "adj", "uz": "kulrang", "ex": "The mouse is *grey*.", "exUz": "Sichqon kulrang.", "pic": "🩶"},
+        {"w": "pink", "ipa": "pɪŋk", "pos": "adj", "uz": "pushti", "ex": "I like *pink* flowers.", "exUz": "Menga pushti gullar yoqadi.", "pic": "🩷"},
+        {"w": "purple", "ipa": "ˈpɜːpl", "pos": "adj", "uz": "binafsharang", "ex": "My new pen is *purple*.", "exUz": "Yangi ruchkam binafsharang.", "pic": "🟪"},
+        {"w": "good", "ipa": "ɡʊd", "pos": "adj", "uz": "yaxshi", "ex": "This is a *good* film.", "exUz": "Bu yaxshi film.", "pic": "👍"},
+        {"w": "bad", "ipa": "bæd", "pos": "adj", "uz": "yomon", "ex": "This apple is *bad*.", "exUz": "Bu olma yomon.", "pic": "👎"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "big", "ipa": "bɪɡ", "pos": "adj", "uz": "katta", "ex": "The elephant is very *big*.", "exUz": "Fil juda katta.", "pic": "🐘", "near": ["large"]},
+        {"w": "small", "ipa": "smɔːl", "pos": "adj", "uz": "kichkina", "ex": "The mouse is *small*.", "exUz": "Sichqon kichkina.", "pic": "🐜"},
+        {"w": "new", "ipa": "njuː", "pos": "adj", "uz": "yangi", "ex": "I have a *new* phone.", "exUz": "Menda yangi telefon bor.", "pic": "✨"},
+        {"w": "long", "ipa": "lɒŋ", "pos": "adj", "uz": "uzun", "ex": "The river is very *long*.", "exUz": "Daryo juda uzun.", "pic": "🦒"},
+        {"w": "short", "ipa": "ʃɔːt", "pos": "adj", "uz": "qisqa, past bo‘yli", "ex": "This pen is *short*.", "exUz": "Bu ruchka qisqa.", "near": ["low"]},
+        {"w": "tall", "ipa": "tɔːl", "pos": "adj", "uz": "baland bo‘yli", "ex": "My father is *tall*.", "exUz": "Otam baland bo‘yli.", "near": ["high"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "hot", "ipa": "hɒt", "pos": "adj", "uz": "issiq", "ex": "The tea is very *hot*.", "exUz": "Choy juda issiq.", "pic": "🔥"},
+        {"w": "cold", "ipa": "kəʊld", "pos": "adj", "uz": "sovuq", "ex": "The water is *cold*.", "exUz": "Suv sovuq.", "pic": "🥶"},
+        {"w": "warm", "ipa": "wɔːm", "pos": "adj", "uz": "iliq", "ex": "My coat is *warm*.", "exUz": "Paltom iliq.", "pic": "🧣"},
+        {"w": "sad", "ipa": "sæd", "pos": "adj", "uz": "xafa, g‘amgin", "ex": "Why is she *sad*?", "exUz": "U nega xafa?", "pic": "😢"},
+        {"w": "easy", "ipa": "ˈiːzi", "pos": "adj", "uz": "oson", "ex": "This game is *easy*.", "exUz": "Bu o‘yin oson."},
+        {"w": "hard", "ipa": "hɑːd", "pos": "adj", "uz": "qiyin, qattiq", "ex": "This lesson is *hard*.", "exUz": "Bu dars qiyin.", "pic": "🪨", "near": ["difficult"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "fast", "ipa": "fɑːst", "pos": "adj", "uz": "tez", "ex": "This car is very *fast*.", "exUz": "Bu mashina juda tez.", "pic": "🐆", "near": ["quickly"]},
+        {"w": "slow", "ipa": "sləʊ", "pos": "adj", "uz": "sekin", "ex": "The old bus is *slow*.", "exUz": "Eski avtobus sekin.", "pic": "🐢", "near": ["slowly"]},
+        {"w": "beautiful", "ipa": "ˈbjuːtɪfl", "pos": "adj", "uz": "chiroyli", "ex": "What a *beautiful* flower!", "exUz": "Qanday chiroyli gul!", "pic": "🦋"},
+        {"w": "right", "ipa": "raɪt", "pos": "adj", "uz": "to‘g‘ri, o‘ng", "ex": "Your answer is *right*.", "exUz": "Javobing to‘g‘ri.", "pic": "✅"},
+        {"w": "left", "ipa": "left", "pos": "adj", "uz": "chap", "ex": "This is my *left* hand.", "exUz": "Bu mening chap qo‘lim.", "pic": "⬅️"},
+        {"w": "wrong", "ipa": "rɒŋ", "pos": "adj", "uz": "noto‘g‘ri", "ex": "This answer is *wrong*.", "exUz": "Bu javob noto‘g‘ri.", "pic": "❌"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "very", "ipa": "ˈveri", "pos": "adv", "uz": "juda", "ex": "This book is *very* good.", "exUz": "Bu kitob juda yaxshi."},
+        {"w": "here", "ipa": "hɪə", "pos": "adv", "uz": "bu yerda", "ex": "Come *here*, please.", "exUz": "Iltimos, bu yerga kel.", "pic": "📍"},
+        {"w": "there", "ipa": "ðeə", "pos": "adv", "uz": "u yerda", "ex": "The bus is *there*.", "exUz": "Avtobus u yerda.", "pic": "👉"},
+        {"w": "also", "ipa": "ˈɔːlsəʊ", "pos": "adv", "uz": "ham, shuningdek", "ex": "I *also* like apples.", "exUz": "Menga ham olma yoqadi.", "near": ["besides", "furthermore", "in addition", "moreover", "too"]},
+        {"w": "round", "ipa": "raʊnd", "pos": "adj", "uz": "yumaloq", "ex": "The ball is *round*.", "exUz": "Koptok yumaloq.", "pic": "🔵", "near": ["circle"]},
+        {"w": "funny", "ipa": "ˈfʌni", "pos": "adj", "uz": "kulgili", "ex": "This film is very *funny*.", "exUz": "Bu film juda kulgili.", "pic": "🤡"}
+      ],
+      "story": [["The box is not black now.", "Quti endi qora emas."], ["It is red, blue and green!", "U qizil, ko‘k va yashil!"], ["What color is next?", "Keyingi rang qaysi?"]] }
+  ]
+}

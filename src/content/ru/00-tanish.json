@@ -1,0 +1,90 @@
+{
+  "id": "tanish",
+  "level": "A1",
+  "order": 0,
+  "title": "Sen allaqachon bilasan!",
+  "pic": "🌟",
+  "kind": "starter",
+  "lessons": [
+    {
+      "words": [
+        {"w": "маши́на", "ipa": "mɐˈʂɨnə", "pos": "n", "uz": "mashina", "ex": "Э́то моя́ *маши́на*.", "exUz": "Bu mening mashinam.", "pic": "🚗", "hook": "Mashina ruschada ham mashina. Bip-bip!", "g": "f", "pl": "маши́ны"},
+        {"w": "торт", "ipa": "tort", "pos": "n", "uz": "tort", "ex": "Э́то мой *торт*.", "exUz": "Bu mening tortim.", "pic": "🎂", "hook": "Tort hamma tilda shirin.", "g": "m", "pl": "то́рты"},
+        {"w": "авто́бус", "ipa": "ɐfˈtobʊs", "pos": "n", "uz": "avtobus", "ex": "Вот наш *авто́бус*.", "exUz": "Mana bizning avtobusimiz.", "pic": "🚌", "hook": "Avtobus: urg‘u “to”ga tushadi — avtOOObus!", "g": "m", "pl": "авто́бусы"},
+        {"w": "цирк", "ipa": "t͡sɨrk", "pos": "n", "uz": "sirk", "ex": "Вот э́то *цирк*!", "exUz": "Mana bu sirk ekan!", "pic": "🎪", "hook": "Sirk boshiga “ts” qo‘ndi: ts-s-sirk.", "g": "m", "pl": "ци́рки"},
+        {"w": "велосипе́д", "ipa": "vʲɪləsʲɪˈpʲet", "pos": "n", "uz": "velosiped", "ex": "У меня́ *велосипе́д*.", "exUz": "Menda velosiped bor.", "pic": "🚲", "hook": "Velosiped: ikki g‘ildirak, ikki tilda bitta nom.", "g": "m", "pl": "велосипе́ды"},
+        {"w": "футбо́л", "ipa": "fʊdˈbol", "pos": "n", "uz": "futbol", "ex": "Э́то мой *футбо́л*!", "exUz": "Bu mening futbolim!", "pic": "⚽", "hook": "Futbol — gol! Urg‘u ham “bol”da.", "g": "m"}
+      ],
+      "story": [
+        ["Вот маши́на.", "Mana mashina."],
+        ["В маши́не торт!", "Mashinada tort!"],
+        ["Э́то мой торт?", "Bu mening tortimmi?"],
+        ["Нет! Торт не мой. А чей?", "Yo‘q! Tort meniki emas. Unda kimniki?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "телефо́н", "ipa": "tʲɪlʲɪˈfon", "pos": "n", "uz": "telefon", "ex": "У меня́ *телефо́н*.", "exUz": "Menda telefon bor.", "pic": "📱", "hook": "Telefon jiringlaydi: “fOOOn!” Urg‘u oxirida.", "g": "m", "pl": "телефо́ны"},
+        {"w": "компью́тер", "ipa": "kɐmˈpʲjʉtɨr", "pos": "n", "uz": "kompyuter", "ex": "Э́то мой *компью́тер*.", "exUz": "Bu mening kompyuterim.", "pic": "💻", "hook": "Kompyuter: “pyu” deb otadi.", "g": "m", "pl": "компью́теры"},
+        {"w": "ро́бот", "ipa": "ˈrobət", "pos": "n", "uz": "robot", "ex": "Вот мой *ро́бот*.", "exUz": "Mana mening robotim.", "pic": "🤖", "hook": "Robot: birinchi “o” kuchli, ikkinchisi “a”ga o‘xshaydi.", "g": "m", "pl": "ро́боты"},
+        {"w": "такси́", "ipa": "tɐkˈsʲi", "pos": "n", "uz": "taksi", "ex": "Вот моё *такси́*.", "exUz": "Mana mening taksim.", "pic": "🚕", "hook": "Taksi: oxirgi “i” cho‘ziladi — taksI-I!", "g": "n"},
+        {"w": "метро́", "ipa": "mʲɪˈtro", "pos": "n", "uz": "metro", "ex": "Э́то на́ше *метро́*.", "exUz": "Bu bizning metromiz.", "pic": "🚇", "hook": "Metro yer ostida: “metrOOO” deb aks-sado beradi.", "g": "n"},
+        {"w": "пи́цца", "ipa": "ˈpʲit͡sːə", "pos": "n", "uz": "pitsa", "ex": "Э́то моя́ *пи́цца*.", "exUz": "Bu mening pitsam.", "pic": "🍕", "hook": "Pitsa: ikkita ц — ikki bo‘lak pitsa.", "g": "f", "pl": "пи́ццы"}
+      ],
+      "story": [
+        ["Телефо́н! Э́то ро́бот.", "Telefon! Bu robot."],
+        ["Ро́бот в такси́.", "Robot taksida."],
+        ["У меня́ твой торт!", "Torting menda!"],
+        ["Где ты, ро́бот? В метро́?", "Qayerdasan, robot? Metrodami?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "бана́н", "ipa": "bɐˈnan", "pos": "n", "uz": "banan", "ex": "Э́то мой *бана́н*.", "exUz": "Bu mening bananim.", "pic": "🍌", "hook": "Banan bir xil, faqat urg‘u oxirida: banAn.", "g": "m", "pl": "бана́ны"},
+        {"w": "лимо́н", "ipa": "lʲɪˈmon", "pos": "n", "uz": "limon", "ex": "Э́то твой *лимо́н*?", "exUz": "Bu sening limoningmi?", "pic": "🍋", "hook": "Limon: “limO-O-On” — nordon!", "g": "m", "pl": "лимо́ны"},
+        {"w": "шокола́д", "ipa": "ʂəkɐˈlat", "pos": "n", "uz": "shokolad", "ex": "У меня́ *шокола́д*.", "exUz": "Menda shokolad bor.", "pic": "🍫", "hook": "Shokolad oxiridagi “d” erib, “t” bo‘lib eshitiladi.", "g": "m"},
+        {"w": "конфе́та", "ipa": "kɐnˈfʲetə", "pos": "n", "uz": "konfet", "ex": "Э́то моя́ *конфе́та*.", "exUz": "Bu mening konfetim.", "pic": "🍬", "hook": "Konfetga “a” qo‘shildi: konfet-a!", "g": "f", "pl": "конфе́ты"},
+        {"w": "сала́т", "ipa": "sɐˈlat", "pos": "n", "uz": "salat", "ex": "Э́то наш *сала́т*.", "exUz": "Bu bizning salatimiz.", "pic": "🥗", "hook": "Salat — salatning o‘zi, qars-qurs.", "g": "m", "pl": "сала́ты"},
+        {"w": "суп", "ipa": "sup", "pos": "n", "uz": "sho‘rva", "ex": "Вот твой *суп*.", "exUz": "Mana sening sho‘rvang.", "pic": "🍲", "hook": "Sup-p: qoshiq bilan “sup-sup” ichamiz.", "g": "m", "pl": "супы́"}
+      ],
+      "story": [
+        ["Ро́бот в такси́. Он не оди́н!", "Robot taksida. U yolg‘iz emas!"],
+        ["Вот суп, сала́т и лимо́н.", "Mana sho‘rva, salat va limon."],
+        ["А где торт?", "Tort-chi, qani?"],
+        ["Торт и конфе́та в ци́рке!", "Tort va konfet sirkda!"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "рестора́н", "ipa": "rʲɪstɐˈran", "pos": "n", "uz": "restoran", "ex": "Э́то наш *рестора́н*.", "exUz": "Bu bizning restoranimiz.", "pic": "🍽️", "hook": "Restoran: hamma harfi tanish.", "g": "m", "pl": "рестора́ны"},
+        {"w": "парк", "ipa": "park", "pos": "n", "uz": "park", "ex": "Э́то наш *парк*.", "exUz": "Bu bizning parkimiz.", "pic": "🏞️", "hook": "Park — park. Yugur-yugur!", "g": "m", "pl": "па́рки"},
+        {"w": "кино́", "ipa": "kʲɪˈno", "pos": "n", "uz": "kino", "syn": ["фильм"], "ex": "Вот э́то *кино́*!", "exUz": "Mana bu kino!", "pic": "🎬", "hook": "Kino: oxiri cho‘ziladi — kinO!", "g": "n"},
+        {"w": "теа́тр", "ipa": "tʲɪˈatr", "pos": "n", "uz": "teatr", "ex": "Вот наш *теа́тр*.", "exUz": "Mana bizning teatrimiz.", "pic": "🎭", "hook": "Teatr: parda ochildi — te-Atr!", "g": "m", "pl": "теа́тры"},
+        {"w": "гита́ра", "ipa": "ɡʲɪˈtarə", "pos": "n", "uz": "gitara", "ex": "Э́то моя́ *гита́ра*.", "exUz": "Bu mening gitaram.", "pic": "🎸", "hook": "Gitara: ta-ra-ram, gi-tA-ra.", "g": "f", "pl": "гита́ры"},
+        {"w": "ра́дио", "ipa": "ˈradʲɪo", "pos": "n", "uz": "radio", "ex": "У меня́ *ра́дио*.", "exUz": "Menda radio bor.", "pic": "📻", "hook": "Radio: “rA-dio” — birinchi bo‘g‘in baland.", "g": "n"}
+      ],
+      "story": [
+        ["Вот цирк! Но торт не в ци́рке.", "Mana sirk! Lekin tort sirkda emas."],
+        ["А гита́ра здесь. Чья она́?", "Gitara esa shu yerda. U kimniki?"],
+        ["На гита́ре лимо́н и конфе́та.", "Gitara ustida limon va konfet bor."],
+        ["А торт? То́рта нет! Кто здесь был?", "Tort-chi? Tort yo‘q! Bu yerda kim bo‘lgan?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "фо́то", "ipa": "ˈfotə", "pos": "n", "uz": "surat", "ex": "Э́то моё *фо́то*.", "exUz": "Bu mening suratim.", "pic": "🖼️", "hook": "Foto: chiq! Kulib tur.", "g": "n"},
+        {"w": "до́ктор", "ipa": "ˈdoktər", "pos": "n", "uz": "shifokor", "syn": ["врач"], "ex": "Он наш *до́ктор*.", "exUz": "U bizning shifokorimiz.", "pic": "🧑‍⚕️", "hook": "Doktor: “dOk-tar”. Ikkinchi “o” “a”ga o‘xshab ketdi.", "g": "m", "pl": "доктора́"},
+        {"w": "раке́та", "ipa": "rɐˈkʲetə", "pos": "n", "uz": "raketa", "ex": "Э́то моя́ *раке́та*.", "exUz": "Bu mening raketam.", "pic": "🚀", "hook": "Raketa: uch, ikki, bir — ra-kE-ta!", "g": "f", "pl": "раке́ты"},
+        {"w": "трамва́й", "ipa": "trɐmˈvaj", "pos": "n", "uz": "tramvay", "ex": "Вот наш *трамва́й*.", "exUz": "Mana bizning tramvayimiz.", "pic": "🚋", "hook": "Tramvay oxiridagi й — qisqa “y”.", "g": "m", "pl": "трамва́и"},
+        {"w": "дива́н", "ipa": "dʲɪˈvan", "pos": "n", "uz": "divan", "ex": "Э́то мой *дива́н*.", "exUz": "Bu mening divanim.", "pic": "🛋️", "hook": "Divan: yotib ol — divA-A-An.", "g": "m", "pl": "дива́ны"},
+        {"w": "ла́мпа", "ipa": "ˈlampə", "pos": "n", "uz": "lampa", "ex": "У меня́ *ла́мпа*.", "exUz": "Menda lampa bor.", "pic": "💡", "hook": "Lampa yondi: lAm-pa!", "g": "f", "pl": "ла́мпы"}
+      ],
+      "story": [
+        ["До́ктор в раке́те!", "Shifokor raketada!"],
+        ["Здесь ла́мпа, дива́н и ра́дио.", "Bu yerda lampa, divan va radio bor."],
+        ["И наш торт!", "Va bizning tortimiz!"],
+        ["До́ктор, э́то твой торт? Нет, э́то торт для тебя́!", "Doktor, bu sening tortingmi? Yo‘q, bu tort sen uchun!"]
+      ]
+    }
+  ]
+}

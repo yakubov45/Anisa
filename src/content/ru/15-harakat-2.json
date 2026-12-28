@@ -1,0 +1,55 @@
+{
+  "id": "harakat-2",
+  "level": "A2",
+  "order": 15,
+  "title": "Yana harakatlar",
+  "pic": "⚙️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "плати́ть", "ipa": "pɫɐˈtʲitʲ", "pos": "v", "uz": "to‘lamoq", "ex": "Мо́жно *плати́ть* ка́ртой?", "exUz": "Karta bilan to‘lasa bo‘ladimi?", "pic": "💳💵", "pair": "заплати́ть", "act": "Tanga sanagandek qil"},
+        {"w": "брать", "ipa": "bratʲ", "pos": "v", "uz": "olmoq", "ex": "Мо́жно *брать* э́ту кни́гу?", "exUz": "Bu kitobni olsa bo‘ladimi?", "pic": "✊", "pair": "взять", "act": "Biror narsani qo‘lingga ol"},
+        {"w": "класть", "ipa": "kɫastʲ", "pos": "v", "uz": "(yotqizib) qo‘ymoq", "ex": "Куда́ *класть* ключи́?", "exUz": "Kalitlarni qayerga qo‘yay?", "pair": "положи́ть", "act": "Biror narsani stolga qo‘y"},
+        {"w": "открыва́ть", "ipa": "ɐtkrɨˈvatʲ", "pos": "v", "uz": "ochmoq", "ex": "Нельзя́ *открыва́ть* э́ту дверь!", "exUz": "Bu eshikni ochish mumkin emas!", "pic": "📂", "pair": "откры́ть", "act": "Qo‘llaringni eshikdek och"},
+        {"w": "закрыва́ть", "ipa": "zəkrɨˈvatʲ", "pos": "v", "uz": "yopmoq", "ex": "На́до *закрыва́ть* окно́.", "exUz": "Derazani yopib qo‘yish kerak.", "pic": "📕", "pair": "закры́ть", "act": "Kaftlaringni yop"},
+        {"w": "начина́ть", "ipa": "nətɕɪˈnatʲ", "pos": "v", "uz": "boshlamoq", "ex": "Мо́жно *начина́ть* игру́?", "exUz": "O‘yinni boshlasak bo‘ladimi?", "pic": "🏁", "pair": "нача́ть"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "зака́нчивать", "ipa": "zɐˈkantɕɪvətʲ", "pos": "v", "uz": "tugatmoq", "ex": "Пора́ *зака́нчивать* игру́.", "exUz": "O‘yinni tugatish vaqti keldi.", "pic": "🔚", "pair": "зако́нчить"},
+        {"w": "иска́ть", "ipa": "ɪsˈkatʲ", "pos": "v", "uz": "qidirmoq", "ex": "Мы бу́дем *иска́ть* твой ключ.", "exUz": "Biz kalitingni qidiramiz.", "pic": "🔍", "pair": "найти́", "act": "Xonadan qizil narsa qidir"},
+        {"w": "находи́ть", "ipa": "nəxɐˈdʲitʲ", "pos": "v", "uz": "topmoq", "ex": "Я люблю́ *находи́ть* ста́рые кни́ги.", "exUz": "Men eski kitoblarni topishni yaxshi ko‘raman.", "pair": "найти́"},
+        {"w": "по́мнить", "ipa": "ˈpomnʲɪtʲ", "pos": "v", "uz": "eslamoq, yodda tutmoq", "ex": "Я бу́ду *по́мнить* э́тот день.", "exUz": "Men bu kunni eslab yuraman.", "pic": "🧠", "pair": "вспо́мнить"},
+        {"w": "забыва́ть", "ipa": "zəbɨˈvatʲ", "pos": "v", "uz": "unutmoq", "ex": "Нельзя́ *забыва́ть* друзе́й.", "exUz": "Do‘stlarni unutish mumkin emas.", "pair": "забы́ть"},
+        {"w": "встреча́ть", "ipa": "fstrʲɪˈtɕatʲ", "pos": "v", "uz": "kutib olmoq, uchratmoq", "ex": "Мы бу́дем *встреча́ть* ба́бушку.", "exUz": "Biz buvimizni kutib olamiz.", "pic": "🤗", "pair": "встре́тить"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "звони́ть", "ipa": "zvɐˈnʲitʲ", "pos": "v", "uz": "qo‘ng‘iroq qilmoq", "ex": "Я бу́ду *звони́ть* ма́ме.", "exUz": "Men oyimga qo‘ng‘iroq qilaman.", "pic": "📞", "pair": "позвони́ть", "act": "Qo‘lingni telefon qilib tut"},
+        {"w": "объясня́ть", "ipa": "ɐbjɪsˈnʲatʲ", "pos": "v", "uz": "tushuntirmoq", "ex": "Он лю́бит *объясня́ть* уро́к.", "exUz": "U darsni tushuntirishni yaxshi ko‘radi.", "pic": "🧑‍🏫", "pair": "объясни́ть"},
+        {"w": "расска́зывать", "ipa": "rɐsːˈkazɨvətʲ", "pos": "v", "uz": "hikoya qilib bermoq", "ex": "Ба́бушка лю́бит *расска́зывать* ска́зки.", "exUz": "Buvim ertak aytib berishni yaxshi ko‘radi.", "pic": "📚", "pair": "рассказа́ть"},
+        {"w": "пока́зывать", "ipa": "pɐˈkazɨvətʲ", "pos": "v", "uz": "ko‘rsatmoq", "ex": "Я бу́ду *пока́зывать* фо́то.", "exUz": "Men suratlarni ko‘rsataman.", "pic": "🫴", "pair": "показа́ть", "act": "Burningni ko‘rsat"},
+        {"w": "гото́вить", "ipa": "ɡɐˈtovʲɪtʲ", "pos": "v", "uz": "tayyorlamoq, pishirmoq", "ex": "Па́па лю́бит *гото́вить* плов.", "exUz": "Dadam osh pishirishni yaxshi ko‘radi.", "pic": "🍳", "pair": "пригото́вить", "act": "Qozon kavlagandek qil"},
+        {"w": "мыть", "ipa": "mɨtʲ", "pos": "v", "uz": "yuvmoq", "ex": "На́до *мыть* ру́ки.", "exUz": "Qo‘lni yuvish kerak.", "pic": "🧼", "pair": "помы́ть", "act": "Qo‘l yuvgandek qil"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "убира́ть", "ipa": "ʊbʲɪˈratʲ", "pos": "v", "uz": "yig‘ishtirmoq, tozalamoq", "ex": "На́до *убира́ть* ко́мнату.", "exUz": "Xonani yig‘ishtirish kerak.", "pic": "🧹", "pair": "убра́ть", "act": "Supurgandek qil"},
+        {"w": "отдыха́ть", "ipa": "ɐdːɨˈxatʲ", "pos": "v", "uz": "dam olmoq", "ex": "Мы лю́бим *отдыха́ть* на мо́ре.", "exUz": "Biz dengizda dam olishni yaxshi ko‘ramiz.", "pic": "🏖️", "pair": "отдохну́ть", "act": "3 marta chuqur nafas ol"},
+        {"w": "реша́ть", "ipa": "rʲɪˈʂatʲ", "pos": "v", "uz": "yechmoq, hal qilmoq", "ex": "Я люблю́ *реша́ть* зада́чи.", "exUz": "Men masala yechishni yaxshi ko‘raman.", "pic": "🧩", "pair": "реши́ть"},
+        {"w": "выбира́ть", "ipa": "vɨbʲɪˈratʲ", "pos": "v", "uz": "tanlamoq", "ex": "Тру́дно *выбира́ть* пода́рок.", "exUz": "Sovg‘a tanlash qiyin.", "pair": "вы́брать"},
+        {"w": "чу́вствовать", "ipa": "ˈtɕustvəvətʲ", "pos": "v", "uz": "his qilmoq", "ex": "Я хочу́ *чу́вствовать* ве́тер.", "exUz": "Men shamolni his qilmoqchiman.", "pair": "почу́вствовать"},
+        {"w": "боле́ть", "ipa": "bɐˈlʲetʲ", "pos": "v", "uz": "kasal bo‘lmoq, og‘rimoq", "ex": "Я не хочу́ *боле́ть*.", "exUz": "Men kasal bo‘lishni xohlamayman.", "pic": "🤒", "pair": "заболе́ть"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "лета́ть", "ipa": "lʲɪˈtatʲ", "pos": "v", "uz": "uchmoq", "ex": "Я хочу́ *лета́ть* высоко́.", "exUz": "Men baland uchmoqchiman.", "pic": "🕊️", "pair": "полете́ть", "act": "Qanot qoqqandek qil"},
+        {"w": "смея́ться", "ipa": "smʲɪˈjatsːə", "pos": "v", "uz": "kulmoq", "ex": "Мы лю́бим *смея́ться* вме́сте.", "exUz": "Biz birga kulishni yaxshi ko‘ramiz.", "pic": "😂", "pair": "засмея́ться", "act": "“Ha-ha-ha” deb kul"},
+        {"w": "пла́кать", "ipa": "ˈpɫakətʲ", "pos": "v", "uz": "yig‘lamoq", "ex": "Не на́до *пла́кать*!", "exUz": "Yig‘lama!", "pic": "😭", "pair": "запла́кать", "act": "Yig‘lagandek qil"},
+        {"w": "носи́ть", "ipa": "nɐˈsʲitʲ", "pos": "v", "uz": "kiyib yurmoq, tashimoq", "ex": "Он лю́бит *носи́ть* ша́пку.", "exUz": "U shapka kiyib yurishni yaxshi ko‘radi.", "pic": "🧳", "pair": "понести́"},
+        {"w": "стро́ить", "ipa": "ˈstroɪtʲ", "pos": "v", "uz": "qurmoq", "ex": "Де́ти лю́бят *стро́ить* дом.", "exUz": "Bolalar uy qurishni yaxshi ko‘radi.", "pic": "🏗️", "pair": "постро́ить", "act": "Kubik tergandek qil"},
+        {"w": "ходи́ть", "ipa": "xɐˈdʲitʲ", "pos": "v", "uz": "(har doim) borib turmoq", "ex": "Я люблю́ *ходи́ть* в шко́лу.", "exUz": "Men maktabga borib yurishni yaxshi ko‘raman.", "pic": "👣", "pair": "сходи́ть"}
+      ],
+      "story": [["Мо́мик открыва́ет дверь.", "Momiq eshikni ochadi."], ["Там кто́-то лю́бит смея́ться.", "U yerda kimdir kulishni yaxshi ko‘radi."], ["Кто э́то? На́до иска́ть!", "Kim bu? Qidirish kerak!"]] }
+  ]
+}

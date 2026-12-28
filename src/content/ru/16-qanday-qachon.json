@@ -1,0 +1,45 @@
+{
+  "id": "qanday-qachon",
+  "level": "A2",
+  "order": 16,
+  "title": "Qachon, qayerda, qanday",
+  "pic": "🧭",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "всегда́", "ipa": "fsʲɪɡˈda", "pos": "adv", "uz": "doim", "ex": "Он *всегда́* говори́т «спаси́бо».", "exUz": "U doim “rahmat” deydi."},
+        {"w": "иногда́", "ipa": "ɪnɐɡˈda", "pos": "adv", "uz": "ba’zan", "ex": "*Иногда́* я пью ко́фе.", "exUz": "Ba’zan men qahva ichaman."},
+        {"w": "никогда́", "ipa": "nʲɪkɐɡˈda", "pos": "adv", "uz": "hech qachon", "ex": "Я *никогда́* не пью ко́фе.", "exUz": "Men hech qachon qahva ichmayman."},
+        {"w": "ча́сто", "ipa": "ˈtɕastə", "pos": "adv", "uz": "tez-tez", "ex": "Мы *ча́сто* игра́ем здесь.", "exUz": "Biz bu yerda tez-tez o‘ynaymiz.", "pic": "🔁"},
+        {"w": "ре́дко", "ipa": "ˈrʲetkə", "pos": "adv", "uz": "kamdan-kam", "ex": "Я *ре́дко* пью чай.", "exUz": "Men choyni kam ichaman."},
+        {"w": "ско́ро", "ipa": "ˈskorə", "pos": "adv", "uz": "tez orada", "ex": "*Ско́ро* бу́дет весна́.", "exUz": "Tez orada bahor keladi.", "pic": "🔜"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "уже́", "ipa": "ʊˈʐɛ", "pos": "adv", "uz": "allaqachon", "ex": "Я *уже́* до́ма.", "exUz": "Men allaqachon uydaman."},
+        {"w": "ра́но", "ipa": "ˈranə", "pos": "adv", "uz": "erta (barvaqt)", "ex": "Сейча́с ещё о́чень *ра́но*.", "exUz": "Hozir hali juda erta.", "pic": "🐓"},
+        {"w": "по́здно", "ipa": "ˈpoznə", "pos": "adv", "uz": "kech", "ex": "Уже́ *по́здно*, на́до спать.", "exUz": "Kech bo‘ldi, uxlash kerak."},
+        {"w": "бы́стро", "ipa": "ˈbɨstrə", "pos": "adv", "uz": "tezda", "ex": "Он о́чень *бы́стро* чита́ет.", "exUz": "U juda tez o‘qiydi.", "pic": "⚡"},
+        {"w": "ме́дленно", "ipa": "ˈmʲedlʲɪnːə", "pos": "adv", "uz": "sekinlik bilan", "ex": "Говори́ *ме́дленно*, пожа́луйста.", "exUz": "Sekin gapir, iltimos.", "pic": "🐌"},
+        {"w": "мо́жно", "ipa": "ˈmoʐnə", "pos": "adv", "uz": "mumkin", "ex": "Здесь *мо́жно* игра́ть?", "exUz": "Bu yerda o‘ynasa bo‘ladimi?", "pic": "✅"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "нельзя́", "ipa": "nʲɪlʲˈzʲa", "pos": "adv", "uz": "mumkin emas", "ex": "Здесь *нельзя́* пла́вать!", "exUz": "Bu yerda suzish mumkin emas!", "pic": "🚫"},
+        {"w": "на́до", "ipa": "ˈnadə", "pos": "adv", "uz": "kerak, zarur", "ex": "Мне *на́до* домо́й.", "exUz": "Men uyga ketishim kerak.", "pic": "❗"},
+        {"w": "спра́ва", "ipa": "ˈspravə", "pos": "adv", "uz": "o‘ngda", "ex": "Наш дом *спра́ва*.", "exUz": "Uyimiz o‘ngda.", "pic": "➡️"},
+        {"w": "сле́ва", "ipa": "ˈslʲevə", "pos": "adv", "uz": "chapda", "ex": "Шко́ла *сле́ва* от па́рка.", "exUz": "Maktab parkning chap tomonida.", "pic": "⬅️"},
+        {"w": "далеко́", "ipa": "dəlʲɪˈko", "pos": "adv", "uz": "uzoqda", "ex": "Мой дом о́чень *далеко́*.", "exUz": "Uyim juda uzoqda."},
+        {"w": "бли́зко", "ipa": "ˈblʲiskə", "pos": "adv", "uz": "yaqinda (masofa)", "ex": "Шко́ла совсе́м *бли́зко*.", "exUz": "Maktab juda yaqin."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "до́ма", "ipa": "ˈdomə", "pos": "adv", "uz": "uyda", "ex": "Сего́дня мы все *до́ма*.", "exUz": "Bugun hammamiz uydamiz."},
+        {"w": "домо́й", "ipa": "dɐˈmoj", "pos": "adv", "uz": "uyga", "ex": "Пора́ идти́ *домо́й*.", "exUz": "Uyga ketish vaqti bo‘ldi.", "pic": "🏡"},
+        {"w": "ка́ждый", "ipa": "ˈkaʐdɨj", "pos": "pron", "uz": "har bir", "ex": "Я чита́ю *ка́ждый* день.", "exUz": "Men har kuni o‘qiyman."},
+        {"w": "друго́й", "ipa": "drʊˈɡoj", "pos": "adj", "uz": "boshqa", "ex": "Э́то *друго́й* дом.", "exUz": "Bu boshqa uy."},
+        {"w": "тако́й же", "ipa": "tɐˈkoj ʐɛ", "pos": "phr", "uz": "xuddi shunday", "ex": "У меня́ *тако́й же* мяч.", "exUz": "Menda ham xuddi shunday koptok bor.", "pic": "👯"}
+      ],
+      "story": [["Мы всегда́ слу́шаем ра́дио вме́сте.", "Biz radioni doim birga tinglaymiz."], ["Уже́ по́здно, но свет ещё есть.", "Kech bo‘ldi, lekin chiroq hali yoniq."], ["Ста́нция совсе́м бли́зко!", "Stansiya juda yaqin!"]] }
+  ]
+}

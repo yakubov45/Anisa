@@ -1,0 +1,124 @@
+{
+  "id": "oila",
+  "level": "A1",
+  "order": 2,
+  "title": "Oila va odamlar",
+  "pic": "👨‍👩‍👧‍👦",
+  "kind": "words",
+  "lessons": [
+    {
+      "rule": "he-she-it",
+      "words": [
+        {"w": "family", "ipa": "ˈfæməli", "pos": "n", "uz": "oila", "ex": "This is my *family*.", "exUz": "Bu mening oilam.", "pic": "👨‍👩‍👧‍👦", "hook": "Familiyang bir xil odamlar — family!"},
+        {"w": "mother", "ipa": "ˈmʌðə", "pos": "n", "uz": "ona", "syn": ["mum", "mom"], "ex": "My *mother* is a doctor.", "exUz": "Mening onam shifokor.", "pic": "👩", "hook": "Mother: th — til uchi tish orasida, mayin “z”ga o‘xshaydi."},
+        {"w": "father", "ipa": "ˈfɑːðə", "pos": "n", "uz": "ota", "syn": ["dad"], "ex": "My *father* is in the taxi.", "exUz": "Otam taksida.", "pic": "👨", "hook": "Father: “fa-a-za” — ota keng quchoq ochadi."},
+        {"w": "sister", "ipa": "ˈsɪstə", "pos": "n", "uz": "opa, singil", "ex": "My *sister* is Laylo.", "exUz": "Mening singlim Laylo.", "pic": "👧", "hook": "Sister: ikki opa-singil “sis-sis” deb pichirlashadi."},
+        {"w": "brother", "ipa": "ˈbrʌðə", "pos": "n", "uz": "aka, uka", "ex": "My *brother* has a robot.", "exUz": "Mening akamda robot bor.", "pic": "👦", "hook": "Brother: “bra-za” — birodarga o‘xshaydi!"},
+        {"w": "baby", "ipa": "ˈbeɪbi", "pos": "n", "uz": "chaqaloq", "ex": "The *baby* is great.", "exUz": "Chaqaloq juda zo‘r.", "pic": "👶", "hook": "“Beybi” — chaqaloqning o‘zi shunday deydi: be-be."}
+      ],
+      "story": [
+        ["This is Anna’s family.", "Bu Annaning oilasi."],
+        ["She has a mother, a father and a brother.", "Uning onasi, otasi va akasi bor."],
+        ["The brother has a rocket!", "Akasining raketasi bor!"],
+        ["But who is in the rocket? It is the baby!", "Lekin raketada kim? Chaqaloq-ku!"]
+      ]
+    },
+    {
+      "rule": "a-an",
+      "words": [
+        {"w": "grandmother", "ipa": "ˈɡrænmʌðə", "pos": "n", "uz": "buvi", "syn": ["grandma"], "ex": "My *grandmother* is nice.", "exUz": "Buvim yoqimli inson.", "pic": "👵", "hook": "Grand — ulug‘, mother — ona. Ulug‘ ona!"},
+        {"w": "grandfather", "ipa": "ˈɡrænfɑːðə", "pos": "n", "uz": "bobo, buva", "syn": ["grandpa"], "ex": "My *grandfather* has a guitar.", "exUz": "Bobomning gitarasi bor.", "pic": "👴", "hook": "Grand + father: ulug‘ ota."},
+        {"w": "aunt", "ipa": "ɑːnt", "pos": "n", "uz": "xola, amma", "syn": ["auntie"], "ex": "She is my *aunt*.", "exUz": "U mening xolam.", "scene": "Onangning singlisi keldi. U senga kim bo‘ladi?", "hook": "“Aant”: xola ham, amma ham bitta so‘z."},
+        {"w": "uncle", "ipa": "ˈʌŋkl", "pos": "n", "uz": "amaki, tog‘a", "ex": "He is my *uncle*.", "exUz": "U mening amakim.", "scene": "Otangning akasi keldi. U senga kim bo‘ladi?", "hook": "“Ankl”: amaki ham, tog‘a ham bitta so‘z."},
+        {"w": "cousin", "ipa": "ˈkʌzn", "pos": "n", "uz": "amakivachcha, xolavachcha", "ex": "My *cousin* is from Samarkand.", "exUz": "Amakivachcham Samarqanddan.", "scene": "Xolangning bolasi keldi. U senga kim bo‘ladi?", "hook": "“Kazn”: kuzgacha birga o‘ynaydigan jiyan.", "check": "Inglizcha cousin hamma amaki, tog‘a, xola, ammavachchani bildiradi. Bitta so‘z bilan berish mumkinmi?"},
+        {"w": "parents", "ipa": "ˈpeərənts", "pos": "n", "uz": "ota-ona", "ex": "My *parents* are here.", "exUz": "Ota-onam shu yerda.", "pic": "👫", "hook": "Parents doim ikkita: oxirida -s bor."}
+      ],
+      "story": [
+        ["“Baby! Where are you?” the mother says.", "“Chaqaloq! Qayerdasan?” — deydi ona."],
+        ["The parents are in the park. The grandmother is there too.", "Ota-ona parkda. Buvi ham o‘sha yerda."],
+        ["The uncle has a phone. “Hello, baby!”", "Amakida telefon bor. “Salom, chaqaloq!”"],
+        ["“Hello,” the robot says. “The baby is fine. We are on the Moon!”", "“Salom, — deydi robot. — Chaqaloq yaxshi. Biz Oydamiz!”"]
+      ]
+    },
+    {
+      "rule": "kop-s",
+      "words": [
+        {"w": "son", "ipa": "sʌn", "pos": "n", "uz": "o‘g‘il", "ex": "Ali is my *son*.", "exUz": "Ali mening o‘g‘lim.", "scene": "Dadaning bolasi bor. U o‘g‘il bola. Dada uni kim deydi?", "hook": "“San”: sun (quyosh) bilan bir xil o‘qiladi. O‘g‘lim — quyoshim!"},
+        {"w": "daughter", "ipa": "ˈdɔːtə", "pos": "n", "uz": "qiz (farzand)", "ex": "Laylo is my *daughter*.", "exUz": "Laylo mening qizim.", "scene": "Oyining bolasi bor. U qiz bola. Oyi uni kim deydi?", "hook": "“Doota”: gh o‘qilmaydi, qizaloq uxlab yotgandek jim."},
+        {"w": "child", "ipa": "tʃaɪld", "pos": "n", "uz": "bola", "syn": ["kid"], "ex": "The *child* is in the park.", "exUz": "Bola parkda.", "pic": "🧒", "hook": "“Chayld”: choy ichmaydigan, sut ichadigan odamcha.", "pl": "children"},
+        {"w": "boy", "ipa": "bɔɪ", "pos": "n", "uz": "o‘g‘il bola", "ex": "The *boy* has a football.", "exUz": "O‘g‘il bolada futbol to‘pi bor.", "pic": "🙋‍♂️", "hook": "“Boy!” — boyo‘g‘li ham o‘g‘il bolani shunday chaqiradi."},
+        {"w": "girl", "ipa": "ɡɜːl", "pos": "n", "uz": "qiz bola", "ex": "The *girl* has a camera.", "exUz": "Qiz bolada kamera bor.", "pic": "🙋‍♀️", "hook": "“Gyol”: gul kabi qiz."},
+        {"w": "twins", "ipa": "twɪnz", "pos": "n", "uz": "egizaklar", "ex": "The *twins* are my friends.", "exUz": "Egizaklar mening do‘stlarim.", "pic": "👯", "hook": "Two — ikki, twins — ikki kishi. Ikkalasi tw bilan boshlanadi."}
+      ],
+      "story": [
+        ["The baby has two friends on the Moon.", "Chaqaloqning Oyda ikkita do‘sti bor."],
+        ["They are twins: a boy and a girl.", "Ular egizaklar: o‘g‘il bola va qiz bola."],
+        ["“We know Momiq!” the twins say.", "“Biz Momiqni bilamiz!” — deydi egizaklar."],
+        ["“He is our...” Oh no! The phone is off again!", "“U bizning...” Voy! Telefon yana o‘chib qoldi!"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "man", "ipa": "mæn", "pos": "n", "uz": "erkak", "ex": "The *man* is my uncle.", "exUz": "Bu erkak mening amakim.", "pic": "🧔", "hook": "“Men” — men katta bo‘lsam, man bo‘laman.", "pl": "men"},
+        {"w": "woman", "ipa": "ˈwʊmən", "pos": "n", "uz": "ayol", "ex": "The *woman* is my aunt.", "exUz": "Bu ayol mening xolam.", "pic": "💃", "hook": "Wo + man: “vu-men”.", "pl": "women"},
+        {"w": "husband", "ipa": "ˈhʌzbənd", "pos": "n", "uz": "er", "ex": "He is her *husband*.", "exUz": "U uning eri.", "pic": "🤵", "hook": "“Hazbend”: hazilkash er."},
+        {"w": "wife", "ipa": "waɪf", "pos": "n", "uz": "xotin", "ex": "She is his *wife*.", "exUz": "U uning xotini.", "pic": "👰", "hook": "“Uayf”: wi-fi’ga o‘xshaydi, uyda doim kerak."},
+        {"w": "person", "ipa": "ˈpɜːsn", "pos": "n", "uz": "kishi", "syn": ["human"], "ex": "She is a nice *person*.", "exUz": "U yoqimli inson.", "pic": "🧍", "hook": "Person — personaj: bitta qahramon.", "pl": "people"},
+        {"w": "people", "ipa": "ˈpiːpl", "pos": "n", "uz": "odamlar", "ex": "The *people* are nice.", "exUz": "Odamlar yoqimli.", "pic": "👥", "hook": "“Pi-i-pl”: olomon pi-pi-pi deb gaplashadi."}
+      ],
+      "story": [
+        ["A man and a woman are in the park.", "Parkda bir erkak va bir ayol bor."],
+        ["“Who are the people?” Momiq says.", "“Bu odamlar kim?” — deydi Momiq."],
+        ["“We are husband and wife. We are from the Moon.”", "“Biz er-xotinmiz. Biz Oydanmiz.”"],
+        ["“The twins are our children. And you, Momiq...”", "“Egizaklar bizning bolalarimiz. Sen esa, Momiq...”"]
+      ]
+    },
+    {
+      "rule": "fel-s",
+      "words": [
+        {"w": "love", "ipa": "lʌv", "pos": "v", "uz": "sevmoq", "ex": "I *love* my family.", "exUz": "Men oilamni sevaman.", "pic": "❤️", "hook": "“Lav” — yurak lov-lov yonadi.", "act": "Ikki qo‘ling bilan yurakcha yasa."},
+        {"w": "live", "ipa": "lɪv", "pos": "v", "uz": "yashamoq", "ex": "We *live* in Tashkent.", "exUz": "Biz Toshkentda yashaymiz.", "pic": "🏠", "hook": "“Liv”: love bilan aka-uka, faqat i bilan.", "act": "Qo‘llaringdan boshing ustida uy tomini yasa."},
+        {"w": "hug", "ipa": "hʌɡ", "pos": "v", "uz": "quchoqlamoq", "ex": "I *hug* my mother.", "exUz": "Men onamni quchoqlayman.", "pic": "🤗", "hook": "“Hag” — quchoqda havo ham siqilib chiqadi: hag!", "act": "O‘zingni mahkam quchoqla."},
+        {"w": "young", "ipa": "jʌŋ", "pos": "adj", "uz": "yosh", "ex": "My sister is *young*.", "exUz": "Singlim yosh.", "pic": "🌱", "hook": "“Yang” — yangi nihol, yosh nihol."},
+        {"w": "old", "ipa": "əʊld", "pos": "adj", "uz": "keksa", "ex": "My grandfather is *old*.", "exUz": "Bobom keksa.", "pic": "🌳", "hook": "“Ould”: uzoq yo‘l bosib o‘tgan."},
+        {"w": "happy", "ipa": "ˈhæpi", "pos": "adj", "uz": "baxtli", "syn": ["glad"], "ex": "My family is *happy*.", "exUz": "Mening oilam baxtli.", "pic": "😄", "hook": "“Hepi” — hep-hep, ura!"}
+      ],
+      "story": [
+        ["“You are our son, Momiq!” the woman says.", "“Sen bizning o‘g‘limizsan, Momiq!” — deydi ayol."],
+        ["Momiq loves the family. He is happy!", "Momiq oilani yaxshi ko‘radi. U baxtli!"],
+        ["“Hug me, my child!”", "“Meni quchoqla, bolam!”"],
+        ["But where is the old robot?", "Lekin keksa robot qani?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "together", "ipa": "təˈɡeðə", "pos": "adv", "uz": "birga", "ex": "We live *together*.", "exUz": "Biz birga yashaymiz.", "pic": "🧩", "hook": "To-get-her: hammani bir joyga to‘plash."},
+        {"w": "neighbour", "ipa": "ˈneɪbə", "pos": "n", "uz": "qo‘shni", "ex": "My *neighbour* has a piano.", "exUz": "Qo‘shnimning pianinosi bor.", "pic": "🏘️", "hook": "“Neyba”: “Neyga?” deb devordan mo‘raladi."},
+        {"w": "guest", "ipa": "ɡest", "pos": "n", "uz": "mehmon", "ex": "The *guest* is from London.", "exUz": "Mehmon Londondan.", "pic": "🚪", "hook": "“Gest”: u harfi mehmondek jim o‘tiradi."},
+        {"w": "kind", "ipa": "kaɪnd", "pos": "adj", "uz": "mehribon", "ex": "My aunt is *kind*.", "exUz": "Xolam mehribon.", "pic": "💝", "hook": "“Kaynd”: kayfiyatni ko‘taradigan odam."},
+        {"w": "adult", "ipa": "ˈædʌlt", "pos": "n", "uz": "katta yoshli odam", "syn": ["grown-up"], "ex": "My uncle is an *adult*.", "exUz": "Amakim katta yoshli odam.", "pic": "🧑‍💼", "hook": "“Edalt”: ko‘p edi, katta bo‘ldi!"},
+        {"w": "teenager", "ipa": "ˈtiːneɪdʒə", "pos": "n", "uz": "o‘smir", "ex": "My brother is a *teenager*.", "exUz": "Akam o‘smir.", "pic": "🧑‍🎤", "hook": "Thirteen’dan nineteen’gacha: hammasi “teen”!"}
+      ],
+      "story": [
+        ["The old robot is with a neighbour.", "Keksa robot qo‘shnida ekan."],
+        ["“Welcome, my guest!” the neighbour says.", "“Xush kelibsan, mehmonim!” — deydi qo‘shni."],
+        ["The robot is not old. It is a kind teenager!", "Robot keksa emas ekan. U mehribon o‘smir!"],
+        ["Now they live together. But the robot has one more photo...", "Endi ular birga yashaydi. Lekin robotda yana bitta surat bor..."]
+      ]
+    },
+    {
+      "words": [
+        {"w": "grandchild", "ipa": "ˈɡræntʃaɪld", "pos": "n", "uz": "nevara", "ex": "I am her *grandchild*.", "exUz": "Men uning nevarasiman.", "scene": "Buvining qizining bolasi bor. U buviga kim bo‘ladi?", "hook": "Grand + child: ulug‘larning bolasi.", "pl": "grandchildren"},
+        {"w": "classmate", "ipa": "ˈklɑːsmeɪt", "pos": "n", "uz": "sinfdosh", "ex": "Tom is my *classmate*.", "exUz": "Tom mening sinfdoshim.", "pic": "🎒", "hook": "Class — sinf, mate — o‘rtoq. Sinf o‘rtog‘im!"},
+        {"w": "best", "ipa": "best", "pos": "adj", "uz": "eng yaxshi", "ex": "You are my *best* friend.", "exUz": "Sen mening eng yaxshi do‘stimsan.", "pic": "🥇", "hook": "“Best” — besh baho oladigan!"},
+        {"w": "both", "ipa": "bəʊθ", "pos": "adv", "uz": "ikkalasi ham", "ex": "*Both* boys are here.", "exUz": "Ikkala bola ham shu yerda.", "scene": "Ali ham, Tom ham keldi. Bittasi emas, nechtasi?", "hook": "“Bouth”: oxirida til tish orasida."}
+      ],
+      "story": [
+        ["In the photo Momiq has a classmate.", "Suratda Momiqning sinfdoshi bor."],
+        ["She is Anna! They are both young.", "Bu Anna! Ikkalasi ham yosh."],
+        ["“You are my best friend,” the photo says.", "“Sen eng yaxshi do‘stimsan”, — deyilgan suratda."],
+        ["Now Momiq knows: a friend is family too.", "Endi Momiq biladi: do‘st ham oila."]
+      ]
+    }
+  ]
+}

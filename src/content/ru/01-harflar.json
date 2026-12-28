@@ -1,0 +1,98 @@
+{
+  "id": "harflar",
+  "level": "A0",
+  "order": 1,
+  "title": "Harflar oroli",
+  "pic": "🏝️",
+  "kind": "letters",
+  "lessons": [
+    {
+      "title": "Do‘st harflar",
+      "words": [
+        {"w": "А", "ipa": "a", "pos": "harf", "uz": "a", "ex": "", "exUz": "", "scene": "Bu harfni bilasan! Lotincha A bilan bir xil.", "hook": "A — xuddi o‘zimizning A.", "read": {"w": "а́том", "uz": "atom", "pic": "⚛️"}},
+        {"w": "К", "ipa": "k", "pos": "harf", "uz": "k", "ex": "", "exUz": "", "scene": "Lotincha K bilan bir xil o‘qiladi.", "hook": "K — kuchukning K’si.", "read": {"w": "кот", "uz": "mushuk", "pic": "🐱"}},
+        {"w": "М", "ipa": "m", "pos": "harf", "uz": "m", "ex": "", "exUz": "", "scene": "Lotincha M bilan bir xil o‘qiladi.", "hook": "M — Momiqning M’si.", "read": {"w": "мак", "uz": "lolaqizg‘aldoq", "pic": "🌺"}},
+        {"w": "О", "ipa": "o", "pos": "harf", "uz": "o", "ex": "", "exUz": "", "scene": "Lotincha O bilan bir xil. Og‘zing ham dumaloq bo‘ladi.", "hook": "O — dumaloq to‘p.", "read": {"w": "ко́мок", "uz": "yumaloq", "pic": "🧶"}},
+        {"w": "Т", "ipa": "t", "pos": "harf", "uz": "t", "ex": "", "exUz": "", "scene": "Lotincha T bilan bir xil o‘qiladi.", "hook": "T — tortning T’si.", "read": {"w": "том", "uz": "kitob jildi", "pic": "📕"}},
+        {"w": "Х", "ipa": "x", "pos": "harf", "uz": "x", "ex": "", "exUz": "", "scene": "Lotincha X bilan bir xil. O‘zbekcha “xona”dagi x.", "hook": "X — xo-xo-xo!", "read": {"w": "мох", "uz": "yo‘sin", "pic": "🌿"}}
+      ],
+      "story": []
+    },
+    {
+      "title": "Josus harflar: В, Н, Р",
+      "rule": "josus",
+      "words": [
+        {"w": "В", "ipa": "v", "pos": "harf", "uz": "v", "ex": "", "exUz": "", "scene": "Ko‘rinishi B, lekin V deb o‘qiladi. Josus!", "hook": "В — B niqobini kiygan V.", "spy": true, "read": {"w": "ва́та", "uz": "paxta", "pic": "☁️"}},
+        {"w": "Н", "ipa": "n", "pos": "harf", "uz": "n", "ex": "", "exUz": "", "scene": "Ko‘rinishi H, lekin N deb o‘qiladi. Josus!", "hook": "Н — H niqobini kiygan N.", "spy": true, "read": {"w": "но́та", "uz": "nota", "pic": "🎵"}},
+        {"w": "Р", "ipa": "r", "pos": "harf", "uz": "r", "ex": "", "exUz": "", "scene": "Ko‘rinishi P, lekin R deb o‘qiladi. Josus!", "hook": "Р — P niqobini kiygan R.", "spy": true, "read": {"w": "рак", "uz": "qisqichbaqa", "pic": "🦞"}}
+      ],
+      "story": []
+    },
+    {
+      "title": "Josus harflar: Е, С, У",
+      "words": [
+        {"w": "Е", "ipa": "je", "pos": "harf", "uz": "ye", "ex": "", "exUz": "", "scene": "So‘z boshida “ye” deb o‘qiladi.", "hook": "Е so‘z boshida “yeyman” deydi: ye!", "spy": true, "read": {"w": "река́", "uz": "daryo", "pic": "🏞️"}},
+        {"w": "С", "ipa": "s", "pos": "harf", "uz": "s", "ex": "", "exUz": "", "scene": "Ko‘rinishi C, lekin S deb o‘qiladi. Josus!", "hook": "С — C niqobini kiygan S.", "spy": true, "read": {"w": "сок", "uz": "sharbat", "pic": "🧃"}},
+        {"w": "У", "ipa": "u", "pos": "harf", "uz": "u", "ex": "", "exUz": "", "scene": "Ko‘rinishi Y, lekin U deb o‘qiladi. Josus!", "hook": "У — Y niqobini kiygan U.", "spy": true, "read": {"w": "у́тка", "uz": "o‘rdak", "pic": "🦆"}}
+      ],
+      "story": []
+    },
+    {
+      "title": "Josus ovi",
+      "focus": ["harf:в", "harf:н", "harf:р", "harf:е", "harf:с", "harf:у"],
+      "words": [],
+      "story": []
+    },
+    {
+      "title": "Yangi harflar: Б, Г, Д, Ё, Ж, З",
+      "words": [
+        {"w": "Б", "ipa": "b", "pos": "harf", "uz": "b", "ex": "", "exUz": "", "scene": "Yangi harf. Tepasida bayroqchasi bor.", "hook": "Б — bayroqli B.", "read": {"w": "бана́н", "uz": "banan", "pic": "🍌"}},
+        {"w": "Г", "ipa": "ɡ", "pos": "harf", "uz": "g", "ex": "", "exUz": "", "scene": "Yangi harf. Teskari burilgan L ga o‘xshaydi.", "hook": "Г — gulning egilgan bandi.", "read": {"w": "нога́", "uz": "oyoq", "pic": "🦵"}},
+        {"w": "Д", "ipa": "d", "pos": "harf", "uz": "d", "ex": "", "exUz": "", "scene": "Yangi harf. Oyoqchali uycha.", "hook": "Д — oyoqli uycha, daryo bo‘yida.", "read": {"w": "дом", "uz": "uy", "pic": "🏠"}},
+        {"w": "Ё", "ipa": "jo", "pos": "harf", "uz": "yo", "ex": "", "exUz": "", "scene": "Е ustiga ikki nuqta qo‘ndi: yo!", "hook": "Ё — ikki ko‘zi ochilib “yo-o!” dedi.", "read": {"w": "мёд", "uz": "asal", "pic": "🍯"}},
+        {"w": "Ж", "ipa": "ʐ", "pos": "harf", "uz": "j (jurnal)", "ex": "", "exUz": "", "scene": "Yangi harf. Qo‘ng‘izga o‘xshaydi: j-j-j.", "hook": "Ж — qanot yozgan qo‘ng‘iz, jizillaydi.", "read": {"w": "жук", "uz": "qo‘ng‘iz", "pic": "🪲"}},
+        {"w": "З", "ipa": "z", "pos": "harf", "uz": "z", "ex": "", "exUz": "", "scene": "3 raqamiga o‘xshaydi, lekin Z deb o‘qiladi.", "hook": "З — uchta chivin z-z-z qiladi.", "read": {"w": "коза́", "uz": "echki", "pic": "🐐"}}
+      ],
+      "story": []
+    },
+    {
+      "title": "Yangi harflar: И, Й, Л, П, Ф, Ц",
+      "words": [
+        {"w": "И", "ipa": "i", "pos": "harf", "uz": "i", "ex": "", "exUz": "", "scene": "Teskari N ga o‘xshaydi, lekin I deb o‘qiladi.", "hook": "И — ikki tayoq orasida arg‘imchoq.", "read": {"w": "кит", "uz": "kit", "pic": "🐳"}},
+        {"w": "Й", "ipa": "j", "pos": "harf", "uz": "y", "ex": "", "exUz": "", "scene": "И ustida qoshi bor: qisqa Y.", "hook": "Й — qalpoqli И, qisqa gapiradi: y!", "read": {"w": "чай", "uz": "choy", "pic": "🍵"}},
+        {"w": "Л", "ipa": "l", "pos": "harf", "uz": "l", "ex": "", "exUz": "", "scene": "Yangi harf. Chodirga o‘xshaydi.", "hook": "Л — lagerdagi chodir.", "read": {"w": "лук", "uz": "piyoz", "pic": "🧅"}},
+        {"w": "П", "ipa": "p", "pos": "harf", "uz": "p", "ex": "", "exUz": "", "scene": "Yangi harf. Darvozaga o‘xshaydi.", "hook": "П — park darvozasi.", "read": {"w": "парк", "uz": "park", "pic": "🌳"}},
+        {"w": "Ф", "ipa": "f", "pos": "harf", "uz": "f", "ex": "", "exUz": "", "scene": "Yangi harf. Qo‘lini beliga qo‘ygan odam.", "hook": "Ф — faxrlanib turgan polvon.", "read": {"w": "флаг", "uz": "bayroq", "pic": "🚩"}},
+        {"w": "Ц", "ipa": "t͡s", "pos": "harf", "uz": "ts", "ex": "", "exUz": "", "scene": "Yangi harf. Dumchasi bor: ts.", "hook": "Ц — dumchali chelak: ts-ts.", "read": {"w": "цирк", "uz": "sirk", "pic": "🎪"}}
+      ],
+      "story": []
+    },
+    {
+      "title": "Yangi harflar: Ч, Ш, Щ, Э, Ю, Я",
+      "words": [
+        {"w": "Ч", "ipa": "t͡ɕ", "pos": "harf", "uz": "ch", "ex": "", "exUz": "", "scene": "4 raqamiga o‘xshaydi, lekin Ch deb o‘qiladi.", "hook": "Ч — to‘ntarilgan choynak.", "read": {"w": "мяч", "uz": "koptok", "pic": "⚽"}},
+        {"w": "Ш", "ipa": "ʂ", "pos": "harf", "uz": "sh", "ex": "", "exUz": "", "scene": "Yangi harf. Uchta tayoq: sh.", "hook": "Ш — sh-sh-sh, uch bola uxlayapti.", "read": {"w": "шар", "uz": "shar", "pic": "🎈"}},
+        {"w": "Щ", "ipa": "ɕː", "pos": "harf", "uz": "shsh (yumshoq)", "ex": "", "exUz": "", "scene": "Ш ning dumchalisi. Yumshoq va uzun.", "hook": "Щ — dumchali Ш, uzoqroq shivirlaydi.", "read": {"w": "щено́к", "uz": "kuchukcha", "pic": "🐶"}},
+        {"w": "Э", "ipa": "ɛ", "pos": "harf", "uz": "e", "ex": "", "exUz": "", "scene": "Yangi harf. “Eshik”dagi e.", "hook": "Э — og‘zini ochgan: e-e?", "read": {"w": "э́хо", "uz": "aks-sado", "pic": "📢"}},
+        {"w": "Ю", "ipa": "ju", "pos": "harf", "uz": "yu", "ex": "", "exUz": "", "scene": "Yangi harf: yu.", "hook": "Ю — tayoq va g‘ildirak: yugurdi, yu!", "read": {"w": "ю́бка", "uz": "yubka", "pic": "👗"}},
+        {"w": "Я", "ipa": "ja", "pos": "harf", "uz": "ya", "ex": "", "exUz": "", "scene": "Teskari R ga o‘xshaydi, lekin Ya deb o‘qiladi.", "hook": "Я — “ya” deb o‘ziga qaragan R.", "read": {"w": "я́хта", "uz": "yaxta", "pic": "⛵"}}
+      ],
+      "story": []
+    },
+    {
+      "title": "Sirli harflar: Ъ, Ы, Ь",
+      "words": [
+        {"w": "Ъ", "ipa": "–", "pos": "harf", "uz": "ajratish belgisi", "ex": "", "exUz": "", "scene": "Bu harf o‘qilmaydi. U ikki tovushni ajratadi.", "hook": "Ъ — devor: ikki harf orasida turadi.", "read": {"w": "объе́кт", "uz": "obyekt", "pic": "🏗️"}},
+        {"w": "Ы", "ipa": "ɨ", "pos": "harf", "uz": "i (qattiq)", "ex": "", "exUz": "", "scene": "“Qiz”dagi i ga o‘xshaydi. Til orqaga ketadi.", "hook": "Ы — “qiz”, “qish”dagi qattiq i.", "read": {"w": "сыр", "uz": "pishloq", "pic": "🧀"}},
+        {"w": "Ь", "ipa": "ʲ", "pos": "harf", "uz": "yumshatish belgisi", "ex": "", "exUz": "", "scene": "Bu harf o‘qilmaydi. Oldingi harfni yumshatadi.", "hook": "Ь — yostiqcha: harfni yumshatadi.", "read": {"w": "конь", "uz": "ot", "pic": "🐴"}}
+      ],
+      "story": []
+    },
+    {
+      "title": "Ko‘cha yozuvlari",
+      "focus": ["harf:м", "harf:е", "harf:т", "harf:р", "harf:к", "harf:ф", "harf:с", "harf:и", "harf:п"],
+      "words": [],
+      "story": []
+    }
+  ]
+}

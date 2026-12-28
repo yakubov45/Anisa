@@ -1,0 +1,65 @@
+{
+  "id": "ranglar",
+  "level": "A1",
+  "order": 7,
+  "title": "Ranglar va qandayligi",
+  "pic": "🎨",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "цвет", "ipa": "tsvʲet", "pos": "n", "uz": "rang", "ex": "Како́й э́то *цвет*?", "exUz": "Bu qaysi rang?", "pic": "🎨", "g": "m", "pl": "цвета́"},
+        {"w": "бе́лый", "ipa": "ˈbʲeɫɨj", "pos": "adj", "uz": "oq", "ex": "Наш дом *бе́лый*.", "exUz": "Uyimiz oq.", "pic": "⬜"},
+        {"w": "чёрный", "ipa": "ˈtɕɵrnɨj", "pos": "adj", "uz": "qora", "ex": "Мой кот *чёрный*.", "exUz": "Mushugim qora.", "pic": "⬛"},
+        {"w": "кра́сный", "ipa": "ˈkrasnɨj", "pos": "adj", "uz": "qizil", "ex": "Мой мяч *кра́сный*.", "exUz": "Koptogim qizil.", "pic": "🟥"},
+        {"w": "си́ний", "ipa": "ˈsʲinʲɪj", "pos": "adj", "uz": "ko‘k", "ex": "Мой стул *си́ний*.", "exUz": "Stulim ko‘k.", "pic": "🟦"},
+        {"w": "зелёный", "ipa": "zʲɪˈlʲɵnɨj", "pos": "adj", "uz": "yashil", "ex": "Наш чай *зелёный*.", "exUz": "Choyimiz ko‘k (yashil).", "pic": "🟩"},
+        {"w": "жёлтый", "ipa": "ˈʐoɫtɨj", "pos": "adj", "uz": "sariq", "ex": "Э́тот лимо́н *жёлтый*.", "exUz": "Bu limon sariq.", "pic": "🟨"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "кори́чневый", "ipa": "kɐˈrʲitɕnʲɪvɨj", "pos": "adj", "uz": "jigarrang", "ex": "Наш стол *кори́чневый*.", "exUz": "Stolimiz jigarrang.", "pic": "🟫"},
+        {"w": "се́рый", "ipa": "ˈsʲerɨj", "pos": "adj", "uz": "kulrang", "ex": "Э́тот кот *се́рый*.", "exUz": "Bu mushuk kulrang.", "pic": "🩶"},
+        {"w": "ро́зовый", "ipa": "ˈrozəvɨj", "pos": "adj", "uz": "pushti", "ex": "Мой шар *ро́зовый*.", "exUz": "Sharim pushti.", "pic": "🩷"},
+        {"w": "хоро́ший", "ipa": "xɐˈroʂɨj", "pos": "adj", "uz": "yaxshi", "ex": "Он о́чень *хоро́ший* друг.", "exUz": "U juda yaxshi do‘st.", "pic": "👍"},
+        {"w": "плохо́й", "ipa": "pɫɐˈxoj", "pos": "adj", "uz": "yomon", "ex": "Э́то *плохо́й* сон.", "exUz": "Bu yomon tush.", "pic": "👎"},
+        {"w": "но́вый", "ipa": "ˈnovɨj", "pos": "adj", "uz": "yangi", "ex": "Наш авто́бус *но́вый*.", "exUz": "Avtobusimiz yangi.", "pic": "✨"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "краси́вый", "ipa": "krɐˈsʲivɨj", "pos": "adj", "uz": "chiroyli", "ex": "Како́й *краси́вый* дом!", "exUz": "Qanday chiroyli uy!", "pic": "🦋"},
+        {"w": "дли́нный", "ipa": "ˈdlʲinːɨj", "pos": "adj", "uz": "uzun", "ex": "Э́тот мост о́чень *дли́нный*.", "exUz": "Bu ko‘prik juda uzun.", "pic": "🦒"},
+        {"w": "коро́ткий", "ipa": "kɐˈrotkʲɪj", "pos": "adj", "uz": "qisqa", "ex": "Мой каранда́ш *коро́ткий*.", "exUz": "Qalamim qisqa."},
+        {"w": "высо́кий", "ipa": "vɨˈsokʲɪj", "pos": "adj", "uz": "baland", "ex": "Мой па́па *высо́кий*.", "exUz": "Dadam baland bo‘yli.", "pic": "⛰️"},
+        {"w": "тёплый", "ipa": "ˈtʲɵpɫɨj", "pos": "adj", "uz": "iliq", "ex": "Мой шарф *тёплый*.", "exUz": "Sharfim issiq.", "pic": "🧣"},
+        {"w": "холо́дный", "ipa": "xɐˈɫodnɨj", "pos": "adj", "uz": "sovuq", "ex": "Сего́дня день *холо́дный*.", "exUz": "Bugun kun sovuq.", "pic": "🥶"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "горя́чий", "ipa": "ɡɐˈrʲatɕɪj", "pos": "adj", "uz": "issiq, qaynoq", "ex": "Чай о́чень *горя́чий*!", "exUz": "Choy juda issiq!", "pic": "🔥"},
+        {"w": "бы́стрый", "ipa": "ˈbɨstrɨj", "pos": "adj", "uz": "tez", "ex": "Э́то *бы́стрый* по́езд.", "exUz": "Bu tez poyezd.", "pic": "🐆"},
+        {"w": "ме́дленный", "ipa": "ˈmʲedlʲɪnːɨj", "pos": "adj", "uz": "sekin", "ex": "Наш авто́бус о́чень *ме́дленный*.", "exUz": "Avtobusimiz juda sekin.", "pic": "🐢"},
+        {"w": "ва́жный", "ipa": "ˈvaʐnɨj", "pos": "adj", "uz": "muhim", "ex": "Сего́дня *ва́жный* день.", "exUz": "Bugun muhim kun.", "pic": "⭐"},
+        {"w": "удо́бный", "ipa": "ʊˈdobnɨj", "pos": "adj", "uz": "qulay", "ex": "Э́тот стул о́чень *удо́бный*.", "exUz": "Bu stul juda qulay.", "pic": "🛋️"},
+        {"w": "сло́жный", "ipa": "ˈsɫoʐnɨj", "pos": "adj", "uz": "qiyin, murakkab", "ex": "Э́то о́чень *сло́жный* вопро́с.", "exUz": "Bu juda qiyin savol.", "pic": "🧗"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "просто́й", "ipa": "prɐsˈtoj", "pos": "adj", "uz": "oddiy, oson", "ex": "Э́то о́чень *просто́й* уро́к.", "exUz": "Bu juda oson dars."},
+        {"w": "дорого́й", "ipa": "dərɐˈɡoj", "pos": "adj", "uz": "qimmat, aziz", "ex": "Э́тот телефо́н *дорого́й*.", "exUz": "Bu telefon qimmat.", "pic": "💎"},
+        {"w": "дешёвый", "ipa": "dʲɪˈʂovɨj", "pos": "adj", "uz": "arzon", "ex": "Э́тот стул *дешёвый*.", "exUz": "Bu stul arzon.", "pic": "🪙"},
+        {"w": "вку́сный", "ipa": "ˈfkusnɨj", "pos": "adj", "uz": "mazali", "ex": "Како́й *вку́сный* торт!", "exUz": "Qanday mazali tort!", "pic": "😋"},
+        {"w": "све́жий", "ipa": "ˈsvʲeʐɨj", "pos": "adj", "uz": "yangi yopilgan, barra", "ex": "Я люблю́ *све́жий* хлеб.", "exUz": "Men yangi yopilgan nonni yaxshi ko‘raman.", "pic": "🥬"},
+        {"w": "свобо́дный", "ipa": "svɐˈbodnɨj", "pos": "adj", "uz": "bo‘sh, erkin", "ex": "Э́тот стул *свобо́дный*?", "exUz": "Bu stul bo‘shmi?", "pic": "🆓"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "за́нятый", "ipa": "ˈzanʲɪtɨj", "pos": "adj", "uz": "band", "ex": "Мой па́па о́чень *за́нятый*.", "exUz": "Dadam juda band.", "pic": "📅"},
+        {"w": "ну́жный", "ipa": "ˈnuʐnɨj", "pos": "adj", "uz": "kerakli", "ex": "Э́то о́чень *ну́жный* ключ.", "exUz": "Bu juda kerakli kalit.", "pic": "🧰"},
+        {"w": "си́льный", "ipa": "ˈsʲilʲnɨj", "pos": "adj", "uz": "kuchli", "ex": "Мой брат о́чень *си́льный*.", "exUz": "Akam juda kuchli.", "pic": "💪"},
+        {"w": "сла́дкий", "ipa": "ˈsɫatkʲɪj", "pos": "adj", "uz": "shirin", "ex": "Э́тот чай *сла́дкий*.", "exUz": "Bu choy shirin.", "pic": "🍬"},
+        {"w": "весёлый", "ipa": "vʲɪˈsʲɵɫɨj", "pos": "adj", "uz": "quvnoq", "ex": "Мой друг о́чень *весёлый*.", "exUz": "Do‘stim juda quvnoq.", "pic": "😄"},
+        {"w": "гру́стный", "ipa": "ˈɡrusnɨj", "pos": "adj", "uz": "xafa, g‘amgin", "ex": "Почему́ ты тако́й *гру́стный*?", "exUz": "Nega bunchalik xafasan?", "pic": "😢"}
+      ],
+      "story": [["На столе́ кра́сный шар.", "Stolda qizil shar bor."], ["Нет, он уже́ си́ний!", "Yo‘q, u endi ko‘k!"], ["Како́й цвет бу́дет за́втра?", "Ertaga qaysi rang bo‘ladi?"]] }
+  ]
+}

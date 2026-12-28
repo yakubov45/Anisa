@@ -1,0 +1,73 @@
+{
+  "id": "jamiyat",
+  "level": "B1",
+  "order": 22,
+  "title": "Jamiyat va madaniyat",
+  "pic": "🏛️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "responsibility", "ipa": "rɪˌspɒnsəˈbɪləti", "pos": "n", "uz": "mas’uliyat", "ex": "The dog is your *responsibility*.", "exUz": "It uchun sen mas’ulsan."},
+        {"w": "society", "ipa": "səˈsaɪəti", "pos": "n", "uz": "jamiyat", "ex": "Teachers are important in *society*.", "exUz": "O‘qituvchilar jamiyatda muhim."},
+        {"w": "community", "ipa": "kəˈmjuːnəti", "pos": "n", "uz": "jamoa, mahalla", "ex": "Our *community* is very friendly.", "exUz": "Mahallamiz juda do‘stona.", "pic": "🏘️"},
+        {"w": "government", "ipa": "ˈɡʌvənmənt", "pos": "n", "uz": "hukumat", "ex": "The *government* builds new schools.", "exUz": "Hukumat yangi maktablar quradi."},
+        {"w": "law", "ipa": "lɔː", "pos": "n", "uz": "qonun", "ex": "The *law* is the same for everyone.", "exUz": "Qonun hamma uchun bir xil.", "pic": "⚖️", "near": ["legislation", "policy", "regulation", "rule"]},
+        {"w": "rule", "ipa": "ruːl", "pos": "n", "uz": "qoida", "ex": "This *rule* is very simple.", "exUz": "Bu qoida juda oddiy.", "pic": "📏", "near": ["law", "legislation", "policy", "regulation"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "crime", "ipa": "kraɪm", "pos": "n", "uz": "jinoyat", "ex": "The police stop *crime*.", "exUz": "Politsiya jinoyatni to‘xtatadi.", "pic": "🚔"},
+        {"w": "safety", "ipa": "ˈseɪfti", "pos": "n", "uz": "xavfsizlik", "ex": "*Safety* comes first.", "exUz": "Xavfsizlik birinchi o‘rinda.", "pic": "🦺"},
+        {"w": "freedom", "ipa": "ˈfriːdəm", "pos": "n", "uz": "erkinlik", "ex": "Every bird needs *freedom*.", "exUz": "Har bir qushga erkinlik kerak.", "pic": "🕊️"},
+        {"w": "population", "ipa": "ˌpɒpjuˈleɪʃn", "pos": "n", "uz": "aholi", "ex": "The *population* of the city is big.", "exUz": "Shahar aholisi ko‘p."},
+        {"w": "citizen", "ipa": "ˈsɪtɪzn", "pos": "n", "uz": "fuqaro", "ex": "I am a *citizen* of Uzbekistan.", "exUz": "Men O‘zbekiston fuqarosiman."},
+        {"w": "culture", "ipa": "ˈkʌltʃə", "pos": "n", "uz": "madaniyat", "ex": "Our *culture* is very old.", "exUz": "Madaniyatimiz juda qadimiy.", "pic": "🎎"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "tradition", "ipa": "trəˈdɪʃn", "pos": "n", "uz": "an’ana", "ex": "It is a family *tradition*.", "exUz": "Bu oilaviy an’ana.", "pic": "🥟", "near": ["custom", "habit"]},
+        {"w": "custom", "ipa": "ˈkʌstəm", "pos": "n", "uz": "urf-odat", "ex": "This *custom* comes from our village.", "exUz": "Bu urf-odat qishlog‘imizdan.", "near": ["habit", "tradition"]},
+        {"w": "history", "ipa": "ˈhɪstri", "pos": "n", "uz": "tarix", "ex": "I love the *history* of my city.", "exUz": "Shahrim tarixini yaxshi ko‘raman.", "pic": "📜"},
+        {"w": "religion", "ipa": "rɪˈlɪdʒən", "pos": "n", "uz": "din", "ex": "Every *religion* asks us to be kind.", "exUz": "Har bir din mehribon bo‘lishga chaqiradi."},
+        {"w": "art", "ipa": "ɑːt", "pos": "n", "uz": "san’at", "ex": "There is modern *art* in the museum.", "exUz": "Muzeyda zamonaviy san’at bor.", "pic": "🎨"},
+        {"w": "literature", "ipa": "ˈlɪtrətʃə", "pos": "n", "uz": "adabiyot", "ex": "She studies English *literature*.", "exUz": "U ingliz adabiyotini o‘rganadi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "media", "ipa": "ˈmiːdiə", "pos": "n", "uz": "ommaviy axborot vositalari", "ex": "The *media* talks about this storm.", "exUz": "Ommaviy axborot vositalari bu bo‘ron haqida gapiryapti.", "pic": "📺"},
+        {"w": "article", "ipa": "ˈɑːtɪkl", "pos": "n", "uz": "maqola", "ex": "I read an *article* about whales.", "exUz": "Men kitlar haqida maqola o‘qidim.", "pic": "📰"},
+        {"w": "journalist", "ipa": "ˈdʒɜːnəlɪst", "pos": "n", "uz": "jurnalist", "ex": "The *journalist* asks many questions.", "exUz": "Jurnalist ko‘p savol beradi.", "pic": "🎤"},
+        {"w": "advertisement", "ipa": "ədˈvɜːtɪsmənt", "pos": "n", "uz": "reklama", "ex": "I do not believe this *advertisement*.", "exUz": "Men bu reklamaga ishonmayman."},
+        {"w": "channel", "ipa": "ˈtʃænl", "pos": "n", "uz": "kanal", "ex": "This *channel* shows old films.", "exUz": "Bu kanal eski filmlarni ko‘rsatadi."},
+        {"w": "audience", "ipa": "ˈɔːdiəns", "pos": "n", "uz": "auditoriya, tomoshabinlar", "ex": "The *audience* loves the song.", "exUz": "Tomoshabinlar qo‘shiqni yaxshi ko‘rdi.", "pic": "👏"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "relationship", "ipa": "rɪˈleɪʃnʃɪp", "pos": "n", "uz": "munosabat", "ex": "We have a good *relationship*.", "exUz": "Munosabatimiz yaxshi."},
+        {"w": "friendship", "ipa": "ˈfrendʃɪp", "pos": "n", "uz": "do‘stlik", "ex": "Our *friendship* is very strong.", "exUz": "Do‘stligimiz juda mustahkam.", "pic": "🤝"},
+        {"w": "marriage", "ipa": "ˈmærɪdʒ", "pos": "n", "uz": "nikoh, turmush", "ex": "Their *marriage* is happy.", "exUz": "Ularning turmushi baxtli.", "pic": "💒"},
+        {"w": "trust", "ipa": "trʌst", "pos": "n", "uz": "ishonch", "ex": "*Trust* is important between friends.", "exUz": "Do‘stlar orasida ishonch muhim."},
+        {"w": "respect", "ipa": "rɪˈspekt", "pos": "n", "uz": "hurmat", "ex": "We show *respect* to old people.", "exUz": "Biz keksalarga hurmat ko‘rsatamiz."},
+        {"w": "support", "ipa": "səˈpɔːt", "pos": "n", "uz": "qo‘llab-quvvatlash", "ex": "Thank you for your *support*.", "exUz": "Qo‘llab-quvvatlaganing uchun rahmat.", "pic": "🫂", "near": ["assist", "help"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "behavior", "ipa": "bɪˈheɪvjə", "pos": "n", "uz": "xulq-atvor", "ex": "His *behavior* at school is good.", "exUz": "Uning maktabdagi xulqi yaxshi."},
+        {"w": "habit", "ipa": "ˈhæbɪt", "pos": "n", "uz": "odat", "ex": "Reading at night is a good *habit*.", "exUz": "Kechqurun o‘qish — yaxshi odat.", "near": ["custom", "tradition"]},
+        {"w": "attitude", "ipa": "ˈætɪtjuːd", "pos": "n", "uz": "munosabat, yondashuv", "ex": "I like your *attitude* to work.", "exUz": "Ishga bo‘lgan yondashuving menga yoqadi.", "near": ["approach", "opinion", "perspective"]},
+        {"w": "mood", "ipa": "muːd", "pos": "n", "uz": "kayfiyat", "ex": "I am in a good *mood* today.", "exUz": "Bugun kayfiyatim yaxshi.", "pic": "🙂🙁"},
+        {"w": "emotion", "ipa": "ɪˈməʊʃn", "pos": "n", "uz": "hissiyot", "ex": "Fear is a strong *emotion*.", "exUz": "Qo‘rquv — kuchli hissiyot.", "pic": "🎭"},
+        {"w": "stress", "ipa": "stres", "pos": "n", "uz": "stress, zo‘riqish", "ex": "Sport helps with *stress*.", "exUz": "Sport stressga qarshi yordam beradi.", "pic": "🤯"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "fear", "ipa": "fɪə", "pos": "n", "uz": "qo‘rquv", "ex": "He has no *fear* of snakes.", "exUz": "Uning ilonlardan qo‘rquvi yo‘q.", "pic": "😱"},
+        {"w": "memory", "ipa": "ˈmeməri", "pos": "n", "uz": "xotira", "ex": "My grandfather has a good *memory*.", "exUz": "Bobomning xotirasi yaxshi."},
+        {"w": "imagination", "ipa": "ɪˌmædʒɪˈneɪʃn", "pos": "n", "uz": "tasavvur", "ex": "You have a great *imagination*.", "exUz": "Tasavvuring zo‘r.", "pic": "🦄"},
+        {"w": "attention", "ipa": "əˈtenʃn", "pos": "n", "uz": "e’tibor, diqqat", "ex": "Pay *attention* to the road.", "exUz": "Yo‘lga e’tibor ber."},
+        {"w": "confidence", "ipa": "ˈkɒnfɪdəns", "pos": "n", "uz": "o‘ziga ishonch", "ex": "She speaks with *confidence*.", "exUz": "U o‘ziga ishonch bilan gapiradi."},
+        {"w": "patience", "ipa": "ˈpeɪʃns", "pos": "n", "uz": "sabr-toqat", "ex": "Fishing needs *patience*.", "exUz": "Baliq ovlash sabr-toqat talab qiladi.", "pic": "🎣"}
+      ],
+      "story": [["A journalist comes to our school.", "Maktabimizga jurnalist keladi."], ["She asks about an old tradition.", "U qadimiy an’ana haqida so‘raydi."], ["Only my grandfather knows the story.", "Hikoyani faqat bobom biladi."]] }
+  ]
+}

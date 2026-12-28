@@ -1,0 +1,55 @@
+{
+  "id": "maktab",
+  "level": "A1",
+  "order": 11,
+  "title": "Maktab va o‘yinchoqlar",
+  "pic": "🎒",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "pencil", "ipa": "ˈpensl", "pos": "n", "uz": "qalam", "ex": "I draw with a *pencil*.", "exUz": "Men qalam bilan chizaman.", "pic": "✏️"},
+        {"w": "notebook", "ipa": "ˈnəʊtbʊk", "pos": "n", "uz": "daftar", "ex": "I write in my *notebook*.", "exUz": "Men daftarimga yozaman.", "pic": "📓"},
+        {"w": "ruler", "ipa": "ˈruːlə", "pos": "n", "uz": "chizg‘ich", "ex": "My *ruler* is very long.", "exUz": "Chizg‘ichim juda uzun.", "pic": "📏"},
+        {"w": "scissors", "ipa": "ˈsɪzəz", "pos": "n", "uz": "qaychi", "ex": "These *scissors* are for paper.", "exUz": "Bu qaychi qog‘oz uchun.", "pic": "✂️"},
+        {"w": "glue", "ipa": "ɡluː", "pos": "n", "uz": "yelim", "ex": "I need *glue* and paper.", "exUz": "Menga yelim va qog‘oz kerak.", "pic": "🧴"},
+        {"w": "backpack", "ipa": "ˈbækpæk", "pos": "n", "uz": "ryukzak", "ex": "My *backpack* is very big.", "exUz": "Ryukzagim juda katta.", "pic": "🎒"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "board", "ipa": "bɔːd", "pos": "n", "uz": "doska", "ex": "The teacher writes on the *board*.", "exUz": "O‘qituvchi doskaga yozadi."},
+        {"w": "desk", "ipa": "desk", "pos": "n", "uz": "parta", "ex": "The book is on my *desk*.", "exUz": "Kitob partam ustida."},
+        {"w": "classroom", "ipa": "ˈklɑːsruːm", "pos": "n", "uz": "sinfxona", "ex": "Our *classroom* is big and warm.", "exUz": "Sinfxonamiz katta va iliq.", "pic": "🏫🪑"},
+        {"w": "number", "ipa": "ˈnʌmbə", "pos": "n", "uz": "son, raqam", "ex": "My *number* is seven.", "exUz": "Mening raqamim yetti.", "pic": "🔢"},
+        {"w": "word", "ipa": "wɜːd", "pos": "n", "uz": "so‘z", "ex": "This is a new *word*.", "exUz": "Bu yangi so‘z.", "pic": "🔤"},
+        {"w": "page", "ipa": "peɪdʒ", "pos": "n", "uz": "sahifa", "ex": "Open the book at *page* ten.", "exUz": "Kitobning o‘ninchi sahifasini och.", "pic": "📄"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "toy", "ipa": "tɔɪ", "pos": "n", "uz": "o‘yinchoq", "ex": "This *toy* is for my brother.", "exUz": "Bu o‘yinchoq ukam uchun.", "pic": "🧸🚂"},
+        {"w": "ball", "ipa": "bɔːl", "pos": "n", "uz": "koptok", "ex": "The *ball* is under the table.", "exUz": "Koptok stol ostida.", "pic": "⚽"},
+        {"w": "doll", "ipa": "dɒl", "pos": "n", "uz": "qo‘g‘irchoq", "ex": "My sister has a *doll*.", "exUz": "Singlimning qo‘g‘irchog‘i bor.", "pic": "🪆"},
+        {"w": "teddy bear", "ipa": "ˈtedi beə", "pos": "n", "uz": "o‘yinchoq ayiqcha", "ex": "My *teddy bear* is on the bed.", "exUz": "Ayiqcham karavotda.", "pic": "🧸"},
+        {"w": "kite", "ipa": "kaɪt", "pos": "n", "uz": "varrak", "ex": "The *kite* is in the sky.", "exUz": "Varrak osmonda.", "pic": "🪁"},
+        {"w": "balloon", "ipa": "bəˈluːn", "pos": "n", "uz": "havo shari", "ex": "I have a red *balloon*.", "exUz": "Menda qizil shar bor.", "pic": "🎈"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "puzzle", "ipa": "ˈpʌzl", "pos": "n", "uz": "pazl, boshqotirma", "ex": "This *puzzle* is not easy.", "exUz": "Bu pazl oson emas.", "pic": "🧩"},
+        {"w": "drum", "ipa": "drʌm", "pos": "n", "uz": "baraban", "ex": "My brother plays the *drum*.", "exUz": "Ukam baraban chaladi.", "pic": "🥁"},
+        {"w": "swing", "ipa": "swɪŋ", "pos": "n", "uz": "arg‘imchoq", "ex": "The *swing* is in the park.", "exUz": "Arg‘imchoq parkda.", "pic": "🛝"},
+        {"w": "snowman", "ipa": "ˈsnəʊmæn", "pos": "n", "uz": "qorbobo", "ex": "We make a big *snowman*.", "exUz": "Biz katta qorbobo yasaymiz.", "pic": "⛄"},
+        {"w": "prize", "ipa": "praɪz", "pos": "n", "uz": "sovrin", "ex": "The *prize* is for you!", "exUz": "Sovrin senga!", "pic": "🏆"},
+        {"w": "flag", "ipa": "flæɡ", "pos": "n", "uz": "bayroq", "ex": "Our *flag* is beautiful.", "exUz": "Bayrog‘imiz chiroyli.", "pic": "🏁"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "break", "ipa": "breɪk", "pos": "n", "uz": "tanaffus, sindirmoq", "ex": "We play at the *break*.", "exUz": "Biz tanaffusda o‘ynaymiz."},
+        {"w": "circle", "ipa": "ˈsɜːkl", "pos": "n", "uz": "doira", "ex": "Draw a big *circle*.", "exUz": "Katta doira chiz.", "pic": "⭕", "near": ["round"]},
+        {"w": "triangle", "ipa": "ˈtraɪæŋɡl", "pos": "n", "uz": "uchburchak", "ex": "A *triangle* has three sides.", "exUz": "Uchburchakning uchta tomoni bor.", "pic": "🔺"},
+        {"w": "line", "ipa": "laɪn", "pos": "n", "uz": "chiziq", "ex": "Draw a long *line* here.", "exUz": "Bu yerga uzun chiziq chiz.", "pic": "➖"},
+        {"w": "spell", "ipa": "spel", "pos": "v", "uz": "harflab aytmoq", "ex": "How do you *spell* your name?", "exUz": "Isming qanday harflab yoziladi?", "act": "Ismingni harflab ayt"},
+        {"w": "paint", "ipa": "peɪnt", "pos": "v", "uz": "bo‘yamoq", "ex": "We *paint* the wall yellow.", "exUz": "Biz devorni sariqqa bo‘yaymiz.", "pic": "🖌️", "act": "Mo‘yqalam bilan bo‘yagandek qil"}
+      ],
+      "story": [["The teacher has a big prize.", "O‘qituvchida katta sovrin bor."], ["It is in Momiq's backpack!", "U Momiqning ryukzagida!"], ["But why?", "Lekin nega?"]] }
+  ]
+}

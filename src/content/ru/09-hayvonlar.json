@@ -1,0 +1,48 @@
+{
+  "id": "hayvonlar",
+  "level": "A1",
+  "order": 9,
+  "title": "Hayvonlar",
+  "pic": "🐾",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "живо́тное", "ipa": "ʐɨˈvotnəje", "pos": "n", "uz": "hayvon", "ex": "Како́е э́то *живо́тное*?", "exUz": "Bu qaysi hayvon?", "pic": "🐾", "g": "n", "pl": "живо́тные"},
+        {"w": "кот", "ipa": "kot", "pos": "n", "uz": "mushuk", "ex": "Мой *кот* о́чень у́мный.", "exUz": "Mushugim juda aqlli.", "pic": "🐱", "g": "m", "pl": "коты́"},
+        {"w": "соба́ка", "ipa": "sɐˈbakə", "pos": "n", "uz": "it, kuchuk", "ex": "На́ша *соба́ка* до́брая.", "exUz": "Itimiz mehribon.", "pic": "🐶", "g": "f", "pl": "соба́ки"},
+        {"w": "коро́ва", "ipa": "kɐˈrovə", "pos": "n", "uz": "sigir", "ex": "Там больша́я *коро́ва*.", "exUz": "U yerda katta sigir bor.", "pic": "🐄", "g": "f", "pl": "коро́вы"},
+        {"w": "ло́шадь", "ipa": "ˈɫoʂətʲ", "pos": "n", "uz": "ot", "ex": "Э́то краси́вая *ло́шадь*.", "exUz": "Bu chiroyli ot.", "pic": "🐎", "g": "f", "pl": "ло́шади"},
+        {"w": "овца́", "ipa": "ɐfˈtsa", "pos": "n", "uz": "qo‘y", "ex": "Там бе́лая *овца́*.", "exUz": "U yerda oq qo‘y bor.", "pic": "🐑", "g": "f", "pl": "о́вцы"},
+        {"w": "коза́", "ipa": "kɐˈza", "pos": "n", "uz": "echki", "ex": "На́ша *коза́* бе́лая.", "exUz": "Echkimiz oq.", "pic": "🐐", "g": "f", "pl": "ко́зы"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "ку́рица", "ipa": "ˈkurʲɪtsə", "pos": "n", "uz": "tovuq", "ex": "Там чёрная *ку́рица*.", "exUz": "U yerda qora tovuq bor.", "pic": "🐔", "g": "f", "pl": "ку́ры"},
+        {"w": "у́тка", "ipa": "ˈutkə", "pos": "n", "uz": "o‘rdak", "ex": "На реке́ *у́тка*.", "exUz": "Daryoda o‘rdak bor.", "pic": "🦆", "g": "f", "pl": "у́тки"},
+        {"w": "кро́лик", "ipa": "ˈkrolʲɪk", "pos": "n", "uz": "quyon", "ex": "Мой *кро́лик* бе́лый.", "exUz": "Quyonim oq.", "pic": "🐇", "g": "m", "pl": "кро́лики"},
+        {"w": "медве́дь", "ipa": "mʲɪdˈvʲetʲ", "pos": "n", "uz": "ayiq", "ex": "В лесу́ большо́й *медве́дь*.", "exUz": "O‘rmonda katta ayiq bor.", "pic": "🐻", "g": "m", "pl": "медве́ди"},
+        {"w": "волк", "ipa": "voɫk", "pos": "n", "uz": "bo‘ri", "ex": "В лесу́ се́рый *волк*.", "exUz": "O‘rmonda kulrang bo‘ri bor.", "pic": "🐺", "g": "m", "pl": "во́лки"},
+        {"w": "лиса́", "ipa": "lʲɪˈsa", "pos": "n", "uz": "tulki", "ex": "В лесу́ *лиса́*.", "exUz": "O‘rmonda tulki bor.", "pic": "🦊", "g": "f", "pl": "ли́сы"},
+        {"w": "лев", "ipa": "lʲef", "pos": "n", "uz": "sher", "ex": "*Лев* о́чень си́льный.", "exUz": "Sher juda kuchli.", "pic": "🦁", "g": "m", "pl": "львы"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "тигр", "ipa": "tʲiɡr", "pos": "n", "uz": "yo‘lbars", "ex": "Э́тот *тигр* большо́й.", "exUz": "Bu yo‘lbars katta.", "pic": "🐯", "g": "m", "pl": "ти́гры"},
+        {"w": "слон", "ipa": "sɫon", "pos": "n", "uz": "fil", "ex": "Э́то большо́й *слон*.", "exUz": "Bu katta fil.", "pic": "🐘", "g": "m", "pl": "слоны́"},
+        {"w": "обезья́на", "ipa": "ɐbʲɪˈzʲjanə", "pos": "n", "uz": "maymun", "ex": "Там весёлая *обезья́на*.", "exUz": "U yerda quvnoq maymun bor.", "pic": "🐒", "g": "f", "pl": "обезья́ны"},
+        {"w": "змея́", "ipa": "zmʲɪˈja", "pos": "n", "uz": "ilon", "ex": "Осторо́жно, там *змея́*!", "exUz": "Ehtiyot bo‘l, u yerda ilon bor!", "pic": "🐍", "g": "f", "pl": "зме́и"},
+        {"w": "лягу́шка", "ipa": "lʲɪˈɡuʂkə", "pos": "n", "uz": "qurbaqa", "ex": "Э́то зелёная *лягу́шка*.", "exUz": "Bu yashil qurbaqa.", "pic": "🐸", "g": "f", "pl": "лягу́шки"},
+        {"w": "черепа́ха", "ipa": "tɕɪrʲɪˈpaxə", "pos": "n", "uz": "toshbaqa", "ex": "Моя́ *черепа́ха* ма́ленькая.", "exUz": "Toshbaqam kichkina.", "pic": "🐢", "g": "f", "pl": "черепа́хи"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "пти́ца", "ipa": "ˈptʲitsə", "pos": "n", "uz": "qush", "ex": "Там краси́вая *пти́ца*.", "exUz": "U yerda chiroyli qush bor.", "pic": "🐦", "g": "f", "pl": "пти́цы"},
+        {"w": "сова́", "ipa": "sɐˈva", "pos": "n", "uz": "boyqush", "ex": "На де́реве *сова́*.", "exUz": "Daraxtda boyqush bor.", "pic": "🦉", "g": "f", "pl": "со́вы"},
+        {"w": "ба́бочка", "ipa": "ˈbabətɕkə", "pos": "n", "uz": "kapalak", "ex": "Кака́я краси́вая *ба́бочка*!", "exUz": "Qanday chiroyli kapalak!", "pic": "🦋", "g": "f", "pl": "ба́бочки"},
+        {"w": "пчела́", "ipa": "ptɕɪˈɫa", "pos": "n", "uz": "asalari", "ex": "На цветке́ *пчела́*.", "exUz": "Gulda asalari bor.", "pic": "🐝", "g": "f", "pl": "пчёлы"},
+        {"w": "верблю́д", "ipa": "vʲɪrbˈlʲut", "pos": "n", "uz": "tuya", "ex": "Э́то ста́рый *верблю́д*.", "exUz": "Bu qari tuya.", "pic": "🐫", "g": "m", "pl": "верблю́ды"},
+        {"w": "ёж", "ipa": "jɵʂ", "pos": "n", "uz": "tipratikan", "ex": "В лесу́ ма́ленький *ёж*.", "exUz": "O‘rmonda kichkina tipratikan bor.", "pic": "🦔", "g": "m", "pl": "ежи́"}
+      ],
+      "story": [["В лесу́ темно́.", "O‘rmon qorong‘i."], ["Там сова́, лиса́ и Мо́мик.", "U yerda boyqush, tulki va Momiq bor."], ["Сова́ зна́ет, где ста́нция!", "Boyqush stansiya qayerdaligini biladi!"]] }
+  ]
+}

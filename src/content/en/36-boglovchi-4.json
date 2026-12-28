@@ -1,0 +1,46 @@
+{
+  "id": "boglovchi-4",
+  "level": "B2",
+  "order": 36,
+  "title": "Ravon nutq uchun iboralar",
+  "pic": "🪢",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "consequently", "ipa": "ˈkɒnsɪkwəntli", "pos": "adv", "uz": "natijada, oqibatda", "ex": "He was late; *consequently*, he lost.", "exUz": "U kechikdi, oqibatda yutqazdi.", "near": ["accordingly", "as a result", "so", "therefore"]},
+        {"w": "furthermore", "ipa": "ˌfɜːðəˈmɔː", "pos": "adv", "uz": "bundan tashqari", "ex": "It is cheap; *furthermore*, it is good.", "exUz": "U arzon, bundan tashqari yaxshi.", "near": ["also", "besides", "in addition", "moreover", "too"]},
+        {"w": "moreover", "ipa": "mɔːrˈəʊvə", "pos": "adv", "uz": "ustiga-ustak, bundan tashqari", "ex": "She is kind; *moreover*, she is clever.", "exUz": "U mehribon, ustiga-ustak aqlli.", "near": ["also", "besides", "furthermore", "in addition", "too"]},
+        {"w": "nevertheless", "ipa": "ˌnevəðəˈles", "pos": "adv", "uz": "shunga qaramay", "ex": "It was hard; *nevertheless*, we won.", "exUz": "Qiyin edi, shunga qaramay yutdik.", "near": ["but", "however", "nonetheless"]},
+        {"w": "nonetheless", "ipa": "ˌnʌnðəˈles", "pos": "adv", "uz": "shunday bo‘lsa-da", "ex": "It rained; *nonetheless*, we played.", "exUz": "Yomg‘ir yog‘di, shunday bo‘lsa-da o‘ynadik.", "near": ["but", "however", "nevertheless"]},
+        {"w": "accordingly", "ipa": "əˈkɔːdɪŋli", "pos": "adv", "uz": "shunga muvofiq", "ex": "Listen to the rule and play *accordingly*.", "exUz": "Qoidani tingla va shunga muvofiq o‘yna.", "near": ["as a result", "consequently", "so", "therefore"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "conversely", "ipa": "ˈkɒnvɜːsli", "pos": "adv", "uz": "aksincha", "ex": "I like tea; *conversely*, he hates it.", "exUz": "Men choyni yoqtiraman, u esa, aksincha, yomon ko‘radi."},
+        {"w": "ultimately", "ipa": "ˈʌltɪmətli", "pos": "adv", "uz": "pirovardida, oxir-oqibat", "ex": "*Ultimately*, it is your choice.", "exUz": "Pirovardida bu sening tanloving.", "near": ["eventually"]},
+        {"w": "in addition", "ipa": "ɪn əˈdɪʃn", "pos": "phr", "uz": "qo‘shimcha ravishda", "ex": "*In addition*, we need more time.", "exUz": "Qo‘shimcha ravishda bizga ko‘proq vaqt kerak.", "near": ["also", "besides", "furthermore", "moreover", "too"]},
+        {"w": "on the other hand", "ipa": "ɒn ðə ˈʌðə hænd", "pos": "phr", "uz": "boshqa tomondan", "ex": "*On the other hand*, it is very expensive.", "exUz": "Boshqa tomondan, u juda qimmat.", "pic": "🤚"},
+        {"w": "in contrast", "ipa": "ɪn ˈkɒntrɑːst", "pos": "phr", "uz": "farqli o‘laroq", "ex": "*In contrast*, my room is small.", "exUz": "Undan farqli o‘laroq, mening xonam kichkina."},
+        {"w": "as a result", "ipa": "æz ə rɪˈzʌlt", "pos": "phr", "uz": "natijada", "ex": "*As a result*, we were late.", "exUz": "Natijada kechikdik.", "near": ["accordingly", "consequently", "so", "therefore"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "due to", "ipa": "djuː tuː", "pos": "phr", "uz": "tufayli, sababli", "ex": "The game stopped *due to* rain.", "exUz": "Yomg‘ir tufayli o‘yin to‘xtadi."},
+        {"w": "in spite of", "ipa": "ɪn spaɪt ɒv", "pos": "phr", "uz": "-ga qaramay", "ex": "We went out *in spite of* the cold.", "exUz": "Sovuqqa qaramay tashqariga chiqdik.", "near": ["although", "despite"]},
+        {"w": "provided that", "ipa": "prəˈvaɪdɪd ðæt", "pos": "phr", "uz": "sharti bilan", "ex": "You can go *provided that* you call.", "exUz": "Qo‘ng‘iroq qilish sharti bilan borishing mumkin."},
+        {"w": "to sum up", "ipa": "tə sʌm ʌp", "pos": "phr", "uz": "xulosa qilib aytganda", "ex": "*To sum up*, the plan is good.", "exUz": "Xulosa qilib aytganda, reja yaxshi."},
+        {"w": "predominantly", "ipa": "prɪˈdɒmɪnəntli", "pos": "adv", "uz": "asosan", "ex": "The class is *predominantly* girls.", "exUz": "Sinf asosan qizlardan iborat."},
+        {"w": "significantly", "ipa": "sɪɡˈnɪfɪkəntli", "pos": "adv", "uz": "sezilarli darajada", "ex": "Prices are *significantly* lower now.", "exUz": "Endi narxlar sezilarli darajada past."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "in fact", "ipa": "ɪn fækt", "pos": "phr", "uz": "haqiqatan ham", "ex": "*In fact*, he is my brother.", "exUz": "Haqiqatan ham, u mening akam.", "near": ["actually"]},
+        {"w": "for example", "ipa": "fɔːr ɪɡˈzɑːmpl", "pos": "phr", "uz": "masalan", "ex": "I like fruit, *for example* apples.", "exUz": "Mevani yoqtiraman, masalan olmani."},
+        {"w": "at first", "ipa": "æt fɜːst", "pos": "phr", "uz": "dastavval", "ex": "*At first*, I was afraid.", "exUz": "Dastavval qo‘rqqandim."},
+        {"w": "in the end", "ipa": "ɪn ði end", "pos": "phr", "uz": "so‘ngida", "ex": "*In the end*, everyone was happy.", "exUz": "So‘ngida hamma baxtli bo‘ldi.", "pic": "🔚"},
+        {"w": "in my opinion", "ipa": "ɪn maɪ əˈpɪnjən", "pos": "phr", "uz": "mening fikrimcha", "ex": "*In my opinion*, this film is good.", "exUz": "Mening fikrimcha, bu film yaxshi."},
+        {"w": "of course", "ipa": "ɒv kɔːs", "pos": "phr", "uz": "shubhasiz", "ex": "*Of course*, you can come!", "exUz": "Albatta, kelishing mumkin!", "near": ["definitely", "okay", "yes"]}
+      ],
+      "story": [["Momiq was late; nevertheless, he won.", "Momiq kechikdi, shunga qaramay yutdi."], ["In the end, the box was open.", "So‘ngida quti ochiq edi."], ["To sum up, this is only the start!", "Xulosa qilib aytganda, bu faqat boshlanishi!"]] }
+  ]
+}

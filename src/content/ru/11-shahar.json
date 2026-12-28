@@ -1,0 +1,48 @@
+{
+  "id": "shahar",
+  "level": "A1",
+  "order": 11,
+  "title": "Shahar va yo‘llar",
+  "pic": "🏙️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "го́род", "ipa": "ˈɡorət", "pos": "n", "uz": "shahar", "ex": "Ташке́нт — большо́й *го́род*.", "exUz": "Toshkent — katta shahar.", "pic": "🏙️", "g": "m", "pl": "города́"},
+        {"w": "у́лица", "ipa": "ˈulʲɪtsə", "pos": "n", "uz": "ko‘cha", "ex": "Э́то на́ша *у́лица*.", "exUz": "Bu bizning ko‘chamiz.", "pic": "🛣️", "g": "f", "pl": "у́лицы"},
+        {"w": "страна́", "ipa": "strɐˈna", "pos": "n", "uz": "mamlakat", "ex": "На́ша *страна́* краси́вая.", "exUz": "Mamlakatimiz chiroyli.", "pic": "🗾", "g": "f", "pl": "стра́ны"},
+        {"w": "рабо́та", "ipa": "rɐˈbotə", "pos": "n", "uz": "ish", "ex": "У ма́мы но́вая *рабо́та*.", "exUz": "Oyimning yangi ishi bor.", "pic": "💼", "g": "f", "pl": "рабо́ты"},
+        {"w": "шко́ла", "ipa": "ˈʂkoɫə", "pos": "n", "uz": "maktab", "ex": "Вот на́ша *шко́ла*.", "exUz": "Mana bizning maktabimiz.", "pic": "🏫", "g": "f", "pl": "шко́лы"},
+        {"w": "магази́н", "ipa": "məɡɐˈzʲin", "pos": "n", "uz": "do‘kon", "ex": "Где здесь *магази́н*?", "exUz": "Bu yerda do‘kon qayerda?", "pic": "🏪", "g": "m", "pl": "магази́ны"},
+        {"w": "апте́ка", "ipa": "ɐpˈtʲekə", "pos": "n", "uz": "dorixona", "ex": "Где здесь *апте́ка*?", "exUz": "Bu yerda dorixona qayerda?", "g": "f", "pl": "апте́ки"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "больни́ца", "ipa": "bɐlʲˈnʲitsə", "pos": "n", "uz": "kasalxona", "ex": "Вот но́вая *больни́ца*.", "exUz": "Mana yangi kasalxona.", "pic": "🏥", "g": "f", "pl": "больни́цы"},
+        {"w": "банк", "ipa": "bank", "pos": "n", "uz": "bank", "ex": "Наш *банк* сейча́с откры́т.", "exUz": "Bankimiz hozir ochiq.", "pic": "🏦", "g": "m", "pl": "ба́нки"},
+        {"w": "по́чта", "ipa": "ˈpotɕtə", "pos": "n", "uz": "pochta", "ex": "Где здесь *по́чта*?", "exUz": "Bu yerda pochta qayerda?", "pic": "📮", "g": "f", "pl": "по́чты"},
+        {"w": "центр", "ipa": "tsɛntr", "pos": "n", "uz": "markaz", "ex": "Э́то *центр* го́рода.", "exUz": "Bu shahar markazi.", "g": "m", "pl": "це́нтры"},
+        {"w": "ры́нок", "ipa": "ˈrɨnək", "pos": "n", "uz": "bozor", "ex": "Э́то наш ста́рый *ры́нок*.", "exUz": "Bu eski bozorimiz.", "pic": "🧺", "g": "m", "pl": "ры́нки"},
+        {"w": "гости́ница", "ipa": "ɡɐsˈtʲinʲɪtsə", "pos": "n", "uz": "mehmonxona", "ex": "Вот на́ша *гости́ница*.", "exUz": "Mana mehmonxonamiz.", "pic": "🏨", "g": "f", "pl": "гости́ницы"},
+        {"w": "вокза́л", "ipa": "vɐɡˈzaɫ", "pos": "n", "uz": "vokzal", "ex": "Где здесь *вокза́л*?", "exUz": "Bu yerda vokzal qayerda?", "pic": "🚉", "g": "m", "pl": "вокза́лы"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "остано́вка", "ipa": "ɐstɐˈnofkə", "pos": "n", "uz": "bekat", "ex": "Вот на́ша *остано́вка*.", "exUz": "Mana bekatimiz.", "pic": "🚏", "g": "f", "pl": "остано́вки"},
+        {"w": "аэропо́рт", "ipa": "ɐɪrɐˈport", "pos": "n", "uz": "aeroport", "ex": "Наш *аэропо́рт* о́чень большо́й.", "exUz": "Aeroportimiz juda katta.", "pic": "🛫", "g": "m", "pl": "аэропо́рты"},
+        {"w": "по́езд", "ipa": "ˈpojɪst", "pos": "n", "uz": "poyezd", "ex": "Наш *по́езд* уже́ здесь.", "exUz": "Poyezdimiz shu yerda.", "pic": "🚆", "g": "m", "pl": "поезда́"},
+        {"w": "самолёт", "ipa": "səmɐˈlʲɵt", "pos": "n", "uz": "samolyot", "ex": "Како́й большо́й *самолёт*!", "exUz": "Qanday katta samolyot!", "pic": "✈️", "g": "m", "pl": "самолёты"},
+        {"w": "доро́га", "ipa": "dɐˈroɡə", "pos": "n", "uz": "yo‘l", "ex": "Э́то дли́нная *доро́га*.", "exUz": "Bu uzun yo‘l.", "pic": "🛤️", "g": "f", "pl": "доро́ги"},
+        {"w": "мост", "ipa": "most", "pos": "n", "uz": "ko‘prik", "ex": "Вот но́вый *мост*.", "exUz": "Mana yangi ko‘prik.", "pic": "🌉", "g": "m", "pl": "мосты́"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "биле́т", "ipa": "bʲɪˈlʲet", "pos": "n", "uz": "chipta", "ex": "Вот мой *биле́т*.", "exUz": "Mana chiptam.", "pic": "🎫", "g": "m", "pl": "биле́ты"},
+        {"w": "па́спорт", "ipa": "ˈpaspərt", "pos": "n", "uz": "pasport", "ex": "Где твой *па́спорт*?", "exUz": "Pasporting qani?", "pic": "🛂", "g": "m", "pl": "паспорта́"},
+        {"w": "бага́ж", "ipa": "bɐˈɡaʂ", "pos": "n", "uz": "yuk (bagaj)", "ex": "Где наш *бага́ж*?", "exUz": "Yukimiz qani?", "pic": "🧳", "g": "m"},
+        {"w": "кора́бль", "ipa": "kɐˈrablʲ", "pos": "n", "uz": "kema", "ex": "На мо́ре большо́й *кора́бль*.", "exUz": "Dengizda katta kema bor.", "pic": "🚢", "g": "m", "pl": "корабли́"},
+        {"w": "музе́й", "ipa": "mʊˈzʲej", "pos": "n", "uz": "muzey", "ex": "Э́то о́чень ста́рый *музе́й*.", "exUz": "Bu juda eski muzey.", "pic": "🏛️", "g": "m", "pl": "музе́и"},
+        {"w": "зоопа́рк", "ipa": "zəɐˈpark", "pos": "n", "uz": "hayvonot bog‘i", "ex": "За́втра мы идём в *зоопа́рк*.", "exUz": "Ertaga hayvonot bog‘iga boramiz.", "pic": "🦁🌳", "g": "m", "pl": "зоопа́рки"}
+      ],
+      "story": [["На у́лице темно́.", "Ko‘cha qorong‘i."], ["Вот вокза́л, а там по́езд.", "Mana vokzal, u yerda esa poyezd."], ["Куда́ идёт э́тот по́езд?", "Bu poyezd qayerga boradi?"]] }
+  ]
+}

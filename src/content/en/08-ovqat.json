@@ -1,0 +1,64 @@
+{
+  "id": "ovqat",
+  "level": "A1",
+  "order": 8,
+  "title": "Ovqat va ichimliklar",
+  "pic": "🍎",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "food", "ipa": "fuːd", "pos": "n", "uz": "ovqat", "ex": "The *food* is on the table.", "exUz": "Ovqat stol ustida.", "pic": "🍱"},
+        {"w": "water", "ipa": "ˈwɔːtə", "pos": "n", "uz": "suv", "ex": "I drink *water* every day.", "exUz": "Men har kuni suv ichaman.", "pic": "💧"},
+        {"w": "tea", "ipa": "tiː", "pos": "n", "uz": "choy", "ex": "This *tea* is very hot.", "exUz": "Bu choy juda issiq.", "pic": "🍵"},
+        {"w": "milk", "ipa": "mɪlk", "pos": "n", "uz": "sut", "ex": "The baby likes *milk*.", "exUz": "Chaqaloq sutni yaxshi ko‘radi.", "pic": "🥛"},
+        {"w": "bread", "ipa": "bred", "pos": "n", "uz": "non", "ex": "We buy *bread* every day.", "exUz": "Biz har kuni non sotib olamiz.", "pic": "🍞"},
+        {"w": "meat", "ipa": "miːt", "pos": "n", "uz": "go‘sht", "ex": "My father cooks *meat*.", "exUz": "Otam go‘sht pishiradi.", "pic": "🥩"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "fish", "ipa": "fɪʃ", "pos": "n", "uz": "baliq", "ex": "The *fish* is in the water.", "exUz": "Baliq suvda.", "pic": "🐟"},
+        {"w": "egg", "ipa": "eɡ", "pos": "n", "uz": "tuxum", "ex": "I eat an *egg* every morning.", "exUz": "Men har tong tuxum yeyman.", "pic": "🥚"},
+        {"w": "fruit", "ipa": "fruːt", "pos": "n", "uz": "meva", "ex": "Eat some *fruit* every day.", "exUz": "Har kuni biroz meva ye.", "pic": "🍇🍎"},
+        {"w": "apple", "ipa": "ˈæpl", "pos": "n", "uz": "olma", "ex": "This *apple* is red.", "exUz": "Bu olma qizil.", "pic": "🍎"},
+        {"w": "rice", "ipa": "raɪs", "pos": "n", "uz": "guruch", "ex": "We eat *rice* with meat.", "exUz": "Biz guruchni go‘sht bilan yeymiz.", "pic": "🍚"},
+        {"w": "sugar", "ipa": "ˈʃʊɡə", "pos": "n", "uz": "shakar", "ex": "I drink tea with *sugar*.", "exUz": "Men choyni shakar bilan ichaman."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "salt", "ipa": "sɔːlt", "pos": "n", "uz": "tuz", "ex": "The soup needs *salt*.", "exUz": "Sho‘rvaga tuz kerak.", "pic": "🧂"},
+        {"w": "breakfast", "ipa": "ˈbrekfəst", "pos": "n", "uz": "nonushta", "ex": "*Breakfast* is at eight.", "exUz": "Nonushta soat sakkizda.", "pic": "🥞"},
+        {"w": "lunch", "ipa": "lʌntʃ", "pos": "n", "uz": "tushlik", "ex": "We have *lunch* at school.", "exUz": "Biz maktabda tushlik qilamiz.", "pic": "🥪"},
+        {"w": "dinner", "ipa": "ˈdɪnə", "pos": "n", "uz": "kechki ovqat", "ex": "*Dinner* is ready now.", "exUz": "Kechki ovqat tayyor.", "pic": "🍲"},
+        {"w": "potato", "ipa": "pəˈteɪtəʊ", "pos": "n", "uz": "kartoshka", "ex": "I like hot *potato*.", "exUz": "Menga issiq kartoshka yoqadi.", "pic": "🥔"},
+        {"w": "tomato", "ipa": "təˈmɑːtəʊ", "pos": "n", "uz": "pomidor", "ex": "The *tomato* is red.", "exUz": "Pomidor qizil.", "pic": "🍅"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "carrot", "ipa": "ˈkærət", "pos": "n", "uz": "sabzi", "ex": "A rabbit eats a *carrot*.", "exUz": "Quyon sabzi yeydi.", "pic": "🥕"},
+        {"w": "onion", "ipa": "ˈʌnjən", "pos": "n", "uz": "piyoz", "ex": "There is *onion* in the soup.", "exUz": "Sho‘rvada piyoz bor.", "pic": "🧅"},
+        {"w": "cucumber", "ipa": "ˈkjuːkʌmbə", "pos": "n", "uz": "bodring", "ex": "The *cucumber* is green.", "exUz": "Bodring yashil.", "pic": "🥒"},
+        {"w": "grapes", "ipa": "ɡreɪps", "pos": "n", "uz": "uzum", "ex": "These *grapes* are sweet.", "exUz": "Bu uzum shirin.", "pic": "🍇"},
+        {"w": "watermelon", "ipa": "ˈwɔːtəmelən", "pos": "n", "uz": "tarvuz", "ex": "We eat *watermelon* in summer.", "exUz": "Yozda tarvuz yeymiz.", "pic": "🍉"},
+        {"w": "strawberry", "ipa": "ˈstrɔːbəri", "pos": "n", "uz": "qulupnay", "ex": "The *strawberry* is small and red.", "exUz": "Qulupnay kichkina va qizil.", "pic": "🍓"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "cherry", "ipa": "ˈtʃeri", "pos": "n", "uz": "gilos", "ex": "This *cherry* is dark red.", "exUz": "Bu gilos to‘q qizil.", "pic": "🍒"},
+        {"w": "pear", "ipa": "peə", "pos": "n", "uz": "nok", "ex": "I have a green *pear*.", "exUz": "Menda yashil nok bor.", "pic": "🍐"},
+        {"w": "peach", "ipa": "piːtʃ", "pos": "n", "uz": "shaftoli", "ex": "The *peach* is very sweet.", "exUz": "Shaftoli juda shirin.", "pic": "🍑"},
+        {"w": "soup", "ipa": "suːp", "pos": "n", "uz": "sho‘rva", "ex": "My mother makes good *soup*.", "exUz": "Onam yaxshi sho‘rva pishiradi.", "pic": "🥣"},
+        {"w": "cheese", "ipa": "tʃiːz", "pos": "n", "uz": "pishloq", "ex": "The mouse likes *cheese*.", "exUz": "Sichqon pishloqni yaxshi ko‘radi.", "pic": "🧀"},
+        {"w": "butter", "ipa": "ˈbʌtə", "pos": "n", "uz": "sariyog‘", "ex": "I eat bread with *butter*.", "exUz": "Men nonni sariyog‘ bilan yeyman.", "pic": "🧈"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "chicken", "ipa": "ˈtʃɪkɪn", "pos": "n", "uz": "tovuq go‘shti", "ex": "We have *chicken* for dinner.", "exUz": "Kechki ovqatga tovuq go‘shti bor.", "pic": "🍗"},
+        {"w": "cake", "ipa": "keɪk", "pos": "n", "uz": "tort", "ex": "This *cake* is for you.", "exUz": "Bu tort sen uchun.", "pic": "🍰"},
+        {"w": "ice cream", "ipa": "ˌaɪs ˈkriːm", "pos": "n", "uz": "muzqaymoq", "ex": "I want *ice cream*, please!", "exUz": "Menga muzqaymoq bering!", "pic": "🍦"},
+        {"w": "honey", "ipa": "ˈhʌni", "pos": "n", "uz": "asal", "ex": "The bear loves *honey*.", "exUz": "Ayiq asalni yaxshi ko‘radi.", "pic": "🍯"},
+        {"w": "juice", "ipa": "dʒuːs", "pos": "n", "uz": "sharbat", "ex": "I drink apple *juice*.", "exUz": "Men olma sharbatini ichaman.", "pic": "🧃"},
+        {"w": "nut", "ipa": "nʌt", "pos": "n", "uz": "yong‘oq", "ex": "Give me one *nut*, please.", "exUz": "Menga bitta yong‘oq ber.", "pic": "🥜"}
+      ],
+      "story": [["Momiq makes a big cake.", "Momiq katta tort pishiradi."], ["But where is the sugar?", "Lekin shakar qani?"], ["The mouse has it!", "U sichqonda!"]] }
+  ]
+}

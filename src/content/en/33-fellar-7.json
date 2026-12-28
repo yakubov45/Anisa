@@ -1,0 +1,71 @@
+{
+  "id": "fellar-7",
+  "level": "B2",
+  "order": 33,
+  "title": "Kuchli fe’llar: P dan W gacha",
+  "pic": "🔠",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "perceive", "ipa": "pəˈsiːv", "pos": "v", "uz": "idrok qilmoq, qabul qilmoq", "ex": "We *perceive* colors differently.", "exUz": "Biz ranglarni turlicha idrok qilamiz."},
+        {"w": "persist", "ipa": "pəˈsɪst", "pos": "v", "uz": "qat’iyat bilan davom etmoq", "ex": "*Persist*, and you will win!", "exUz": "Qat’iyat bilan davom et, yutasan!"},
+        {"w": "postpone", "ipa": "pəˈspəʊn", "pos": "v", "uz": "kechiktirmoq", "ex": "We must *postpone* the meeting.", "exUz": "Majlisni kechiktirishimiz kerak.", "pic": "📆➡️", "near": ["late"]},
+        {"w": "preserve", "ipa": "prɪˈzɜːv", "pos": "v", "uz": "asrab-avaylamoq", "ex": "Museums *preserve* our history.", "exUz": "Muzeylar tariximizni asrab-avaylaydi.", "pic": "🏺", "near": ["keep", "maintain", "protect", "retain", "save", "sustain"]},
+        {"w": "prioritize", "ipa": "praɪˈɒrətaɪz", "pos": "v", "uz": "ustuvorlik bermoq", "ex": "*Prioritize* the important tasks.", "exUz": "Muhim vazifalarga ustuvorlik ber."},
+        {"w": "promote", "ipa": "prəˈməʊt", "pos": "v", "uz": "targ‘ib qilmoq, ko‘tarmoq", "ex": "They *promote* healthy food.", "exUz": "Ular sog‘lom ovqatni targ‘ib qiladi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "propose", "ipa": "prəˈpəʊz", "pos": "v", "uz": "taklif kiritmoq", "ex": "I *propose* a different plan.", "exUz": "Men boshqa reja taklif kiritaman.", "near": ["offer", "suggest"]},
+        {"w": "pursue", "ipa": "pəˈsjuː", "pos": "v", "uz": "intilmoq, davom ettirmoq", "ex": "*Pursue* your dream!", "exUz": "Orzuing sari intil!"},
+        {"w": "react", "ipa": "riˈækt", "pos": "v", "uz": "munosabat bildirmoq", "ex": "How did they *react* to the news?", "exUz": "Ular yangilikka qanday munosabat bildirdi?", "near": ["answer", "reply", "respond"]},
+        {"w": "reflect", "ipa": "rɪˈflekt", "pos": "v", "uz": "aks ettirmoq, mulohaza yuritmoq", "ex": "Mirrors *reflect* light.", "exUz": "Ko‘zgular yorug‘likni aks ettiradi.", "pic": "🪞"},
+        {"w": "refute", "ipa": "rɪˈfjuːt", "pos": "v", "uz": "dalil bilan rad etmoq", "ex": "I can *refute* this argument.", "exUz": "Bu dalilni rad eta olaman."},
+        {"w": "regulate", "ipa": "ˈreɡjuleɪt", "pos": "v", "uz": "tartibga solmoq", "ex": "Traffic lights *regulate* the traffic.", "exUz": "Svetofor harakatni tartibga soladi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "reinforce", "ipa": "ˌriːɪnˈfɔːs", "pos": "v", "uz": "mustahkamlamoq", "ex": "Games *reinforce* new words.", "exUz": "O‘yinlar yangi so‘zlarni mustahkamlaydi.", "near": ["boost", "enhance", "improve", "strengthen"]},
+        {"w": "reject", "ipa": "rɪˈdʒekt", "pos": "v", "uz": "rad qilmoq", "ex": "They may *reject* our offer.", "exUz": "Ular taklifimizni rad qilishi mumkin.", "pic": "👎", "near": ["decline", "refuse"]},
+        {"w": "rely", "ipa": "rɪˈlaɪ", "pos": "v", "uz": "tayanmoq", "ex": "You can *rely* on me.", "exUz": "Menga tayanishing mumkin.", "near": ["depend"]},
+        {"w": "resolve", "ipa": "rɪˈzɒlv", "pos": "v", "uz": "hal qilmoq (muammoni)", "ex": "We must *resolve* this problem today.", "exUz": "Bu muammoni bugun hal qilishimiz kerak.", "near": ["address", "deal", "solve", "tackle"]},
+        {"w": "restore", "ipa": "rɪˈstɔː", "pos": "v", "uz": "tiklamoq", "ex": "They *restore* old buildings.", "exUz": "Ular eski binolarni tiklaydi.", "pic": "🏛️🛠️", "near": ["fix", "repair"]},
+        {"w": "restrict", "ipa": "rɪˈstrɪkt", "pos": "v", "uz": "cheklamoq", "ex": "Parents *restrict* phone time.", "exUz": "Ota-onalar telefon vaqtini cheklaydi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "retain", "ipa": "rɪˈteɪn", "pos": "v", "uz": "saqlab qolmoq", "ex": "Try to *retain* these words.", "exUz": "Bu so‘zlarni xotirangda saqlab qolishga harakat qil.", "near": ["keep", "maintain", "preserve", "protect", "save", "sustain"]},
+        {"w": "reveal", "ipa": "rɪˈviːl", "pos": "v", "uz": "oshkor qilmoq", "ex": "I will *reveal* the secret.", "exUz": "Men sirni oshkor qilaman.", "pic": "🎩🐇", "near": ["demonstrate", "expose", "illustrate", "indicate", "show"]},
+        {"w": "revise", "ipa": "rɪˈvaɪz", "pos": "v", "uz": "qayta ko‘rib chiqmoq", "ex": "*Revise* your text before you send it.", "exUz": "Yuborishdan oldin matningni qayta ko‘rib chiq."},
+        {"w": "shift", "ipa": "ʃɪft", "pos": "v", "uz": "siljitmoq, o‘zgartirmoq", "ex": "*Shift* the table to the left.", "exUz": "Stolni chapga silji.", "near": ["adjust", "alter", "change", "modify", "transform"]},
+        {"w": "specify", "ipa": "ˈspesɪfaɪ", "pos": "v", "uz": "aniq ko‘rsatmoq", "ex": "Please *specify* the time.", "exUz": "Iltimos, vaqtni aniq ko‘rsating.", "near": ["clarify", "define"]},
+        {"w": "stimulate", "ipa": "ˈstɪmjuleɪt", "pos": "v", "uz": "rag‘batlantirmoq, faollashtirmoq", "ex": "Puzzles *stimulate* the brain.", "exUz": "Boshqotirmalar miyani faollashtiradi.", "near": ["encourage", "inspire", "motivate"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "strengthen", "ipa": "ˈstreŋθn", "pos": "v", "uz": "kuchaytirmoq", "ex": "Sport can *strengthen* your body.", "exUz": "Sport tanangni kuchaytirishi mumkin.", "pic": "🏋️", "near": ["boost", "enhance", "improve", "reinforce"]},
+        {"w": "submit", "ipa": "səbˈmɪt", "pos": "v", "uz": "topshirmoq (hujjat/ish)", "ex": "*Submit* your homework by Friday.", "exUz": "Uy vazifangni jumagacha topshir.", "pic": "📤"},
+        {"w": "substitute", "ipa": "ˈsʌbstɪtjuːt", "pos": "v", "uz": "o‘rnini bosmoq", "ex": "You can *substitute* honey for sugar.", "exUz": "Shakar o‘rniga asal ishlatish mumkin (o‘rnini bosadi)."},
+        {"w": "summarize", "ipa": "ˈsʌməraɪz", "pos": "v", "uz": "xulosa qilmoq", "ex": "*Summarize* the story, please.", "exUz": "Iltimos, hikoyani xulosa qil."},
+        {"w": "sustain", "ipa": "səˈsteɪn", "pos": "v", "uz": "barqaror ushlab turmoq", "ex": "Trees *sustain* life on Earth.", "exUz": "Daraxtlar Yerda hayotni ushlab turadi.", "near": ["keep", "maintain", "preserve", "protect", "retain", "save"]},
+        {"w": "tackle", "ipa": "ˈtækl", "pos": "v", "uz": "hal qilishga kirishmoq", "ex": "Let us *tackle* the hard task first.", "exUz": "Avval qiyin vazifani hal qilishga kirishaylik.", "near": ["address", "deal", "resolve", "solve"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "transform", "ipa": "trænsˈfɔːm", "pos": "v", "uz": "tubdan o‘zgartirmoq", "ex": "Books can *transform* your life.", "exUz": "Kitoblar hayotingni tubdan o‘zgartirishi mumkin.", "pic": "🐛🦋", "near": ["adjust", "alter", "change", "modify", "shift"]},
+        {"w": "trigger", "ipa": "ˈtrɪɡə", "pos": "v", "uz": "qo‘zg‘atmoq, sabab bo‘lmoq", "ex": "Loud noise can *trigger* a headache.", "exUz": "Baland shovqin bosh og‘rig‘iga sabab bo‘lishi mumkin."},
+        {"w": "undergo", "ipa": "ˌʌndəˈɡəʊ", "pos": "v", "uz": "boshdan kechirmoq", "ex": "Cities *undergo* big changes.", "exUz": "Shaharlar katta o‘zgarishlarni boshdan kechiradi."},
+        {"w": "undermine", "ipa": "ˌʌndəˈmaɪn", "pos": "v", "uz": "putur yetkazmoq", "ex": "Lies *undermine* trust.", "exUz": "Yolg‘on ishonchga putur yetkazadi."},
+        {"w": "undertake", "ipa": "ˌʌndəˈteɪk", "pos": "v", "uz": "zimmasiga olmoq, boshlamoq", "ex": "We *undertake* this difficult task.", "exUz": "Biz bu qiyin vazifani zimmamizga olamiz."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "utilize", "ipa": "ˈjuːtəlaɪz", "pos": "v", "uz": "foydalanmoq, qo‘llamoq", "ex": "We *utilize* energy from the sun.", "exUz": "Biz quyosh energiyasini qo‘llaymiz.", "near": ["exploit", "use"]},
+        {"w": "vary", "ipa": "ˈveəri", "pos": "v", "uz": "farq qilmoq, o‘zgarib turmoq", "ex": "Prices *vary* from shop to shop.", "exUz": "Narxlar do‘konma-do‘kon farq qiladi."},
+        {"w": "verify", "ipa": "ˈverɪfaɪ", "pos": "v", "uz": "tasdiqlamoq, tekshirmoq", "ex": "Please *verify* your password.", "exUz": "Iltimos, parolingizni tasdiqlang.", "pic": "✅", "near": ["check", "confirm", "inspect", "investigate"]},
+        {"w": "violate", "ipa": "ˈvaɪəleɪt", "pos": "v", "uz": "buzmoq (qonun/huquq)", "ex": "Do not *violate* the rules.", "exUz": "Qoidalarni buzma."},
+        {"w": "withdraw", "ipa": "wɪðˈdrɔː", "pos": "v", "uz": "qaytarib olmoq, chiqib ketmoq", "ex": "I want to *withdraw* some money.", "exUz": "Men biroz pul yechib olmoqchiman.", "pic": "🏧"}
+      ],
+      "story": [["The owl will reveal the secret today.", "Boyqush bugun sirni oshkor qiladi."], ["But first Momiq must submit his answer.", "Lekin avval Momiq javobini topshirishi kerak."], ["Will the owl reject it?", "Boyqush uni rad qiladimi?"]] }
+  ]
+}

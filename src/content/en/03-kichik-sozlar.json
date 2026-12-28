@@ -1,0 +1,97 @@
+{
+  "id": "kichik-sozlar",
+  "level": "A1",
+  "order": 3,
+  "title": "Kichik, lekin kerakli so‘zlar",
+  "pic": "🧩",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "I", "ipa": "aɪ", "pos": "pron", "uz": "men", "ex": "*I* am a student.", "exUz": "Men o‘quvchiman.", "pic": "🙋"},
+        {"w": "you", "ipa": "juː", "pos": "pron", "uz": "sen, siz", "ex": "*You* are my friend.", "exUz": "Sen mening do‘stimsan.", "pic": "🫵"},
+        {"w": "he", "ipa": "hiː", "pos": "pron", "uz": "u (erkak)", "ex": "*He* is my brother.", "exUz": "U mening akam.", "pic": "👦"},
+        {"w": "she", "ipa": "ʃiː", "pos": "pron", "uz": "u (ayol)", "ex": "*She* is my sister.", "exUz": "U mening opam.", "pic": "👧"},
+        {"w": "it", "ipa": "ɪt", "pos": "pron", "uz": "u (narsa/hayvon)", "ex": "*It* is a big box.", "exUz": "Bu katta quti.", "pic": "📦"},
+        {"w": "we", "ipa": "wiː", "pos": "pron", "uz": "biz", "ex": "*We* are good friends.", "exUz": "Biz yaxshi do‘stlarmiz.", "pic": "🧑‍🤝‍🧑"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "they", "ipa": "ðeɪ", "pos": "pron", "uz": "ular", "ex": "*They* are at school.", "exUz": "Ular maktabda.", "pic": "👥"},
+        {"w": "me", "ipa": "miː", "pos": "pron", "uz": "meni, menga", "ex": "Please help *me* now.", "exUz": "Iltimos, menga hozir yordam ber."},
+        {"w": "him", "ipa": "hɪm", "pos": "pron", "uz": "uni, unga (erkak)", "ex": "I know *him* very well.", "exUz": "Men uni juda yaxshi bilaman."},
+        {"w": "her", "ipa": "hɜː", "pos": "pron", "uz": "uni, uning (ayol)", "ex": "I love *her* very much.", "exUz": "Men uni juda yaxshi ko‘raman."},
+        {"w": "us", "ipa": "ʌs", "pos": "pron", "uz": "bizni, bizga", "ex": "Come with *us* to the park.", "exUz": "Biz bilan parkka yur."},
+        {"w": "them", "ipa": "ðem", "pos": "pron", "uz": "ularni, ularga", "ex": "I see *them* every day.", "exUz": "Men ularni har kuni ko‘raman."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "my", "ipa": "maɪ", "pos": "det", "uz": "mening", "ex": "This is *my* room.", "exUz": "Bu mening xonam."},
+        {"w": "your", "ipa": "jɔː", "pos": "det", "uz": "sening, sizning", "ex": "Is this *your* book?", "exUz": "Bu sening kitobingmi?"},
+        {"w": "his", "ipa": "hɪz", "pos": "det", "uz": "uning (erkak)", "ex": "This is *his* new bike.", "exUz": "Bu uning yangi velosipedi."},
+        {"w": "our", "ipa": "aʊə", "pos": "det", "uz": "bizning", "ex": "This is *our* house.", "exUz": "Bu bizning uyimiz."},
+        {"w": "their", "ipa": "ðeə", "pos": "det", "uz": "ularning", "ex": "This is *their* car.", "exUz": "Bu ularning mashinasi."},
+        {"w": "this", "ipa": "ðɪs", "pos": "det", "uz": "bu", "ex": "*This* is my mother.", "exUz": "Bu mening onam.", "pic": "👇"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "that", "ipa": "ðæt", "pos": "det", "uz": "u, o‘sha", "ex": "*That* is a big tree.", "exUz": "U katta daraxt.", "pic": "👉"},
+        {"w": "these", "ipa": "ðiːz", "pos": "det", "uz": "bular", "ex": "*These* are my friends.", "exUz": "Bular mening do‘stlarim."},
+        {"w": "those", "ipa": "ðəʊz", "pos": "det", "uz": "ular, o‘shalar", "ex": "*Those* are old houses.", "exUz": "O‘shalar eski uylar."},
+        {"w": "all", "ipa": "ɔːl", "pos": "det", "uz": "hamma, barcha", "ex": "*All* my friends are here.", "exUz": "Hamma do‘stlarim shu yerda."},
+        {"w": "some", "ipa": "sʌm", "pos": "det", "uz": "ba’zi, bir oz", "ex": "I want *some* water, please.", "exUz": "Menga biroz suv bering, iltimos."},
+        {"w": "any", "ipa": "ˈeni", "pos": "det", "uz": "har qanday, biror", "ex": "Do you have *any* milk?", "exUz": "Senda biror sut bormi?"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "many", "ipa": "ˈmeni", "pos": "det", "uz": "ko‘p (sanaladigan)", "ex": "She has *many* books.", "exUz": "Uning ko‘p kitobi bor."},
+        {"w": "much", "ipa": "mʌtʃ", "pos": "det", "uz": "ko‘p (sanalmaydigan)", "ex": "I do not have *much* time.", "exUz": "Mening ko‘p vaqtim yo‘q."},
+        {"w": "every", "ipa": "ˈevri", "pos": "det", "uz": "har bir", "ex": "I read *every* day.", "exUz": "Men har kuni o‘qiyman."},
+        {"w": "other", "ipa": "ˈʌðə", "pos": "adj", "uz": "boshqa", "ex": "The *other* bag is red.", "exUz": "Boshqa sumka qizil."},
+        {"w": "when", "ipa": "wen", "pos": "adv", "uz": "qachon", "ex": "*When* is your lesson?", "exUz": "Darsing qachon?", "pic": "⏰"},
+        {"w": "why", "ipa": "waɪ", "pos": "adv", "uz": "nega, nima uchun", "ex": "*Why* are you sad?", "exUz": "Nega xafasan?", "pic": "❓"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "which", "ipa": "wɪtʃ", "pos": "det", "uz": "qaysi", "ex": "*Which* bag is yours?", "exUz": "Qaysi sumka seniki?"},
+        {"w": "whose", "ipa": "huːz", "pos": "det", "uz": "kimning", "ex": "*Whose* book is this?", "exUz": "Bu kimning kitobi?"},
+        {"w": "in", "ipa": "ɪn", "pos": "prep", "uz": "ichida, -da", "ex": "The cat is *in* the box.", "exUz": "Mushuk quti ichida.", "pic": "📥", "near": ["inside"]},
+        {"w": "on", "ipa": "ɒn", "pos": "prep", "uz": "ustida", "ex": "The book is *on* the table.", "exUz": "Kitob stol ustida.", "near": ["over"]},
+        {"w": "at", "ipa": "æt", "pos": "prep", "uz": "-da (joy/vaqt)", "ex": "My mother is *at* work.", "exUz": "Onam ishda."},
+        {"w": "to", "ipa": "tuː", "pos": "prep", "uz": "-ga", "ex": "We go *to* school.", "exUz": "Biz maktabga boramiz.", "pic": "➡️"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "with", "ipa": "wɪð", "pos": "prep", "uz": "bilan", "ex": "I play *with* my brother.", "exUz": "Men ukam bilan o‘ynayman."},
+        {"w": "without", "ipa": "wɪˈðaʊt", "pos": "prep", "uz": "-siz", "ex": "I drink tea *without* sugar.", "exUz": "Men choyni shakarsiz ichaman."},
+        {"w": "for", "ipa": "fɔː", "pos": "prep", "uz": "uchun", "ex": "This is *for* you.", "exUz": "Bu sen uchun.", "pic": "🎁"},
+        {"w": "about", "ipa": "əˈbaʊt", "pos": "prep", "uz": "haqida", "ex": "This book is *about* animals.", "exUz": "Bu kitob hayvonlar haqida."},
+        {"w": "under", "ipa": "ˈʌndə", "pos": "prep", "uz": "ostida", "ex": "The ball is *under* the bed.", "exUz": "Koptok karavot ostida."},
+        {"w": "near", "ipa": "nɪə", "pos": "prep", "uz": "yaqinida", "ex": "The shop is *near* my house.", "exUz": "Do‘kon uyim yaqinida.", "near": ["next to"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "and", "ipa": "ænd", "pos": "conj", "uz": "va", "ex": "My mother *and* father are here.", "exUz": "Onam va otam shu yerda.", "pic": "➕"},
+        {"w": "but", "ipa": "bʌt", "pos": "conj", "uz": "lekin, ammo", "ex": "It is old *but* good.", "exUz": "U eski, lekin yaxshi.", "near": ["however", "nevertheless", "nonetheless"]},
+        {"w": "or", "ipa": "ɔː", "pos": "conj", "uz": "yoki", "ex": "Do you want tea *or* milk?", "exUz": "Choy xohlaysanmi yoki sut?"},
+        {"w": "because", "ipa": "bɪˈkɒz", "pos": "conj", "uz": "chunki", "ex": "I am happy *because* you are here.", "exUz": "Baxtliman, chunki sen shu yerdasan."},
+        {"w": "so", "ipa": "səʊ", "pos": "conj", "uz": "shuning uchun", "ex": "I am late, *so* I run.", "exUz": "Kechikdim, shuning uchun yuguraman.", "near": ["accordingly", "as a result", "consequently", "therefore"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "hi", "ipa": "haɪ", "pos": "int", "uz": "salom (norasmiy)", "ex": "*Hi*, my name is Tom!", "exUz": "Salom, mening ismim Tom!", "pic": "👋", "near": ["hello"]},
+        {"w": "bye", "ipa": "baɪ", "pos": "int", "uz": "xayr (norasmiy)", "ex": "*Bye*, my dear friend!", "exUz": "Xayr, aziz do‘stim!", "near": ["goodbye"]},
+        {"w": "see you", "ipa": "siː juː", "pos": "phr", "uz": "ko‘rishguncha", "ex": "*See you* at school!", "exUz": "Maktabda ko‘rishguncha!"},
+        {"w": "see you later", "ipa": "siː juː ˈleɪtə", "pos": "phr", "uz": "keyinroq ko‘rishamiz", "ex": "*See you later*, my friend!", "exUz": "Keyinroq ko‘rishamiz, do‘stim!"},
+        {"w": "how are you", "ipa": "haʊ ɑː juː", "pos": "phr", "uz": "qalaysiz, ahvolingiz qanday", "ex": "Hello, *how are you*, Anna?", "exUz": "Salom, ahvoling qanday, Anna?"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "nice to meet you", "ipa": "naɪs tə miːt juː", "pos": "phr", "uz": "tanishganimdan xursandman", "ex": "Hello, *nice to meet you*!", "exUz": "Salom, tanishganimdan xursandman!", "pic": "🤝"},
+        {"w": "thanks", "ipa": "θæŋks", "pos": "n", "uz": "rahmat (qisqa)", "ex": "*Thanks* for your help!", "exUz": "Yordaming uchun rahmat!", "pic": "🙏", "near": ["thank you"]},
+        {"w": "you're welcome", "ipa": "jɔː ˈwelkəm", "pos": "phr", "uz": "arzimaydi", "ex": "*You're welcome*, my friend!", "exUz": "Arzimaydi, do‘stim!"},
+        {"w": "okay", "ipa": "ˌəʊˈkeɪ", "pos": "adj", "uz": "yaxshi, ma’qul", "ex": "*Okay*, we can go now.", "exUz": "Yaxshi, endi ketsak bo‘ladi.", "pic": "👌", "near": ["definitely", "of course", "yes"]},
+        {"w": "parent", "ipa": "ˈpeərənt", "pos": "n", "uz": "ota-ona", "ex": "Is your *parent* at home?", "exUz": "Ota-onang uydami?"}
+      ],
+      "story": [["Momiq has a box.", "Momiqda quti bor."], ["What is in the box? Is it for you?", "Quti ichida nima bor? U sen uchunmi?"], ["Oh! It is a new story!", "O! Bu yangi hikoya!"]] }
+  ]
+}

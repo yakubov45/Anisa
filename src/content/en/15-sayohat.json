@@ -1,0 +1,67 @@
+{
+  "id": "sayohat",
+  "level": "A2",
+  "order": 15,
+  "title": "Sayohat",
+  "pic": "🧳",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "travel", "ipa": "ˈtrævl", "pos": "n", "uz": "sayohat", "ex": "*Travel* is my hobby.", "exUz": "Sayohat — mening sevimli mashg‘ulotim.", "pic": "🌍✈️", "near": ["journey", "trip"]},
+        {"w": "trip", "ipa": "trɪp", "pos": "n", "uz": "safar", "ex": "Our *trip* starts on Monday.", "exUz": "Safarimiz dushanba boshlanadi.", "pic": "🚌", "near": ["journey", "travel"]},
+        {"w": "journey", "ipa": "ˈdʒɜːni", "pos": "n", "uz": "uzoq sayohat", "ex": "It is a long *journey*.", "exUz": "Bu uzoq sayohat.", "near": ["travel", "trip"]},
+        {"w": "holiday", "ipa": "ˈhɒlədeɪ", "pos": "n", "uz": "ta’til, bayram", "ex": "We go to the sea on *holiday*.", "exUz": "Ta’tilda dengizga boramiz.", "pic": "🎉", "near": ["vacation"]},
+        {"w": "vacation", "ipa": "vəˈkeɪʃn", "pos": "n", "uz": "ta’til", "ex": "Our *vacation* is in summer.", "exUz": "Ta’tilimiz yozda.", "near": ["holiday"]},
+        {"w": "ticket", "ipa": "ˈtɪkɪt", "pos": "n", "uz": "chipta", "ex": "I have a *ticket* for the train.", "exUz": "Menda poyezd chiptasi bor.", "pic": "🎫"},
+        {"w": "passport", "ipa": "ˈpɑːspɔːt", "pos": "n", "uz": "pasport", "ex": "Show me your *passport*, please.", "exUz": "Pasportingizni ko‘rsating, iltimos.", "pic": "🛂"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "luggage", "ipa": "ˈlʌɡɪdʒ", "pos": "n", "uz": "yuk (bagaj)", "ex": "Our *luggage* is very heavy.", "exUz": "Yukimiz juda og‘ir."},
+        {"w": "suitcase", "ipa": "ˈsuːtkeɪs", "pos": "n", "uz": "chamadon", "ex": "My *suitcase* is black.", "exUz": "Chamadonim qora.", "pic": "🧳"},
+        {"w": "flight", "ipa": "flaɪt", "pos": "n", "uz": "parvoz", "ex": "Our *flight* is at six.", "exUz": "Parvozimiz soat oltida.", "pic": "🛫"},
+        {"w": "passenger", "ipa": "ˈpæsɪndʒə", "pos": "n", "uz": "yo‘lovchi", "ex": "The *passenger* has two bags.", "exUz": "Yo‘lovchining ikkita sumkasi bor."},
+        {"w": "driver", "ipa": "ˈdraɪvə", "pos": "n", "uz": "haydovchi", "ex": "The bus *driver* is my uncle.", "exUz": "Avtobus haydovchisi mening amakim."},
+        {"w": "road", "ipa": "rəʊd", "pos": "n", "uz": "yo‘l", "ex": "This *road* is very long.", "exUz": "Bu yo‘l juda uzun.", "pic": "🛣️"},
+        {"w": "bridge", "ipa": "brɪdʒ", "pos": "n", "uz": "ko‘prik", "ex": "The *bridge* is over the river.", "exUz": "Ko‘prik daryo ustida.", "pic": "🌉"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "corner", "ipa": "ˈkɔːnə", "pos": "n", "uz": "burchak, muyulish", "ex": "The shop is on the *corner*.", "exUz": "Do‘kon muyulishda."},
+        {"w": "map", "ipa": "mæp", "pos": "n", "uz": "xarita", "ex": "Look at the *map*, please.", "exUz": "Xaritaga qara, iltimos.", "pic": "🗺️"},
+        {"w": "guide", "ipa": "ɡaɪd", "pos": "n", "uz": "gid, yo‘lboshchi", "ex": "Our *guide* speaks English.", "exUz": "Gidimiz inglizcha gapiradi.", "near": ["boss", "manager"]},
+        {"w": "tourist", "ipa": "ˈtʊərɪst", "pos": "n", "uz": "sayyoh", "ex": "The *tourist* has a camera.", "exUz": "Sayyohning kamerasi bor.", "pic": "📸"},
+        {"w": "museum", "ipa": "mjuˈziːəm", "pos": "n", "uz": "muzey", "ex": "The *museum* is open today.", "exUz": "Bugun muzey ochiq.", "pic": "🏛️"},
+        {"w": "library", "ipa": "ˈlaɪbrəri", "pos": "n", "uz": "kutubxona", "ex": "The *library* has many books.", "exUz": "Kutubxonada ko‘p kitob bor.", "pic": "📚"},
+        {"w": "cinema", "ipa": "ˈsɪnəmə", "pos": "n", "uz": "kinoteatr", "ex": "We watch a film at the *cinema*.", "exUz": "Kinoteatrda film ko‘ramiz.", "pic": "🍿"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "theater", "ipa": "ˈθɪətə", "pos": "n", "uz": "teatr", "ex": "The *theater* is very old.", "exUz": "Teatr juda eski.", "pic": "🎭"},
+        {"w": "stadium", "ipa": "ˈsteɪdiəm", "pos": "n", "uz": "stadion", "ex": "The *stadium* is full today.", "exUz": "Bugun stadion to‘la.", "pic": "🏟️"},
+        {"w": "square", "ipa": "skweə", "pos": "n", "uz": "maydon", "ex": "We meet in the *square*.", "exUz": "Biz maydonda uchrashamiz."},
+        {"w": "village", "ipa": "ˈvɪlɪdʒ", "pos": "n", "uz": "qishloq", "ex": "My grandmother lives in a *village*.", "exUz": "Buvim qishloqda yashaydi.", "pic": "🏡🌾"},
+        {"w": "capital", "ipa": "ˈkæpɪtl", "pos": "n", "uz": "poytaxt", "ex": "Tashkent is the *capital*.", "exUz": "Toshkent — poytaxt."},
+        {"w": "border", "ipa": "ˈbɔːdə", "pos": "n", "uz": "chegara", "ex": "The river is the *border*.", "exUz": "Daryo — chegara."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "garden", "ipa": "ˈɡɑːdn", "pos": "n", "uz": "bog‘, hovli", "ex": "There are flowers in the *garden*.", "exUz": "Bog‘da gullar bor.", "pic": "🌷🏡"},
+        {"w": "arrive", "ipa": "əˈraɪv", "pos": "v", "uz": "yetib kelmoq", "ex": "We *arrive* at nine.", "exUz": "Biz to‘qqizda yetib kelamiz.", "pic": "🛬"},
+        {"w": "leave", "ipa": "liːv", "pos": "v", "uz": "tark etmoq, jo‘nab ketmoq", "ex": "We *leave* the hotel today.", "exUz": "Biz bugun mehmonxonadan ketamiz."},
+        {"w": "return", "ipa": "rɪˈtɜːn", "pos": "v", "uz": "qaytmoq", "ex": "They *return* home on Sunday.", "exUz": "Ular yakshanba uyga qaytadi.", "pic": "🔙", "near": ["come back"]},
+        {"w": "stay", "ipa": "steɪ", "pos": "v", "uz": "qolmoq, tunamoq", "ex": "We *stay* in a small hotel.", "exUz": "Biz kichik mehmonxonada qolamiz."},
+        {"w": "visit", "ipa": "ˈvɪzɪt", "pos": "v", "uz": "tashrif buyurmoq", "ex": "We *visit* our grandmother every week.", "exUz": "Har hafta buvimizni ko‘rgani boramiz."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "turn", "ipa": "tɜːn", "pos": "v", "uz": "burilmoq, aylantirmoq", "ex": "*Turn* left at the corner.", "exUz": "Muyulishda chapga buril.", "pic": "↪️", "act": "Joyingda bir marta aylan"},
+        {"w": "follow", "ipa": "ˈfɒləʊ", "pos": "v", "uz": "ergashmoq", "ex": "*Follow* me, please!", "exUz": "Orqamdan yur, iltimos!", "pic": "👣"},
+        {"w": "compass", "ipa": "ˈkʌmpəs", "pos": "n", "uz": "kompas", "ex": "The *compass* shows the way.", "exUz": "Kompas yo‘lni ko‘rsatadi.", "pic": "🧭"},
+        {"w": "tent", "ipa": "tent", "pos": "n", "uz": "chodir", "ex": "We sleep in a *tent*.", "exUz": "Biz chodirda uxlaymiz.", "pic": "⛺"},
+        {"w": "north", "ipa": "nɔːθ", "pos": "n", "uz": "shimol", "ex": "The wind is from the *north*.", "exUz": "Shamol shimoldan."},
+        {"w": "south", "ipa": "saʊθ", "pos": "n", "uz": "janub", "ex": "Birds fly to the *south*.", "exUz": "Qushlar janubga uchadi."}
+      ],
+      "story": [["Momiq is on a ship.", "Momiq kemada."], ["He has no ticket!", "Uning chiptasi yo‘q!"], ["“Follow me,” says the pilot.", "“Orqamdan yur”, — deydi uchuvchi."]] }
+  ]
+}

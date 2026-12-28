@@ -1,0 +1,75 @@
+{
+  "id": "qanday",
+  "level": "A2",
+  "order": 18,
+  "title": "Qanday? Sifatlar",
+  "pic": "🌈",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "important", "ipa": "ɪmˈpɔːtnt", "pos": "adj", "uz": "muhim", "ex": "Water is very *important*.", "exUz": "Suv juda muhim.", "pic": "⭐", "near": ["crucial", "essential", "fundamental", "necessary", "significant", "substantial", "vital"]},
+        {"w": "interesting", "ipa": "ˈɪntrəstɪŋ", "pos": "adj", "uz": "qiziqarli", "ex": "This book is *interesting*.", "exUz": "Bu kitob qiziqarli."},
+        {"w": "boring", "ipa": "ˈbɔːrɪŋ", "pos": "adj", "uz": "zerikarli", "ex": "This film is *boring*.", "exUz": "Bu film zerikarli.", "pic": "😑"},
+        {"w": "difficult", "ipa": "ˈdɪfɪkəlt", "pos": "adj", "uz": "qiyin", "ex": "The last question is *difficult*.", "exUz": "Oxirgi savol qiyin.", "pic": "🧗", "near": ["hard"]},
+        {"w": "simple", "ipa": "ˈsɪmpl", "pos": "adj", "uz": "oddiy", "ex": "It is a *simple* game.", "exUz": "Bu oddiy o‘yin."},
+        {"w": "useful", "ipa": "ˈjuːsfl", "pos": "adj", "uz": "foydali", "ex": "A map is very *useful*.", "exUz": "Xarita juda foydali.", "pic": "🧰", "near": ["beneficial"]},
+        {"w": "comfortable", "ipa": "ˈkʌmftəbl", "pos": "adj", "uz": "qulay", "ex": "This chair is *comfortable*.", "exUz": "Bu stul qulay.", "pic": "🛋️"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "free", "ipa": "friː", "pos": "adj", "uz": "bepul, bo‘sh, erkin", "ex": "Are you *free* today?", "exUz": "Bugun bo‘shmisan?", "pic": "🆓"},
+        {"w": "busy", "ipa": "ˈbɪzi", "pos": "adj", "uz": "band", "ex": "My mother is *busy* now.", "exUz": "Onam hozir band.", "pic": "📅"},
+        {"w": "ready", "ipa": "ˈredi", "pos": "adj", "uz": "tayyor", "ex": "Are you *ready* to start?", "exUz": "Boshlashga tayyormisan?", "pic": "🏁"},
+        {"w": "full", "ipa": "fʊl", "pos": "adj", "uz": "to‘la", "ex": "The bus is *full* today.", "exUz": "Bugun avtobus to‘la.", "pic": "🈵"},
+        {"w": "empty", "ipa": "ˈempti", "pos": "adj", "uz": "bo‘sh", "ex": "The bottle is *empty*.", "exUz": "Shisha idish bo‘sh.", "pic": "🫙"},
+        {"w": "dirty", "ipa": "ˈdɜːti", "pos": "adj", "uz": "iflos, kir", "ex": "Your shoes are *dirty*.", "exUz": "Poyabzaling kir.", "pic": "💩"},
+        {"w": "quiet", "ipa": "ˈkwaɪət", "pos": "adj", "uz": "tinch, jimjit", "ex": "The library is *quiet*.", "exUz": "Kutubxona jimjit.", "pic": "🤫", "near": ["calm"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "loud", "ipa": "laʊd", "pos": "adj", "uz": "baland ovozli", "ex": "The music is very *loud*.", "exUz": "Musiqa juda baland.", "pic": "🔊"},
+        {"w": "safe", "ipa": "seɪf", "pos": "adj", "uz": "xavfsiz", "ex": "You are *safe* at home.", "exUz": "Uyda xavfsizsan.", "pic": "🛡️"},
+        {"w": "dangerous", "ipa": "ˈdeɪndʒərəs", "pos": "adj", "uz": "xavfli", "ex": "This road is *dangerous*.", "exUz": "Bu yo‘l xavfli.", "pic": "⚠️", "near": ["hazardous"]},
+        {"w": "angry", "ipa": "ˈæŋɡri", "pos": "adj", "uz": "jahldor, g‘azablangan", "ex": "Why are you *angry* with me?", "exUz": "Nega mendan jahling chiqdi?", "pic": "😠"},
+        {"w": "afraid", "ipa": "əˈfreɪd", "pos": "adj", "uz": "qo‘rqqan", "ex": "I am *afraid* of dogs.", "exUz": "Men itlardan qo‘rqaman.", "pic": "😨"},
+        {"w": "excited", "ipa": "ɪkˈsaɪtɪd", "pos": "adj", "uz": "hayajonlangan", "ex": "The children are *excited* today.", "exUz": "Bugun bolalar hayajonda.", "pic": "🤩"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "surprised", "ipa": "səˈpraɪzd", "pos": "adj", "uz": "hayron qolgan", "ex": "I am *surprised* to see you!", "exUz": "Seni ko‘rib hayronman!", "pic": "😲"},
+        {"w": "polite", "ipa": "pəˈlaɪt", "pos": "adj", "uz": "xushmuomala", "ex": "Be *polite* to everyone.", "exUz": "Hammaga xushmuomala bo‘l.", "pic": "🎩"},
+        {"w": "friendly", "ipa": "ˈfrendli", "pos": "adj", "uz": "do‘stona", "ex": "Our new teacher is *friendly*.", "exUz": "Yangi o‘qituvchimiz do‘stona.", "pic": "🤗"},
+        {"w": "clever", "ipa": "ˈklevə", "pos": "adj", "uz": "aqlli", "ex": "You are a *clever* girl!", "exUz": "Sen aqlli qizsan!", "pic": "🦉"},
+        {"w": "famous", "ipa": "ˈfeɪməs", "pos": "adj", "uz": "mashhur", "ex": "He is a *famous* singer.", "exUz": "U mashhur qo‘shiqchi.", "pic": "🌟", "near": ["notable", "prominent"]},
+        {"w": "popular", "ipa": "ˈpɒpjələ", "pos": "adj", "uz": "ommabop", "ex": "This song is very *popular*.", "exUz": "Bu qo‘shiq juda ommabop."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "modern", "ipa": "ˈmɒdn", "pos": "adj", "uz": "zamonaviy", "ex": "Our school is *modern*.", "exUz": "Maktabimiz zamonaviy.", "pic": "🏙️"},
+        {"w": "different", "ipa": "ˈdɪfrənt", "pos": "adj", "uz": "har xil, boshqacha", "ex": "We are *different*, but we are friends.", "exUz": "Biz har xilmiz, lekin do‘stmiz."},
+        {"w": "same", "ipa": "seɪm", "pos": "adj", "uz": "bir xil", "ex": "We have the *same* bag.", "exUz": "Bizda bir xil sumka bor.", "pic": "👯", "near": ["similar"]},
+        {"w": "special", "ipa": "ˈspeʃl", "pos": "adj", "uz": "maxsus", "ex": "Today is a *special* day.", "exUz": "Bugun maxsus kun.", "pic": "🎖️"},
+        {"w": "fresh", "ipa": "freʃ", "pos": "adj", "uz": "yangi, barra", "ex": "I like *fresh* bread.", "exUz": "Menga yangi yopilgan non yoqadi.", "pic": "🥬"},
+        {"w": "delicious", "ipa": "dɪˈlɪʃəs", "pos": "adj", "uz": "mazali", "ex": "This soup is *delicious*.", "exUz": "Bu sho‘rva mazali.", "pic": "😋🍲"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "sweet", "ipa": "swiːt", "pos": "adj", "uz": "shirin", "ex": "The watermelon is *sweet*.", "exUz": "Tarvuz shirin.", "pic": "🍬"},
+        {"w": "heavy", "ipa": "ˈhevi", "pos": "adj", "uz": "og‘ir", "ex": "This box is very *heavy*.", "exUz": "Bu quti juda og‘ir.", "pic": "🏋️"},
+        {"w": "light", "ipa": "laɪt", "pos": "adj", "uz": "yengil, yorug‘", "ex": "My bag is *light*.", "exUz": "Sumkam yengil.", "pic": "🪶"},
+        {"w": "high", "ipa": "haɪ", "pos": "adj", "uz": "baland", "ex": "The mountain is very *high*.", "exUz": "Tog‘ juda baland.", "pic": "🗻", "near": ["tall"]},
+        {"w": "low", "ipa": "ləʊ", "pos": "adj", "uz": "past", "ex": "The table is too *low*.", "exUz": "Stol juda past.", "near": ["short"]},
+        {"w": "wet", "ipa": "wet", "pos": "adj", "uz": "ho‘l", "ex": "My shoes are *wet*.", "exUz": "Poyabzalim ho‘l.", "pic": "💦"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "dry", "ipa": "draɪ", "pos": "adj", "uz": "quruq", "ex": "My towel is *dry*.", "exUz": "Sochig‘im quruq.", "pic": "🏜️"},
+        {"w": "sour", "ipa": "ˈsaʊə", "pos": "adj", "uz": "nordon", "ex": "This apple is *sour*.", "exUz": "Bu olma nordon.", "pic": "🍋"},
+        {"w": "deep", "ipa": "diːp", "pos": "adj", "uz": "chuqur", "ex": "The lake is very *deep*.", "exUz": "Ko‘l juda chuqur.", "pic": "🌊"},
+        {"w": "lazy", "ipa": "ˈleɪzi", "pos": "adj", "uz": "dangasa", "ex": "My cat is very *lazy*.", "exUz": "Mushugim juda dangasa.", "pic": "🦥"},
+        {"w": "brave", "ipa": "breɪv", "pos": "adj", "uz": "jasur", "ex": "The *brave* boy helps the cat.", "exUz": "Jasur bola mushukka yordam beradi.", "pic": "🦸"},
+        {"w": "lucky", "ipa": "ˈlʌki", "pos": "adj", "uz": "omadli", "ex": "You are very *lucky* today!", "exUz": "Bugun juda omadlisan!", "pic": "🍀"}
+      ],
+      "story": [["The room is dark and quiet.", "Xona qorong‘i va jimjit."], ["Momiq is afraid, but he is brave.", "Momiq qo‘rqyapti, lekin u jasur."], ["There is a light!", "U yerda chiroq bor!"]] }
+  ]
+}

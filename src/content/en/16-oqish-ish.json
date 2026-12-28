@@ -1,0 +1,67 @@
+{
+  "id": "oqish-ish",
+  "level": "A2",
+  "order": 16,
+  "title": "O‘qish, ish va xabarlar",
+  "pic": "📝",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "lesson", "ipa": "ˈlesn", "pos": "n", "uz": "dars", "ex": "The *lesson* starts at nine.", "exUz": "Dars to‘qqizda boshlanadi.", "pic": "📖"},
+        {"w": "class", "ipa": "klɑːs", "pos": "n", "uz": "sinf, dars", "ex": "Our *class* is very friendly.", "exUz": "Sinfimiz juda do‘stona.", "pic": "👩‍🏫🧒"},
+        {"w": "subject", "ipa": "ˈsʌbdʒɪkt", "pos": "n", "uz": "fan, mavzu", "ex": "My favorite *subject* is English.", "exUz": "Sevimli fanim — ingliz tili."},
+        {"w": "exam", "ipa": "ɪɡˈzæm", "pos": "n", "uz": "imtihon", "ex": "The *exam* is on Friday.", "exUz": "Imtihon juma kuni."},
+        {"w": "test", "ipa": "test", "pos": "n", "uz": "sinov, test", "ex": "This *test* is not easy.", "exUz": "Bu test oson emas.", "pic": "📝"},
+        {"w": "homework", "ipa": "ˈhəʊmwɜːk", "pos": "n", "uz": "uy vazifasi", "ex": "My *homework* is ready.", "exUz": "Uy vazifam tayyor."},
+        {"w": "dictionary", "ipa": "ˈdɪkʃənri", "pos": "n", "uz": "lug‘at", "ex": "This word is in the *dictionary*.", "exUz": "Bu so‘z lug‘atda bor.", "pic": "📕"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "language", "ipa": "ˈlæŋɡwɪdʒ", "pos": "n", "uz": "til", "ex": "English is a beautiful *language*.", "exUz": "Ingliz tili — chiroyli til.", "pic": "🗣️"},
+        {"w": "mistake", "ipa": "mɪˈsteɪk", "pos": "n", "uz": "xato", "ex": "A *mistake* helps you to learn.", "exUz": "Xato o‘rganishga yordam beradi.", "pic": "❌"},
+        {"w": "question", "ipa": "ˈkwestʃən", "pos": "n", "uz": "savol", "ex": "I have one *question*.", "exUz": "Menda bitta savol bor.", "pic": "❓"},
+        {"w": "job", "ipa": "dʒɒb", "pos": "n", "uz": "ish, kasb", "ex": "My mother has a new *job*.", "exUz": "Onamning yangi ishi bor.", "pic": "💼", "near": ["work"]},
+        {"w": "company", "ipa": "ˈkʌmpəni", "pos": "n", "uz": "kompaniya", "ex": "The *company* makes phones.", "exUz": "Kompaniya telefon ishlab chiqaradi.", "pic": "🏢"},
+        {"w": "boss", "ipa": "bɒs", "pos": "n", "uz": "rahbar, boshliq", "ex": "The *boss* is in the office.", "exUz": "Rahbar ofisda.", "near": ["guide", "manager"]},
+        {"w": "colleague", "ipa": "ˈkɒliːɡ", "pos": "n", "uz": "hamkasb", "ex": "My *colleague* helps me.", "exUz": "Hamkasbim menga yordam beradi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "meeting", "ipa": "ˈmiːtɪŋ", "pos": "n", "uz": "uchrashuv, majlis", "ex": "The *meeting* is at ten.", "exUz": "Majlis soat o‘nda."},
+        {"w": "salary", "ipa": "ˈsæləri", "pos": "n", "uz": "maosh", "ex": "Her *salary* is good.", "exUz": "Uning maoshi yaxshi."},
+        {"w": "email", "ipa": "ˈiːmeɪl", "pos": "n", "uz": "elektron pochta", "ex": "I write an *email* to Tom.", "exUz": "Tomga elektron xat yozaman.", "pic": "📧"},
+        {"w": "message", "ipa": "ˈmesɪdʒ", "pos": "n", "uz": "xabar", "ex": "I have a *message* for you.", "exUz": "Senga xabarim bor.", "pic": "💬"},
+        {"w": "letter", "ipa": "ˈletə", "pos": "n", "uz": "xat, harf", "ex": "This *letter* is from London.", "exUz": "Bu xat Londondan.", "pic": "✉️"},
+        {"w": "news", "ipa": "njuːz", "pos": "n", "uz": "yangiliklar", "ex": "I have good *news*!", "exUz": "Yaxshi yangilik bor!", "pic": "📰"},
+        {"w": "hobby", "ipa": "ˈhɒbi", "pos": "n", "uz": "sevimli mashg‘ulot", "ex": "My *hobby* is music.", "exUz": "Sevimli mashg‘ulotim — musiqa."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "sport", "ipa": "spɔːt", "pos": "n", "uz": "sport", "ex": "Football is my favorite *sport*.", "exUz": "Futbol — sevimli sportim.", "pic": "🏅"},
+        {"w": "song", "ipa": "sɒŋ", "pos": "n", "uz": "qo‘shiq", "ex": "This *song* is very old.", "exUz": "Bu qo‘shiq juda eski.", "pic": "🎵"},
+        {"w": "movie", "ipa": "ˈmuːvi", "pos": "n", "uz": "film", "ex": "We watch a *movie* on Sunday.", "exUz": "Yakshanba kuni kino ko‘ramiz.", "pic": "🎬", "near": ["film"]},
+        {"w": "game", "ipa": "ɡeɪm", "pos": "n", "uz": "o‘yin", "ex": "This *game* is for two.", "exUz": "Bu o‘yin ikki kishilik.", "pic": "🎮"},
+        {"w": "party", "ipa": "ˈpɑːti", "pos": "n", "uz": "ziyofat, kecha", "ex": "The *party* is at our house.", "exUz": "Ziyofat bizning uyda.", "pic": "🥳"},
+        {"w": "explain", "ipa": "ɪkˈspleɪn", "pos": "v", "uz": "tushuntirmoq", "ex": "Please *explain* this word.", "exUz": "Iltimos, bu so‘zni tushuntir."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "describe", "ipa": "dɪˈskraɪb", "pos": "v", "uz": "tasvirlamoq", "ex": "*Describe* your room to me.", "exUz": "Menga xonangni tasvirlab ber."},
+        {"w": "repeat", "ipa": "rɪˈpiːt", "pos": "v", "uz": "takrorlamoq", "ex": "Please *repeat* the word.", "exUz": "Iltimos, so‘zni takrorla.", "pic": "🔁", "act": "Oxirgi so‘zni 3 marta takrorla"},
+        {"w": "remember", "ipa": "rɪˈmembə", "pos": "v", "uz": "eslamoq", "ex": "I *remember* this story.", "exUz": "Men bu hikoyani eslayman.", "pic": "🧠"},
+        {"w": "forget", "ipa": "fəˈɡet", "pos": "v", "uz": "unutmoq", "ex": "Do not *forget* your key.", "exUz": "Kalitingni unutma."},
+        {"w": "check", "ipa": "tʃek", "pos": "v", "uz": "tekshirmoq", "ex": "*Check* your answer again.", "exUz": "Javobingni yana tekshir.", "pic": "✔️", "near": ["confirm", "inspect", "investigate", "verify"]},
+        {"w": "finish", "ipa": "ˈfɪnɪʃ", "pos": "v", "uz": "tugatmoq", "ex": "I *finish* my homework at six.", "exUz": "Uy vazifamni oltida tugataman.", "pic": "🏁"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "begin", "ipa": "bɪˈɡɪn", "pos": "v", "uz": "boshlamoq", "ex": "We *begin* the lesson now.", "exUz": "Biz darsni hozir boshlaymiz.", "near": ["start"]},
+        {"w": "continue", "ipa": "kənˈtɪnjuː", "pos": "v", "uz": "davom ettirmoq", "ex": "We *continue* our story.", "exUz": "Biz hikoyamizni davom ettiramiz.", "pic": "▶️", "near": ["go on"]},
+        {"w": "send", "ipa": "send", "pos": "v", "uz": "yubormoq", "ex": "*Send* me a photo.", "exUz": "Menga surat yubor.", "pic": "📤"},
+        {"w": "receive", "ipa": "rɪˈsiːv", "pos": "v", "uz": "qabul qilmoq", "ex": "I *receive* many letters.", "exUz": "Men ko‘p xat olaman.", "pic": "📥", "near": ["acquire", "get", "obtain", "take"]},
+        {"w": "invite", "ipa": "ɪnˈvaɪt", "pos": "v", "uz": "taklif qilmoq", "ex": "We *invite* you to the party.", "exUz": "Seni ziyofatga taklif qilamiz."},
+        {"w": "share", "ipa": "ʃeə", "pos": "v", "uz": "bo‘lishmoq", "ex": "*Share* the cake with me.", "exUz": "Tortni men bilan bo‘lish."}
+      ],
+      "story": [["A letter is on the desk.", "Partada xat bor."], ["“Do not open it!” it says.", "“Uni ochma!” deb yozilgan."], ["Who is it from?", "U kimdan?"]] }
+  ]
+}

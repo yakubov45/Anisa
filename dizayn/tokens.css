@@ -1,0 +1,141 @@
+/* Bolalar ta'lim platformasi: dizayn o'zgaruvchilari.
+   Loyihada rang, burchak va vaqtlar faqat shu yerdan olinadi. */
+
+:root {
+  /* Matn */
+  --siyoh: #14204a;
+  --siyoh-och: #4a5884;
+
+  /* Asosiy ranglar va tugma "labi" */
+  --lojuvard: #2446c8;
+  --lojuvard-lab: #16307f;
+  --tilla: #ffb01f;
+  --tilla-lab: #d98500;
+  --anor: #cf1b52;
+  --anor-lab: #960f37;
+  --anor-tom: #e3265f; /* faqat Birliklar uyi tomi va do'kon ayvoni */
+  --yaproq: #197a41;
+  --yaproq-lab: #0f5229;
+
+  /* Fonlar */
+  --fon-osmon: #e6f1ff; /* matematika */
+  --fon-pushti: #ffe3eb; /* ingliz tili */
+  --fon-yalpiz: #e2f6f1; /* rus tili */
+  --fon-tinch: #f1f5fb; /* ota-onalar */
+  --dengiz: #5bc8d3;
+  --dengiz-lab: #3fa9b6;
+  --karta: #ffffff;
+  --karta-lab: #c3d8f5;
+  --ogoh: #fff1cf; /* xato izohi, eslatma */
+  --togri-fon: #ddf5e3;
+  --ikkinchi: #dce7ff; /* ikkinchi darajali tugma */
+  --ikkinchi-lab: #b4ccf0;
+  --ochiq-emas: #e8eef8; /* hali bosilmaydigan tugma */
+  --ochiq-emas-lab: #d3deee;
+
+  /* Burchaklar */
+  --r-katak: 18px;
+  --r-tugma: 22px;
+  --r-karta: 26px;
+  --r-varaq: 34px;
+
+  /* Harakat */
+  --ease-chiqish: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-kochish: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-varaq: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-prujina: cubic-bezier(0.34, 1.45, 0.64, 1);
+  --t-bosish: 160ms;
+  --t-munchoq: 220ms;
+  --t-ekran: 240ms;
+  --t-varaq: 400ms;
+  --t-varaq-yopilish: 250ms;
+  --t-kochish: 700ms;
+
+  --shrift: "M PLUS Rounded 1c", Nunito, system-ui, sans-serif;
+}
+
+/* Bosiladigan har narsa */
+.bosiladi {
+  transition: transform var(--t-bosish) var(--ease-chiqish);
+}
+.bosiladi:active {
+  transform: scale(0.97);
+}
+
+/* Tugma: rangni --bg, labni --lab, matnni --fg beradi */
+.tugma {
+  --bg: var(--lojuvard);
+  --lab: var(--lojuvard-lab);
+  --fg: #ffffff;
+  height: 60px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--r-tugma);
+  background: var(--bg);
+  box-shadow: 0 5px 0 var(--lab);
+  color: var(--fg);
+  font: 800 20px/1.1 var(--shrift);
+  white-space: nowrap;
+}
+.tugma--tilla {
+  --bg: var(--tilla);
+  --lab: var(--tilla-lab);
+  --fg: var(--siyoh);
+}
+.tugma--yaproq {
+  --bg: var(--yaproq);
+  --lab: var(--yaproq-lab);
+}
+.tugma--ikkinchi {
+  --bg: var(--ikkinchi);
+  --lab: var(--ikkinchi-lab);
+  --fg: var(--lojuvard);
+}
+.tugma:disabled {
+  --bg: var(--ochiq-emas);
+  --lab: var(--ochiq-emas-lab);
+  --fg: var(--siyoh-och);
+}
+
+/* Pastdan chiqadigan varaq: ochilishi sekinroq, yopilishi tezroq */
+.varaq {
+  border-radius: var(--r-varaq) var(--r-varaq) 0 0;
+  transform: translateY(125%);
+  visibility: hidden;
+  transition:
+    transform var(--t-varaq-yopilish) var(--ease-varaq),
+    visibility 0s linear var(--t-varaq-yopilish);
+}
+.varaq[data-ochiq="true"] {
+  transform: translateY(0);
+  visibility: visible;
+  transition:
+    transform var(--t-varaq) var(--ease-varaq),
+    visibility 0s;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .orol {
+    transition: transform 200ms ease;
+  }
+  .orol:hover {
+    transform: translateY(-4px);
+  }
+  .orol:active {
+    transform: scale(0.97);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bosiladi,
+  .varaq,
+  .varaq[data-ochiq="true"],
+  .orol {
+    transition: opacity 200ms ease;
+  }
+  .bosiladi:active,
+  .orol:hover,
+  .orol:active {
+    transform: none;
+  }
+}

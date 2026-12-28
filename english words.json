@@ -1,0 +1,8514 @@
+{
+  "metadata": {
+    "title": "English Vocabulary from Greetings (A1) to B2 with Uzbek Translations",
+    "source_language": "en",
+    "target_language": "uz",
+    "levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "total_words": 1212,
+    "counts_by_level": {
+      "A1": 300,
+      "A2": 279,
+      "B1": 293,
+      "B2": 340
+    }
+  },
+  "vocabulary": {
+    "A1": [
+      {
+        "id": 1,
+        "en": "hello",
+        "uz": "salom",
+        "pos": "interjection",
+        "category": "greetings"
+      },
+      {
+        "id": 2,
+        "en": "hi",
+        "uz": "salom (norasmiy)",
+        "pos": "interjection",
+        "category": "greetings"
+      },
+      {
+        "id": 3,
+        "en": "good morning",
+        "uz": "xayrli tong",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 4,
+        "en": "good afternoon",
+        "uz": "xayrli kun",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 5,
+        "en": "good evening",
+        "uz": "xayrli kech",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 6,
+        "en": "good night",
+        "uz": "xayrli tun",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 7,
+        "en": "goodbye",
+        "uz": "xayr",
+        "pos": "interjection",
+        "category": "greetings"
+      },
+      {
+        "id": 8,
+        "en": "bye",
+        "uz": "xayr (norasmiy)",
+        "pos": "interjection",
+        "category": "greetings"
+      },
+      {
+        "id": 9,
+        "en": "see you",
+        "uz": "ko‘rishguncha",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 10,
+        "en": "see you later",
+        "uz": "keyinroq ko‘rishamiz",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 11,
+        "en": "how are you",
+        "uz": "qalaysiz / ahvolingiz qanday",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 12,
+        "en": "nice to meet you",
+        "uz": "tanishganimdan xursandman",
+        "pos": "phrase",
+        "category": "greetings"
+      },
+      {
+        "id": 13,
+        "en": "welcome",
+        "uz": "xush kelibsiz",
+        "pos": "interjection",
+        "category": "greetings"
+      },
+      {
+        "id": 14,
+        "en": "please",
+        "uz": "iltimos",
+        "pos": "adverb",
+        "category": "politeness"
+      },
+      {
+        "id": 15,
+        "en": "thank you",
+        "uz": "rahmat",
+        "pos": "phrase",
+        "category": "politeness"
+      },
+      {
+        "id": 16,
+        "en": "thanks",
+        "uz": "rahmat (qisqa)",
+        "pos": "noun",
+        "category": "politeness"
+      },
+      {
+        "id": 17,
+        "en": "you're welcome",
+        "uz": "arzimaydi",
+        "pos": "phrase",
+        "category": "politeness"
+      },
+      {
+        "id": 18,
+        "en": "excuse me",
+        "uz": "kechirasiz (murojaatda)",
+        "pos": "phrase",
+        "category": "politeness"
+      },
+      {
+        "id": 19,
+        "en": "sorry",
+        "uz": "kechirasiz / uzr",
+        "pos": "adjective",
+        "category": "politeness"
+      },
+      {
+        "id": 20,
+        "en": "yes",
+        "uz": "ha",
+        "pos": "adverb",
+        "category": "basics"
+      },
+      {
+        "id": 21,
+        "en": "no",
+        "uz": "yo‘q",
+        "pos": "adverb",
+        "category": "basics"
+      },
+      {
+        "id": 22,
+        "en": "okay",
+        "uz": "yaxshi / ma’qul",
+        "pos": "adjective",
+        "category": "basics"
+      },
+      {
+        "id": 23,
+        "en": "fine",
+        "uz": "yaxshi",
+        "pos": "adjective",
+        "category": "basics"
+      },
+      {
+        "id": 24,
+        "en": "I",
+        "uz": "men",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 25,
+        "en": "you",
+        "uz": "sen / siz",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 26,
+        "en": "he",
+        "uz": "u (erkak)",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 27,
+        "en": "she",
+        "uz": "u (ayol)",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 28,
+        "en": "it",
+        "uz": "u (narsa/hayvon)",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 29,
+        "en": "we",
+        "uz": "biz",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 30,
+        "en": "they",
+        "uz": "ular",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 31,
+        "en": "me",
+        "uz": "meni / menga",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 32,
+        "en": "him",
+        "uz": "uni / unga (erkak)",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 33,
+        "en": "her",
+        "uz": "uni / uning (ayol)",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 34,
+        "en": "us",
+        "uz": "bizni / bizga",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 35,
+        "en": "them",
+        "uz": "ularni / ularga",
+        "pos": "pronoun",
+        "category": "pronouns"
+      },
+      {
+        "id": 36,
+        "en": "my",
+        "uz": "mening",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 37,
+        "en": "your",
+        "uz": "sening / sizning",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 38,
+        "en": "his",
+        "uz": "uning (erkak)",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 39,
+        "en": "our",
+        "uz": "bizning",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 40,
+        "en": "their",
+        "uz": "ularning",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 41,
+        "en": "this",
+        "uz": "bu",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 42,
+        "en": "that",
+        "uz": "u / o‘sha",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 43,
+        "en": "these",
+        "uz": "bular",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 44,
+        "en": "those",
+        "uz": "ular / o‘shalar",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 45,
+        "en": "all",
+        "uz": "hamma / barcha",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 46,
+        "en": "some",
+        "uz": "ba’zi / bir oz",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 47,
+        "en": "any",
+        "uz": "har qanday / biror",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 48,
+        "en": "many",
+        "uz": "ko‘p (sanaladigan)",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 49,
+        "en": "much",
+        "uz": "ko‘p (sanalmaydigan)",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 50,
+        "en": "every",
+        "uz": "har bir",
+        "pos": "determiner",
+        "category": "pronouns"
+      },
+      {
+        "id": 51,
+        "en": "other",
+        "uz": "boshqa",
+        "pos": "adjective",
+        "category": "pronouns"
+      },
+      {
+        "id": 52,
+        "en": "who",
+        "uz": "kim",
+        "pos": "pronoun",
+        "category": "questions"
+      },
+      {
+        "id": 53,
+        "en": "what",
+        "uz": "nima",
+        "pos": "pronoun",
+        "category": "questions"
+      },
+      {
+        "id": 54,
+        "en": "where",
+        "uz": "qayerda / qayerga",
+        "pos": "adverb",
+        "category": "questions"
+      },
+      {
+        "id": 55,
+        "en": "when",
+        "uz": "qachon",
+        "pos": "adverb",
+        "category": "questions"
+      },
+      {
+        "id": 56,
+        "en": "why",
+        "uz": "nega / nima uchun",
+        "pos": "adverb",
+        "category": "questions"
+      },
+      {
+        "id": 57,
+        "en": "how",
+        "uz": "qanday",
+        "pos": "adverb",
+        "category": "questions"
+      },
+      {
+        "id": 58,
+        "en": "which",
+        "uz": "qaysi",
+        "pos": "determiner",
+        "category": "questions"
+      },
+      {
+        "id": 59,
+        "en": "whose",
+        "uz": "kimning",
+        "pos": "determiner",
+        "category": "questions"
+      },
+      {
+        "id": 60,
+        "en": "zero",
+        "uz": "nol",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 61,
+        "en": "one",
+        "uz": "bir",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 62,
+        "en": "two",
+        "uz": "ikki",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 63,
+        "en": "three",
+        "uz": "uch",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 64,
+        "en": "four",
+        "uz": "to‘rt",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 65,
+        "en": "five",
+        "uz": "besh",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 66,
+        "en": "six",
+        "uz": "olti",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 67,
+        "en": "seven",
+        "uz": "yetti",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 68,
+        "en": "eight",
+        "uz": "sakkiz",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 69,
+        "en": "nine",
+        "uz": "to‘qqiz",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 70,
+        "en": "ten",
+        "uz": "o‘n",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 71,
+        "en": "twenty",
+        "uz": "yigirma",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 72,
+        "en": "fifty",
+        "uz": "ellik",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 73,
+        "en": "hundred",
+        "uz": "yuz",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 74,
+        "en": "thousand",
+        "uz": "ming",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 75,
+        "en": "first",
+        "uz": "birinchi",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 76,
+        "en": "second",
+        "uz": "ikkinchi",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 77,
+        "en": "third",
+        "uz": "uchinchi",
+        "pos": "number",
+        "category": "numbers"
+      },
+      {
+        "id": 78,
+        "en": "time",
+        "uz": "vaqt",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 79,
+        "en": "day",
+        "uz": "kun",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 80,
+        "en": "night",
+        "uz": "tun",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 81,
+        "en": "morning",
+        "uz": "tong / ertalab",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 82,
+        "en": "afternoon",
+        "uz": "tushdan keyin",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 83,
+        "en": "evening",
+        "uz": "kechqurun",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 84,
+        "en": "today",
+        "uz": "bugun",
+        "pos": "adverb",
+        "category": "time"
+      },
+      {
+        "id": 85,
+        "en": "tomorrow",
+        "uz": "ertaga",
+        "pos": "adverb",
+        "category": "time"
+      },
+      {
+        "id": 86,
+        "en": "yesterday",
+        "uz": "kecha",
+        "pos": "adverb",
+        "category": "time"
+      },
+      {
+        "id": 87,
+        "en": "now",
+        "uz": "hozir",
+        "pos": "adverb",
+        "category": "time"
+      },
+      {
+        "id": 88,
+        "en": "week",
+        "uz": "hafta",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 89,
+        "en": "month",
+        "uz": "oy",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 90,
+        "en": "year",
+        "uz": "yil",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 91,
+        "en": "hour",
+        "uz": "soat",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 92,
+        "en": "minute",
+        "uz": "daqiqa",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 93,
+        "en": "Monday",
+        "uz": "dushanba",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 94,
+        "en": "Tuesday",
+        "uz": "seshanba",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 95,
+        "en": "Wednesday",
+        "uz": "chorshanba",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 96,
+        "en": "Thursday",
+        "uz": "payshanba",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 97,
+        "en": "Friday",
+        "uz": "juma",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 98,
+        "en": "Saturday",
+        "uz": "shanba",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 99,
+        "en": "Sunday",
+        "uz": "yakshanba",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 100,
+        "en": "spring",
+        "uz": "bahor",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 101,
+        "en": "summer",
+        "uz": "yoz",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 102,
+        "en": "autumn",
+        "uz": "kuz",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 103,
+        "en": "winter",
+        "uz": "qish",
+        "pos": "noun",
+        "category": "time"
+      },
+      {
+        "id": 104,
+        "en": "person",
+        "uz": "shaxs / odam",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 105,
+        "en": "people",
+        "uz": "odamlar",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 106,
+        "en": "man",
+        "uz": "erkak",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 107,
+        "en": "woman",
+        "uz": "ayol",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 108,
+        "en": "boy",
+        "uz": "o‘g‘il bola",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 109,
+        "en": "girl",
+        "uz": "qiz bola",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 110,
+        "en": "child",
+        "uz": "bola",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 111,
+        "en": "baby",
+        "uz": "chaqaloq",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 112,
+        "en": "family",
+        "uz": "oila",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 113,
+        "en": "mother",
+        "uz": "ona",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 114,
+        "en": "father",
+        "uz": "ota",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 115,
+        "en": "parent",
+        "uz": "ota-ona",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 116,
+        "en": "brother",
+        "uz": "aka / uka",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 117,
+        "en": "sister",
+        "uz": "opa / singil",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 118,
+        "en": "son",
+        "uz": "o‘g‘il",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 119,
+        "en": "daughter",
+        "uz": "qiz (farzand)",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 120,
+        "en": "husband",
+        "uz": "er",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 121,
+        "en": "wife",
+        "uz": "xotin / rafiqa",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 122,
+        "en": "grandfather",
+        "uz": "bobo",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 123,
+        "en": "grandmother",
+        "uz": "buvi",
+        "pos": "noun",
+        "category": "family"
+      },
+      {
+        "id": 124,
+        "en": "friend",
+        "uz": "do‘st",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 125,
+        "en": "name",
+        "uz": "ism",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 126,
+        "en": "teacher",
+        "uz": "o‘qituvchi",
+        "pos": "noun",
+        "category": "jobs"
+      },
+      {
+        "id": 127,
+        "en": "student",
+        "uz": "talaba / o‘quvchi",
+        "pos": "noun",
+        "category": "jobs"
+      },
+      {
+        "id": 128,
+        "en": "doctor",
+        "uz": "shifokor",
+        "pos": "noun",
+        "category": "jobs"
+      },
+      {
+        "id": 129,
+        "en": "home",
+        "uz": "uy (maskan)",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 130,
+        "en": "house",
+        "uz": "uy (bino)",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 131,
+        "en": "room",
+        "uz": "xona",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 132,
+        "en": "kitchen",
+        "uz": "oshxona",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 133,
+        "en": "bedroom",
+        "uz": "yotoqxona",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 134,
+        "en": "bathroom",
+        "uz": "hammom",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 135,
+        "en": "door",
+        "uz": "eshik",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 136,
+        "en": "window",
+        "uz": "deraza",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 137,
+        "en": "table",
+        "uz": "stol",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 138,
+        "en": "chair",
+        "uz": "stul",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 139,
+        "en": "bed",
+        "uz": "karavot",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 140,
+        "en": "street",
+        "uz": "ko‘cha",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 141,
+        "en": "city",
+        "uz": "shahar",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 142,
+        "en": "town",
+        "uz": "shaharcha",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 143,
+        "en": "country",
+        "uz": "mamlakat",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 144,
+        "en": "world",
+        "uz": "dunyo",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 145,
+        "en": "school",
+        "uz": "maktab",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 146,
+        "en": "university",
+        "uz": "universitet",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 147,
+        "en": "work",
+        "uz": "ish",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 148,
+        "en": "office",
+        "uz": "ofis",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 149,
+        "en": "shop",
+        "uz": "do‘kon",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 150,
+        "en": "park",
+        "uz": "bog‘",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 151,
+        "en": "hospital",
+        "uz": "kasalxona",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 152,
+        "en": "bank",
+        "uz": "bank",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 153,
+        "en": "hotel",
+        "uz": "mehmonxona",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 154,
+        "en": "restaurant",
+        "uz": "restoran",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 155,
+        "en": "cafe",
+        "uz": "kafe",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 156,
+        "en": "station",
+        "uz": "bekat / vokzal",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 157,
+        "en": "airport",
+        "uz": "aeroport",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 158,
+        "en": "food",
+        "uz": "ovqat",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 159,
+        "en": "water",
+        "uz": "suv",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 160,
+        "en": "tea",
+        "uz": "choy",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 161,
+        "en": "coffee",
+        "uz": "qahva",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 162,
+        "en": "milk",
+        "uz": "sut",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 163,
+        "en": "bread",
+        "uz": "non",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 164,
+        "en": "meat",
+        "uz": "go‘sht",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 165,
+        "en": "fish",
+        "uz": "baliq",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 166,
+        "en": "egg",
+        "uz": "tuxum",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 167,
+        "en": "fruit",
+        "uz": "meva",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 168,
+        "en": "apple",
+        "uz": "olma",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 169,
+        "en": "rice",
+        "uz": "guruch",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 170,
+        "en": "sugar",
+        "uz": "shakar",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 171,
+        "en": "salt",
+        "uz": "tuz",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 172,
+        "en": "breakfast",
+        "uz": "nonushta",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 173,
+        "en": "lunch",
+        "uz": "tushlik",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 174,
+        "en": "dinner",
+        "uz": "kechki ovqat",
+        "pos": "noun",
+        "category": "food"
+      },
+      {
+        "id": 175,
+        "en": "book",
+        "uz": "kitob",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 176,
+        "en": "pen",
+        "uz": "ruchka",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 177,
+        "en": "paper",
+        "uz": "qog‘oz",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 178,
+        "en": "bag",
+        "uz": "sumka",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 179,
+        "en": "phone",
+        "uz": "telefon",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 180,
+        "en": "computer",
+        "uz": "kompyuter",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 181,
+        "en": "money",
+        "uz": "pul",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 182,
+        "en": "key",
+        "uz": "kalit",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 183,
+        "en": "car",
+        "uz": "mashina",
+        "pos": "noun",
+        "category": "transport"
+      },
+      {
+        "id": 184,
+        "en": "bus",
+        "uz": "avtobus",
+        "pos": "noun",
+        "category": "transport"
+      },
+      {
+        "id": 185,
+        "en": "train",
+        "uz": "poyezd",
+        "pos": "noun",
+        "category": "transport"
+      },
+      {
+        "id": 186,
+        "en": "plane",
+        "uz": "samolyot",
+        "pos": "noun",
+        "category": "transport"
+      },
+      {
+        "id": 187,
+        "en": "bike",
+        "uz": "velosiped",
+        "pos": "noun",
+        "category": "transport"
+      },
+      {
+        "id": 188,
+        "en": "clothes",
+        "uz": "kiyimlar",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 189,
+        "en": "shirt",
+        "uz": "ko‘ylak (erkaklar)",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 190,
+        "en": "shoe",
+        "uz": "poyabzal",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 191,
+        "en": "color",
+        "uz": "rang",
+        "pos": "noun",
+        "category": "colors"
+      },
+      {
+        "id": 192,
+        "en": "white",
+        "uz": "oq",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 193,
+        "en": "black",
+        "uz": "qora",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 194,
+        "en": "red",
+        "uz": "qizil",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 195,
+        "en": "blue",
+        "uz": "ko‘k",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 196,
+        "en": "green",
+        "uz": "yashil",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 197,
+        "en": "yellow",
+        "uz": "sariq",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 198,
+        "en": "brown",
+        "uz": "jigarrang",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 199,
+        "en": "grey",
+        "uz": "kulrang",
+        "pos": "adjective",
+        "category": "colors"
+      },
+      {
+        "id": 200,
+        "en": "be",
+        "uz": "bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 201,
+        "en": "have",
+        "uz": "ega bo‘lmoq / bor bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 202,
+        "en": "do",
+        "uz": "qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 203,
+        "en": "make",
+        "uz": "yasamoq / tayyorlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 204,
+        "en": "go",
+        "uz": "bormoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 205,
+        "en": "come",
+        "uz": "kelmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 206,
+        "en": "get",
+        "uz": "olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 207,
+        "en": "give",
+        "uz": "bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 208,
+        "en": "take",
+        "uz": "olmoq / olib ketmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 209,
+        "en": "see",
+        "uz": "ko‘rmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 210,
+        "en": "look",
+        "uz": "qaramoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 211,
+        "en": "watch",
+        "uz": "tomosha qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 212,
+        "en": "hear",
+        "uz": "eshitmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 213,
+        "en": "listen",
+        "uz": "tinglamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 214,
+        "en": "say",
+        "uz": "aytmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 215,
+        "en": "speak",
+        "uz": "gapirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 216,
+        "en": "talk",
+        "uz": "suhbatlashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 217,
+        "en": "tell",
+        "uz": "aytib bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 218,
+        "en": "ask",
+        "uz": "so‘ramoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 219,
+        "en": "answer",
+        "uz": "javob bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 220,
+        "en": "know",
+        "uz": "bilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 221,
+        "en": "understand",
+        "uz": "tushunmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 222,
+        "en": "think",
+        "uz": "o‘ylamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 223,
+        "en": "want",
+        "uz": "xohlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 224,
+        "en": "need",
+        "uz": "muhtoj bo‘lmoq / kerak bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 225,
+        "en": "like",
+        "uz": "yoqtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 226,
+        "en": "love",
+        "uz": "sevmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 227,
+        "en": "live",
+        "uz": "yashamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 228,
+        "en": "study",
+        "uz": "o‘qimoq / o‘rganmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 229,
+        "en": "learn",
+        "uz": "o‘rganmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 230,
+        "en": "read",
+        "uz": "o‘qimoq (kitob)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 231,
+        "en": "write",
+        "uz": "yozmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 232,
+        "en": "eat",
+        "uz": "yemoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 233,
+        "en": "drink",
+        "uz": "ichmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 234,
+        "en": "sleep",
+        "uz": "uxlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 235,
+        "en": "walk",
+        "uz": "piyoda yurmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 236,
+        "en": "run",
+        "uz": "yugurmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 237,
+        "en": "sit",
+        "uz": "o‘tirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 238,
+        "en": "stand",
+        "uz": "turmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 239,
+        "en": "open",
+        "uz": "ochmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 240,
+        "en": "close",
+        "uz": "yopmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 241,
+        "en": "start",
+        "uz": "boshlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 242,
+        "en": "stop",
+        "uz": "to‘xtamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 243,
+        "en": "buy",
+        "uz": "sotib olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 244,
+        "en": "pay",
+        "uz": "to‘lamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 245,
+        "en": "help",
+        "uz": "yordam bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 246,
+        "en": "play",
+        "uz": "o‘ynamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 247,
+        "en": "use",
+        "uz": "foydalanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 248,
+        "en": "find",
+        "uz": "topmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 249,
+        "en": "call",
+        "uz": "qo‘ng‘iroq qilmoq / chaqirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 250,
+        "en": "wait",
+        "uz": "kutmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 251,
+        "en": "meet",
+        "uz": "uchrashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 252,
+        "en": "can",
+        "uz": "qila olmoq",
+        "pos": "modal verb",
+        "category": "verbs"
+      },
+      {
+        "id": 253,
+        "en": "good",
+        "uz": "yaxshi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 254,
+        "en": "bad",
+        "uz": "yomon",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 255,
+        "en": "big",
+        "uz": "katta",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 256,
+        "en": "small",
+        "uz": "kichkina",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 257,
+        "en": "new",
+        "uz": "yangi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 258,
+        "en": "old",
+        "uz": "eski / qari",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 259,
+        "en": "young",
+        "uz": "yosh",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 260,
+        "en": "long",
+        "uz": "uzun",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 261,
+        "en": "short",
+        "uz": "qisqa / past bo‘yli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 262,
+        "en": "tall",
+        "uz": "baland bo‘yli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 263,
+        "en": "hot",
+        "uz": "issiq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 264,
+        "en": "cold",
+        "uz": "sovuq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 265,
+        "en": "warm",
+        "uz": "iliq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 266,
+        "en": "happy",
+        "uz": "baxtli / xursand",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 267,
+        "en": "sad",
+        "uz": "xafa / g‘amgin",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 268,
+        "en": "easy",
+        "uz": "oson",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 269,
+        "en": "hard",
+        "uz": "qiyin / qattiq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 270,
+        "en": "fast",
+        "uz": "tez",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 271,
+        "en": "slow",
+        "uz": "sekin",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 272,
+        "en": "beautiful",
+        "uz": "chiroyli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 273,
+        "en": "nice",
+        "uz": "yoqimli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 274,
+        "en": "right",
+        "uz": "to‘g‘ri / o‘ng",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 275,
+        "en": "left",
+        "uz": "chap",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 276,
+        "en": "wrong",
+        "uz": "noto‘g‘ri",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 277,
+        "en": "very",
+        "uz": "juda",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 278,
+        "en": "here",
+        "uz": "bu yerda",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 279,
+        "en": "there",
+        "uz": "u yerda",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 280,
+        "en": "always",
+        "uz": "doim",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 281,
+        "en": "never",
+        "uz": "hech qachon",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 282,
+        "en": "sometimes",
+        "uz": "ba’zan",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 283,
+        "en": "often",
+        "uz": "tez-tez",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 284,
+        "en": "also",
+        "uz": "ham / shuningdek",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 285,
+        "en": "in",
+        "uz": "ichida / -da",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 286,
+        "en": "on",
+        "uz": "ustida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 287,
+        "en": "at",
+        "uz": "-da (joy/vaqt)",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 288,
+        "en": "to",
+        "uz": "-ga",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 289,
+        "en": "from",
+        "uz": "-dan",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 290,
+        "en": "with",
+        "uz": "bilan",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 291,
+        "en": "without",
+        "uz": "-siz",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 292,
+        "en": "for",
+        "uz": "uchun",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 293,
+        "en": "about",
+        "uz": "haqida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 294,
+        "en": "under",
+        "uz": "ostida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 295,
+        "en": "near",
+        "uz": "yaqinida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 296,
+        "en": "and",
+        "uz": "va",
+        "pos": "conjunction",
+        "category": "conjunctions"
+      },
+      {
+        "id": 297,
+        "en": "but",
+        "uz": "lekin / ammo",
+        "pos": "conjunction",
+        "category": "conjunctions"
+      },
+      {
+        "id": 298,
+        "en": "or",
+        "uz": "yoki",
+        "pos": "conjunction",
+        "category": "conjunctions"
+      },
+      {
+        "id": 299,
+        "en": "because",
+        "uz": "chunki",
+        "pos": "conjunction",
+        "category": "conjunctions"
+      },
+      {
+        "id": 300,
+        "en": "so",
+        "uz": "shuning uchun",
+        "pos": "conjunction",
+        "category": "conjunctions"
+      }
+    ],
+    "A2": [
+      {
+        "id": 301,
+        "en": "price",
+        "uz": "narx",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 302,
+        "en": "discount",
+        "uz": "chegirma",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 303,
+        "en": "sale",
+        "uz": "chegirmali savdo",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 304,
+        "en": "receipt",
+        "uz": "chek",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 305,
+        "en": "cash",
+        "uz": "naqd pul",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 306,
+        "en": "card",
+        "uz": "karta",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 307,
+        "en": "bill",
+        "uz": "hisob / to‘lov qog‘ozi",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 308,
+        "en": "cost",
+        "uz": "qiymat / narx",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 309,
+        "en": "market",
+        "uz": "bozor",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 310,
+        "en": "supermarket",
+        "uz": "supermarket",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 311,
+        "en": "customer",
+        "uz": "mijoz / xaridor",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 312,
+        "en": "size",
+        "uz": "o‘lcham",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 313,
+        "en": "gift",
+        "uz": "sovg‘a",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 314,
+        "en": "present",
+        "uz": "sovg‘a / hozirgi",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 315,
+        "en": "wallet",
+        "uz": "hamyon",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 316,
+        "en": "pocket",
+        "uz": "cho‘ntak",
+        "pos": "noun",
+        "category": "shopping"
+      },
+      {
+        "id": 317,
+        "en": "jacket",
+        "uz": "kurtka",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 318,
+        "en": "coat",
+        "uz": "palto",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 319,
+        "en": "dress",
+        "uz": "ayollar ko‘ylagi",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 320,
+        "en": "trousers",
+        "uz": "shim",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 321,
+        "en": "jeans",
+        "uz": "jinsi shim",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 322,
+        "en": "hat",
+        "uz": "shlyapa / bosh kiyim",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 323,
+        "en": "glasses",
+        "uz": "ko‘zoynak",
+        "pos": "noun",
+        "category": "clothes"
+      },
+      {
+        "id": 324,
+        "en": "umbrella",
+        "uz": "soyabon",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 325,
+        "en": "mirror",
+        "uz": "ko‘zgu",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 326,
+        "en": "furniture",
+        "uz": "mebel",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 327,
+        "en": "sofa",
+        "uz": "divan",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 328,
+        "en": "floor",
+        "uz": "pol / qavat",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 329,
+        "en": "wall",
+        "uz": "devor",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 330,
+        "en": "roof",
+        "uz": "tom",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 331,
+        "en": "garden",
+        "uz": "bog‘ / hovli",
+        "pos": "noun",
+        "category": "home"
+      },
+      {
+        "id": 332,
+        "en": "neighbor",
+        "uz": "qo‘shni",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 333,
+        "en": "guest",
+        "uz": "mehmon",
+        "pos": "noun",
+        "category": "people"
+      },
+      {
+        "id": 334,
+        "en": "health",
+        "uz": "sog‘liq",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 335,
+        "en": "body",
+        "uz": "tana",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 336,
+        "en": "head",
+        "uz": "bosh",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 337,
+        "en": "face",
+        "uz": "yuz",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 338,
+        "en": "eye",
+        "uz": "ko‘z",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 339,
+        "en": "ear",
+        "uz": "quloq",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 340,
+        "en": "nose",
+        "uz": "burun",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 341,
+        "en": "mouth",
+        "uz": "og‘iz",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 342,
+        "en": "tooth",
+        "uz": "tish",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 343,
+        "en": "hand",
+        "uz": "qo‘l (kaft)",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 344,
+        "en": "arm",
+        "uz": "qo‘l (bilak-yelka)",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 345,
+        "en": "leg",
+        "uz": "oyoq",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 346,
+        "en": "foot",
+        "uz": "oyoq (tovon)",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 347,
+        "en": "back",
+        "uz": "orqa / bel",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 348,
+        "en": "heart",
+        "uz": "yurak",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 349,
+        "en": "stomach",
+        "uz": "oshqozon / qorin",
+        "pos": "noun",
+        "category": "body"
+      },
+      {
+        "id": 350,
+        "en": "pain",
+        "uz": "og‘riq",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 351,
+        "en": "headache",
+        "uz": "bosh og‘rig‘i",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 352,
+        "en": "fever",
+        "uz": "isitma",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 353,
+        "en": "cough",
+        "uz": "yo‘tal",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 354,
+        "en": "medicine",
+        "uz": "dori",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 355,
+        "en": "pharmacy",
+        "uz": "dorixona",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 356,
+        "en": "nurse",
+        "uz": "hamshira",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 357,
+        "en": "patient",
+        "uz": "bemor",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 358,
+        "en": "dentist",
+        "uz": "tish shifokori",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 359,
+        "en": "travel",
+        "uz": "sayohat",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 360,
+        "en": "trip",
+        "uz": "safar",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 361,
+        "en": "journey",
+        "uz": "uzoq sayohat",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 362,
+        "en": "holiday",
+        "uz": "ta’til / bayram",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 363,
+        "en": "vacation",
+        "uz": "ta’til",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 364,
+        "en": "ticket",
+        "uz": "chipta",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 365,
+        "en": "passport",
+        "uz": "pasport",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 366,
+        "en": "luggage",
+        "uz": "yuk (bagaj)",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 367,
+        "en": "suitcase",
+        "uz": "chamadon",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 368,
+        "en": "flight",
+        "uz": "parvoz",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 369,
+        "en": "passenger",
+        "uz": "yo‘lovchi",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 370,
+        "en": "driver",
+        "uz": "haydovchi",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 371,
+        "en": "road",
+        "uz": "yo‘l",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 372,
+        "en": "bridge",
+        "uz": "ko‘prik",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 373,
+        "en": "corner",
+        "uz": "burchak / muyulish",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 374,
+        "en": "map",
+        "uz": "xarita",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 375,
+        "en": "guide",
+        "uz": "gid / yo‘lboshchi",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 376,
+        "en": "tourist",
+        "uz": "sayyoh",
+        "pos": "noun",
+        "category": "travel"
+      },
+      {
+        "id": 377,
+        "en": "museum",
+        "uz": "muzey",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 378,
+        "en": "library",
+        "uz": "kutubxona",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 379,
+        "en": "cinema",
+        "uz": "kinoteatr",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 380,
+        "en": "theater",
+        "uz": "teatr",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 381,
+        "en": "stadium",
+        "uz": "stadion",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 382,
+        "en": "square",
+        "uz": "maydon",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 383,
+        "en": "village",
+        "uz": "qishloq",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 384,
+        "en": "capital",
+        "uz": "poytaxt",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 385,
+        "en": "border",
+        "uz": "chegara",
+        "pos": "noun",
+        "category": "places"
+      },
+      {
+        "id": 386,
+        "en": "weather",
+        "uz": "ob-havo",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 387,
+        "en": "sun",
+        "uz": "quyosh",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 388,
+        "en": "moon",
+        "uz": "oy (osmon jismi)",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 389,
+        "en": "star",
+        "uz": "yulduz",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 390,
+        "en": "sky",
+        "uz": "osmon",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 391,
+        "en": "cloud",
+        "uz": "bulut",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 392,
+        "en": "rain",
+        "uz": "yomg‘ir",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 393,
+        "en": "snow",
+        "uz": "qor",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 394,
+        "en": "wind",
+        "uz": "shamol",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 395,
+        "en": "storm",
+        "uz": "bo‘ron",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 396,
+        "en": "ice",
+        "uz": "muz",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 397,
+        "en": "temperature",
+        "uz": "harorat",
+        "pos": "noun",
+        "category": "weather"
+      },
+      {
+        "id": 398,
+        "en": "nature",
+        "uz": "tabiat",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 399,
+        "en": "tree",
+        "uz": "daraxt",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 400,
+        "en": "flower",
+        "uz": "gul",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 401,
+        "en": "grass",
+        "uz": "o‘t / maysa",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 402,
+        "en": "forest",
+        "uz": "o‘rmon",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 403,
+        "en": "mountain",
+        "uz": "tog‘",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 404,
+        "en": "river",
+        "uz": "daryo",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 405,
+        "en": "lake",
+        "uz": "ko‘l",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 406,
+        "en": "sea",
+        "uz": "dengiz",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 407,
+        "en": "ocean",
+        "uz": "okean",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 408,
+        "en": "beach",
+        "uz": "sohil / plyaj",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 409,
+        "en": "island",
+        "uz": "orol",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 410,
+        "en": "animal",
+        "uz": "hayvon",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 411,
+        "en": "bird",
+        "uz": "qush",
+        "pos": "noun",
+        "category": "nature"
+      },
+      {
+        "id": 412,
+        "en": "lesson",
+        "uz": "dars",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 413,
+        "en": "class",
+        "uz": "sinf / dars",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 414,
+        "en": "subject",
+        "uz": "fan / mavzu",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 415,
+        "en": "exam",
+        "uz": "imtihon",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 416,
+        "en": "test",
+        "uz": "sinov / test",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 417,
+        "en": "homework",
+        "uz": "uy vazifasi",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 418,
+        "en": "dictionary",
+        "uz": "lug‘at",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 419,
+        "en": "language",
+        "uz": "til",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 420,
+        "en": "mistake",
+        "uz": "xato",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 421,
+        "en": "question",
+        "uz": "savol",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 422,
+        "en": "job",
+        "uz": "ish / kasb",
+        "pos": "noun",
+        "category": "work"
+      },
+      {
+        "id": 423,
+        "en": "company",
+        "uz": "kompaniya",
+        "pos": "noun",
+        "category": "work"
+      },
+      {
+        "id": 424,
+        "en": "boss",
+        "uz": "rahbar / boshliq",
+        "pos": "noun",
+        "category": "work"
+      },
+      {
+        "id": 425,
+        "en": "colleague",
+        "uz": "hamkasb",
+        "pos": "noun",
+        "category": "work"
+      },
+      {
+        "id": 426,
+        "en": "meeting",
+        "uz": "uchrashuv / majlis",
+        "pos": "noun",
+        "category": "work"
+      },
+      {
+        "id": 427,
+        "en": "salary",
+        "uz": "maosh",
+        "pos": "noun",
+        "category": "work"
+      },
+      {
+        "id": 428,
+        "en": "email",
+        "uz": "elektron pochta",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 429,
+        "en": "message",
+        "uz": "xabar",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 430,
+        "en": "letter",
+        "uz": "xat / harf",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 431,
+        "en": "news",
+        "uz": "yangiliklar",
+        "pos": "noun",
+        "category": "media"
+      },
+      {
+        "id": 432,
+        "en": "hobby",
+        "uz": "sevimli mashg‘ulot",
+        "pos": "noun",
+        "category": "hobbies"
+      },
+      {
+        "id": 433,
+        "en": "sport",
+        "uz": "sport",
+        "pos": "noun",
+        "category": "hobbies"
+      },
+      {
+        "id": 434,
+        "en": "music",
+        "uz": "musiqa",
+        "pos": "noun",
+        "category": "hobbies"
+      },
+      {
+        "id": 435,
+        "en": "song",
+        "uz": "qo‘shiq",
+        "pos": "noun",
+        "category": "hobbies"
+      },
+      {
+        "id": 436,
+        "en": "movie",
+        "uz": "film",
+        "pos": "noun",
+        "category": "hobbies"
+      },
+      {
+        "id": 437,
+        "en": "game",
+        "uz": "o‘yin",
+        "pos": "noun",
+        "category": "hobbies"
+      },
+      {
+        "id": 438,
+        "en": "party",
+        "uz": "ziyofat / kecha",
+        "pos": "noun",
+        "category": "hobbies"
+      },
+      {
+        "id": 439,
+        "en": "camera",
+        "uz": "kamera / fotoapparat",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 440,
+        "en": "photo",
+        "uz": "fotosurat",
+        "pos": "noun",
+        "category": "objects"
+      },
+      {
+        "id": 441,
+        "en": "begin",
+        "uz": "boshlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 442,
+        "en": "finish",
+        "uz": "tugatmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 443,
+        "en": "continue",
+        "uz": "davom ettirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 444,
+        "en": "remember",
+        "uz": "eslamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 445,
+        "en": "forget",
+        "uz": "unutmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 446,
+        "en": "try",
+        "uz": "urinmoq / sinab ko‘rmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 447,
+        "en": "choose",
+        "uz": "tanlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 448,
+        "en": "decide",
+        "uz": "qaror qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 449,
+        "en": "plan",
+        "uz": "rejalashtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 450,
+        "en": "hope",
+        "uz": "umid qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 451,
+        "en": "believe",
+        "uz": "ishonmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 452,
+        "en": "feel",
+        "uz": "his qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 453,
+        "en": "seem",
+        "uz": "tuyulmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 454,
+        "en": "become",
+        "uz": "bo‘lib qolmoq / aylanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 455,
+        "en": "grow",
+        "uz": "o‘smoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 456,
+        "en": "change",
+        "uz": "o‘zgarmoq / almashtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 457,
+        "en": "move",
+        "uz": "harakatlanmoq / ko‘chmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 458,
+        "en": "stay",
+        "uz": "qolmoq / tunamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 459,
+        "en": "leave",
+        "uz": "tark etmoq / jo‘nab ketmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 460,
+        "en": "arrive",
+        "uz": "yetib kelmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 461,
+        "en": "return",
+        "uz": "qaytmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 462,
+        "en": "visit",
+        "uz": "tashrif buyurmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 463,
+        "en": "invite",
+        "uz": "taklif qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 464,
+        "en": "explain",
+        "uz": "tushuntirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 465,
+        "en": "describe",
+        "uz": "tasvirlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 466,
+        "en": "repeat",
+        "uz": "takrorlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 467,
+        "en": "promise",
+        "uz": "va’da bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 468,
+        "en": "agree",
+        "uz": "rozi bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 469,
+        "en": "send",
+        "uz": "yubormoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 470,
+        "en": "receive",
+        "uz": "qabul qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 471,
+        "en": "bring",
+        "uz": "olib kelmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 472,
+        "en": "carry",
+        "uz": "ko‘tarib yurmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 473,
+        "en": "hold",
+        "uz": "ushlab turmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 474,
+        "en": "put",
+        "uz": "qo‘ymoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 475,
+        "en": "keep",
+        "uz": "saqlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 476,
+        "en": "lose",
+        "uz": "yo‘qotmoq / yutqazmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 477,
+        "en": "win",
+        "uz": "g‘alaba qozonmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 478,
+        "en": "sell",
+        "uz": "sotmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 479,
+        "en": "spend",
+        "uz": "sarflamoq (pul/vaqt)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 480,
+        "en": "save",
+        "uz": "tejamoq / saqlab qolmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 481,
+        "en": "borrow",
+        "uz": "qarzga olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 482,
+        "en": "lend",
+        "uz": "qarzga bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 483,
+        "en": "cook",
+        "uz": "pishirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 484,
+        "en": "clean",
+        "uz": "tozalamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 485,
+        "en": "wash",
+        "uz": "yuvmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 486,
+        "en": "wear",
+        "uz": "kiymoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 487,
+        "en": "build",
+        "uz": "qurmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 488,
+        "en": "break",
+        "uz": "sindirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 489,
+        "en": "fix",
+        "uz": "tuzatmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 490,
+        "en": "cut",
+        "uz": "kesmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 491,
+        "en": "turn",
+        "uz": "burilmoq / aylantirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 492,
+        "en": "follow",
+        "uz": "ergashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 493,
+        "en": "check",
+        "uz": "tekshirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 494,
+        "en": "prepare",
+        "uz": "tayyorlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 495,
+        "en": "share",
+        "uz": "bo‘lishmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 496,
+        "en": "smile",
+        "uz": "jilmaymoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 497,
+        "en": "laugh",
+        "uz": "kulmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 498,
+        "en": "cry",
+        "uz": "yig‘lamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 499,
+        "en": "worry",
+        "uz": "xavotirlanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 500,
+        "en": "hurt",
+        "uz": "og‘rimoq / jarohatlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 501,
+        "en": "rest",
+        "uz": "dam olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 502,
+        "en": "enjoy",
+        "uz": "rohatlanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 503,
+        "en": "prefer",
+        "uz": "afzal ko‘rmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 504,
+        "en": "should",
+        "uz": "kerak (maslahat)",
+        "pos": "modal verb",
+        "category": "verbs"
+      },
+      {
+        "id": 505,
+        "en": "must",
+        "uz": "shart / majbur",
+        "pos": "modal verb",
+        "category": "verbs"
+      },
+      {
+        "id": 506,
+        "en": "important",
+        "uz": "muhim",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 507,
+        "en": "interesting",
+        "uz": "qiziqarli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 508,
+        "en": "boring",
+        "uz": "zerikarli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 509,
+        "en": "difficult",
+        "uz": "qiyin",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 510,
+        "en": "simple",
+        "uz": "oddiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 511,
+        "en": "useful",
+        "uz": "foydali",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 512,
+        "en": "comfortable",
+        "uz": "qulay",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 513,
+        "en": "expensive",
+        "uz": "qimmat",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 514,
+        "en": "cheap",
+        "uz": "arzon",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 515,
+        "en": "free",
+        "uz": "bepul / bo‘sh / erkin",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 516,
+        "en": "busy",
+        "uz": "band",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 517,
+        "en": "ready",
+        "uz": "tayyor",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 518,
+        "en": "full",
+        "uz": "to‘la",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 519,
+        "en": "empty",
+        "uz": "bo‘sh",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 520,
+        "en": "dirty",
+        "uz": "iflos / kir",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 521,
+        "en": "quiet",
+        "uz": "tinch / jimjit",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 522,
+        "en": "loud",
+        "uz": "baland ovozli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 523,
+        "en": "safe",
+        "uz": "xavfsiz",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 524,
+        "en": "dangerous",
+        "uz": "xavfli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 525,
+        "en": "healthy",
+        "uz": "sog‘lom",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 526,
+        "en": "sick",
+        "uz": "kasal",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 527,
+        "en": "tired",
+        "uz": "charchagan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 528,
+        "en": "hungry",
+        "uz": "och",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 529,
+        "en": "thirsty",
+        "uz": "chanqagan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 530,
+        "en": "angry",
+        "uz": "jahldor / g‘azablangan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 531,
+        "en": "afraid",
+        "uz": "qo‘rqqan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 532,
+        "en": "excited",
+        "uz": "hayajonlangan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 533,
+        "en": "surprised",
+        "uz": "hayron qolgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 534,
+        "en": "polite",
+        "uz": "xushmuomala",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 535,
+        "en": "kind",
+        "uz": "mehribon",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 536,
+        "en": "friendly",
+        "uz": "do‘stona",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 537,
+        "en": "clever",
+        "uz": "aqlli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 538,
+        "en": "famous",
+        "uz": "mashhur",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 539,
+        "en": "popular",
+        "uz": "ommabop",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 540,
+        "en": "modern",
+        "uz": "zamonaviy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 541,
+        "en": "different",
+        "uz": "har xil / boshqacha",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 542,
+        "en": "same",
+        "uz": "bir xil",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 543,
+        "en": "special",
+        "uz": "maxsus",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 544,
+        "en": "fresh",
+        "uz": "yangi / barra",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 545,
+        "en": "delicious",
+        "uz": "mazali",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 546,
+        "en": "sweet",
+        "uz": "shirin",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 547,
+        "en": "heavy",
+        "uz": "og‘ir",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 548,
+        "en": "light",
+        "uz": "yengil / yorug‘",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 549,
+        "en": "strong",
+        "uz": "kuchli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 550,
+        "en": "weak",
+        "uz": "kuchsiz",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 551,
+        "en": "bright",
+        "uz": "yorqin",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 552,
+        "en": "dark",
+        "uz": "qorong‘i",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 553,
+        "en": "early",
+        "uz": "erta",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 554,
+        "en": "late",
+        "uz": "kech",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 555,
+        "en": "soon",
+        "uz": "tez orada",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 556,
+        "en": "already",
+        "uz": "allaqachon",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 557,
+        "en": "yet",
+        "uz": "hali",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 558,
+        "en": "still",
+        "uz": "hali ham",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 559,
+        "en": "again",
+        "uz": "yana",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 560,
+        "en": "together",
+        "uz": "birga",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 561,
+        "en": "alone",
+        "uz": "yolg‘iz",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 562,
+        "en": "almost",
+        "uz": "deyarli",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 563,
+        "en": "enough",
+        "uz": "yetarli",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 564,
+        "en": "too",
+        "uz": "juda / ham",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 565,
+        "en": "maybe",
+        "uz": "balki",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 566,
+        "en": "usually",
+        "uz": "odatda",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 567,
+        "en": "quickly",
+        "uz": "tezda",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 568,
+        "en": "slowly",
+        "uz": "sekinlik bilan",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 569,
+        "en": "carefully",
+        "uz": "ehtiyotkorlik bilan",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 570,
+        "en": "between",
+        "uz": "orasida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 571,
+        "en": "behind",
+        "uz": "orqasida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 572,
+        "en": "opposite",
+        "uz": "qarshisida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 573,
+        "en": "through",
+        "uz": "orqali",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 574,
+        "en": "during",
+        "uz": "davomida",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 575,
+        "en": "before",
+        "uz": "oldin",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 576,
+        "en": "after",
+        "uz": "keyin",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 577,
+        "en": "until",
+        "uz": "-gacha",
+        "pos": "preposition",
+        "category": "prepositions"
+      },
+      {
+        "id": 578,
+        "en": "if",
+        "uz": "agar",
+        "pos": "conjunction",
+        "category": "conjunctions"
+      },
+      {
+        "id": 579,
+        "en": "while",
+        "uz": "paytda / davomida",
+        "pos": "conjunction",
+        "category": "conjunctions"
+      }
+    ],
+    "B1": [
+      {
+        "id": 580,
+        "en": "experience",
+        "uz": "tajriba",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 581,
+        "en": "skill",
+        "uz": "ko‘nikma / mahorat",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 582,
+        "en": "knowledge",
+        "uz": "bilim",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 583,
+        "en": "education",
+        "uz": "ta’lim",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 584,
+        "en": "degree",
+        "uz": "diplom / daraja",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 585,
+        "en": "certificate",
+        "uz": "sertifikat",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 586,
+        "en": "course",
+        "uz": "kurs",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 587,
+        "en": "lecture",
+        "uz": "ma’ruza",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 588,
+        "en": "research",
+        "uz": "tadqiqot",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 589,
+        "en": "assignment",
+        "uz": "topshiriq",
+        "pos": "noun",
+        "category": "education"
+      },
+      {
+        "id": 590,
+        "en": "career",
+        "uz": "karyera / kasbiy yo‘l",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 591,
+        "en": "profession",
+        "uz": "kasb",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 592,
+        "en": "interview",
+        "uz": "suhbat (intervyu)",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 593,
+        "en": "application",
+        "uz": "ariza / ilova",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 594,
+        "en": "employer",
+        "uz": "ish beruvchi",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 595,
+        "en": "employee",
+        "uz": "xodim",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 596,
+        "en": "manager",
+        "uz": "menejer / boshqaruvchi",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 597,
+        "en": "department",
+        "uz": "bo‘lim",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 598,
+        "en": "project",
+        "uz": "loyiha",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 599,
+        "en": "deadline",
+        "uz": "oxirgi muddat",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 600,
+        "en": "promotion",
+        "uz": "lavozim ko‘tarilishi / targ‘ibot",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 601,
+        "en": "qualification",
+        "uz": "malaka",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 602,
+        "en": "opportunity",
+        "uz": "imkoniyat",
+        "pos": "noun",
+        "category": "career"
+      },
+      {
+        "id": 603,
+        "en": "goal",
+        "uz": "maqsad",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 604,
+        "en": "target",
+        "uz": "nishon / ko‘zlangan maqsad",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 605,
+        "en": "success",
+        "uz": "muvaffaqiyat",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 606,
+        "en": "failure",
+        "uz": "muvaffaqiyatsizlik",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 607,
+        "en": "effort",
+        "uz": "sa’y-harakat",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 608,
+        "en": "progress",
+        "uz": "taraqqiyot / siljish",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 609,
+        "en": "result",
+        "uz": "natija",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 610,
+        "en": "reason",
+        "uz": "sabab",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 611,
+        "en": "cause",
+        "uz": "sababchi / omil",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 612,
+        "en": "effect",
+        "uz": "ta’sir / oqibat",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 613,
+        "en": "solution",
+        "uz": "yechim",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 614,
+        "en": "decision",
+        "uz": "qaror",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 615,
+        "en": "choice",
+        "uz": "tanlov",
+        "pos": "noun",
+        "category": "general"
+      },
+      {
+        "id": 616,
+        "en": "opinion",
+        "uz": "fikr",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 617,
+        "en": "advice",
+        "uz": "maslahat",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 618,
+        "en": "suggestion",
+        "uz": "taklif",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 619,
+        "en": "argument",
+        "uz": "bahs / dalil",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 620,
+        "en": "discussion",
+        "uz": "muhokama",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 621,
+        "en": "agreement",
+        "uz": "kelishuv",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 622,
+        "en": "complaint",
+        "uz": "shikoyat",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 623,
+        "en": "explanation",
+        "uz": "tushuntirish",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 624,
+        "en": "permission",
+        "uz": "ruxsat",
+        "pos": "noun",
+        "category": "communication"
+      },
+      {
+        "id": 625,
+        "en": "responsibility",
+        "uz": "mas’uliyat",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 626,
+        "en": "technology",
+        "uz": "texnologiya",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 627,
+        "en": "device",
+        "uz": "qurilma",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 628,
+        "en": "screen",
+        "uz": "ekran",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 629,
+        "en": "keyboard",
+        "uz": "klaviatura",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 630,
+        "en": "software",
+        "uz": "dasturiy ta’minot",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 631,
+        "en": "website",
+        "uz": "veb-sayt",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 632,
+        "en": "network",
+        "uz": "tarmoq",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 633,
+        "en": "connection",
+        "uz": "ulanish / aloqa",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 634,
+        "en": "password",
+        "uz": "parol",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 635,
+        "en": "account",
+        "uz": "akkaunt / hisob",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 636,
+        "en": "data",
+        "uz": "ma’lumotlar",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 637,
+        "en": "file",
+        "uz": "fayl",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 638,
+        "en": "search",
+        "uz": "qidiruv",
+        "pos": "noun",
+        "category": "technology"
+      },
+      {
+        "id": 639,
+        "en": "media",
+        "uz": "ommaviy axborot vositalari",
+        "pos": "noun",
+        "category": "media"
+      },
+      {
+        "id": 640,
+        "en": "article",
+        "uz": "maqola",
+        "pos": "noun",
+        "category": "media"
+      },
+      {
+        "id": 641,
+        "en": "journalist",
+        "uz": "jurnalist",
+        "pos": "noun",
+        "category": "media"
+      },
+      {
+        "id": 642,
+        "en": "advertisement",
+        "uz": "reklama",
+        "pos": "noun",
+        "category": "media"
+      },
+      {
+        "id": 643,
+        "en": "channel",
+        "uz": "kanal",
+        "pos": "noun",
+        "category": "media"
+      },
+      {
+        "id": 644,
+        "en": "audience",
+        "uz": "auditoriya / tomoshabinlar",
+        "pos": "noun",
+        "category": "media"
+      },
+      {
+        "id": 645,
+        "en": "society",
+        "uz": "jamiyat",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 646,
+        "en": "community",
+        "uz": "jamoa / mahalla",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 647,
+        "en": "culture",
+        "uz": "madaniyat",
+        "pos": "noun",
+        "category": "culture"
+      },
+      {
+        "id": 648,
+        "en": "tradition",
+        "uz": "an’ana",
+        "pos": "noun",
+        "category": "culture"
+      },
+      {
+        "id": 649,
+        "en": "custom",
+        "uz": "urf-odat",
+        "pos": "noun",
+        "category": "culture"
+      },
+      {
+        "id": 650,
+        "en": "history",
+        "uz": "tarix",
+        "pos": "noun",
+        "category": "culture"
+      },
+      {
+        "id": 651,
+        "en": "religion",
+        "uz": "din",
+        "pos": "noun",
+        "category": "culture"
+      },
+      {
+        "id": 652,
+        "en": "art",
+        "uz": "san’at",
+        "pos": "noun",
+        "category": "culture"
+      },
+      {
+        "id": 653,
+        "en": "literature",
+        "uz": "adabiyot",
+        "pos": "noun",
+        "category": "culture"
+      },
+      {
+        "id": 654,
+        "en": "government",
+        "uz": "hukumat",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 655,
+        "en": "law",
+        "uz": "qonun",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 656,
+        "en": "rule",
+        "uz": "qoida",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 657,
+        "en": "crime",
+        "uz": "jinoyat",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 658,
+        "en": "safety",
+        "uz": "xavfsizlik",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 659,
+        "en": "freedom",
+        "uz": "erkinlik",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 660,
+        "en": "population",
+        "uz": "aholi",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 661,
+        "en": "citizen",
+        "uz": "fuqaro",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 662,
+        "en": "environment",
+        "uz": "atrof-muhit",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 663,
+        "en": "pollution",
+        "uz": "ifloslanish",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 664,
+        "en": "climate",
+        "uz": "iqlim",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 665,
+        "en": "energy",
+        "uz": "energiya",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 666,
+        "en": "waste",
+        "uz": "chiqindi / isrof",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 667,
+        "en": "recycling",
+        "uz": "qayta ishlash",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 668,
+        "en": "planet",
+        "uz": "sayyora",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 669,
+        "en": "resource",
+        "uz": "resurs / manba",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 670,
+        "en": "disaster",
+        "uz": "falokat / ofat",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 671,
+        "en": "flood",
+        "uz": "toshqin",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 672,
+        "en": "earthquake",
+        "uz": "zilzila",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 673,
+        "en": "relationship",
+        "uz": "munosabat",
+        "pos": "noun",
+        "category": "relationships"
+      },
+      {
+        "id": 674,
+        "en": "friendship",
+        "uz": "do‘stlik",
+        "pos": "noun",
+        "category": "relationships"
+      },
+      {
+        "id": 675,
+        "en": "marriage",
+        "uz": "nikoh / turmush",
+        "pos": "noun",
+        "category": "relationships"
+      },
+      {
+        "id": 676,
+        "en": "trust",
+        "uz": "ishonch",
+        "pos": "noun",
+        "category": "relationships"
+      },
+      {
+        "id": 677,
+        "en": "respect",
+        "uz": "hurmat",
+        "pos": "noun",
+        "category": "relationships"
+      },
+      {
+        "id": 678,
+        "en": "support",
+        "uz": "qo‘llab-quvvatlash",
+        "pos": "noun",
+        "category": "relationships"
+      },
+      {
+        "id": 679,
+        "en": "behavior",
+        "uz": "xulq-atvor",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 680,
+        "en": "habit",
+        "uz": "odat",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 681,
+        "en": "attitude",
+        "uz": "munosabat / yondashuv",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 682,
+        "en": "mood",
+        "uz": "kayfiyat",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 683,
+        "en": "emotion",
+        "uz": "hissiyot",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 684,
+        "en": "stress",
+        "uz": "stress / zo‘riqish",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 685,
+        "en": "fear",
+        "uz": "qo‘rquv",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 686,
+        "en": "memory",
+        "uz": "xotira",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 687,
+        "en": "imagination",
+        "uz": "tasavvur",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 688,
+        "en": "attention",
+        "uz": "e’tibor / diqqat",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 689,
+        "en": "confidence",
+        "uz": "o‘ziga ishonch",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 690,
+        "en": "patience",
+        "uz": "sabr-toqat",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 691,
+        "en": "achieve",
+        "uz": "erishmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 692,
+        "en": "accept",
+        "uz": "qabul qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 693,
+        "en": "refuse",
+        "uz": "rad etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 694,
+        "en": "admit",
+        "uz": "tan olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 695,
+        "en": "avoid",
+        "uz": "qochmoq / chetlab o‘tmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 696,
+        "en": "afford",
+        "uz": "qurbi yetmoq (moliyaviy)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 697,
+        "en": "allow",
+        "uz": "ruxsat bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 698,
+        "en": "announce",
+        "uz": "e’lon qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 699,
+        "en": "apologize",
+        "uz": "uzr so‘ramoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 700,
+        "en": "appear",
+        "uz": "paydo bo‘lmoq / ko‘rinmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 701,
+        "en": "disappear",
+        "uz": "g‘oyib bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 702,
+        "en": "apply",
+        "uz": "ariza topshirmoq / qo‘llamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 703,
+        "en": "argue",
+        "uz": "bahslashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 704,
+        "en": "arrange",
+        "uz": "tashkil qilmoq / tartibga solmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 705,
+        "en": "attend",
+        "uz": "qatnashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 706,
+        "en": "attract",
+        "uz": "jalb qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 707,
+        "en": "belong",
+        "uz": "tegishli bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 708,
+        "en": "blame",
+        "uz": "ayblamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 709,
+        "en": "celebrate",
+        "uz": "nishonlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 710,
+        "en": "compare",
+        "uz": "taqqoslamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 711,
+        "en": "compete",
+        "uz": "raqobatlashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 712,
+        "en": "complain",
+        "uz": "shikoyat qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 713,
+        "en": "concentrate",
+        "uz": "diqqatni jamlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 714,
+        "en": "confirm",
+        "uz": "tasdiqlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 715,
+        "en": "connect",
+        "uz": "ulamoq / bog‘lamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 716,
+        "en": "consider",
+        "uz": "hisobga olmoq / o‘ylab ko‘rmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 717,
+        "en": "consist",
+        "uz": "iborat bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 718,
+        "en": "contain",
+        "uz": "o‘z ichiga olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 719,
+        "en": "control",
+        "uz": "nazorat qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 720,
+        "en": "convince",
+        "uz": "ishontirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 721,
+        "en": "create",
+        "uz": "yaratmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 722,
+        "en": "damage",
+        "uz": "zarar yetkazmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 723,
+        "en": "deal",
+        "uz": "shug‘ullanmoq / hal qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 724,
+        "en": "deliver",
+        "uz": "yetkazib bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 725,
+        "en": "depend",
+        "uz": "bog‘liq bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 726,
+        "en": "design",
+        "uz": "loyihalamoq / dizayn qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 727,
+        "en": "destroy",
+        "uz": "vayron qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 728,
+        "en": "develop",
+        "uz": "rivojlantirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 729,
+        "en": "discover",
+        "uz": "kashf qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 730,
+        "en": "discuss",
+        "uz": "muhokama qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 731,
+        "en": "divide",
+        "uz": "bo‘lmoq (taqsimlamoq)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 732,
+        "en": "doubt",
+        "uz": "shubhalanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 733,
+        "en": "download",
+        "uz": "yuklab olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 734,
+        "en": "upload",
+        "uz": "yuklamoq (internetga)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 735,
+        "en": "earn",
+        "uz": "ishlab topmoq (pul)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 736,
+        "en": "encourage",
+        "uz": "ruhlantirmoq / rag‘batlantirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 737,
+        "en": "exist",
+        "uz": "mavjud bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 738,
+        "en": "expect",
+        "uz": "kutmoq (umid qilmoq)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 739,
+        "en": "express",
+        "uz": "ifodalamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 740,
+        "en": "fail",
+        "uz": "muvaffaqiyatsizlikka uchramoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 741,
+        "en": "forgive",
+        "uz": "kechirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 742,
+        "en": "guess",
+        "uz": "taxmin qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 743,
+        "en": "happen",
+        "uz": "sodir bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 744,
+        "en": "hide",
+        "uz": "yashirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 745,
+        "en": "imagine",
+        "uz": "tasavvur qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 746,
+        "en": "improve",
+        "uz": "yaxshilamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 747,
+        "en": "include",
+        "uz": "o‘z ichiga olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 748,
+        "en": "increase",
+        "uz": "oshirmoq / ko‘paymoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 749,
+        "en": "decrease",
+        "uz": "kamaytirmoq / pasaymoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 750,
+        "en": "influence",
+        "uz": "ta’sir qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 751,
+        "en": "inform",
+        "uz": "xabardor qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 752,
+        "en": "insist",
+        "uz": "qat’iy talab qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 753,
+        "en": "introduce",
+        "uz": "tanishtirmoq / joriy qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 754,
+        "en": "invent",
+        "uz": "ixtiro qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 755,
+        "en": "involve",
+        "uz": "jalb qilmoq / o‘z ichiga olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 756,
+        "en": "join",
+        "uz": "qo‘shilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 757,
+        "en": "manage",
+        "uz": "boshqarmoq / uddalamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 758,
+        "en": "mention",
+        "uz": "eslatib o‘tmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 759,
+        "en": "notice",
+        "uz": "payqamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 760,
+        "en": "offer",
+        "uz": "taklif qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 761,
+        "en": "order",
+        "uz": "buyurtma bermoq / buyurmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 762,
+        "en": "organize",
+        "uz": "tashkil qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 763,
+        "en": "overcome",
+        "uz": "yengib o‘tmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 764,
+        "en": "own",
+        "uz": "egalik qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 765,
+        "en": "participate",
+        "uz": "ishtirok etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 766,
+        "en": "perform",
+        "uz": "ijro etmoq / bajarmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 767,
+        "en": "persuade",
+        "uz": "ko‘ndirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 768,
+        "en": "predict",
+        "uz": "bashorat qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 769,
+        "en": "prevent",
+        "uz": "oldini olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 770,
+        "en": "produce",
+        "uz": "ishlab chiqarmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 771,
+        "en": "protect",
+        "uz": "himoya qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 772,
+        "en": "prove",
+        "uz": "isbotlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 773,
+        "en": "provide",
+        "uz": "ta’minlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 774,
+        "en": "publish",
+        "uz": "nashr qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 775,
+        "en": "reach",
+        "uz": "yetib bormoq / erishmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 776,
+        "en": "realize",
+        "uz": "anglab yetmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 777,
+        "en": "recognize",
+        "uz": "tanimoq / tan olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 778,
+        "en": "recommend",
+        "uz": "tavsiya qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 779,
+        "en": "recover",
+        "uz": "sog‘aymoq / tiklanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 780,
+        "en": "reduce",
+        "uz": "kamaytirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 781,
+        "en": "register",
+        "uz": "ro‘yxatdan o‘tmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 782,
+        "en": "regret",
+        "uz": "afsuslanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 783,
+        "en": "remind",
+        "uz": "eslatmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 784,
+        "en": "remove",
+        "uz": "olib tashlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 785,
+        "en": "repair",
+        "uz": "ta’mirlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 786,
+        "en": "replace",
+        "uz": "almashtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 787,
+        "en": "reply",
+        "uz": "javob qaytarmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 788,
+        "en": "report",
+        "uz": "xabar bermoq / hisobot bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 789,
+        "en": "require",
+        "uz": "talab qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 790,
+        "en": "reserve",
+        "uz": "band qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 791,
+        "en": "respond",
+        "uz": "munosabat bildirmoq / javob bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 792,
+        "en": "separate",
+        "uz": "ajratmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 793,
+        "en": "serve",
+        "uz": "xizmat ko‘rsatmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 794,
+        "en": "solve",
+        "uz": "hal qilmoq / yechmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 795,
+        "en": "succeed",
+        "uz": "muvaffaqiyatga erishmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 796,
+        "en": "suffer",
+        "uz": "azob chekmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 797,
+        "en": "suggest",
+        "uz": "taklif qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 798,
+        "en": "survive",
+        "uz": "omon qolmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 799,
+        "en": "translate",
+        "uz": "tarjima qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 800,
+        "en": "treat",
+        "uz": "munosabatda bo‘lmoq / davolamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 801,
+        "en": "warn",
+        "uz": "ogohlantirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 802,
+        "en": "accurate",
+        "uz": "aniq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 803,
+        "en": "active",
+        "uz": "faol",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 804,
+        "en": "ambitious",
+        "uz": "intiluvchan / shuhratparast",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 805,
+        "en": "anxious",
+        "uz": "xavotirli / bezovta",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 806,
+        "en": "available",
+        "uz": "mavjud / bo‘sh",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 807,
+        "en": "average",
+        "uz": "o‘rtacha",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 808,
+        "en": "aware",
+        "uz": "xabardor",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 809,
+        "en": "calm",
+        "uz": "xotirjam",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 810,
+        "en": "certain",
+        "uz": "aniq / ishonchi komil",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 811,
+        "en": "common",
+        "uz": "keng tarqalgan / umumiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 812,
+        "en": "confident",
+        "uz": "o‘ziga ishongan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 813,
+        "en": "convenient",
+        "uz": "qulay",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 814,
+        "en": "creative",
+        "uz": "ijodkor",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 815,
+        "en": "curious",
+        "uz": "qiziquvchan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 816,
+        "en": "disappointed",
+        "uz": "hafsalasi pir bo‘lgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 817,
+        "en": "effective",
+        "uz": "samarali",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 818,
+        "en": "efficient",
+        "uz": "unumli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 819,
+        "en": "embarrassed",
+        "uz": "hijolat tortgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 820,
+        "en": "essential",
+        "uz": "juda zarur / muhim",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 821,
+        "en": "fair",
+        "uz": "adolatli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 822,
+        "en": "familiar",
+        "uz": "tanish",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 823,
+        "en": "flexible",
+        "uz": "moslashuvchan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 824,
+        "en": "formal",
+        "uz": "rasmiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 825,
+        "en": "generous",
+        "uz": "saxiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 826,
+        "en": "grateful",
+        "uz": "minnatdor",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 827,
+        "en": "honest",
+        "uz": "halol / rostgo‘y",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 828,
+        "en": "independent",
+        "uz": "mustaqil",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 829,
+        "en": "international",
+        "uz": "xalqaro",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 830,
+        "en": "local",
+        "uz": "mahalliy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 831,
+        "en": "necessary",
+        "uz": "zarur / kerakli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 832,
+        "en": "nervous",
+        "uz": "asabiy / hayajonli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 833,
+        "en": "ordinary",
+        "uz": "oddiy / odatiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 834,
+        "en": "positive",
+        "uz": "ijobiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 835,
+        "en": "negative",
+        "uz": "salbiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 836,
+        "en": "possible",
+        "uz": "mumkin",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 837,
+        "en": "impossible",
+        "uz": "imkonsiz",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 838,
+        "en": "practical",
+        "uz": "amaliy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 839,
+        "en": "private",
+        "uz": "shaxsiy / xususiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 840,
+        "en": "public",
+        "uz": "jamoat / ommaviy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 841,
+        "en": "proud",
+        "uz": "faxrlangan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 842,
+        "en": "rare",
+        "uz": "noyob / kam uchraydigan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 843,
+        "en": "realistic",
+        "uz": "realistik / hayotiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 844,
+        "en": "reasonable",
+        "uz": "oqilona / maqbul",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 845,
+        "en": "reliable",
+        "uz": "ishonchli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 846,
+        "en": "responsible",
+        "uz": "mas’uliyatli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 847,
+        "en": "serious",
+        "uz": "jiddiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 848,
+        "en": "similar",
+        "uz": "o‘xshash",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 849,
+        "en": "strict",
+        "uz": "qattiqqo‘l",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 850,
+        "en": "suitable",
+        "uz": "mos / munosib",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 851,
+        "en": "typical",
+        "uz": "odatiy / xos",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 852,
+        "en": "valuable",
+        "uz": "qimmatli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 853,
+        "en": "actually",
+        "uz": "aslida",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 854,
+        "en": "although",
+        "uz": "garchi / -ga qaramay",
+        "pos": "conjunction",
+        "category": "linking"
+      },
+      {
+        "id": 855,
+        "en": "besides",
+        "uz": "bundan tashqari",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 856,
+        "en": "definitely",
+        "uz": "albatta / aniq",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 857,
+        "en": "despite",
+        "uz": "-ga qaramasdan",
+        "pos": "preposition",
+        "category": "linking"
+      },
+      {
+        "id": 858,
+        "en": "especially",
+        "uz": "ayniqsa",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 859,
+        "en": "eventually",
+        "uz": "oxir-oqibat",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 860,
+        "en": "fortunately",
+        "uz": "baxtga ko‘ra",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 861,
+        "en": "unfortunately",
+        "uz": "afsuski",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 862,
+        "en": "however",
+        "uz": "biroq / ammo",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 863,
+        "en": "immediately",
+        "uz": "darhol",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 864,
+        "en": "instead",
+        "uz": "o‘rniga",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 865,
+        "en": "meanwhile",
+        "uz": "shu paytda / ayni paytda",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 866,
+        "en": "otherwise",
+        "uz": "aks holda",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 867,
+        "en": "perhaps",
+        "uz": "ehtimol / balki",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 868,
+        "en": "probably",
+        "uz": "katta ehtimol bilan",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 869,
+        "en": "recently",
+        "uz": "yaqinda",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 870,
+        "en": "therefore",
+        "uz": "shuning uchun / demak",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 871,
+        "en": "unless",
+        "uz": "agar ... bo‘lmasa",
+        "pos": "conjunction",
+        "category": "linking"
+      },
+      {
+        "id": 872,
+        "en": "whereas",
+        "uz": "holbuki / esa",
+        "pos": "conjunction",
+        "category": "linking"
+      }
+    ],
+    "B2": [
+      {
+        "id": 873,
+        "en": "advantage",
+        "uz": "afzallik / ustunlik",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 874,
+        "en": "disadvantage",
+        "uz": "kamchilik",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 875,
+        "en": "consequence",
+        "uz": "oqibat",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 876,
+        "en": "circumstance",
+        "uz": "vaziyat / sharoit",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 877,
+        "en": "factor",
+        "uz": "omil",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 878,
+        "en": "aspect",
+        "uz": "jihat / tomon",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 879,
+        "en": "approach",
+        "uz": "yondashuv",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 880,
+        "en": "concept",
+        "uz": "tushuncha / konsepsiya",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 881,
+        "en": "context",
+        "uz": "kontekst / matn sharoiti",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 882,
+        "en": "criteria",
+        "uz": "mezonlar",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 883,
+        "en": "evidence",
+        "uz": "dalil / isbot",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 884,
+        "en": "hypothesis",
+        "uz": "faraz / gipoteza",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 885,
+        "en": "assumption",
+        "uz": "taxmin",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 886,
+        "en": "perspective",
+        "uz": "nuqtai nazar",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 887,
+        "en": "priority",
+        "uz": "ustuvorlik",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 888,
+        "en": "controversy",
+        "uz": "bahs-munozara / ziddiyat",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 889,
+        "en": "contradiction",
+        "uz": "qarama-qarshilik / ziddiyat",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 890,
+        "en": "dilemma",
+        "uz": "qiyin tanlov (dilemma)",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 891,
+        "en": "exception",
+        "uz": "istisno",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 892,
+        "en": "impact",
+        "uz": "kuchli ta’sir",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 893,
+        "en": "outcome",
+        "uz": "yakuniy natija",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 894,
+        "en": "phenomenon",
+        "uz": "hodisa",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 895,
+        "en": "principle",
+        "uz": "tamoyil",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 896,
+        "en": "proportion",
+        "uz": "nisbat / ulush",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 897,
+        "en": "significance",
+        "uz": "ahamiyat",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 898,
+        "en": "tendency",
+        "uz": "moyillik / tendensiya",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 899,
+        "en": "trend",
+        "uz": "yo‘nalish / trend",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 900,
+        "en": "validity",
+        "uz": "asoslilik / haqiqiylik",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 901,
+        "en": "alternative",
+        "uz": "muqobil variant",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 902,
+        "en": "compromise",
+        "uz": "murosa",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 903,
+        "en": "consensus",
+        "uz": "umumiy kelishuv",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 904,
+        "en": "insight",
+        "uz": "chuqur tushuncha / fahm",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 905,
+        "en": "obstacle",
+        "uz": "to‘siq",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 906,
+        "en": "potential",
+        "uz": "salohiyat",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 907,
+        "en": "shortage",
+        "uz": "tanqislik",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 908,
+        "en": "surplus",
+        "uz": "ortiqchalik / zaxira",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 909,
+        "en": "transition",
+        "uz": "o‘tish davri / o‘zgarish",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 910,
+        "en": "uncertainty",
+        "uz": "noaniqlik",
+        "pos": "noun",
+        "category": "analysis"
+      },
+      {
+        "id": 911,
+        "en": "economy",
+        "uz": "iqtisodiyot",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 912,
+        "en": "investment",
+        "uz": "sarmoya / investitsiya",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 913,
+        "en": "profit",
+        "uz": "foyda",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 914,
+        "en": "revenue",
+        "uz": "daromad / tushum",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 915,
+        "en": "budget",
+        "uz": "byudjet",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 916,
+        "en": "expense",
+        "uz": "xarajat",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 917,
+        "en": "debt",
+        "uz": "qarz",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 918,
+        "en": "loan",
+        "uz": "kredit / qarz",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 919,
+        "en": "inflation",
+        "uz": "inflyatsiya",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 920,
+        "en": "competition",
+        "uz": "raqobat",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 921,
+        "en": "strategy",
+        "uz": "strategiya",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 922,
+        "en": "negotiation",
+        "uz": "muzokara",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 923,
+        "en": "contract",
+        "uz": "shartnoma",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 924,
+        "en": "partnership",
+        "uz": "hamkorlik",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 925,
+        "en": "corporation",
+        "uz": "korporatsiya",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 926,
+        "en": "entrepreneur",
+        "uz": "tadbirkor",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 927,
+        "en": "consumer",
+        "uz": "iste’molchi",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 928,
+        "en": "demand",
+        "uz": "talab",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 929,
+        "en": "supply",
+        "uz": "taklif / ta’minot",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 930,
+        "en": "productivity",
+        "uz": "mehnat unumdorligi",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 931,
+        "en": "efficiency",
+        "uz": "samaradorlik",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 932,
+        "en": "innovation",
+        "uz": "innovatsiya / yangilik",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 933,
+        "en": "unemployment",
+        "uz": "ishsizlik",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 934,
+        "en": "workforce",
+        "uz": "ishchi kuchi",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 935,
+        "en": "asset",
+        "uz": "aktiv / boylik",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 936,
+        "en": "liability",
+        "uz": "majburiyat / javobgarlik",
+        "pos": "noun",
+        "category": "business"
+      },
+      {
+        "id": 937,
+        "en": "policy",
+        "uz": "siyosat / yo‘nalish",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 938,
+        "en": "democracy",
+        "uz": "demokratiya",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 939,
+        "en": "election",
+        "uz": "saylov",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 940,
+        "en": "legislation",
+        "uz": "qonunchilik",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 941,
+        "en": "regulation",
+        "uz": "tartibga solish / nizom",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 942,
+        "en": "authority",
+        "uz": "vakolat / hokimiyat",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 943,
+        "en": "justice",
+        "uz": "adolat",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 944,
+        "en": "equality",
+        "uz": "tenglik",
+        "pos": "noun",
+        "category": "politics"
+      },
+      {
+        "id": 945,
+        "en": "diversity",
+        "uz": "xilma-xillik",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 946,
+        "en": "discrimination",
+        "uz": "kamsitish",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 947,
+        "en": "poverty",
+        "uz": "qashshoqlik",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 948,
+        "en": "welfare",
+        "uz": "farovonlik / ijtimoiy ta’minot",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 949,
+        "en": "migration",
+        "uz": "migratsiya / ko‘chish",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 950,
+        "en": "urbanization",
+        "uz": "urbanizatsiya",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 951,
+        "en": "ethics",
+        "uz": "axloq / etika",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 952,
+        "en": "reputation",
+        "uz": "obro‘-e’tibor",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 953,
+        "en": "stereotype",
+        "uz": "qolip / stereotip",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 954,
+        "en": "volunteer",
+        "uz": "ko‘ngilli",
+        "pos": "noun",
+        "category": "society"
+      },
+      {
+        "id": 955,
+        "en": "breakthrough",
+        "uz": "katta kashfiyot / burilish",
+        "pos": "noun",
+        "category": "science"
+      },
+      {
+        "id": 956,
+        "en": "experiment",
+        "uz": "tajriba (eksperiment)",
+        "pos": "noun",
+        "category": "science"
+      },
+      {
+        "id": 957,
+        "en": "genetics",
+        "uz": "genetika",
+        "pos": "noun",
+        "category": "science"
+      },
+      {
+        "id": 958,
+        "en": "evolution",
+        "uz": "evolyutsiya",
+        "pos": "noun",
+        "category": "science"
+      },
+      {
+        "id": 959,
+        "en": "sustainability",
+        "uz": "barqarorlik",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 960,
+        "en": "conservation",
+        "uz": "tabiatni muhofaza qilish",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 961,
+        "en": "emission",
+        "uz": "chiqindi gaz / emissiya",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 962,
+        "en": "biodiversity",
+        "uz": "biologik xilma-xillik",
+        "pos": "noun",
+        "category": "environment"
+      },
+      {
+        "id": 963,
+        "en": "diagnosis",
+        "uz": "tashxis",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 964,
+        "en": "symptom",
+        "uz": "alomat",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 965,
+        "en": "treatment",
+        "uz": "davolash",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 966,
+        "en": "addiction",
+        "uz": "qaramlik",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 967,
+        "en": "perception",
+        "uz": "idrok",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 968,
+        "en": "motivation",
+        "uz": "motivatsiya / rag‘bat",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 969,
+        "en": "resilience",
+        "uz": "chidamlilik / matonat",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 970,
+        "en": "bias",
+        "uz": "xolissizlik / bir yoqlamalik",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 971,
+        "en": "awareness",
+        "uz": "xabardorlik / ong",
+        "pos": "noun",
+        "category": "psychology"
+      },
+      {
+        "id": 972,
+        "en": "well-being",
+        "uz": "farovonlik / ruhiy-jismoniy sog‘liq",
+        "pos": "noun",
+        "category": "health"
+      },
+      {
+        "id": 973,
+        "en": "acknowledge",
+        "uz": "tan olmoq / e’tirof etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 974,
+        "en": "acquire",
+        "uz": "egallamoq / qo‘lga kiritmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 975,
+        "en": "adapt",
+        "uz": "moslashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 976,
+        "en": "address",
+        "uz": "hal qilishga kirishmoq / murojaat qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 977,
+        "en": "adjust",
+        "uz": "sozlamoq / moslashtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 978,
+        "en": "advocate",
+        "uz": "himoya qilmoq / targ‘ib qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 979,
+        "en": "allocate",
+        "uz": "taqsimlamoq / ajratmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 980,
+        "en": "alter",
+        "uz": "o‘zgartirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 981,
+        "en": "analyze",
+        "uz": "tahlil qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 982,
+        "en": "anticipate",
+        "uz": "oldindan kutmoq / ko‘ra bilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 983,
+        "en": "appreciate",
+        "uz": "qadrlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 984,
+        "en": "arise",
+        "uz": "yuzaga kelmoq / paydo bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 985,
+        "en": "assess",
+        "uz": "baholamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 986,
+        "en": "assign",
+        "uz": "tayinlamoq / biriktirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 987,
+        "en": "assist",
+        "uz": "ko‘maklashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 988,
+        "en": "assume",
+        "uz": "taxmin qilmoq / zimmasiga olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 989,
+        "en": "assure",
+        "uz": "ishontirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 990,
+        "en": "boost",
+        "uz": "kuchaytirmoq / oshirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 991,
+        "en": "clarify",
+        "uz": "aniqlik kiritmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 992,
+        "en": "collaborate",
+        "uz": "hamkorlik qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 993,
+        "en": "collapse",
+        "uz": "qulamoq / barbod bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 994,
+        "en": "commit",
+        "uz": "bag‘ishlamoq / sodir etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 995,
+        "en": "compensate",
+        "uz": "qoplanmoq / tovon to‘lamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 996,
+        "en": "comply",
+        "uz": "rioya qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 997,
+        "en": "conclude",
+        "uz": "xulosa chiqarmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 998,
+        "en": "conduct",
+        "uz": "o‘tkazmoq (tadqiqot/faoliyat)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 999,
+        "en": "confront",
+        "uz": "yuzlashmoq / qarshi chiqmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1000,
+        "en": "constitute",
+        "uz": "tashkil qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1001,
+        "en": "consult",
+        "uz": "maslahatlashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1002,
+        "en": "consume",
+        "uz": "iste’mol qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1003,
+        "en": "contribute",
+        "uz": "hissa qo‘shmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1004,
+        "en": "convey",
+        "uz": "yetkazmoq (fikr/tuyg‘u)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1005,
+        "en": "cope",
+        "uz": "uddalamoq / bardosh bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1006,
+        "en": "criticize",
+        "uz": "tanqid qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1007,
+        "en": "decline",
+        "uz": "pasaymoq / rad etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1008,
+        "en": "dedicate",
+        "uz": "bag‘ishlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1009,
+        "en": "define",
+        "uz": "ta’riflamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1010,
+        "en": "demonstrate",
+        "uz": "namoyish etmoq / isbotlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1011,
+        "en": "deny",
+        "uz": "inkor qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1012,
+        "en": "derive",
+        "uz": "kelib chiqmoq / olmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1013,
+        "en": "detect",
+        "uz": "aniqlamoq / payqamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1014,
+        "en": "determine",
+        "uz": "belgilamoq / aniqlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1015,
+        "en": "diminish",
+        "uz": "kamaymoq / zaiflashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1016,
+        "en": "distinguish",
+        "uz": "farqlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1017,
+        "en": "distribute",
+        "uz": "tarqatmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1018,
+        "en": "dominate",
+        "uz": "hukmronlik qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1019,
+        "en": "eliminate",
+        "uz": "bartaraf etmoq / yo‘q qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1020,
+        "en": "emerge",
+        "uz": "paydo bo‘lmoq / yuzaga chiqmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1021,
+        "en": "emphasize",
+        "uz": "ta’kidlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1022,
+        "en": "enable",
+        "uz": "imkoniyat yaratmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1023,
+        "en": "encounter",
+        "uz": "duch kelmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1024,
+        "en": "enhance",
+        "uz": "kuchaytirmoq / yaxshilamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1025,
+        "en": "ensure",
+        "uz": "kafolatlamoq / ta’minlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1026,
+        "en": "establish",
+        "uz": "tashkil etmoq / o‘rnatmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1027,
+        "en": "estimate",
+        "uz": "taxminan baholamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1028,
+        "en": "evaluate",
+        "uz": "baholamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1029,
+        "en": "evolve",
+        "uz": "rivojlanmoq / takomillashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1030,
+        "en": "exceed",
+        "uz": "oshib ketmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1031,
+        "en": "exclude",
+        "uz": "chiqarib tashlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1032,
+        "en": "expand",
+        "uz": "kengaytirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1033,
+        "en": "exploit",
+        "uz": "foydalanmoq / ekspluatatsiya qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1034,
+        "en": "expose",
+        "uz": "oshkor qilmoq / duchor qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1035,
+        "en": "facilitate",
+        "uz": "osonlashtirmoq / ko‘maklashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1036,
+        "en": "fluctuate",
+        "uz": "tebranmoq / o‘zgarib turmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1037,
+        "en": "foster",
+        "uz": "rivojlantirmoq / qo‘llab-quvvatlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1038,
+        "en": "fulfill",
+        "uz": "bajarmoq / amalga oshirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1039,
+        "en": "generate",
+        "uz": "ishlab chiqarmoq / hosil qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1040,
+        "en": "guarantee",
+        "uz": "kafolatlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1041,
+        "en": "highlight",
+        "uz": "alohida ta’kidlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1042,
+        "en": "identify",
+        "uz": "aniqlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1043,
+        "en": "illustrate",
+        "uz": "misol bilan tushuntirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1044,
+        "en": "implement",
+        "uz": "amalga oshirmoq / joriy etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1045,
+        "en": "imply",
+        "uz": "ishora qilmoq / nazarda tutmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1046,
+        "en": "impose",
+        "uz": "majburan joriy qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1047,
+        "en": "incorporate",
+        "uz": "kiritmoq / birlashtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1048,
+        "en": "indicate",
+        "uz": "ko‘rsatmoq / dalolat bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1049,
+        "en": "initiate",
+        "uz": "boshlab bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1050,
+        "en": "inspect",
+        "uz": "tekshirmoq / ko‘zdan kechirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1051,
+        "en": "inspire",
+        "uz": "ilhomlantirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1052,
+        "en": "integrate",
+        "uz": "birlashtirmoq / integratsiya qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1053,
+        "en": "interpret",
+        "uz": "talqin qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1054,
+        "en": "intervene",
+        "uz": "aralashmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1055,
+        "en": "investigate",
+        "uz": "tergov qilmoq / tekshirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1056,
+        "en": "justify",
+        "uz": "oqlamoq / asoslamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1057,
+        "en": "launch",
+        "uz": "ishga tushirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1058,
+        "en": "maintain",
+        "uz": "saqlab qolmoq / qo‘llab turmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1059,
+        "en": "manipulate",
+        "uz": "manipulyatsiya qilmoq / boshqarmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1060,
+        "en": "minimize",
+        "uz": "minimallashtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1061,
+        "en": "modify",
+        "uz": "o‘zgartirish kiritmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1062,
+        "en": "monitor",
+        "uz": "kuzatib bormoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1063,
+        "en": "motivate",
+        "uz": "rag‘batlantirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1064,
+        "en": "neglect",
+        "uz": "e’tiborsiz qoldirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1065,
+        "en": "negotiate",
+        "uz": "muzokara olib bormoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1066,
+        "en": "obtain",
+        "uz": "qo‘lga kiritmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1067,
+        "en": "occur",
+        "uz": "sodir bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1068,
+        "en": "oppose",
+        "uz": "qarshi chiqmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1069,
+        "en": "outline",
+        "uz": "qisqacha bayon qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1070,
+        "en": "overlook",
+        "uz": "e’tibordan chetda qoldirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1071,
+        "en": "perceive",
+        "uz": "idrok qilmoq / qabul qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1072,
+        "en": "persist",
+        "uz": "qat’iyat bilan davom etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1073,
+        "en": "postpone",
+        "uz": "kechiktirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1074,
+        "en": "preserve",
+        "uz": "asrab-avaylamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1075,
+        "en": "prioritize",
+        "uz": "ustuvorlik bermoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1076,
+        "en": "promote",
+        "uz": "targ‘ib qilmoq / ko‘tarmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1077,
+        "en": "propose",
+        "uz": "taklif kiritmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1078,
+        "en": "pursue",
+        "uz": "intilmoq / davom ettirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1079,
+        "en": "react",
+        "uz": "munosabat bildirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1080,
+        "en": "reflect",
+        "uz": "aks ettirmoq / mulohaza yuritmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1081,
+        "en": "refute",
+        "uz": "dalil bilan rad etmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1082,
+        "en": "regulate",
+        "uz": "tartibga solmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1083,
+        "en": "reinforce",
+        "uz": "mustahkamlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1084,
+        "en": "reject",
+        "uz": "rad qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1085,
+        "en": "rely",
+        "uz": "tayanmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1086,
+        "en": "resolve",
+        "uz": "hal qilmoq (muammoni)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1087,
+        "en": "restore",
+        "uz": "tiklamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1088,
+        "en": "restrict",
+        "uz": "cheklamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1089,
+        "en": "retain",
+        "uz": "saqlab qolmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1090,
+        "en": "reveal",
+        "uz": "oshkor qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1091,
+        "en": "revise",
+        "uz": "qayta ko‘rib chiqmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1092,
+        "en": "shift",
+        "uz": "siljitmoq / o‘zgartirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1093,
+        "en": "specify",
+        "uz": "aniq ko‘rsatmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1094,
+        "en": "stimulate",
+        "uz": "rag‘batlantirmoq / faollashtirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1095,
+        "en": "strengthen",
+        "uz": "kuchaytirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1096,
+        "en": "submit",
+        "uz": "topshirmoq (hujjat/ish)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1097,
+        "en": "substitute",
+        "uz": "o‘rnini bosmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1098,
+        "en": "summarize",
+        "uz": "xulosa qilmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1099,
+        "en": "sustain",
+        "uz": "barqaror ushlab turmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1100,
+        "en": "tackle",
+        "uz": "hal qilishga kirishmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1101,
+        "en": "transform",
+        "uz": "tubdan o‘zgartirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1102,
+        "en": "trigger",
+        "uz": "qo‘zg‘atmoq / sabab bo‘lmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1103,
+        "en": "undergo",
+        "uz": "boshdan kechirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1104,
+        "en": "undermine",
+        "uz": "putur yetkazmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1105,
+        "en": "undertake",
+        "uz": "zimmasiga olmoq / boshlamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1106,
+        "en": "utilize",
+        "uz": "foydalanmoq / qo‘llamoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1107,
+        "en": "vary",
+        "uz": "farq qilmoq / o‘zgarib turmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1108,
+        "en": "verify",
+        "uz": "tasdiqlamoq / tekshirmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1109,
+        "en": "violate",
+        "uz": "buzmoq (qonun/huquq)",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1110,
+        "en": "withdraw",
+        "uz": "qaytarib olmoq / chiqib ketmoq",
+        "pos": "verb",
+        "category": "verbs"
+      },
+      {
+        "id": 1111,
+        "en": "abundant",
+        "uz": "mo‘l-ko‘l",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1112,
+        "en": "adequate",
+        "uz": "yetarli / mos",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1113,
+        "en": "ambiguous",
+        "uz": "noaniq / ikki ma’noli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1114,
+        "en": "apparent",
+        "uz": "yaqqol / ko‘rinib turgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1115,
+        "en": "appropriate",
+        "uz": "munosib / o‘rinli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1116,
+        "en": "arbitrary",
+        "uz": "o‘zboshimcha / tasodifiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1117,
+        "en": "authentic",
+        "uz": "asl / haqiqiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1118,
+        "en": "beneficial",
+        "uz": "foydali / manfaatli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1119,
+        "en": "capable",
+        "uz": "qodir / qobiliyatli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1120,
+        "en": "coherent",
+        "uz": "izchil / mantiqiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1121,
+        "en": "compatible",
+        "uz": "mos keladigan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1122,
+        "en": "compelling",
+        "uz": "ishonarli / o‘ziga tortuvchi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1123,
+        "en": "comprehensive",
+        "uz": "keng qamrovli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1124,
+        "en": "compulsory",
+        "uz": "majburiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1125,
+        "en": "concise",
+        "uz": "qisqa va lo‘nda",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1126,
+        "en": "consistent",
+        "uz": "izchil / barqaror",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1127,
+        "en": "controversial",
+        "uz": "bahsli / ziddiyatli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1128,
+        "en": "conventional",
+        "uz": "an’anaviy / odatiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1129,
+        "en": "crucial",
+        "uz": "hal qiluvchi / o‘ta muhim",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1130,
+        "en": "deliberate",
+        "uz": "ataylab qilingan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1131,
+        "en": "distinct",
+        "uz": "aniq farqlanuvchi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1132,
+        "en": "diverse",
+        "uz": "xilma-xil",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1133,
+        "en": "dominant",
+        "uz": "ustun / yetakchi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1134,
+        "en": "dramatic",
+        "uz": "keskin / ta’sirchan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1135,
+        "en": "durable",
+        "uz": "chidamli / uzoq xizmat qiluvchi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1136,
+        "en": "eligible",
+        "uz": "munosib / huquqqa ega",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1137,
+        "en": "ethical",
+        "uz": "axloqiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1138,
+        "en": "evident",
+        "uz": "ravshan / aniq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1139,
+        "en": "excessive",
+        "uz": "haddan tashqari",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1140,
+        "en": "explicit",
+        "uz": "ochiq-oydin / aniq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1141,
+        "en": "extensive",
+        "uz": "keng ko‘lamli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1142,
+        "en": "feasible",
+        "uz": "amalga oshirish mumkin bo‘lgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1143,
+        "en": "fragile",
+        "uz": "mo‘rt / nozik",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1144,
+        "en": "fundamental",
+        "uz": "asosiy / tub",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1145,
+        "en": "genuine",
+        "uz": "chinakam / samimiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1146,
+        "en": "gradual",
+        "uz": "bosqichma-bosqich",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1147,
+        "en": "hazardous",
+        "uz": "xavfli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1148,
+        "en": "inevitable",
+        "uz": "muqarrar / qochib bo‘lmas",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1149,
+        "en": "influential",
+        "uz": "nufuzli / ta’sirchan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1150,
+        "en": "initial",
+        "uz": "dastlabki",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1151,
+        "en": "innovative",
+        "uz": "innovatsion / yangilikka boy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1152,
+        "en": "legitimate",
+        "uz": "qonuniy / asosli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1153,
+        "en": "lucrative",
+        "uz": "serdaromad",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1154,
+        "en": "mandatory",
+        "uz": "majburiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1155,
+        "en": "mutual",
+        "uz": "o‘zaro",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1156,
+        "en": "notable",
+        "uz": "e’tiborga loyiq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1157,
+        "en": "objective",
+        "uz": "xolis / obyektiv",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1158,
+        "en": "obsolete",
+        "uz": "eskirgan / urfdan qolgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1159,
+        "en": "obvious",
+        "uz": "yaqqol / ayon",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1160,
+        "en": "optimal",
+        "uz": "eng maqbul",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1161,
+        "en": "plausible",
+        "uz": "haqiqatga yaqin / ishonarli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1162,
+        "en": "precise",
+        "uz": "o‘ta aniq",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1163,
+        "en": "preliminary",
+        "uz": "dastlabki / oldindan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1164,
+        "en": "prestigious",
+        "uz": "nufuzli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1165,
+        "en": "prevalent",
+        "uz": "keng tarqalgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1166,
+        "en": "profound",
+        "uz": "chuqur / teran",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1167,
+        "en": "prominent",
+        "uz": "taniqli / ko‘zga ko‘ringan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1168,
+        "en": "rational",
+        "uz": "oqilona / mantiqiy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1169,
+        "en": "relevant",
+        "uz": "dolzarb / tegishli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1170,
+        "en": "reluctant",
+        "uz": "istamagan / ikkilangan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1171,
+        "en": "remarkable",
+        "uz": "ajoyib / hayratlanarli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1172,
+        "en": "remote",
+        "uz": "olis / masofaviy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1173,
+        "en": "rigid",
+        "uz": "qattiq / o‘zgarmas",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1174,
+        "en": "scarce",
+        "uz": "tanqis / kamyob",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1175,
+        "en": "significant",
+        "uz": "sezilarli / muhim",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1176,
+        "en": "simultaneous",
+        "uz": "bir vaqtning o‘zida sodir bo‘luvchi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1177,
+        "en": "sophisticated",
+        "uz": "murakkab / ilg‘or",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1178,
+        "en": "spontaneous",
+        "uz": "o‘z-o‘zidan / kutilmagan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1179,
+        "en": "substantial",
+        "uz": "salmoqli / katta",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1180,
+        "en": "subtle",
+        "uz": "nozik / sezilar-sezilmas",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1181,
+        "en": "sufficient",
+        "uz": "yetarli",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1182,
+        "en": "sustainable",
+        "uz": "barqaror",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1183,
+        "en": "temporary",
+        "uz": "vaqtinchalik",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1184,
+        "en": "thorough",
+        "uz": "puxta / batafsil",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1185,
+        "en": "transparent",
+        "uz": "shaffof",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1186,
+        "en": "ultimate",
+        "uz": "yakuniy / eng oliy",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1187,
+        "en": "unprecedented",
+        "uz": "misli ko‘rilmagan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1188,
+        "en": "urgent",
+        "uz": "shoshilinch",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1189,
+        "en": "valid",
+        "uz": "asosli / amal qiluvchi",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1190,
+        "en": "versatile",
+        "uz": "ko‘p qirrali",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1191,
+        "en": "viable",
+        "uz": "hayotiy / amalga oshadigan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1192,
+        "en": "vital",
+        "uz": "hayotiy muhim",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1193,
+        "en": "vulnerable",
+        "uz": "zaif / himoyasiz",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1194,
+        "en": "widespread",
+        "uz": "keng yoyilgan",
+        "pos": "adjective",
+        "category": "adjectives"
+      },
+      {
+        "id": 1195,
+        "en": "consequently",
+        "uz": "natijada / oqibatda",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1196,
+        "en": "furthermore",
+        "uz": "bundan tashqari",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1197,
+        "en": "moreover",
+        "uz": "ustiga-ustak / bundan tashqari",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1198,
+        "en": "nevertheless",
+        "uz": "shunga qaramay",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1199,
+        "en": "nonetheless",
+        "uz": "shunday bo‘lsa-da",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1200,
+        "en": "accordingly",
+        "uz": "shunga muvofiq",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1201,
+        "en": "conversely",
+        "uz": "aksincha",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1202,
+        "en": "predominantly",
+        "uz": "asosan",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 1203,
+        "en": "significantly",
+        "uz": "sezilarli darajada",
+        "pos": "adverb",
+        "category": "adverbs"
+      },
+      {
+        "id": 1204,
+        "en": "ultimately",
+        "uz": "pirovardida / oxir-oqibat",
+        "pos": "adverb",
+        "category": "linking"
+      },
+      {
+        "id": 1205,
+        "en": "in addition",
+        "uz": "qo‘shimcha ravishda",
+        "pos": "phrase",
+        "category": "linking"
+      },
+      {
+        "id": 1206,
+        "en": "on the other hand",
+        "uz": "boshqa tomondan",
+        "pos": "phrase",
+        "category": "linking"
+      },
+      {
+        "id": 1207,
+        "en": "in contrast",
+        "uz": "farqli o‘laroq",
+        "pos": "phrase",
+        "category": "linking"
+      },
+      {
+        "id": 1208,
+        "en": "as a result",
+        "uz": "natijada",
+        "pos": "phrase",
+        "category": "linking"
+      },
+      {
+        "id": 1209,
+        "en": "due to",
+        "uz": "tufayli / sababli",
+        "pos": "phrase",
+        "category": "linking"
+      },
+      {
+        "id": 1210,
+        "en": "in spite of",
+        "uz": "-ga qaramay",
+        "pos": "phrase",
+        "category": "linking"
+      },
+      {
+        "id": 1211,
+        "en": "provided that",
+        "uz": "sharti bilan",
+        "pos": "phrase",
+        "category": "linking"
+      },
+      {
+        "id": 1212,
+        "en": "to sum up",
+        "uz": "xulosa qilib aytganda",
+        "pos": "phrase",
+        "category": "linking"
+      }
+    ]
+  }
+}

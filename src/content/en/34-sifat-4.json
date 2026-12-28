@@ -1,0 +1,72 @@
+{
+  "id": "sifat-4",
+  "level": "B2",
+  "order": 34,
+  "title": "Aniq ta’riflar: A dan F gacha",
+  "pic": "🔎",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "abundant", "ipa": "əˈbʌndənt", "pos": "adj", "uz": "mo‘l-ko‘l", "ex": "Fruit is *abundant* in summer.", "exUz": "Yozda meva mo‘l-ko‘l.", "pic": "🌾"},
+        {"w": "adequate", "ipa": "ˈædɪkwət", "pos": "adj", "uz": "yetarli, mos", "ex": "Our food is *adequate* for two days.", "exUz": "Ovqatimiz ikki kunga yetarli.", "near": ["enough", "sufficient"]},
+        {"w": "ambiguous", "ipa": "æmˈbɪɡjuəs", "pos": "adj", "uz": "noaniq, ikki ma’noli", "ex": "Her answer was *ambiguous*.", "exUz": "Uning javobi noaniq edi."},
+        {"w": "apparent", "ipa": "əˈpærənt", "pos": "adj", "uz": "yaqqol, ko‘rinib turgan", "ex": "The problem is *apparent* to all.", "exUz": "Muammo hammaga ko‘rinib turibdi.", "near": ["clear", "evident", "obvious"]},
+        {"w": "appropriate", "ipa": "əˈprəʊpriət", "pos": "adj", "uz": "munosib, o‘rinli", "ex": "This is not an *appropriate* joke.", "exUz": "Bu o‘rinli hazil emas."},
+        {"w": "arbitrary", "ipa": "ˈɑːbɪtrəri", "pos": "adj", "uz": "o‘zboshimcha, tasodifiy", "ex": "The choice was *arbitrary*.", "exUz": "Tanlov tasodifiy edi.", "pic": "🎲"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "authentic", "ipa": "ɔːˈθentɪk", "pos": "adj", "uz": "asl, haqiqiy", "ex": "We eat *authentic* Uzbek food.", "exUz": "Biz asl o‘zbek taomini yeymiz."},
+        {"w": "beneficial", "ipa": "ˌbenɪˈfɪʃl", "pos": "adj", "uz": "foydali, manfaatli", "ex": "Sport is *beneficial* for children.", "exUz": "Sport bolalar uchun foydali.", "near": ["useful"]},
+        {"w": "capable", "ipa": "ˈkeɪpəbl", "pos": "adj", "uz": "qodir, qobiliyatli", "ex": "You are *capable* of this task.", "exUz": "Sen bu vazifani bajarishga qodirsan."},
+        {"w": "coherent", "ipa": "kəʊˈhɪərənt", "pos": "adj", "uz": "izchil, mantiqiy", "ex": "Write a short, *coherent* text.", "exUz": "Qisqa, izchil matn yoz."},
+        {"w": "compatible", "ipa": "kəmˈpætəbl", "pos": "adj", "uz": "mos keladigan", "ex": "This device is not *compatible*.", "exUz": "Bu qurilma mos kelmaydi.", "pic": "🔌"},
+        {"w": "compelling", "ipa": "kəmˈpelɪŋ", "pos": "adj", "uz": "ishonarli, o‘ziga tortuvchi", "ex": "It is a *compelling* story.", "exUz": "Bu o‘ziga tortuvchi hikoya."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "comprehensive", "ipa": "ˌkɒmprɪˈhensɪv", "pos": "adj", "uz": "keng qamrovli", "ex": "We need a *comprehensive* plan.", "exUz": "Bizga keng qamrovli reja kerak."},
+        {"w": "compulsory", "ipa": "kəmˈpʌlsəri", "pos": "adj", "uz": "majburiy", "ex": "English is *compulsory* at our school.", "exUz": "Maktabimizda ingliz tili majburiy.", "near": ["mandatory"]},
+        {"w": "concise", "ipa": "kənˈsaɪs", "pos": "adj", "uz": "qisqa va lo‘nda", "ex": "Your message must be *concise*.", "exUz": "Xabaring qisqa va lo‘nda bo‘lsin."},
+        {"w": "consistent", "ipa": "kənˈsɪstənt", "pos": "adj", "uz": "izchil, barqaror", "ex": "Her results are *consistent*.", "exUz": "Uning natijalari barqaror."},
+        {"w": "controversial", "ipa": "ˌkɒntrəˈvɜːʃl", "pos": "adj", "uz": "bahsli, ziddiyatli", "ex": "This is a *controversial* question.", "exUz": "Bu bahsli savol."},
+        {"w": "conventional", "ipa": "kənˈvenʃənl", "pos": "adj", "uz": "an’anaviy, odatiy", "ex": "He has a *conventional* job.", "exUz": "Uning odatiy ishi bor.", "near": ["common", "ordinary", "prevalent", "typical", "widespread"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "crucial", "ipa": "ˈkruːʃl", "pos": "adj", "uz": "hal qiluvchi, o‘ta muhim", "ex": "This is a *crucial* minute.", "exUz": "Bu hal qiluvchi payt.", "near": ["essential", "fundamental", "important", "necessary", "significant", "substantial", "vital"]},
+        {"w": "deliberate", "ipa": "dɪˈlɪbərət", "pos": "adj", "uz": "ataylab qilingan", "ex": "It was a *deliberate* mistake.", "exUz": "Bu ataylab qilingan xato edi."},
+        {"w": "distinct", "ipa": "dɪˈstɪŋkt", "pos": "adj", "uz": "aniq farqlanuvchi", "ex": "There are two *distinct* groups.", "exUz": "Ikkita aniq farqlanuvchi guruh bor.", "near": ["accurate", "certain", "explicit", "precise"]},
+        {"w": "diverse", "ipa": "daɪˈvɜːs", "pos": "adj", "uz": "xilma-xil", "ex": "Our city is very *diverse*.", "exUz": "Shahrimiz juda xilma-xil."},
+        {"w": "dominant", "ipa": "ˈdɒmɪnənt", "pos": "adj", "uz": "ustun, yetakchi", "ex": "Blue is the *dominant* color here.", "exUz": "Bu yerda ko‘k — ustun rang.", "pic": "🦁"},
+        {"w": "dramatic", "ipa": "drəˈmætɪk", "pos": "adj", "uz": "keskin, ta’sirchan", "ex": "We saw a *dramatic* change.", "exUz": "Biz keskin o‘zgarishni ko‘rdik.", "pic": "🎭"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "durable", "ipa": "ˈdjʊərəbl", "pos": "adj", "uz": "chidamli, uzoq xizmat qiluvchi", "ex": "These boots are very *durable*.", "exUz": "Bu etik juda chidamli."},
+        {"w": "eligible", "ipa": "ˈelɪdʒəbl", "pos": "adj", "uz": "munosib, huquqqa ega", "ex": "Are you *eligible* for the prize?", "exUz": "Sovringa haqqing bormi (munosibmisan)?"},
+        {"w": "ethical", "ipa": "ˈeθɪkl", "pos": "adj", "uz": "axloqiy", "ex": "Is it *ethical* to do this?", "exUz": "Buni qilish axloqiymi?"},
+        {"w": "evident", "ipa": "ˈevɪdənt", "pos": "adj", "uz": "ravshan, aniq", "ex": "It is *evident* that she is happy.", "exUz": "Uning baxtliligi ravshan.", "near": ["apparent", "clear", "obvious"]},
+        {"w": "excessive", "ipa": "ɪkˈsesɪv", "pos": "adj", "uz": "haddan tashqari", "ex": "*Excessive* sugar is bad for you.", "exUz": "Haddan tashqari shakar zararli."},
+        {"w": "explicit", "ipa": "ɪkˈsplɪsɪt", "pos": "adj", "uz": "ochiq-oydin, aniq", "ex": "Give me an *explicit* answer.", "exUz": "Menga ochiq-oydin javob ber.", "near": ["accurate", "certain", "distinct", "precise"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "extensive", "ipa": "ɪkˈstensɪv", "pos": "adj", "uz": "keng ko‘lamli", "ex": "She has *extensive* knowledge.", "exUz": "Uning bilimi keng ko‘lamli."},
+        {"w": "feasible", "ipa": "ˈfiːzəbl", "pos": "adj", "uz": "amalga oshirish mumkin bo‘lgan", "ex": "Your plan is quite *feasible*.", "exUz": "Rejangni amalga oshirsa bo‘ladi."},
+        {"w": "fragile", "ipa": "ˈfrædʒaɪl", "pos": "adj", "uz": "mo‘rt, nozik", "ex": "Be careful, it is *fragile*!", "exUz": "Ehtiyot bo‘l, u mo‘rt!", "pic": "🍷"},
+        {"w": "fundamental", "ipa": "ˌfʌndəˈmentl", "pos": "adj", "uz": "asosiy, tub", "ex": "Reading is a *fundamental* skill.", "exUz": "O‘qish — asosiy ko‘nikma.", "near": ["crucial", "essential", "important", "necessary", "significant", "substantial", "vital"]},
+        {"w": "genuine", "ipa": "ˈdʒenjuɪn", "pos": "adj", "uz": "chinakam, samimiy", "ex": "She has a *genuine* smile.", "exUz": "Uning tabassumi samimiy."},
+        {"w": "gradual", "ipa": "ˈɡrædʒuəl", "pos": "adj", "uz": "bosqichma-bosqich", "ex": "We see *gradual* progress.", "exUz": "Biz bosqichma-bosqich siljishni ko‘ryapmiz.", "pic": "🪜"}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "hazardous", "ipa": "ˈhæzədəs", "pos": "adj", "uz": "xavfli", "ex": "This road is *hazardous* in winter.", "exUz": "Bu yo‘l qishda xavfli.", "pic": "☣️", "near": ["dangerous"]},
+        {"w": "inevitable", "ipa": "ɪnˈevɪtəbl", "pos": "adj", "uz": "muqarrar, qochib bo‘lmas", "ex": "Change is *inevitable*.", "exUz": "O‘zgarish muqarrar."},
+        {"w": "influential", "ipa": "ˌɪnfluˈenʃl", "pos": "adj", "uz": "nufuzli, ta’sirchan", "ex": "He is an *influential* writer.", "exUz": "U nufuzli yozuvchi."},
+        {"w": "initial", "ipa": "ɪˈnɪʃl", "pos": "adj", "uz": "dastlabki", "ex": "My *initial* plan was different.", "exUz": "Dastlabki rejam boshqacha edi."},
+        {"w": "innovative", "ipa": "ˈɪnəvətɪv", "pos": "adj", "uz": "innovatsion, yangilikka boy", "ex": "This is an *innovative* idea.", "exUz": "Bu yangilikka boy g‘oya."}
+      ],
+      "story": [["The box is old and fragile.", "Quti eski va mo‘rt."], ["The message in it is ambiguous.", "Ichidagi xabar noaniq."], ["It is a crucial minute!", "Bu hal qiluvchi payt!"]] }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "tanish",
+  "level": "A1",
+  "order": 0,
+  "title": "Sen allaqachon bilasan!",
+  "pic": "🌟",
+  "kind": "starter",
+  "lessons": [
+    {
+      "words": [
+        {"w": "football", "ipa": "ˈfʊtbɔːl", "pos": "n", "uz": "futbol", "syn": ["soccer"], "ex": "This is my *football*.", "exUz": "Bu mening futbol to‘pim.", "pic": "⚽", "hook": "Foot — oyoq, ball — to‘p. Oyoq bilan to‘p!"},
+        {"w": "robot", "ipa": "ˈrəʊbɒt", "pos": "n", "uz": "robot", "ex": "I have a *robot*.", "exUz": "Menda robot bor.", "pic": "🤖", "hook": "Robot hamma tilda robot. Bip-bip!"},
+        {"w": "taxi", "ipa": "ˈtæksi", "pos": "n", "uz": "taksi", "syn": ["cab"], "ex": "The *taxi* is here.", "exUz": "Taksi shu yerda.", "pic": "🚕", "hook": "Taksi kabi, faqat “tæksi” deb ayt."},
+        {"w": "pizza", "ipa": "ˈpiːtsə", "pos": "n", "uz": "pitsa", "ex": "It is my *pizza*.", "exUz": "Bu mening pitsam.", "pic": "🍕", "hook": "Pitsa hamma tilda mazali."},
+        {"w": "computer", "ipa": "kəmˈpjuːtə", "pos": "n", "uz": "kompyuter", "ex": "This is a *computer*.", "exUz": "Bu kompyuter.", "pic": "💻", "hook": "Kompyuter: “kompyuta” deb, oxirida r deyarli eshitilmaydi."},
+        {"w": "bus", "ipa": "bʌs", "pos": "n", "uz": "avtobus", "ex": "The *bus* is here.", "exUz": "Avtobus shu yerda.", "pic": "🚌", "hook": "Avtobusning “avto”si tushib qoldi, “bas” qoldi."}
+      ],
+      "story": [
+        ["This is Tom.", "Bu Tom."],
+        ["Tom has a robot.", "Tomning roboti bor."],
+        ["The robot is in the taxi.", "Robot taksida."],
+        ["Oh no! The taxi is not here!", "Voy! Taksi bu yerda yo‘q!"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "banana", "ipa": "bəˈnɑːnə", "pos": "n", "uz": "banan", "ex": "I have a *banana*.", "exUz": "Menda banan bor.", "pic": "🍌", "hook": "Banan oxirida yana bitta “a” yeb qo‘ydi: banana."},
+        {"w": "lemon", "ipa": "ˈlemən", "pos": "n", "uz": "limon", "ex": "It is a *lemon*.", "exUz": "Bu limon.", "pic": "🍋", "hook": "Limonni tishlasang, “le-e-emon” deb yuzing burishadi."},
+        {"w": "chocolate", "ipa": "ˈtʃɒklət", "pos": "n", "uz": "shokolad", "ex": "This is my *chocolate*.", "exUz": "Bu mening shokoladim.", "pic": "🍫", "hook": "“Choklet”: chok-chok ushatib yeymiz."},
+        {"w": "burger", "ipa": "ˈbɜːɡə", "pos": "n", "uz": "gamburger", "syn": ["hamburger"], "ex": "Is this your *burger*?", "exUz": "Bu sening gamburgeringmi?", "pic": "🍔", "hook": "Gamburgerdan “gam”ini yeb qo‘ysak, burger qoladi."},
+        {"w": "sandwich", "ipa": "ˈsænwɪdʒ", "pos": "n", "uz": "sendvich", "ex": "I have a *sandwich*.", "exUz": "Menda sendvich bor.", "pic": "🥪", "hook": "Sendvich: ikki non orasida sirli luqma."},
+        {"w": "coffee", "ipa": "ˈkɒfi", "pos": "n", "uz": "qahva", "ex": "The *coffee* is here.", "exUz": "Qahva shu yerda.", "pic": "☕", "hook": "Kofe demoqchi bo‘lib esnading: “kofi-i-i”."}
+      ],
+      "story": [
+        ["The robot is here!", "Robot shu yerda ekan!"],
+        ["It has a banana.", "Unda banan bor."],
+        ["It has a lemon and a burger.", "Unda limon va gamburger ham bor."],
+        ["But the pizza is not here. Where is the pizza?", "Lekin pitsa yo‘q. Pitsa qani?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "tennis", "ipa": "ˈtenɪs", "pos": "n", "uz": "tennis", "ex": "This is my *tennis* ball.", "exUz": "Bu mening tennis koptogim.", "pic": "🎾", "hook": "Koptok “ten-ten” sakraydi: tennis!"},
+        {"w": "basketball", "ipa": "ˈbɑːskɪtbɔːl", "pos": "n", "uz": "basketbol", "ex": "This is a *basketball*.", "exUz": "Bu basketbol to‘pi.", "pic": "🏀", "hook": "Basket — savat, ball — to‘p. Savatga to‘p!"},
+        {"w": "volleyball", "ipa": "ˈvɒlibɔːl", "pos": "n", "uz": "voleybol", "ex": "My *volleyball* is here.", "exUz": "Mening voleybol to‘pim shu yerda.", "pic": "🏐", "hook": "Voleybolning oxiri ham “ball” — to‘p."},
+        {"w": "park", "ipa": "pɑːk", "pos": "n", "uz": "park", "ex": "We are in the *park*.", "exUz": "Biz parkdamiz.", "pic": "🏞️", "hook": "Park o‘zbekchada ham park. Faqat r yashirinib oladi."},
+        {"w": "hotel", "ipa": "həʊˈtel", "pos": "n", "uz": "mehmonxona", "ex": "This is my *hotel*.", "exUz": "Bu mening mehmonxonam.", "pic": "🏨", "hook": "Otel eshigida “ho-ho-ho” deb kutib olishadi: hotel."},
+        {"w": "supermarket", "ipa": "ˈsuːpəmɑːkɪt", "pos": "n", "uz": "supermarket", "ex": "The *supermarket* is here.", "exUz": "Supermarket shu yerda.", "pic": "🛒", "hook": "Super + market: zo‘r do‘kon."}
+      ],
+      "story": [
+        ["Tom and the robot are in the park.", "Tom va robot parkda."],
+        ["The robot has a football and a volleyball.", "Robotda futbol va voleybol to‘pi bor."],
+        ["The pizza is not in the park.", "Pitsa parkda yo‘q."],
+        ["Is it in the hotel? Oh! What is this?", "U mehmonxonadami? Oh! Bu nima?"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "music", "ipa": "ˈmjuːzɪk", "pos": "n", "uz": "musiqa", "ex": "This is my *music*.", "exUz": "Bu mening musiqam.", "pic": "🎵", "hook": "Musiqa: “myuzik”. Mushuk ham “myu” deb kuylaydi."},
+        {"w": "guitar", "ipa": "ɡɪˈtɑː", "pos": "n", "uz": "gitara", "ex": "I have a *guitar*.", "exUz": "Menda gitara bor.", "pic": "🎸", "hook": "Gitaraning oxirgi “a”si uzilib ketgan tor kabi: guitar."},
+        {"w": "piano", "ipa": "piˈænəʊ", "pos": "n", "uz": "pianino", "ex": "The *piano* is here.", "exUz": "Pianino shu yerda.", "pic": "🎹", "hook": "Pianinodan bitta “ni” tushib qoldi: piano."},
+        {"w": "radio", "ipa": "ˈreɪdiəʊ", "pos": "n", "uz": "radio", "ex": "This is my *radio*.", "exUz": "Bu mening radiom.", "pic": "📻", "hook": "“Reydio”: xuddi radio, faqat “rey”dan boshlanadi."},
+        {"w": "film", "ipa": "fɪlm", "pos": "n", "uz": "film", "syn": ["movie"], "ex": "It is my *film*.", "exUz": "Bu mening filmim.", "pic": "🎬", "hook": "Film hamma joyda film. Popkorn tayyormi?"},
+        {"w": "camera", "ipa": "ˈkæmrə", "pos": "n", "uz": "kamera", "ex": "I have a *camera*.", "exUz": "Menda kamera bor.", "pic": "📷", "hook": "Kamera: “kemra”. Kulib tur, chiq!"}
+      ],
+      "story": [
+        ["There is music in the hotel.", "Mehmonxonada musiqa bor."],
+        ["A guitar, a piano and a radio!", "Gitara, pianino va radio!"],
+        ["The robot has a camera.", "Robotda kamera bor."],
+        ["It has a film. The pizza is in the film!", "Unda film bor. Filmda pitsa bor!"]
+      ]
+    },
+    {
+      "words": [
+        {"w": "photo", "ipa": "ˈfəʊtəʊ", "pos": "n", "uz": "surat", "syn": ["picture"], "ex": "This is my *photo*.", "exUz": "Bu mening suratim.", "pic": "🖼️", "hook": "Foto: ph harflari birga “f” deb o‘qiladi."},
+        {"w": "phone", "ipa": "fəʊn", "pos": "n", "uz": "telefon", "syn": ["telephone"], "ex": "My *phone* is here.", "exUz": "Mening telefonim shu yerda.", "pic": "📱", "hook": "Telefonning “tele”si uchib ketdi, “foun” qoldi."},
+        {"w": "internet", "ipa": "ˈɪntənet", "pos": "n", "uz": "internet", "ex": "I have the *internet*.", "exUz": "Menda internet bor.", "pic": "🌐", "hook": "Internet hamma tilda internet."},
+        {"w": "doctor", "ipa": "ˈdɒktə", "pos": "n", "uz": "shifokor", "ex": "He is a *doctor*.", "exUz": "U shifokor.", "pic": "🧑‍⚕️", "hook": "Doktor: k o‘rnida “c” turibdi."},
+        {"w": "jeans", "ipa": "dʒiːnz", "pos": "n", "uz": "jinsi shim", "ex": "These are my *jeans*.", "exUz": "Bu mening jinsi shimim.", "pic": "👖", "hook": "Jinsi: “ji-inz”. Ikki oyog‘i bor, shuning uchun oxirida s."},
+        {"w": "rocket", "ipa": "ˈrɒkɪt", "pos": "n", "uz": "raketa", "ex": "This is a *rocket*.", "exUz": "Bu raketa.", "pic": "🚀", "hook": "Raketa “rok” chalib uchdi: rocket."}
+      ],
+      "story": [
+        ["The robot has a phone.", "Robotda telefon bor."],
+        ["The doctor is on the phone.", "Telefonda shifokor."],
+        ["“I have your pizza,” the doctor says. “I am in the rocket!”", "“Pitsang menda, — deydi shifokor. — Men raketadaman!”"],
+        ["Who is the doctor? That is a new story.", "Shifokor kim? Bu endi yangi hikoya."]
+      ]
+    }
+  ]
+}

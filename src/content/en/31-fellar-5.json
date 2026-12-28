@@ -1,0 +1,80 @@
+{
+  "id": "fellar-5",
+  "level": "B2",
+  "order": 31,
+  "title": "Kuchli fe’llar: A dan D gacha",
+  "pic": "🅰️",
+  "kind": "words",
+  "lessons": [
+    { "words": [
+        {"w": "acknowledge", "ipa": "əkˈnɒlɪdʒ", "pos": "v", "uz": "tan olmoq, e’tirof etmoq", "ex": "We *acknowledge* your hard work.", "exUz": "Mehnatingizni e’tirof etamiz."},
+        {"w": "acquire", "ipa": "əˈkwaɪə", "pos": "v", "uz": "egallamoq, qo‘lga kiritmoq", "ex": "Children *acquire* language quickly.", "exUz": "Bolalar tilni tez egallaydi.", "near": ["get", "obtain", "receive", "take"]},
+        {"w": "adapt", "ipa": "əˈdæpt", "pos": "v", "uz": "moslashmoq", "ex": "Animals *adapt* to the climate.", "exUz": "Hayvonlar iqlimga moslashadi.", "pic": "🦎"},
+        {"w": "address", "ipa": "əˈdres", "pos": "v", "uz": "hal qilishga kirishmoq, murojaat qilmoq", "ex": "We must *address* this problem.", "exUz": "Bu muammoni hal qilishga kirishishimiz kerak.", "near": ["deal", "resolve", "solve", "tackle"]},
+        {"w": "adjust", "ipa": "əˈdʒʌst", "pos": "v", "uz": "sozlamoq, moslashtirmoq", "ex": "*Adjust* the chair to your size.", "exUz": "Stulni o‘lchamingga moslashtir.", "pic": "🎚️", "near": ["alter", "change", "modify", "shift", "transform"]},
+        {"w": "advocate", "ipa": "ˈædvəkeɪt", "pos": "v", "uz": "himoya qilmoq, targ‘ib qilmoq", "ex": "They *advocate* free education.", "exUz": "Ular bepul ta’limni targ‘ib qiladi."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "allocate", "ipa": "ˈæləkeɪt", "pos": "v", "uz": "taqsimlamoq, ajratmoq", "ex": "We *allocate* ten minutes to each task.", "exUz": "Har bir vazifaga o‘n daqiqa ajratamiz."},
+        {"w": "alter", "ipa": "ˈɔːltə", "pos": "v", "uz": "o‘zgartirmoq", "ex": "We had to *alter* our plan.", "exUz": "Rejamizni o‘zgartirishga to‘g‘ri keldi.", "near": ["adjust", "change", "modify", "shift", "transform"]},
+        {"w": "analyze", "ipa": "ˈænəlaɪz", "pos": "v", "uz": "tahlil qilmoq", "ex": "Scientists *analyze* the data.", "exUz": "Olimlar ma’lumotni tahlil qiladi.", "pic": "🔬"},
+        {"w": "anticipate", "ipa": "ænˈtɪsɪpeɪt", "pos": "v", "uz": "oldindan kutmoq, ko‘ra bilmoq", "ex": "We *anticipate* some problems.", "exUz": "Ba’zi muammolarni oldindan kutyapmiz."},
+        {"w": "appreciate", "ipa": "əˈpriːʃieɪt", "pos": "v", "uz": "qadrlamoq", "ex": "I really *appreciate* your help.", "exUz": "Yordamingni juda qadrlayman."},
+        {"w": "arise", "ipa": "əˈraɪz", "pos": "v", "uz": "yuzaga kelmoq, paydo bo‘lmoq", "ex": "New questions *arise* every day.", "exUz": "Har kuni yangi savollar yuzaga keladi.", "near": ["appear", "emerge", "happen", "occur"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "assess", "ipa": "əˈses", "pos": "v", "uz": "baholamoq", "ex": "Teachers *assess* our progress.", "exUz": "O‘qituvchilar siljishimizni baholaydi.", "near": ["estimate", "evaluate"]},
+        {"w": "assign", "ipa": "əˈsaɪn", "pos": "v", "uz": "tayinlamoq, biriktirmoq", "ex": "They *assign* a task to everyone.", "exUz": "Ular hammaga vazifa biriktiradi."},
+        {"w": "assist", "ipa": "əˈsɪst", "pos": "v", "uz": "ko‘maklashmoq", "ex": "Nurses *assist* the doctor.", "exUz": "Hamshiralar shifokorga ko‘maklashadi.", "near": ["help", "support"]},
+        {"w": "assume", "ipa": "əˈsjuːm", "pos": "v", "uz": "taxmin qilmoq, zimmasiga olmoq", "ex": "I *assume* you are hungry.", "exUz": "Och bo‘lsang kerak, deb taxmin qilaman."},
+        {"w": "assure", "ipa": "əˈʃʊə", "pos": "v", "uz": "ishontirmoq", "ex": "I *assure* you, it is safe.", "exUz": "Seni ishontiraman, bu xavfsiz.", "near": ["convince", "persuade"]},
+        {"w": "boost", "ipa": "buːst", "pos": "v", "uz": "kuchaytirmoq, oshirmoq", "ex": "Sport can *boost* your energy.", "exUz": "Sport quvvatingni oshirishi mumkin.", "pic": "🚀", "near": ["enhance", "improve", "reinforce", "strengthen"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "clarify", "ipa": "ˈklærəfaɪ", "pos": "v", "uz": "aniqlik kiritmoq", "ex": "Can you *clarify* this rule?", "exUz": "Bu qoidaga aniqlik kirita olasizmi?", "near": ["define", "specify"]},
+        {"w": "collaborate", "ipa": "kəˈlæbəreɪt", "pos": "v", "uz": "hamkorlik qilmoq", "ex": "Two schools *collaborate* on the project.", "exUz": "Ikki maktab loyihada hamkorlik qiladi."},
+        {"w": "collapse", "ipa": "kəˈlæps", "pos": "v", "uz": "qulamoq, barbod bo‘lmoq", "ex": "The old bridge may *collapse*.", "exUz": "Eski ko‘prik qulashi mumkin.", "pic": "🏚️"},
+        {"w": "commit", "ipa": "kəˈmɪt", "pos": "v", "uz": "bag‘ishlamoq, sodir etmoq", "ex": "I *commit* my time to science.", "exUz": "Vaqtimni fanga bag‘ishlayman."},
+        {"w": "compensate", "ipa": "ˈkɒmpenseɪt", "pos": "v", "uz": "qoplanmoq, tovon to‘lamoq", "ex": "They must *compensate* us for the damage.", "exUz": "Ular bizga zararni qoplashi shart."},
+        {"w": "comply", "ipa": "kəmˈplaɪ", "pos": "v", "uz": "rioya qilmoq", "ex": "All drivers must *comply* with the law.", "exUz": "Hamma haydovchi qonunga rioya qilishi shart."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "conclude", "ipa": "kənˈkluːd", "pos": "v", "uz": "xulosa chiqarmoq", "ex": "We can *conclude* that he is right.", "exUz": "U haq, degan xulosa chiqarishimiz mumkin."},
+        {"w": "conduct", "ipa": "kənˈdʌkt", "pos": "v", "uz": "o‘tkazmoq (tadqiqot/faoliyat)", "ex": "They *conduct* research in space.", "exUz": "Ular koinotda tadqiqot o‘tkazadi."},
+        {"w": "confront", "ipa": "kənˈfrʌnt", "pos": "v", "uz": "yuzlashmoq, qarshi chiqmoq", "ex": "You must *confront* your fear.", "exUz": "Qo‘rquving bilan yuzlashishing kerak."},
+        {"w": "constitute", "ipa": "ˈkɒnstɪtjuːt", "pos": "v", "uz": "tashkil qilmoq", "ex": "Women *constitute* half of the team.", "exUz": "Ayollar jamoaning yarmini tashkil qiladi."},
+        {"w": "consult", "ipa": "kənˈsʌlt", "pos": "v", "uz": "maslahatlashmoq", "ex": "*Consult* your doctor first.", "exUz": "Avval shifokoring bilan maslahatlash."},
+        {"w": "consume", "ipa": "kənˈsjuːm", "pos": "v", "uz": "iste’mol qilmoq", "ex": "We *consume* too much sugar.", "exUz": "Biz haddan ko‘p shakar iste’mol qilamiz."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "contribute", "ipa": "kənˈtrɪbjuːt", "pos": "v", "uz": "hissa qo‘shmoq", "ex": "Everyone can *contribute* to the project.", "exUz": "Loyihaga hamma hissa qo‘shishi mumkin."},
+        {"w": "convey", "ipa": "kənˈveɪ", "pos": "v", "uz": "yetkazmoq (fikr/tuyg‘u)", "ex": "Colors *convey* our emotions.", "exUz": "Ranglar hissiyotimizni yetkazadi."},
+        {"w": "cope", "ipa": "kəʊp", "pos": "v", "uz": "uddalamoq, bardosh bermoq", "ex": "I can *cope* with stress.", "exUz": "Men stressni uddalay olaman."},
+        {"w": "criticize", "ipa": "ˈkrɪtɪsaɪz", "pos": "v", "uz": "tanqid qilmoq", "ex": "Do not *criticize* your friends.", "exUz": "Do‘stlaringni tanqid qilma."},
+        {"w": "decline", "ipa": "dɪˈklaɪn", "pos": "v", "uz": "pasaymoq, rad etmoq", "ex": "Prices *decline* after the holiday.", "exUz": "Bayramdan keyin narxlar pasayadi.", "near": ["refuse", "reject"]},
+        {"w": "dedicate", "ipa": "ˈdedɪkeɪt", "pos": "v", "uz": "bag‘ishlamoq", "ex": "I *dedicate* this song to my mother.", "exUz": "Bu qo‘shiqni onamga bag‘ishlayman."}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "define", "ipa": "dɪˈfaɪn", "pos": "v", "uz": "ta’riflamoq", "ex": "*Define* this word, please.", "exUz": "Iltimos, bu so‘zni ta’rifla.", "pic": "📖", "near": ["clarify", "specify"]},
+        {"w": "demonstrate", "ipa": "ˈdemənstreɪt", "pos": "v", "uz": "namoyish etmoq, isbotlamoq", "ex": "Let me *demonstrate* the new robot.", "exUz": "Yangi robotni namoyish etay.", "near": ["expose", "illustrate", "indicate", "reveal", "show"]},
+        {"w": "deny", "ipa": "dɪˈnaɪ", "pos": "v", "uz": "inkor qilmoq", "ex": "They *deny* the story.", "exUz": "Ular bu hikoyani inkor qilishadi."},
+        {"w": "derive", "ipa": "dɪˈraɪv", "pos": "v", "uz": "kelib chiqmoq, olmoq", "ex": "Many words *derive* from Latin.", "exUz": "Ko‘p so‘zlar lotin tilidan kelib chiqadi."},
+        {"w": "detect", "ipa": "dɪˈtekt", "pos": "v", "uz": "aniqlamoq, payqamoq", "ex": "Dogs can *detect* a smell quickly.", "exUz": "Itlar hidni tez payqay oladi.", "pic": "📡", "near": ["identify", "notice", "recognize"]}
+      ],
+      "story": [] },
+    { "words": [
+        {"w": "determine", "ipa": "dɪˈtɜːmɪn", "pos": "v", "uz": "belgilamoq, aniqlamoq", "ex": "Tests *determine* the cause of pain.", "exUz": "Testlar og‘riq sababini aniqlaydi."},
+        {"w": "diminish", "ipa": "dɪˈmɪnɪʃ", "pos": "v", "uz": "kamaymoq, zaiflashmoq", "ex": "The pain will *diminish* soon.", "exUz": "Og‘riq tez orada kamayadi.", "near": ["decrease", "minimize", "reduce"]},
+        {"w": "distinguish", "ipa": "dɪˈstɪŋɡwɪʃ", "pos": "v", "uz": "farqlamoq", "ex": "I can not *distinguish* the twins.", "exUz": "Men egizaklarni farqlay olmayman.", "near": ["divide", "separate"]},
+        {"w": "distribute", "ipa": "dɪˈstrɪbjuːt", "pos": "v", "uz": "tarqatmoq", "ex": "We *distribute* books to schools.", "exUz": "Biz maktablarga kitob tarqatamiz."},
+        {"w": "dominate", "ipa": "ˈdɒmɪneɪt", "pos": "v", "uz": "hukmronlik qilmoq", "ex": "Strong teams *dominate* the game.", "exUz": "Kuchli jamoalar o‘yinda hukmronlik qiladi.", "near": ["control", "manage"]}
+      ],
+      "story": [["Scientists analyze the old bridge.", "Olimlar eski ko‘prikni tahlil qiladi."], ["It may collapse tonight!", "U bugun tunda qulashi mumkin!"], ["Who can assist them?", "Ularga kim ko‘maklasha oladi?"]] }
+  ]
+}
