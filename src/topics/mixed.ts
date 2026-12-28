@@ -144,6 +144,7 @@ export default mavzu<Form, Son>({
   grade: 5,
   order: 2,
   title: "Aralash sonlar",
+  uyda: "2 ta butun va 1 ta yarim olma qo‘ying. Hammasi nechta yarim ekanini sanang.",
   sign: "2 1/3",
   keys: ["frac", "butun"],
   maslahat: "Aralash son: to‘la doiralar va yana bir bo‘lagi.",

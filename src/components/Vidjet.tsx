@@ -13,7 +13,7 @@ import { Axis, Buyum, Savat } from "./visuals";
 type Of<K extends Interact["t"]> = Extract<Interact, { t: K }>;
 type Props<K extends Interact["t"]> = {
   it: Of<K>;
-  /** Savol oldidagi gap: "Momiq 4 da turibdi." */
+  /** Savol oldidagi gap: "Qoplonvoy 4 da turibdi." */
   shart: string;
   onChange: (value: string) => void;
   /** yon: "Tekshirish" yonidagi qo‘shimcha tugma */

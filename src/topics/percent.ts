@@ -142,6 +142,7 @@ export default mavzu<Form, Son>({
   grade: 5,
   order: 5,
   title: "Foiz",
+  uyda: "Do‘kondagi chegirmani hisoblang. Avval narxning 10 foizini toping, keyin kerakligicha ko‘paytiring.",
   sign: "25%",
   maslahat: "Foiz — yuzdan bir. Butun doim 100%.",
   mistakeNames: {

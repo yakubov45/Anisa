@@ -38,7 +38,7 @@ test("sahifalar ko‘rinishi", async ({ page }) => {
   await page.locator('[data-narsa="kozoynak"] button').click();
   await page.waitForTimeout(400);
   await page.screenshot({ path: "shots/e-xarid.png" });
-  await type(page, "85");
+  await page.locator("[data-variant]").first().click();
   await page.waitForTimeout(300);
   await page.screenshot({ path: "shots/e-xarid2.png" });
   await page.setViewportSize({ width: 1280, height: 800 });

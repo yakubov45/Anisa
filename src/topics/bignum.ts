@@ -8,6 +8,7 @@ export default ustunMavzu({
   grade: 4,
   order: 1,
   title: "Ko‘p xonali sonlar",
+  uyda: "Eshikdagi yoki mashinadagi uzun raqamni o‘qing. Minglar, yuzlar va o‘nlar qayerda ekanini ko‘rsating.",
   sign: "4 325",
   sakrash: 1000,
   lesson: [

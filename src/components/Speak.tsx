@@ -3,7 +3,6 @@ import { useEffect, useMemo, useRef } from "react";
 import { audioClips } from "@/lib/audio.generated";
 import { clipsOf } from "@/lib/speech";
 import { useAppState } from "@/lib/store";
-import { SpeakerIcon } from "./icons";
 import { OvozIkon } from "./qismlar";
 
 const ready = new Set(audioClips);
@@ -59,7 +58,7 @@ export function Speak({ text, auto }: { text: string; auto?: boolean }) {
   if (!has) return null;
   return (
     <button type="button" className="tugma tugma--tilla !px-3" aria-label="Ovoz chiqarib o‘qish" onClick={oqi}>
-      <SpeakerIcon />
+      <OvozIkon />
     </button>
   );
 }

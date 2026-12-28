@@ -45,6 +45,10 @@ export interface Profile {
   langs?: Record<string, LangProgress>;
   /** Reytingga qo‘shilish haqidagi javobi. Hali so‘ralmagan bo‘lsa, yo‘q */
   reyting?: Rozilik;
+  /** Qaysi kuni necha daqiqa mashq qilgani: kun raqami -> daqiqa. Oxirgi ikki hafta turadi */
+  faol?: Record<number, number>;
+  /** Shuncha daqiqadan keyin dam olish taklif qilinadi (ota-onalar sahifasida o‘zgaradi) */
+  vaqt?: number;
 }
 
 export const COINS = { first: 3, fixed: 2, replay: 1, level: 10, threeStars: 10 };
@@ -193,6 +197,12 @@ export function applyLang(p: Profile, code: string, r: { lp: LangProgress; coins
   for (const key of r.mistakes) mistakes[key] = { count: (mistakes[key]?.count ?? 0) + 1, day: today };
   return { ...p, coins: p.coins + r.coins, mistakes, langs: { ...p.langs, [code]: r.lp } };
 }
+
+/** Yana bir daqiqa mashq qildi */
+export const daqiqa = (p: Profile, today: number): Profile => ({
+  ...p,
+  faol: { ...Object.fromEntries(Object.entries(p.faol ?? {}).filter(([kun]) => Number(kun) > today - 14)), [today]: (p.faol?.[today] ?? 0) + 1 },
+});
 
 /* ---------- Do‘kon ---------- */
 

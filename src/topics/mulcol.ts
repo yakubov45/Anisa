@@ -206,6 +206,7 @@ export default mavzu<Form, Son>({
   grade: 4,
   order: 2,
   title: "Ustun usulida ko‘paytirish",
+  uyda: "Bitta non narxini 4 taga ko‘paytiring. Dilda turgan sonni bolangiz ovoz chiqarib aytsin.",
   sign: "124 · 3",
   maslahat: "Birliklardan boshla. Dildagi sonni unutma.",
   mistakeNames: {

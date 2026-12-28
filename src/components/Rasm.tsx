@@ -28,18 +28,3 @@ export function Rasm({ of, className = "" }: { of: string; className?: string })
   return <>{out}</>;
 }
 
-export type FonNomi = "otloq" | "qasr" | "archazor" | "sokin" | "qum";
-
-/** Sahifa ortidagi manzara. "jonli" bo‘lsa, bulutlar sekin suzadi. */
-export const Fon = ({ nom, jonli }: { nom: FonNomi; jonli?: boolean }) => (
-  <div className="fon" style={{ backgroundImage: `url(/rasm/fon/${nom}.webp)` }} aria-hidden>
-    {jonli && (
-      <>
-        <img src={rasmUrl("☀️")} alt="" className="fon-quyosh" />
-        {[0, 1, 2].map((i) => (
-          <img key={i} src={rasmUrl("☁️")} alt="" className={`fon-bulut fon-bulut-${i}`} />
-        ))}
-      </>
-    )}
-  </div>
-);

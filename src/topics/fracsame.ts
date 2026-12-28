@@ -88,6 +88,7 @@ export default mavzu<Form, Son>({
   grade: 4,
   order: 7,
   title: "Bir xil maxrajli kasrlar",
+  uyda: "Nonni 8 ta teng bo‘lakka bo‘ling. 2 ta va 3 ta bo‘lakni yig‘ing: 5 ta sakkizdan bir bo‘lak bo‘ladi.",
   sign: "2/7 + 3/7",
   keys: ["frac"],
   maslahat: "Bo‘laklar bir xil bo‘lsa, faqat suratlarini hisoblaymiz.",

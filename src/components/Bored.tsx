@@ -1,7 +1,9 @@
 "use client";
 /** Zerikish belgilarini sezadi: 20 soniya jimlik, 3 ta shoshqaloq javob, 3 ta ketma-ket xato. Matematika va til uchun bitta. */
 import { useCallback, useEffect, useRef, useState } from "react";
+import { VAQT } from "@/lib/ota";
 import { sfx } from "@/lib/sfx";
+import { actions, useProfile } from "@/lib/store";
 import { Momiq } from "./Momiq";
 import { Rasm } from "./Rasm";
 
@@ -115,10 +117,11 @@ export function BoredLayer({ bored, onSwitch, numbers = UZ, langName }: { bored:
   return null;
 }
 
-const REST = 20;
-/** 20 daqiqa faol o‘yindan keyin Momiq dam olishni taklif qiladi. */
+/** Ota-ona belgilagan vaqtdan (odatda 20 daqiqa) keyin Qoplonvoy dam olishni taklif qiladi. */
 export function RestGate() {
   const [open, setOpen] = useState(false);
+  const vaqt = useRef<number>(undefined);
+  vaqt.current = useProfile()?.vaqt;
   useEffect(() => {
     let active = Date.now();
     const touch = () => (active = Date.now());
@@ -126,9 +129,8 @@ export function RestGate() {
     window.addEventListener("keydown", touch);
     const id = setInterval(() => {
       if (document.hidden || Date.now() - active > 60_000) return;
-      const n = Number(sessionStorage.getItem("momiq-daqiqa") ?? 0) + 1;
-      sessionStorage.setItem("momiq-daqiqa", String(n));
-      if (n % REST === 0) setOpen(true);
+      const n = actions.daqiqa();
+      if (n && n % (vaqt.current ?? VAQT.odatiy) === 0) setOpen(true);
     }, 60_000);
     return () => {
       clearInterval(id);

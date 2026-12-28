@@ -131,6 +131,7 @@ export default mavzu<Form, Son>({
   grade: 5,
   order: 3,
   title: "Kasrni ko‘paytirish va bo‘lish",
+  uyda: "Qog‘ozni teng ikkiga, keyin yana uchga buklang. Bitta bo‘lak butunning nechtadan biri?",
   sign: "2/3 · 4/5",
   keys: ["frac"],
   maslahat: "Ko‘paytirishda suratni suratga, maxrajni maxrajga ko‘paytiramiz.",

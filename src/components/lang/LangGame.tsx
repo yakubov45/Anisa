@@ -13,12 +13,11 @@ import { sfx } from "@/lib/sfx";
 import { langActions, langOf, useProfile } from "@/lib/store";
 import { BoredLayer, useBored } from "../Bored";
 import { ORQAGA } from "../Ekran";
-import { Coin } from "../icons";
 import { LessonPlayer } from "../LessonPlayer";
 import { Play } from "./Play";
-import { Momiq } from "../Momiq";
 import { rasm } from "../qismlar";
 import { Bottom, Page, Says, TopBar } from "../ui";
+import { Yakun } from "../Yakun";
 import { BalloonGame, GapGame, MatchGame, SnakeGame } from "./games";
 import { JosusHarf } from "./JosusHarf";
 import { DetectiveGame, TaleGame } from "./oqish";
@@ -74,6 +73,7 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
   const run = lp.runs[topicId];
   const kind: Run["kind"] = wanted === "sinov" || wanted === "takror" ? wanted : "dars";
   const [tried, setTried] = useState(false);
+  const fon = code === "ru" ? "yalpiz" : "pushti";
 
   // Boshlangan dars bo‘lsa, qaysi manzildan kirilmasin, o‘sha davom etadi.
   useEffect(() => {
@@ -96,7 +96,7 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
 
   if (!run || !seg)
     return (
-      <Page>
+      <Page fon={fon}>
         <TopBar back={home} />
         {tried && !leaving && (
           <>
@@ -128,7 +128,7 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
         key={qoida}
         topic={ruleTopic(lang, qoida)}
         mavzu={lang.info.name}
-        fon={code === "ru" ? "yalpiz" : "pushti"}
+        fon={fon}
         home={home}
         doneLabel={eslash ? "Misolga qaytamiz" : "O‘yinda sinaymiz"}
         onDone={eslash ? () => langActions.proceed(code, topicId) : forward}
@@ -168,10 +168,11 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
     );
   }
 
+  if (seg.t === "end") return <End lang={lang} run={run} onLeave={leave} />;
+
   const body = () => {
     if (seg.t === "learn") return <Learn key={seg.words[seg.i]} lang={lang} e={lang.word(seg.words[seg.i])} no={seg.i + 1} of={seg.words.length} onNext={forward} />;
     if (seg.t === "story") return <Story lang={lang} lines={seg.lines} last={run.no + 1 >= topic.lessons.length} onNext={forward} />;
-    if (seg.t === "end") return <End lang={lang} run={run} onLeave={leave} />;
     if (!seg.game)
       return (
         <>
@@ -209,7 +210,7 @@ export function LangGame({ code, topicId, run: wanted }: { code: string; topicId
   };
 
   return (
-    <Page>
+    <Page fon={fon}>
       <TopBar back={home}>
         <Bar run={run} />
       </TopBar>
@@ -240,14 +241,14 @@ function Learn({ lang, e, no, of, onNext }: { lang: Lang; e: Entry; no: number; 
       <p className="text-center text-lg font-semibold text-siyoh-och">
         {e.letter ? "Yangi harf" : "Yangi so‘z"}: {of} tadan {no}-si
       </p>
-      <div className="flex flex-1 flex-col items-center justify-center gap-4 py-4 text-center">
+      <div className="soz-karta">
         {e.letter ? (
           <>
             <WordTag e={e} code={code} />
             <p className="text-3xl font-extrabold">“{e.uz}”</p>
             <p className="max-w-md text-xl font-medium text-balance">{e.scene}</p>
             {open && (
-              <div className="flex flex-wrap items-center justify-center gap-4 rounded-3xl bg-white p-4">
+              <div className="flex flex-wrap items-center justify-center gap-4 rounded-3xl bg-ikkinchi p-4">
                 <span className="text-6xl"><Rasm of={e.read!.pic} /></span>
                 <span>
                   <span lang={code} className="block text-4xl font-extrabold">
@@ -325,7 +326,7 @@ function Remember({ lang, ids, onNext }: { lang: Lang; ids: string[]; onNext: ()
   return (
     <>
       <Says text="Qani, birga eslaymiz!" mood="help" small="Bu so‘z birozdan keyin yana keladi." />
-      <div key={e.id} data-eslatma={e.id} className="flex flex-1 flex-col items-center justify-center gap-3 py-3 text-center">
+      <div key={e.id} data-eslatma={e.id} className="soz-karta">
         {e.letter ? <span className="text-6xl"><Rasm of={e.read!.pic} /></span> : <Pic e={e} size="text-7xl" />}
         <WordTag e={e} code={lang.code} />
         {listenOnly(lang, e) && <p className="text-lg text-siyoh-och">[{readAs(e.w)}]</p>}
@@ -406,40 +407,40 @@ function End({ lang, run, onLeave }: { lang: Lang; run: Run; onLeave: (to: strin
   const bolak = test && passed && run.coins > 0 ? ochilganBolak(lang, lp) : 0;
   const xat = bolak ? lang.info.serial?.parts[bolak - 1] : undefined;
   const more = run.kind === "dars" && run.no + 1 < topic.lessons.length;
+  const orqa = joy ? `/til/${lang.code}/${joy.id}` : home;
   return (
-    <>
-      <div className="flex flex-1 flex-col items-center justify-center gap-5 py-6 text-center" data-tugadi={test ? passed : true}>
-        <Momiq mood="happy" worn={profile?.worn} className="w-40" />
-        <h1 className="text-3xl font-extrabold text-balance">{test && !passed ? "Yaxshi urinish!" : "Barakalla!"}</h1>
-        <p className="max-w-md text-xl font-medium text-balance">{text}</p>
-        {xat && (
-          <div className="flex w-full max-w-md items-center gap-3 rounded-3xl bg-white p-4 text-left" data-xat-bolak={bolak}>
-            <img src={rasm(lang.info.serial!.rasm)} alt="" className="w-16" />
-            <p className="min-w-0 flex-1 text-lg leading-snug">
-              <span className="block text-base text-siyoh-och">
-                {lang.info.serial!.title}, {bolak}-bo‘lak
-              </span>
-              <b lang={lang.code}>{xat[0]}</b>
-              <span className="block text-base text-siyoh-och">{xat[1]}</span>
-            </p>
-          </div>
-        )}
-        {!joy && (
-          <p className="flex items-center gap-2 rounded-3xl bg-ogoh px-6 py-3 text-2xl font-bold">
-            <Coin size={32} />+{run.coins}
-          </p>
-        )}
-      </div>
-      <Bottom>
-        {more && (
-          <button type="button" data-keyingi className="tugma tugma--yaproq" onClick={() => onLeave(`${home}/${run.no + 2}`)}>
-            {topic.lessons[run.no].story.length > 0 ? "Hikoyaning davomi" : "Keyingi dars"}
+    <Yakun
+      orqaga={home}
+      onOrqaga={(ev) => (ev.preventDefault(), onLeave(home))}
+      tugadi={!test || passed}
+      sarlavha={test && !passed ? "Yaxshi urinish!" : "Barakalla!"}
+      izoh={text}
+      jami={joy ? 0 : run.coins}
+      tugmalar={
+        <>
+          <button type="button" data-yopish className={`tugma ${more ? "tugma--ikkinchi" : "tugma--tilla"}`} onClick={() => onLeave(orqa)}>
+            {joy ? "Shu mavzuni ochamiz" : more ? "Darslar" : "Darslarga qaytish"}
           </button>
-        )}
-        <button type="button" data-yopish className={`tugma ${more ? "tugma--oq" : ""}`} onClick={() => onLeave(joy ? `/til/${lang.code}/${joy.id}` : home)}>
-          {joy ? "Shu mavzuni ochamiz" : "Darslarga qaytish"}
-        </button>
-      </Bottom>
-    </>
+          {more && (
+            <button type="button" data-keyingi className="tugma tugma--tilla" onClick={() => onLeave(`${home}/${run.no + 2}`)}>
+              {topic.lessons[run.no].story.length > 0 ? "Hikoya davomi" : "Keyingi dars"}
+            </button>
+          )}
+        </>
+      }
+    >
+      {xat && (
+        <div className="yakun-xat" data-xat-bolak={bolak}>
+          <img src={rasm(lang.info.serial!.rasm)} alt="" width={64} />
+          <p>
+            <span>
+              {lang.info.serial!.title}, {bolak}-bo‘lak
+            </span>
+            <b lang={lang.code}>{xat[0]}</b>
+            <span>{xat[1]}</span>
+          </p>
+        </div>
+      )}
+    </Yakun>
   );
 }

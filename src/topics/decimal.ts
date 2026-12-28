@@ -184,6 +184,7 @@ export default mavzu<Form, Son>({
   grade: 5,
   order: 4,
   title: "O‘nli kasrlar",
+  uyda: "Chizg‘ichda 3 sm 5 mm ni toping. Bu 3,5 sm. Yana bir nechta narsani birga o‘lchang.",
   sign: "0,5",
   keys: ["comma"],
   maslahat: "Vergul vergulning tagida tursa, xonalar adashmaydi.",

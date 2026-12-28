@@ -193,7 +193,7 @@ function sakrashlar(b: number, katta: number): number[] {
   return [...Array(Math.floor(b / katta)).fill(katta), ...Array(Math.round((b % katta) / (katta / 10))).fill(katta / 10)];
 }
 
-export interface UstunTavsifi extends Pick<Topic, "id" | "grade" | "order" | "title" | "sign"> {
+export interface UstunTavsifi extends Pick<Topic, "id" | "grade" | "order" | "title" | "sign" | "uyda"> {
   lesson: LessonScreen[];
   /** Eng katta sakrash: 3-sinfda 100, 4-sinfda 1000 */
   sakrash: number;
@@ -241,7 +241,7 @@ export function ustunMavzu({ id, sakrash, masalalar, oson, ...t }: UstunTavsifi)
         prompt: {
           "xona-yoz": op === "+" ? "Ikkala qatorni qo‘shsak, nechta?" : `Jadvaldan ${b} ni olsak, nechta qoladi?`,
           "xona-tanla": op === "+" ? "Ikkala qatorni qo‘shsak, nechta?" : `Jadvaldan ${b} ni olsak, nechta qoladi?`,
-          sakra: `Momiq ${a} da turibdi. ${op === "+" ? "Oldinga" : "Orqaga"} ${b} yuradi. Qaysi songa boradi?`,
+          sakra: `Qoplonvoy ${a} da turibdi. ${op === "+" ? "Oldinga" : "Orqaga"} ${b} yuradi. Qaysi songa boradi?`,
           "oq-yoz": `${a} dan ${op === "+" ? "oldinga" : "orqaga"} ${b} yurdik. Qaysi songa keldik?`,
           "lenta-yoz": op === "+" ? `Bo‘laklari ${a} va ${b}. Butuni nechta?` : `Butuni ${a}. Bir bo‘lagi ${b}. Ikkinchisi nechta?`,
           "lenta-bosh": "Bo‘sh bo‘lakka qaysi son mos?",

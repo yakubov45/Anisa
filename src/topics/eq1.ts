@@ -161,6 +161,7 @@ export default mavzu<Form, Son>({
   grade: 3,
   order: 5,
   title: "Sodda tenglama",
+  uyda: "Qo‘lingizga bir nechta yong‘oq yashiring. “Yana 3 ta qo‘shsam, 8 ta bo‘ladi” deng. Nechta yashirganingizni topsin.",
   sign: "x + 5 = 12",
   maslahat: "Tarozi teng tursin: ikkala tomonga bir xil ish qilamiz.",
   mistakeNames: {

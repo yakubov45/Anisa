@@ -62,35 +62,6 @@ button:not(:disabled) {
   outline-offset: 3px;
 }
 
-/* Sahifa ortidagi manzara: ufq ekranning pastki qismida */
-.fon {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  background: var(--fon-osmon) repeat-x 50% 22dvh / auto 100dvh;
-}
-.fon-quyosh {
-  position: absolute;
-  top: 9%;
-  right: max(4%, calc(50% - 36rem));
-  width: clamp(5rem, 14vw, 9rem);
-}
-.fon-bulut {
-  position: absolute;
-  left: 0;
-  width: clamp(6rem, 18vw, 13rem);
-  opacity: 0.92;
-  animation: suzish 90s linear infinite;
-}
-.fon-bulut-0 { top: 7%; animation-delay: -20s; }
-.fon-bulut-1 { top: 26%; width: clamp(5rem, 12vw, 9rem); animation-duration: 120s; animation-delay: -75s; }
-.fon-bulut-2 { top: 44%; animation-duration: 140s; animation-delay: -115s; }
-@keyframes suzish {
-  from { transform: translateX(-14rem); }
-  to { transform: translateX(100vw); }
-}
-
 /* Poyezd vagoni va ilon halqasi (til o‘yinlari) */
 .vagon {
   background: var(--tilla);
@@ -106,16 +77,6 @@ button:not(:disabled) {
 [data-katta] {
   --fon-osmon: var(--fon-tinch);
 }
-[data-katta] .fon {
-  filter: saturate(0.6);
-}
 [data-katta] [data-momiq] {
   width: 3.75rem;
-}
-
-/* Harakat o‘chirilgan bo‘lsa, siljish yo‘q, faqat xiralik o‘zgaradi (tokens.css, MotionConfig) */
-@media (prefers-reduced-motion: reduce) {
-  .fon-bulut {
-    animation: none;
-  }
 }

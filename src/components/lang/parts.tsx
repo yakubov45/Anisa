@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import type { Entry } from "@/lang/pack";
 import { say, useVoice } from "@/lang/voice";
 import { sfx } from "@/lib/sfx";
-import { SpeakerIcon } from "../icons";
+import { OvozIkon } from "../qismlar";
 import { Rasm } from "../Rasm";
 
 export const GENDER = {
@@ -21,8 +21,8 @@ export function Listen({ text, code, auto, big }: { text: string; code: string; 
   }, [auto, voice, text, code]);
   if (voice !== "yes") return null;
   return (
-    <button type="button" data-ovoz className={`tugma tugma--tilla ${big ? "!min-h-24 !min-w-24 !rounded-full [&_img]:size-14" : "!px-3"}`} aria-label="Eshitish" onClick={() => say(text, code)}>
-      <SpeakerIcon />
+    <button type="button" data-ovoz className={`tugma tugma--tilla ${big ? "!min-h-24 !min-w-24 !rounded-full [&_svg]:size-12" : "!px-3"}`} aria-label="Eshitish" onClick={() => say(text, code)}>
+      <OvozIkon />
     </button>
   );
 }

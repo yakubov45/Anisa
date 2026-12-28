@@ -86,6 +86,7 @@ export default mavzu<Form, Son>({
   grade: 3,
   order: 2,
   title: "Ikki xonali sonni ko‘paytirish",
+  uyda: "3 ta likopchaga 12 tadan mayiz qo‘ying. Avval 2 talarni, keyin 10 talarni sanang.",
   sign: "24 · 3",
   maslahat: "Avval birliklarni, keyin o‘nliklarni ko‘paytiramiz.",
   mistakeNames: {

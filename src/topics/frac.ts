@@ -178,6 +178,7 @@ export default mavzu<Form, Son>({
   grade: 4,
   order: 6,
   title: "Kasr nima? Taqqoslash",
+  uyda: "Nonni 4 ta teng bo‘lakka bo‘ling. 1 ta bo‘lagi 1/4, 3 tasi 3/4 ekanini ko‘rsating.",
   sign: "3/4",
   keys: ["frac"],
   maslahat: "Maxraj — hamma bo‘laklar. Surat — olingan bo‘laklar.",

@@ -9,6 +9,7 @@ export default ustunMavzu({
   grade: 3,
   order: 1,
   title: "1000 ichida qo‘shish va ayirish",
+  uyda: "Chekdagi ikkita narxni ustun qilib yozing. Bolangiz qo‘shsin, siz telefonda tekshiring.",
   sign: "347 + 235",
   sakrash: 100,
   lesson: [

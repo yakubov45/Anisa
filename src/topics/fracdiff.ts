@@ -128,6 +128,7 @@ export default mavzu<Form, Son>({
   grade: 5,
   order: 1,
   title: "Har xil maxrajli kasrlar",
+  uyda: "Bitta qog‘ozni 2 ga, ikkinchisini 3 ga buklang. Keyin ikkalasini ham 6 bo‘lakka keltiring.",
   sign: "1/2 + 1/3",
   keys: ["frac"],
   maslahat: "Avval ikkala kasrni bir xil bo‘lakka o‘tkazamiz.",

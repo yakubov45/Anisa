@@ -20,7 +20,7 @@ export function ProfilePage() {
 
   if (!form)
     return (
-      <Page fon="otloq" jonli>
+      <Page>
         <div className="pt-6">
           <Says text="Salom! Bugun kim o‘ynaydi?" mood="happy" />
         </div>
@@ -46,9 +46,9 @@ export function ProfilePage() {
     );
 
   return (
-    <Page fon="otloq" jonli>
+    <Page>
       <div className="pt-6">
-        <Says text={profiles.length ? "Yangi do‘st! Keling, tanishamiz." : "Salom! Men Momiqman. Sen-chi?"} mood="happy" />
+        <Says text={profiles.length ? "Yangi do‘st! Keling, tanishamiz." : "Salom! Men Qoplonvoyman. Seni qanday chaqiray?"} mood="happy" />
       </div>
       <form
         className="mt-2 flex flex-col gap-6 pb-8"
@@ -90,7 +90,7 @@ export function ProfilePage() {
             ))}
           </div>
         </fieldset>
-        <button type="submit" className="tugma tugma--yaproq" disabled={!ready}>
+        <button type="submit" className="tugma tugma--tilla" disabled={!ready}>
           Sayohatni boshlash
         </button>
         {profiles.length > 0 && (

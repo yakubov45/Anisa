@@ -114,7 +114,7 @@ function Items({ v }: { v: Of<"items"> }) {
 const W = 340;
 const PAD = 16;
 
-/** at: Momiq hozir turgan joy (bola sakratganda). still: yoylar birdan ko‘rinadi */
+/** at: Qoplonvoy hozir turgan joy (bola sakratganda). still: yoylar birdan ko‘rinadi */
 export function Axis({ from, to, start, hops, labels, hide, qadam = 1, belgi = labels === "tens" ? 10 : 1, bol = 1, onli, nuqta, nishon, at, still }: Oq & { at?: number; still?: boolean }) {
   const x = (n: number) => PAD + ((n - from) / (to - from)) * (W - 2 * PAD);
   const Y = 104;

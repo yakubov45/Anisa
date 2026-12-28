@@ -3,7 +3,7 @@ import { Providers } from "@/components/Providers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Momiq bilan o‘rganamiz",
+  title: "Qoplonvoy bilan o‘rganamiz",
   description: "Bolalar uchun o‘yinli darslar: har mavzu tushuntiriladi, har xato birga tuzatiladi.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#e6f1ff" };

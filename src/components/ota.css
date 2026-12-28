@@ -1,0 +1,200 @@
+/* Ota-onalar sahifasi. O‘lchamlar dizayn/html/OtaOnalar.html dan */
+@layer components {
+  .ota {
+    --karta-lab: #d5dfee;
+    min-height: 100dvh;
+    background: var(--fon-tinch);
+  }
+  .ota-ustun {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 560px;
+    margin-inline: auto;
+    padding: 16px 16px 24px;
+  }
+  .ota header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+  .ota h1 {
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1.15;
+  }
+  .ota section {
+    padding: 18px;
+    border-radius: 24px;
+    background: var(--karta);
+  }
+  .ota h2 {
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 1.25;
+  }
+  .ota section > p {
+    margin-top: 12px;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .ota-bola {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--siyoh-och);
+  }
+  .ota-bola b {
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1.2;
+    color: var(--siyoh);
+  }
+  .ota-yuz {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: var(--yuz-fon);
+  }
+  .ota-hafta {
+    display: flex;
+    margin-top: 16px;
+  }
+  .ota-hafta li {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--siyoh-och);
+  }
+  .ota-hafta span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 12px;
+    background: #e6edf8;
+    color: #fff;
+  }
+  .ota-hafta [data-bor] span {
+    background: var(--lojuvard);
+  }
+  .ota-hafta svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .ota section > .ota-misol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 8px;
+    padding: 12px;
+    border-radius: var(--r-katak);
+    background: #f1f5fc;
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .ota section > .ota-misol[data-uzun] {
+    font-size: 21px;
+  }
+  .ota-javob {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .ota-misol mark {
+    padding: 0 8px;
+    border-radius: 10px;
+    background: var(--ogoh);
+    box-shadow: 0 0 0 3px var(--tilla);
+    color: inherit;
+  }
+  .ota-uyda {
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: var(--ogoh);
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .ota-uyda h3 {
+    font-weight: 900;
+    line-height: 1.3;
+  }
+  .ota-uyda p {
+    margin-top: 4px;
+  }
+
+  .ota-mavzular {
+    margin: 4px 0 -10px;
+  }
+  .ota-mavzular li {
+    padding: 12px 0;
+  }
+  .ota-mavzular p {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+  .ota-mavzular b {
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .ota-mavzular div {
+    height: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #e6edf8;
+  }
+  .ota-mavzular div span {
+    display: block;
+    height: 100%;
+    border-radius: 5px;
+    background: var(--lojuvard);
+  }
+
+  .ota-vaqt {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 1.35;
+    color: var(--siyoh-och);
+  }
+  .ota-vaqt > div {
+    flex: 1;
+  }
+  .ota-vaqt h2 {
+    color: var(--siyoh);
+  }
+  .ota-vaqt .kichik-tugma {
+    width: 44px;
+    height: 44px;
+    border-radius: 16px;
+    background: #edf3fd;
+    color: var(--lojuvard);
+  }
+  .ota-vaqt .kichik-tugma:disabled {
+    color: var(--siyoh-och);
+  }
+}

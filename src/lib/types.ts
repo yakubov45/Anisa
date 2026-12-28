@@ -228,6 +228,8 @@ export interface Topic {
   maslahat?: string;
   /** Xato turlari va ularning ota-ona uchun nomi */
   mistakeNames: Record<string, string>;
+  /** Ota-onalar sahifasida: uyda 2 daqiqada qilinadigan mashq */
+  uyda?: string;
   lesson: LessonScreen[];
   guided: Problem[];
   /** slot: darajadagi tartib raqami, savol turlari navbat bilan kelishi uchun */

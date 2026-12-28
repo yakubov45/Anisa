@@ -12,8 +12,8 @@ test("har so‘z va mavzu rasmi sayt ichida bor", () => {
   expect(lost).toEqual([]);
 });
 
-test("do‘konda 6 ta narsa bor, har birining rasmi bor", () => {
-  expect(shopItems.map((i) => i.id)).toEqual(["sharf", "doppi", "kozoynak", "gilam", "toshbaqa", "teleskop"]);
+test("do‘konda 10 ta narsa bor, har birining rasmi bor", () => {
+  expect(shopItems.map((i) => i.id)).toEqual(["doppi", "sharf", "koptok", "varrak", "kozoynak", "choynak", "gilam", "raketa", "toshbaqa", "teleskop"]);
   expect(shopItems.every((i) => i.art)).toBe(true);
 });
 

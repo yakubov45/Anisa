@@ -106,6 +106,7 @@ export default mavzu<Form, Son>({
   grade: 5,
   order: 6,
   title: "Ikki qadamli tenglama",
+  uyda: "Ikkita qutiga teng miqdorda tugma soling, yoniga 3 ta qo‘ying. Jami 11 ta. Qutida nechta?",
   sign: "2x + 3 = 11",
   maslahat: "Avval yolg‘iz turgan sonni olamiz, keyin bo‘lamiz.",
   mistakeNames: {

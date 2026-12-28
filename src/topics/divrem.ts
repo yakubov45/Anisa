@@ -136,6 +136,7 @@ export default mavzu<Form, Son>({
   grade: 3,
   order: 3,
   title: "Qoldiqli bo‘lish",
+  uyda: "17 ta mayizni 5 kishiga teng bo‘ling. Har kimga nechta tegdi, nechta ortdi?",
   sign: "17 : 5",
   keys: ["qoldiq"],
   maslahat: "Teng ulashamiz. Yetmay qolgani — qoldiq.",

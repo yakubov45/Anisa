@@ -123,6 +123,7 @@ export default mavzu<Form, Son>({
   grade: 5,
   order: 8,
   title: "Manfiy sonlarni qo‘shish va ayirish",
+  uyda: "Zinapoyada o‘ynang: turgan joyingiz 0. 3 pog‘ona tushsangiz −3, keyin 5 pog‘ona chiqing.",
   sign: "−3 + 5",
   keys: ["minus"],
   maslahat: "Qo‘shsak — yuqoriga, ayirsak — pastga yuramiz.",
@@ -157,7 +158,7 @@ export default mavzu<Form, Son>({
       prompt: {
         "termo-yoz": havo,
         "termo-tanla": havo,
-        sakra: `Momiq ${yoz(a)} da turibdi. ${yuqori ? "O‘ngga" : "Chapga"} ${n} qadam sakrasin. Qayerga boradi?`,
+        sakra: `Qoplonvoy ${yoz(a)} da turibdi. ${yuqori ? "O‘ngga" : "Chapga"} ${n} qadam sakrasin. Qayerga boradi?`,
         "oq-yoz": `${yoz(a)} dan ${yuqori ? "o‘ngga" : "chapga"} ${n} qadam sakradik. Qayerga keldik?`,
         "son-yoz": "Javob nechta? Ishorasini unutma.",
         "son-tanla": "To‘g‘ri javob qaysi?",

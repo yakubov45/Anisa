@@ -146,6 +146,7 @@ export default mavzu<Form, Son>({
   grade: 4,
   order: 3,
   title: "Burchak usulida bo‘lish",
+  uyda: "96 ta gugurt cho‘pini 4 ga bo‘ling. Avval o‘ntaliklarni, keyin qolganini ulashing.",
   sign: "72 : 3",
   maslahat: "Chapdan boshla. Bo‘l, ko‘paytir, ayir, keyingi raqamni tushir.",
   mistakeNames: {

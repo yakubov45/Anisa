@@ -139,6 +139,7 @@ export default mavzu<Form, Son>({
   grade: 4,
   order: 5,
   title: "Tezlik, vaqt, masofa",
+  uyda: "Uydan do‘kongacha necha daqiqa yurishni o‘lchang. Yo‘l ikki barobar uzun bo‘lsa, qancha ketadi?",
   sign: "60 · 3",
   maslahat: "Tezlik — bir soatda bosiladigan yo‘l.",
   mistakeNames: {

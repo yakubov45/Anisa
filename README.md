@@ -1,4 +1,4 @@
-# Momiq: matematika, ingliz va rus tili
+# Qoplonvoy: matematika, ingliz va rus tili
 
 6–14 yoshli bolalar uchun o‘yinli sayt. Natija, tanga va xaridlar brauzerda saqlanadi, sun’iy intellekt ishlatilmaydi. Server bazasi faqat reytingga kerak, u ulanmasa ham saytning qolgan qismi to‘liq ishlaydi.
 
@@ -56,7 +56,7 @@ Keyin `npm run sozlar` ni ishga tushiring: takror, bo‘sh maydon, urg‘u va lo
 
 ## Dizayn
 
-Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga xarita (bosh sahifa), orol (darslar yo‘li), mini-dars, mashq va til o‘yinlari ekranlari o‘tgan, qolganlari navbat bilan o‘tadi.
+Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Hamma ekran unga o‘tgan.
 
 - Rang, burchak va vaqtlar faqat `dizayn/tokens.css` da o‘zgaradi, sayt uni to‘g‘ridan-to‘g‘ri o‘qiydi.
 - Umumiy qismlar (tugma, munchoqlar, ikki uy, javob katagi, varaq): `src/components/qismlar.tsx`, ko‘rinishi `src/app/qismlar.css`.
@@ -80,5 +80,9 @@ Tasdiqlangan dizayn `dizayn/` papkasida, qoidalari `dizayn/DIZAYN.md` da. Unga x
 - `src/components/Mashq.tsx` – mashq ekrani
 - `src/components/lang/Oyin.tsx` – til o‘yinlarining umumiy qolipi, o‘yinlar shu papkada; `e2e/oyinlar.spec.ts` har birini kichik telefonda tekshiradi
 - `src/components/LessonPlayer.tsx` – mini-dars ekrani
+- `src/components/Yakun.tsx` – daraja va til darsi yakuni
+- `src/components/Shop.tsx` – do‘kon va xarid varag‘i
+- `src/components/OtaOnalar.tsx` – ota-onalar sahifasi, hisobi `src/lib/ota.ts` da. Ko‘p uchragan xato, haftalik daqiqalar va kunlik vaqt shu yerda. “Uyda 2 daqiqa” maslahati har mavzu faylidagi `uyda` qatorida
+- `e2e/sahifalar.spec.ts` shu uch sahifani 8 ta ekran o‘lchamida tekshiradi
 - `src/lib/reyting*.ts`, `src/app/api/reyting` – reyting
-- `public/rasm` – tayyor 3D rasmlar, Momiq va fonlar (manbasi `MANBA.md` da)
+- `public/rasm` – tayyor 3D rasmlar (manbasi `MANBA.md` da)

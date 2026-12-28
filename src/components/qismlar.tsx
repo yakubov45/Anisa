@@ -472,11 +472,19 @@ export function MavzuQator({ href, nom, izoh, lang, son, belgi }: QatorProps) {
   );
 }
 
+const OtaIkon = () => (
+  <svg {...chiziq} width={25} height={25}>
+    <path d="M12 11.5a3.6 3.6 0 1 0 0-7.2 3.6 3.6 0 0 0 0 7.2z" />
+    <path d="M4.8 20a7.2 7.2 0 0 1 14.4 0" />
+  </svg>
+);
+
 /* ---------- Menyu: telefonda pastda, kompyuterda tepada ---------- */
 
 const MENYU = [
   { joy: "xarita", nom: "Xarita", href: "/", Ikon: XaritaIkon },
   { joy: "dokon", nom: "Do‘kon", href: "/xona", Ikon: DokonIkon },
+  { joy: "ota", nom: "Ota-onalar", href: "/ota-onalar", Ikon: OtaIkon },
 ] as const;
 
 export const Menyu = ({ joy }: { joy: (typeof MENYU)[number]["joy"] }) => (

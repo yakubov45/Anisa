@@ -110,6 +110,18 @@ export const actions = {
   next: (topicId: string, level: number) => editProfile((p) => P.nextProblem(p, topicId, level, today())),
   closeLevel: (topicId: string, level: number) => editProfile((p) => P.closeLevel(p, topicId, level)),
 
+  /** Bugun jami necha daqiqa bo‘lganini qaytaradi */
+  daqiqa(): number {
+    let n = 0;
+    editProfile((p) => {
+      const q = P.daqiqa(p, today());
+      n = q.faol![today()];
+      return q;
+    });
+    return n;
+  },
+  setVaqt: (vaqt: number) => editProfile((p) => ({ ...p, vaqt })),
+
   buy: (item: ShopItem) => editProfile((p) => P.buy(p, item)),
   toggleWear: (item: ShopItem) => editProfile((p) => P.toggleWear(p, item)),
 };

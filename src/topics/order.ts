@@ -210,6 +210,7 @@ export default mavzu<Form, Son>({
   grade: 3,
   order: 4,
   title: "Amallar tartibi",
+  uyda: "2 + 3 · 4 ni birga yeching. Bolangiz qaysi amal birinchi va nega ekanini aytsin.",
   sign: "2 + 3 · 4",
   maslahat: "Avval qavs ichi, keyin · va :, oxirida + va − bajariladi.",
   mistakeNames: {
@@ -241,7 +242,7 @@ export default mavzu<Form, Son>({
       prompt: {
         "rasm-yoz": izoh(s),
         "rasm-tanla": izoh(s),
-        sakra: `Momiq ${s.a} da. ${s.b} marta ${s.c} tadan ${s.t === "a−b·c" ? "orqaga" : "oldinga"} sakra. Qaysi songa borasan?`,
+        sakra: `Qoplonvoy ${s.a} da. ${s.b} marta ${s.c} tadan ${s.t === "a−b·c" ? "orqaga" : "oldinga"} sakra. Qaysi songa borasan?`,
         "oq-yoz": `${s.a} dan ${s.b} marta ${s.c} tadan ${s.t === "a−b·c" ? "orqaga" : "oldinga"} sakradik. Qaysi songa keldik?`,
         "tartib-yoz": "Avval 1-amalni, keyin 2-amalni bajar. Javob nechta?",
         "tartib-tanla": "Avval 1-amalni, keyin 2-amalni bajar. Javob qaysi?",

@@ -175,6 +175,7 @@ export default mavzu<Form, Son>({
   grade: 4,
   order: 4,
   title: "Perimetr va yuza",
+  uyda: "Daftar sahifasida to‘rtburchak chizing. Ichidagi kataklarni sanang, keyin chetini aylanib chiqing.",
   sign: "P va S",
   maslahat: "Perimetr — chetining uzunligi. Yuza — ichidagi kataklar soni.",
   mistakeNames: {

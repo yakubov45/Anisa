@@ -1,7 +1,7 @@
 "use client";
-import { motion } from "framer-motion";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { LEVELS } from "@/engine/problems";
 import { COINS, levelOpen, progressOf } from "@/engine/profile";
 import { starsOf, type Session } from "@/engine/session";
 import { sfx } from "@/lib/sfx";
@@ -10,11 +10,11 @@ import { topicById } from "@/lib/topics";
 import type { Topic } from "@/lib/types";
 import { BoredLayer, useBored } from "./Bored";
 import { ORQAGA } from "./Ekran";
-import { Coin, Star } from "./icons";
 import { LessonPlayer } from "./LessonPlayer";
 import { Mashq } from "./Mashq";
-import { Momiq } from "./Momiq";
+import { Munchoqlar } from "./qismlar";
 import { Bottom, Page, Says, TopBar } from "./ui";
+import { Yakun } from "./Yakun";
 
 export function LevelGame({ topic, level }: { topic: Topic; level: number }) {
   const profile = useProfile();
@@ -60,12 +60,7 @@ export function LevelGame({ topic, level }: { topic: Topic; level: number }) {
   const lesson = session.phase === "fix" && session.fix?.stage === "lesson";
   if (lesson) return <LessonPlayer topic={topicById(session.fix!.target.topic)!} home={home} onDone={() => actions.proceed(topic.id, level)} doneLabel="Misolga qaytamiz" />;
   if (session.phase === "done")
-    return (
-      <Page>
-        <TopBar back={home} />
-        <Finish s={session} topic={topic} onAgain={() => actions.closeLevel(topic.id, level)} onLeave={leave} />
-      </Page>
-    );
+    return <Finish s={session} topic={topic} onAgain={() => actions.closeLevel(topic.id, level)} onLeave={leave} />;
 
   return (
     <>
@@ -85,55 +80,44 @@ export function LevelGame({ topic, level }: { topic: Topic; level: number }) {
 }
 
 function Finish({ s, topic, onAgain, onLeave }: { s: Session; topic: Topic; onAgain: () => void; onLeave: (to: string) => void }) {
-  const profile = useProfile();
   const stars = starsOf(s);
-  const graded = s.items.filter((i) => !i.review);
-  const first = graded.filter((i) => i.result === "first").length;
-  const bonus = s.replay || stars < 2 ? 0 : COINS.level + (stars === 3 ? COINS.threeStars : 0);
-  const next = s.level < 10 && stars >= 2;
+  const nechta = (r: "first" | "fixed") => s.items.filter((i) => i.result === r).length;
+  const [birinchi, tuzatilgan] = [nechta("first"), nechta("fixed")];
+  const bonus = !s.replay && stars >= 2;
+  const hisob = [
+    { rasm: "munchoq-kok", matn: `${birinchi} ta misol birinchi urinishda`, tanga: birinchi * (s.replay ? COINS.replay : COINS.first) },
+    { rasm: "munchoq-tilla", matn: `${tuzatilgan} ta xatoni o‘zing tuzatding`, tanga: tuzatilgan * (s.replay ? COINS.replay : COINS.fixed) },
+    { rasm: "yulduz", matn: "Daraja uchun", tanga: bonus ? COINS.level : 0 },
+    { rasm: "yulduz", matn: "3 ta yulduz uchun", tanga: bonus && stars === 3 ? COINS.threeStars : 0 },
+  ].filter((q) => q.tanga > 0);
   useEffect(() => void sfx(stars >= 2 ? "win" : "yay"), [stars]);
-  const title = stars === 3 ? "Ajoyib natija!" : stars === 2 ? "Yaxshi natija!" : "Hamma xatoni tuzatding!";
   return (
-    <>
-      <div className="flex flex-1 flex-col items-center justify-center gap-4 py-3 text-center">
-        <Momiq mood="happy" worn={profile?.worn} className="w-32 sm:w-44" />
-        <h1 className="text-3xl font-extrabold text-balance">{title}</h1>
-        <div className="flex gap-2" role="img" aria-label={`${stars} yulduz`} data-yulduz={stars}>
-          {[1, 2, 3].map((n) => (
-            <motion.span key={n} initial={{ scale: 0.4, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ delay: 0.2 + n * 0.2, type: "spring", duration: 0.5, bounce: 0.4 }}>
-              <Star on={n <= stars} size={60} />
-            </motion.span>
-          ))}
-        </div>
-        <p className="max-w-sm text-xl font-medium text-pretty">
-          {graded.length} ta misoldan {first} tasi birinchi urinishda chiqdi.
-          {stars < 2 && " Yana 10 ta yangi misol bilan mustahkamlaymiz."}
-        </p>
-        {bonus > 0 && (
-          <p className="flex items-center gap-2 rounded-3xl bg-ogoh px-6 py-3 text-2xl font-bold">
-            <Coin size={32} />+{bonus} sovg‘a tanga
-          </p>
-        )}
-      </div>
-      <Bottom>
-        {next ? (
-          <button type="button" data-keyingi className="tugma tugma--yaproq" onClick={() => onLeave(`/mavzu/${topic.id}/daraja/${s.level + 1}`)}>
-            {s.level + 1}-darajaga o‘tish
-          </button>
-        ) : (
-          <button type="button" data-yana className="tugma tugma--yaproq" onClick={onAgain}>
-            Yangi 10 ta misol
-          </button>
-        )}
-        <div className="flex gap-3">
-          <button type="button" className="tugma tugma--oq flex-1 !px-3" onClick={() => onLeave(`/mavzu/${topic.id}`)}>
-            Yo‘lga qaytish
-          </button>
-          <button type="button" className="tugma tugma--tilla flex-1 !px-3" onClick={() => onLeave("/xona")}>
+    <Yakun
+      orqaga={`/mavzu/${topic.id}`}
+      onOrqaga={(e) => (e.preventDefault(), onLeave(`/mavzu/${topic.id}`))}
+      yulduz={stars}
+      sarlavha={stars >= 2 ? `${s.level}-daraja tugadi!` : "Hamma xatoni tuzatding!"}
+      izoh={stars < 2 ? "Yana 10 ta yangi misol bilan mustahkamlaymiz." : undefined}
+      hisob={hisob}
+      jami={hisob.reduce((n, q) => n + q.tanga, 0)}
+      tugmalar={
+        <>
+          <button type="button" className="tugma tugma--ikkinchi" onClick={() => onLeave("/xona")}>
             Do‘kon
           </button>
-        </div>
-      </Bottom>
-    </>
+          {s.level < LEVELS && stars >= 2 ? (
+            <button type="button" data-keyingi className="tugma tugma--tilla" onClick={() => onLeave(`/mavzu/${topic.id}/daraja/${s.level + 1}`)}>
+              {s.level + 1}-daraja
+            </button>
+          ) : (
+            <button type="button" data-yana className="tugma tugma--tilla" onClick={onAgain}>
+              Yana 10 ta misol
+            </button>
+          )}
+        </>
+      }
+    >
+      <Munchoqlar items={s.items} index={s.index} />
+    </Yakun>
   );
 }

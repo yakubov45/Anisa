@@ -72,7 +72,7 @@ export function BalloonGame(p: OyinProps) {
                   style={style}
                   data-variant={id}
                   data-esladim={p.tuzat && !bitdi && id === w.id ? "" : undefined}
-                  data-yozuv={rasmli || e.letter ? undefined : ""}
+                  data-yozuv={rasmli || yozuv(e).length <= 3 ? undefined : ""}
                   data-holat={yorildi ? "yorildi" : bosildi === id && !joy ? "bosildi" : undefined}
                   aria-label={rasmli ? `${e.uz} rasmli balon` : undefined}
                   disabled={bitdi}
@@ -81,7 +81,7 @@ export function BalloonGame(p: OyinProps) {
                   <span className="shar-ichi">
                     <img src={rasm(SHAR[i])} alt="" width={148} height={281} draggable={false} />
                     <span className="shar-oyna" lang={words ? lang.code : undefined}>
-                      {rasmli ? <SozRasm of={e.pic!} /> : e.letter ? <span className="text-5xl font-extrabold">{yozuv(e)}</span> : yozuv(e)}
+                      {rasmli ? <SozRasm of={e.pic!} /> : e.letter && yozuv(e).length <= 3 ? <span className="text-5xl font-extrabold">{yozuv(e)}</span> : yozuv(e)}
                     </span>
                   </span>
                 </button>

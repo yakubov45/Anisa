@@ -274,7 +274,7 @@ function build(form: Form, a: number, b: number, level: number, rng: Rng): Probl
       p.action = borrow ? "Birlik yetmasa, qutini och." : "Kerakli olma va qutiga teg.";
       break;
     case "sakra":
-      p.prompt = `Momiq ${a} da turibdi. U orqaga ${b} qadam yuradi. Qaysi songa boradi?`;
+      p.prompt = `Qoplonvoy ${a} da turibdi. U orqaga ${b} qadam yuradi. Qaysi songa boradi?`;
       p.visual = { t: "line", ...windowFor(a), start: a, hops: [], labels: "tens" };
       p.interact = { t: "hop", ...windowFor(a), start: a, steps: [-10, -1, 1, 10], labels: "tens" };
       p.action = "10 talab va 1 talab sakrash mumkin.";
@@ -365,6 +365,7 @@ const topic: Topic = {
   grade: 2,
   order: 2,
   title: "100 ichida ayirish",
+  uyda: "Yong‘oq sanang. Har 10 tasini bitta kosaga soling: 1 ta kosa = 1 ta o‘nlik. Yetmasa, bitta kosani to‘kib ochasiz.",
   sign: "52 − 27",
   maslahat: "Birliklardan boshlaymiz. Yetmasa, 1 ta qutini ochamiz.",
   mistakeNames: {

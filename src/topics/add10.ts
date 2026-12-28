@@ -291,10 +291,10 @@ function build(form: Form, a: number, b: number, level: number, rng: Rng): Probl
       p.action = "Keraklisini savatga sur.";
       break;
     case "sakra":
-      p.prompt = `Momiq ${a} da turibdi. U oldinga ${b} marta sakraydi. Qaysi songa boradi?`;
+      p.prompt = `Qoplonvoy ${a} da turibdi. U oldinga ${b} marta sakraydi. Qaysi songa boradi?`;
       p.visual = line(a, [], true);
       p.interact = { t: "hop", from: 0, to: 10, start: a, steps: [-1, 1], labels: "all" };
-      p.action = "Momiqni tugma bilan sakrat.";
+      p.action = "Qoplonvoyni tugma bilan sakrat.";
       break;
     case "oq-yoz":
       p.prompt = `${a} dan oldinga ${b} marta sakradik. Qaysi songa keldik?`;
@@ -355,6 +355,7 @@ const topic: Topic = {
   grade: 1,
   order: 1,
   title: "10 ichida qo‘shish",
+  uyda: "Dasturxonga 5 ta qoshiq qo‘ying, keyin yana 3 ta. Jami nechta bo‘lganini bolangiz sanab aytsin.",
   sign: "3 + 4",
   maslahat: "Shoshilma. Hammasini bittadan sana.",
   mistakeNames: {
